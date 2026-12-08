@@ -1,0 +1,11 @@
+{
+ "_note": "Roblox frame: origin feet centre, +Y up, +Z face, robot left = +X. Same contract as v1; core now <=0.7 stud.",
+ "Hip": [0, 1.8, 0],
+ "Core": {"centre": [0, 2.9, 0.35], "max_size": 0.7, "torso_recess": "octagonal socket inner radius 0.365, back face z=0.17, rim z=0.47"},
+ "Neck": [0, 3.7, 0],
+ "Shoulders_arms": [0, 3.45, 0], "ArmPivotL": [0.95, 3.45, 0], "ArmPivotR": [-0.95, 3.45, 0],
+ "LegPivotL": [0.40, 1.8, 0], "LegPivotR": [-0.40, 1.8, 0],
+ "Shoulders_pads": [0, 3.6, 0],
+ "Back": [0, 2.7, -0.65],
+ "WingRoot": [0, 3.5, -0.7], "WingPivotL": [0.16, 3.5, -0.86], "WingPivotR": [-0.16, 3.5, -0.86]
+}

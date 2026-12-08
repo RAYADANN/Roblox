@@ -1,0 +1,2155 @@
+{
+ "theme": "cogsworth",
+ "core_concept": "gyro",
+ "colors": {
+  "Body": [
+   0.88,
+   0.66,
+   0.22
+  ],
+  "Body2": [
+   0.44,
+   0.23,
+   0.11
+  ],
+  "Body3": [
+   0.97,
+   0.93,
+   0.8
+  ],
+  "Body4": [
+   0.8,
+   0.44,
+   0.22
+  ],
+  "Dark": [
+   0.14,
+   0.1,
+   0.08
+  ],
+  "Ring1": [
+   0.88,
+   0.66,
+   0.22
+  ],
+  "Ring2": [
+   0.8,
+   0.44,
+   0.22
+  ]
+ },
+ "items": {
+  "gpu_cogsworth": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "motherboard_cogsworth": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "cpu_cogsworth": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "ram_cogsworth": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "storage_cogsworth": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "psu_cogsworth": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "cooling_cogsworth": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "case_cogsworth": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 8,
+   "rarity": "Encrypted",
+   "tint": "#c22e4a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_cogsworth_ArmL_Accent",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.243749976158142,
+    2.3687500953674316,
+    0.03749999403953552
+   ],
+   "s": [
+    0.887499988079071,
+    2.2874999046325684,
+    0.800000011920929
+   ],
+   "tris": 108,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmL_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3656249046325684,
+    2.275806427001953,
+    -0.0383090078830719
+   ],
+   "s": [
+    0.9937499761581421,
+    1.0016127824783325,
+    0.8733819723129272
+   ],
+   "tris": 200,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmL_Paint2_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    2.168750047683716,
+    -0.03125
+   ],
+   "s": [
+    0.9125000238418579,
+    2.0124998092651367,
+    0.862500011920929
+   ],
+   "tris": 120,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmL_Paint3_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.09375,
+    2.125,
+    0.3999999761581421
+   ],
+   "s": [
+    0.1875,
+    0.19999980926513672,
+    0.025000005960464478
+   ],
+   "tris": 12,
+   "color": [
+    0.97,
+    0.93,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmL_Paint4_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.5443930625915527,
+    2.125,
+    0.06994079053401947
+   ],
+   "s": [
+    0.5612139701843262,
+    0.7020339965820312,
+    0.8226183652877808
+   ],
+   "tris": 160,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmL_Dark",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    2.424999952316284,
+    -0.0062499940395355225
+   ],
+   "s": [
+    0.8624999523162842,
+    2.4749999046325684,
+    0.862500011920929
+   ],
+   "tris": 156,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmL_Glow",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    2.8499999046325684,
+    0.015625
+   ],
+   "s": [
+    0.8375000357627869,
+    1.4750001430511475,
+    0.831250011920929
+   ],
+   "tris": 36,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Accent",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.243749976158142,
+    2.3687500953674316,
+    0.03749999403953552
+   ],
+   "s": [
+    0.887499988079071,
+    2.2874999046325684,
+    0.800000011920929
+   ],
+   "tris": 108,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3656249046325684,
+    2.275806427001953,
+    -0.0383090078830719
+   ],
+   "s": [
+    0.9937499761581421,
+    1.0016127824783325,
+    0.8733819723129272
+   ],
+   "tris": 200,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Paint2_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    2.168750047683716,
+    -0.03125
+   ],
+   "s": [
+    0.9125000238418579,
+    2.0124998092651367,
+    0.862500011920929
+   ],
+   "tris": 120,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Paint3_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.09375,
+    2.125,
+    0.3999999761581421
+   ],
+   "s": [
+    0.1875,
+    0.19999980926513672,
+    0.025000005960464478
+   ],
+   "tris": 12,
+   "color": [
+    0.97,
+    0.93,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Paint4_Body",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.5443930625915527,
+    2.125,
+    0.06994079053401947
+   ],
+   "s": [
+    0.5612139701843262,
+    0.7020339965820312,
+    0.8226183652877808
+   ],
+   "tris": 160,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Dark",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    2.424999952316284,
+    -0.0062499940395355225
+   ],
+   "s": [
+    0.8624999523162842,
+    2.4749999046325684,
+    0.862500011920929
+   ],
+   "tris": 156,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_cogsworth_ArmR_Glow",
+   "item": "ram_cogsworth",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    2.8499999046325684,
+    0.015625
+   ],
+   "s": [
+    0.8375000357627869,
+    1.4750001430511475,
+    0.831250011920929
+   ],
+   "tris": 36,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_cogsworth_Accent",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.8421874046325684,
+    0.4437499940395355
+   ],
+   "s": [
+    0.828125,
+    0.7093751430511475,
+    0.28749996423721313
+   ],
+   "tris": 276,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Body",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.8781251907348633,
+    0.3500000238418579
+   ],
+   "s": [
+    0.862500011920929,
+    0.6687500476837158,
+    0.3750000298023224
+   ],
+   "tris": 180,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Paint3_Body",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.2656295895576477,
+    0.26562952995300293,
+    0.15625
+   ],
+   "tris": 44,
+   "color": [
+    0.97,
+    0.93,
+    0.8
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Paint4_Body",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.265625,
+    0.3499999940395355
+   ],
+   "s": [
+    0.23749999701976776,
+    0.03125,
+    0.19999998807907104
+   ],
+   "tris": 12,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Dark",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.942187547683716,
+    0.35374999046325684
+   ],
+   "s": [
+    0.9125000238418579,
+    0.9281249046325684,
+    0.45749998092651367
+   ],
+   "tris": 384,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Glow",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.8812499046325684,
+    0.43281251192092896
+   ],
+   "s": [
+    0.8125,
+    0.5375001430511475,
+    0.06562498211860657
+   ],
+   "tris": 84,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Ring1",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.6875,
+    0.6875,
+    0.043749988079071045
+   ],
+   "tris": 288,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_cogsworth_Ring2",
+   "item": "case_cogsworth",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring2",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.46235013008117676,
+    0.46235013008117676,
+    0.03125
+   ],
+   "tris": 192,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "cpu_cogsworth_Body",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.270978927612305,
+    0.01874999701976776
+   ],
+   "s": [
+    1.087499976158142,
+    0.9169578552246094,
+    0.8875000476837158
+   ],
+   "tris": 288,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_cogsworth_Paint2_Body",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.131249904632568,
+    -0.0062499940395355225
+   ],
+   "s": [
+    0.875,
+    0.6124999523162842,
+    0.762499988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_cogsworth_Paint3_Body",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.162500381469727,
+    0.39375001192092896
+   ],
+   "s": [
+    0.675000011920929,
+    0.40000009536743164,
+    0.03749999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.97,
+    0.93,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_cogsworth_Paint4_Body",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.362500190734863,
+    -0.012499995529651642
+   ],
+   "s": [
+    1.1875,
+    0.5499997138977051,
+    0.44999998807907104
+   ],
+   "tris": 52,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_cogsworth_Dark",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.324999809265137,
+    -0.0
+   ],
+   "s": [
+    0.824999988079071,
+    1.2999999523162842,
+    0.875
+   ],
+   "tris": 132,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_cogsworth_Eyes",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.237500190734863,
+    0.4375
+   ],
+   "s": [
+    0.5249999761581421,
+    0.09999990463256836,
+    0.050000011920928955
+   ],
+   "tris": 24,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_cogsworth_Glow",
+   "item": "cpu_cogsworth",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.0,
+    0.017187505960464478
+   ],
+   "s": [
+    0.5,
+    0.5249998569488525,
+    0.828125
+   ],
+   "tris": 36,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegL_Accent",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.5181249976158142,
+    0.9556249380111694,
+    0.05625000596046448
+   ],
+   "s": [
+    0.8612499833106995,
+    1.6862499713897705,
+    1.5374999046325684
+   ],
+   "tris": 252,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegL_Body",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    0.84375,
+    0.07500001788139343
+   ],
+   "s": [
+    0.9125000238418579,
+    1.6875,
+    1.4500000476837158
+   ],
+   "tris": 320,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegL_Paint2_Body",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.9375,
+    0.11874997615814209
+   ],
+   "s": [
+    0.7999999523162842,
+    1.625,
+    1.3125
+   ],
+   "tris": 60,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegL_Paint4_Body",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.6312500238418579,
+    1.015625,
+    0.222080260515213
+   ],
+   "s": [
+    0.612500011920929,
+    0.6437499523162842,
+    0.6058394312858582
+   ],
+   "tris": 60,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegL_Dark",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4593749940395355,
+    0.8999999761581421,
+    0.08750000596046448
+   ],
+   "s": [
+    0.9437499642372131,
+    1.7999999523162842,
+    1.5250000953674316
+   ],
+   "tris": 408,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegL_Glow",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.4375,
+    1.1124999523162842,
+    0.08406250178813934
+   ],
+   "s": [
+    0.5,
+    1.0750000476837158,
+    0.8743749856948853
+   ],
+   "tris": 60,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegR_Accent",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.5181249976158142,
+    0.9556249380111694,
+    0.05625000596046448
+   ],
+   "s": [
+    0.8612499833106995,
+    1.6862499713897705,
+    1.5374999046325684
+   ],
+   "tris": 252,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegR_Body",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    0.84375,
+    0.07500001788139343
+   ],
+   "s": [
+    0.9125000238418579,
+    1.6875,
+    1.4500000476837158
+   ],
+   "tris": 320,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegR_Paint2_Body",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.9375,
+    0.11874997615814209
+   ],
+   "s": [
+    0.7999999523162842,
+    1.625,
+    1.3125
+   ],
+   "tris": 60,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegR_Paint4_Body",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.6312500238418579,
+    1.015625,
+    0.222080260515213
+   ],
+   "s": [
+    0.612500011920929,
+    0.6437499523162842,
+    0.6058394312858582
+   ],
+   "tris": 60,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegR_Dark",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4593749940395355,
+    0.8999999761581421,
+    0.08750000596046448
+   ],
+   "s": [
+    0.9437499642372131,
+    1.7999999523162842,
+    1.5250000953674316
+   ],
+   "tris": 408,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_cogsworth_LegR_Glow",
+   "item": "gpu_cogsworth",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.4375,
+    1.1124999523162842,
+    0.08406250178813934
+   ],
+   "s": [
+    0.5,
+    1.0750000476837158,
+    0.8743749856948853
+   ],
+   "tris": 60,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Accent",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Body",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.238311290740967,
+    -0.8499999642372131
+   ],
+   "s": [
+    1.2000000476837158,
+    1.639122724533081,
+    0.7160066366195679
+   ],
+   "tris": 388,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Paint2_Body",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.7437499761581421
+   ],
+   "s": [
+    1.125,
+    1.125,
+    0.26249998807907104
+   ],
+   "tris": 12,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Paint3_Body",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.3125,
+    2.5625,
+    -1.2374999523162842
+   ],
+   "s": [
+    0.2309698909521103,
+    0.23096990585327148,
+    0.02499997615814209
+   ],
+   "tris": 28,
+   "color": [
+    0.97,
+    0.93,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Paint4_Body",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.3499999046325684,
+    -0.8500000238418579
+   ],
+   "s": [
+    0.7622005939483643,
+    1.125,
+    0.7622005939483643
+   ],
+   "tris": 68,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Dark",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.887499988079071
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.7250000238418579
+   ],
+   "tris": 168,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_cogsworth_Glow",
+   "item": "psu_cogsworth",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.226968288421631,
+    -0.8687499761581421
+   ],
+   "s": [
+    1.1437499523162842,
+    1.4539363384246826,
+    0.3624999523162842
+   ],
+   "tris": 80,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadL_Accent",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    4.050000190734863,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.6406249403953552,
+    0.4249997138977051,
+    0.7937500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadL_Body",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.328125,
+    4.127837181091309,
+    0.012499988079071045
+   ],
+   "s": [
+    1.15625,
+    1.2306745052337646,
+    1.0
+   ],
+   "tris": 272,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadL_Paint2_Body",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadL_Paint4_Body",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.5319310426712036,
+    4.040966033935547,
+    -0.0
+   ],
+   "s": [
+    0.6986379623413086,
+    1.0819320678710938,
+    0.5249999761581421
+   ],
+   "tris": 264,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadL_Dark",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.9953315258026123,
+    0.012499988079071045
+   ],
+   "s": [
+    1.0625,
+    1.1156630516052246,
+    1.024999976158142
+   ],
+   "tris": 164,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadL_Glow",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    3.606250047683716,
+    -0.05937500298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    0.28749990463256836,
+    0.8687499761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadR_Accent",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    4.050000190734863,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.6406249403953552,
+    0.4249997138977051,
+    0.7937500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadR_Body",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.328125,
+    4.127837181091309,
+    0.012499988079071045
+   ],
+   "s": [
+    1.15625,
+    1.2306745052337646,
+    1.0
+   ],
+   "tris": 272,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadR_Paint2_Body",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadR_Paint4_Body",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.5319310426712036,
+    4.040966033935547,
+    -0.0
+   ],
+   "s": [
+    0.6986379623413086,
+    1.0819320678710938,
+    0.5249999761581421
+   ],
+   "tris": 264,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadR_Dark",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.9953315258026123,
+    0.012499988079071045
+   ],
+   "s": [
+    1.0625,
+    1.1156630516052246,
+    1.024999976158142
+   ],
+   "tris": 164,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_cogsworth_PadR_Glow",
+   "item": "storage_cogsworth",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    3.606250047683716,
+    -0.05937500298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    0.28749990463256836,
+    0.8687499761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Accent",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.11835937201976776
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.036718726158142
+   ],
+   "tris": 132,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Body",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.8736572265625,
+    0.08124999701976776
+   ],
+   "s": [
+    2.049999952316284,
+    1.622314691543579,
+    0.9624999761581421
+   ],
+   "tris": 540,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Paint2_Body",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.05625000596046448
+   ],
+   "s": [
+    1.850000023841858,
+    1.9624998569488525,
+    1.1375000476837158
+   ],
+   "tris": 240,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Paint3_Body",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.4625000059604645
+   ],
+   "s": [
+    1.3522961139678955,
+    1.3522961139678955,
+    0.07499998807907104
+   ],
+   "tris": 144,
+   "color": [
+    0.97,
+    0.93,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Paint4_Body",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.4124999046325684,
+    0.4625000059604645
+   ],
+   "s": [
+    1.7173879146575928,
+    0.09238791465759277,
+    0.11250001192092896
+   ],
+   "tris": 56,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Dark",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.0390625
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.178125023841858
+   ],
+   "tris": 768,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_cogsworth_Glow",
+   "item": "motherboard_cogsworth",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    0.3531249761581421
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    0.4062499701976776
+   ],
+   "tris": 120,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingL_Accent",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingL_Body",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.275032639503479,
+    3.6683263778686523,
+    -1.084375023841858
+   ],
+   "s": [
+    1.2250652313232422,
+    1.5883476734161377,
+    0.14374995231628418
+   ],
+   "tris": 328,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingL_Paint2_Body",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.90625,
+    3.9375,
+    -1.006250023841858
+   ],
+   "s": [
+    0.5625,
+    0.125,
+    0.0625
+   ],
+   "tris": 12,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingL_Paint4_Body",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.586651086807251,
+    3.5630083084106445,
+    -1.0812499523162842
+   ],
+   "s": [
+    1.1522384881973267,
+    0.9799530506134033,
+    0.18749994039535522
+   ],
+   "tris": 196,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingL_Dark",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.8204548954963684,
+    3.718165397644043,
+    -0.8578125238418579
+   ],
+   "s": [
+    1.2659097909927368,
+    1.061330795288086,
+    0.5281250476837158
+   ],
+   "tris": 124,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingL_Glow",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.210597038269043,
+    3.6596455574035645,
+    -1.0875000953674316
+   ],
+   "s": [
+    1.2961939573287964,
+    0.6942911148071289,
+    0.1499999761581421
+   ],
+   "tris": 68,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingR_Accent",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingR_Body",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.275032639503479,
+    3.6683263778686523,
+    -1.084375023841858
+   ],
+   "s": [
+    1.2250652313232422,
+    1.5883476734161377,
+    0.14374995231628418
+   ],
+   "tris": 328,
+   "color": [
+    0.88,
+    0.66,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingR_Paint2_Body",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.90625,
+    3.9375,
+    -1.006250023841858
+   ],
+   "s": [
+    0.5625,
+    0.125,
+    0.0625
+   ],
+   "tris": 12,
+   "color": [
+    0.44,
+    0.23,
+    0.11
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingR_Paint4_Body",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.586651086807251,
+    3.5630083084106445,
+    -1.0812499523162842
+   ],
+   "s": [
+    1.1522384881973267,
+    0.9799530506134033,
+    0.18749994039535522
+   ],
+   "tris": 196,
+   "color": [
+    0.8,
+    0.44,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingR_Dark",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.8204548954963684,
+    3.718165397644043,
+    -0.8578125238418579
+   ],
+   "s": [
+    1.2659097909927368,
+    1.061330795288086,
+    0.5281250476837158
+   ],
+   "tris": 124,
+   "color": [
+    0.14,
+    0.1,
+    0.08
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_cogsworth_WingR_Glow",
+   "item": "cooling_cogsworth",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.210597038269043,
+    3.6596455574035645,
+    -1.0875000953674316
+   ],
+   "s": [
+    1.2961939573287964,
+    0.6942911148071289,
+    0.1499999761581421
+   ],
+   "tris": 68,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  }
+ ]
+}

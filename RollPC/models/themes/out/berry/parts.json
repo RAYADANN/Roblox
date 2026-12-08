@@ -1,0 +1,2103 @@
+{
+ "theme": "berry",
+ "core_concept": "crystal",
+ "colors": {
+  "Body": [
+   0.9,
+   0.1,
+   0.18
+  ],
+  "Body2": [
+   0.3,
+   0.74,
+   0.22
+  ],
+  "Body3": [
+   1.0,
+   0.86,
+   0.3
+  ],
+  "Body4": [
+   1.0,
+   0.82,
+   0.84
+  ],
+  "Dark": [
+   0.16,
+   0.06,
+   0.08
+  ],
+  "Ring1": [
+   0.3,
+   0.74,
+   0.22
+  ],
+  "Ring2": [
+   1.0,
+   0.82,
+   0.84
+  ]
+ },
+ "items": {
+  "gpu_berry": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "motherboard_berry": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "cpu_berry": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "ram_berry": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "storage_berry": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "psu_berry": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "cooling_berry": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  },
+  "case_berry": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 22,
+   "rarity": "Corrupted",
+   "tint": "#9dff3a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_berry_ArmL_Accent",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.3499999046325684,
+    2.934375047683716,
+    -0.1494096964597702
+   ],
+   "s": [
+    0.4750000238418579,
+    1.15625,
+    1.161319375038147
+   ],
+   "tris": 60,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmL_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3125,
+    2.1500000953674316,
+    -0.006250008940696716
+   ],
+   "s": [
+    0.9000000357627869,
+    2.049999952316284,
+    0.9125000238418579
+   ],
+   "tris": 156,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmL_Paint2_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    2.421875,
+    -0.0
+   ],
+   "s": [
+    1.1500000953674316,
+    0.19374990463256836,
+    0.9959292411804199
+   ],
+   "tris": 72,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmL_Paint3_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3565624952316284,
+    1.8093750476837158,
+    0.0859375
+   ],
+   "s": [
+    0.7743749618530273,
+    1.1062499284744263,
+    0.7406250238418579
+   ],
+   "tris": 480,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmL_Paint4_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    2.125,
+    0.4312499761581421
+   ],
+   "s": [
+    0.6625000238418579,
+    0.5749999284744263,
+    0.08750000596046448
+   ],
+   "tris": 20,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmL_Dark",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.375,
+    2.549999952316284,
+    -0.012500002980232239
+   ],
+   "s": [
+    1.0,
+    2.2249999046325684,
+    0.8500000238418579
+   ],
+   "tris": 132,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmL_Glow",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.328125,
+    2.65625,
+    -0.0
+   ],
+   "s": [
+    0.8812499642372131,
+    1.8625000715255737,
+    0.800000011920929
+   ],
+   "tris": 72,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Accent",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.3499999046325684,
+    2.934375047683716,
+    -0.1494096964597702
+   ],
+   "s": [
+    0.4750000238418579,
+    1.15625,
+    1.161319375038147
+   ],
+   "tris": 60,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3125,
+    2.1500000953674316,
+    -0.006250008940696716
+   ],
+   "s": [
+    0.9000000357627869,
+    2.049999952316284,
+    0.9125000238418579
+   ],
+   "tris": 156,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Paint2_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    2.421875,
+    -0.0
+   ],
+   "s": [
+    1.1500000953674316,
+    0.19374990463256836,
+    0.9959292411804199
+   ],
+   "tris": 72,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Paint3_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3565624952316284,
+    1.8093750476837158,
+    0.0859375
+   ],
+   "s": [
+    0.7743749618530273,
+    1.1062499284744263,
+    0.7406250238418579
+   ],
+   "tris": 480,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Paint4_Body",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    2.125,
+    0.4312499761581421
+   ],
+   "s": [
+    0.6625000238418579,
+    0.5749999284744263,
+    0.08750000596046448
+   ],
+   "tris": 20,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Dark",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.375,
+    2.549999952316284,
+    -0.012500002980232239
+   ],
+   "s": [
+    1.0,
+    2.2249999046325684,
+    0.8500000238418579
+   ],
+   "tris": 132,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "ram_berry_ArmR_Glow",
+   "item": "ram_berry",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.328125,
+    2.65625,
+    -0.0
+   ],
+   "s": [
+    0.8812499642372131,
+    1.8625000715255737,
+    0.800000011920929
+   ],
+   "tris": 72,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Accent",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.58984375,
+    0.3500000238418579
+   ],
+   "s": [
+    0.625,
+    0.18281269073486328,
+    0.625
+   ],
+   "tris": 144,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Body",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.78125,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.4875001907348633,
+    0.5374999642372131
+   ],
+   "tris": 60,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Paint2_Body",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.8734841346740723,
+    0.3499999940395355
+   ],
+   "s": [
+    0.4375,
+    0.4530315399169922,
+    0.3895525336265564
+   ],
+   "tris": 132,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Paint3_Body",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.887500047683716,
+    0.484375
+   ],
+   "s": [
+    0.21250000596046448,
+    0.21875,
+    0.018750011920928955
+   ],
+   "tris": 72,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Dark",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.5703125,
+    0.3499999940395355
+   ],
+   "s": [
+    0.612500011920929,
+    0.18437480926513672,
+    0.612500011920929
+   ],
+   "tris": 120,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Glow",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.7484374046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5874999761581421,
+    0.36562514305114746,
+    0.5875000357627869
+   ],
+   "tris": 60,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "case_berry_Ring1",
+   "item": "case_berry",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.7749999761581421,
+    0.7749998569488525,
+    0.03125
+   ],
+   "tris": 192,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Body",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.175000190734863,
+    -0.027499988675117493
+   ],
+   "s": [
+    1.0499999523162842,
+    0.7000000476837158,
+    0.8450000286102295
+   ],
+   "tris": 84,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Paint2_Body",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.030947238206863403,
+    4.761444091796875,
+    -0.025000005960464478
+   ],
+   "s": [
+    1.188105583190918,
+    0.8228878974914551,
+    1.2186598777770996
+   ],
+   "tris": 240,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Paint3_Body",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.1875,
+    0.08802083134651184
+   ],
+   "s": [
+    1.087499976158142,
+    0.6374998092651367,
+    0.6989583373069763
+   ],
+   "tris": 204,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Paint4_Body",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    -0.06562499701976776,
+    4.300000190734863,
+    0.4312500059604645
+   ],
+   "s": [
+    0.4437499940395355,
+    0.04999971389770508,
+    0.012499988079071045
+   ],
+   "tris": 24,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Dark",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.025000095367432,
+    -0.03125
+   ],
+   "s": [
+    0.6875,
+    0.7000000476837158,
+    0.862500011920929
+   ],
+   "tris": 96,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Eyes",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.237500190734863,
+    0.4000000059604645
+   ],
+   "s": [
+    0.625,
+    0.22499990463256836,
+    0.050000011920928955
+   ],
+   "tris": 24,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cpu_berry_Glow",
+   "item": "cpu_berry",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.131249904632568,
+    0.004687502980232239
+   ],
+   "s": [
+    0.625,
+    0.7875001430511475,
+    0.8531249761581421
+   ],
+   "tris": 36,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Accent",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.598854124546051,
+    0.9931249618530273,
+    -0.1249999850988388
+   ],
+   "s": [
+    0.6997916102409363,
+    1.6112499237060547,
+    1.1749999523162842
+   ],
+   "tris": 192,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.48125001788139343,
+    0.96875,
+    0.14499998092651367
+   ],
+   "s": [
+    0.862500011920929,
+    1.5625,
+    1.3650000095367432
+   ],
+   "tris": 228,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Paint2_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.684374988079071,
+    0.1904967725276947
+   ],
+   "s": [
+    1.0158153772354126,
+    1.1437500715255737,
+    1.5059936046600342
+   ],
+   "tris": 108,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Paint3_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.4984374940395355,
+    0.953125,
+    0.22552081942558289
+   ],
+   "s": [
+    0.690625011920929,
+    1.40625,
+    0.9114583134651184
+   ],
+   "tris": 408,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Paint4_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.4375,
+    1.2999999523162842,
+    0.44999998807907104
+   ],
+   "s": [
+    0.45000001788139343,
+    0.19999992847442627,
+    0.1499999761581421
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Dark",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4593749940395355,
+    0.8999999761581421,
+    0.04999998211860657
+   ],
+   "s": [
+    0.9437499642372131,
+    1.7999999523162842,
+    1.4500000476837158
+   ],
+   "tris": 324,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegL_Glow",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.559374988079071,
+    1.125,
+    0.0031249821186065674
+   ],
+   "s": [
+    0.7437499761581421,
+    1.0999999046325684,
+    1.0812499523162842
+   ],
+   "tris": 120,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Accent",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.598854124546051,
+    0.9931249618530273,
+    -0.1249999850988388
+   ],
+   "s": [
+    0.6997916102409363,
+    1.6112499237060547,
+    1.1749999523162842
+   ],
+   "tris": 192,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.48125001788139343,
+    0.96875,
+    0.14499998092651367
+   ],
+   "s": [
+    0.862500011920929,
+    1.5625,
+    1.3650000095367432
+   ],
+   "tris": 228,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Paint2_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.684374988079071,
+    0.1904967725276947
+   ],
+   "s": [
+    1.0158153772354126,
+    1.1437500715255737,
+    1.5059936046600342
+   ],
+   "tris": 108,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Paint3_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.4984374940395355,
+    0.953125,
+    0.22552081942558289
+   ],
+   "s": [
+    0.690625011920929,
+    1.40625,
+    0.9114583134651184
+   ],
+   "tris": 408,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Paint4_Body",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.4375,
+    1.2999999523162842,
+    0.44999998807907104
+   ],
+   "s": [
+    0.45000001788139343,
+    0.19999992847442627,
+    0.1499999761581421
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Dark",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4593749940395355,
+    0.8999999761581421,
+    0.04999998211860657
+   ],
+   "s": [
+    0.9437499642372131,
+    1.7999999523162842,
+    1.4500000476837158
+   ],
+   "tris": 324,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "gpu_berry_LegR_Glow",
+   "item": "gpu_berry",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.559374988079071,
+    1.125,
+    0.0031249821186065674
+   ],
+   "s": [
+    0.7437499761581421,
+    1.0999999046325684,
+    1.0812499523162842
+   ],
+   "tris": 120,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "psu_berry_Accent",
+   "item": "psu_berry",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "psu_berry_Body",
+   "item": "psu_berry",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.9562501907348633,
+    -0.8374999761581421
+   ],
+   "s": [
+    1.2000000476837158,
+    1.3875000476837158,
+    0.44999998807907104
+   ],
+   "tris": 264,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "psu_berry_Paint2_Body",
+   "item": "psu_berry",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.005404651165008545,
+    3.65625,
+    -0.8125
+   ],
+   "s": [
+    0.7391906976699829,
+    0.11250019073486328,
+    0.48164623975753784
+   ],
+   "tris": 216,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "psu_berry_Paint4_Body",
+   "item": "psu_berry",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    -0.8500000238418579
+   ],
+   "s": [
+    0.824999988079071,
+    1.0499999523162842,
+    0.42500001192092896
+   ],
+   "tris": 48,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "psu_berry_Dark",
+   "item": "psu_berry",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.71875
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.3875000476837158
+   ],
+   "tris": 156,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "psu_berry_Glow",
+   "item": "psu_berry",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.875
+   ],
+   "s": [
+    1.1437499523162842,
+    0.6500000953674316,
+    0.375
+   ],
+   "tris": 36,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadL_Accent",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.396093726158142,
+    3.9812498092651367,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.895312488079071,
+    0.5624997615814209,
+    0.7937500476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadL_Body",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3250000476837158,
+    4.037499904632568,
+    -0.0
+   ],
+   "s": [
+    1.125,
+    1.0499999523162842,
+    0.949999988079071
+   ],
+   "tris": 84,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadL_Paint2_Body",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    4.550000190734863,
+    -0.0
+   ],
+   "s": [
+    0.9249999523162842,
+    0.22499990463256836,
+    0.8010734915733337
+   ],
+   "tris": 84,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadL_Paint3_Body",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.28125,
+    3.9921875,
+    0.3656249940395355
+   ],
+   "s": [
+    0.7937500476837158,
+    0.7156248092651367,
+    0.2562500238418579
+   ],
+   "tris": 168,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadL_Dark",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    3.8812499046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.8874998092651367,
+    1.0
+   ],
+   "tris": 48,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadL_Glow",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.390625,
+    3.75,
+    -0.04375000298023224
+   ],
+   "s": [
+    1.03125,
+    0.5749998092651367,
+    0.8999999761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadR_Accent",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.396093726158142,
+    3.9812498092651367,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.895312488079071,
+    0.5624997615814209,
+    0.7937500476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadR_Body",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3250000476837158,
+    4.037499904632568,
+    -0.0
+   ],
+   "s": [
+    1.125,
+    1.0499999523162842,
+    0.949999988079071
+   ],
+   "tris": 84,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadR_Paint2_Body",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    4.550000190734863,
+    -0.0
+   ],
+   "s": [
+    0.9249999523162842,
+    0.22499990463256836,
+    0.8010734915733337
+   ],
+   "tris": 84,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadR_Paint3_Body",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.28125,
+    3.9921875,
+    0.3656249940395355
+   ],
+   "s": [
+    0.7937500476837158,
+    0.7156248092651367,
+    0.2562500238418579
+   ],
+   "tris": 168,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadR_Dark",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    3.8812499046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.8874998092651367,
+    1.0
+   ],
+   "tris": 48,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "storage_berry_PadR_Glow",
+   "item": "storage_berry",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.390625,
+    3.75,
+    -0.04375000298023224
+   ],
+   "s": [
+    1.03125,
+    0.5749998092651367,
+    0.8999999761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Accent",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.030859380960464478
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.2117187976837158
+   ],
+   "tris": 156,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Body",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.05625000596046448
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.1375000476837158
+   ],
+   "tris": 360,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Paint2_Body",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.8343749046325684,
+    0.040231406688690186
+   ],
+   "s": [
+    1.5842578411102295,
+    1.9187500476837158,
+    1.5445371866226196
+   ],
+   "tris": 96,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Paint3_Body",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.6660938262939453,
+    0.546875
+   ],
+   "s": [
+    1.6479166746139526,
+    1.589687466621399,
+    0.16875001788139343
+   ],
+   "tris": 276,
+   "color": [
+    1.0,
+    0.86,
+    0.3
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Paint4_Body",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.656723737716675,
+    0.48124998807907104
+   ],
+   "s": [
+    1.774999976158142,
+    1.7365525960922241,
+    0.08749997615814209
+   ],
+   "tris": 204,
+   "color": [
+    1.0,
+    0.82,
+    0.84
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Dark",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.0078125
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.240625023841858
+   ],
+   "tris": 660,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "motherboard_berry_Glow",
+   "item": "motherboard_berry",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    0.009375005960464478
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    1.2437500953674316
+   ],
+   "tris": 264,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingL_Accent",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingL_Body",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.0,
+    2.625,
+    -1.0750000476837158
+   ],
+   "s": [
+    0.34999996423721313,
+    0.375,
+    0.3500000238418579
+   ],
+   "tris": 36,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingL_Paint2_Body",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4124999046325684,
+    3.794283866882324,
+    -1.0750000476837158
+   ],
+   "s": [
+    1.6249998807907104,
+    2.1614322662353516,
+    0.4041990041732788
+   ],
+   "tris": 400,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingL_Dark",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingL_Glow",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3026107549667358,
+    3.785011053085327,
+    -1.0890624523162842
+   ],
+   "s": [
+    1.4802215099334717,
+    1.906099796295166,
+    0.15312492847442627
+   ],
+   "tris": 48,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingR_Accent",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingR_Body",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.0,
+    2.625,
+    -1.0750000476837158
+   ],
+   "s": [
+    0.34999996423721313,
+    0.375,
+    0.3500000238418579
+   ],
+   "tris": 36,
+   "color": [
+    0.9,
+    0.1,
+    0.18
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingR_Paint2_Body",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4124999046325684,
+    3.794283866882324,
+    -1.0750000476837158
+   ],
+   "s": [
+    1.6249998807907104,
+    2.1614322662353516,
+    0.4041990041732788
+   ],
+   "tris": 400,
+   "color": [
+    0.3,
+    0.74,
+    0.22
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingR_Dark",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.16,
+    0.06,
+    0.08
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  },
+  {
+   "name": "cooling_berry_WingR_Glow",
+   "item": "cooling_berry",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3026107549667358,
+    3.785011053085327,
+    -1.0890624523162842
+   ],
+   "s": [
+    1.4802215099334717,
+    1.906099796295166,
+    0.15312492847442627
+   ],
+   "tris": 48,
+   "color": [
+    0.615686274509804,
+    1.0,
+    0.22745098039215686
+   ],
+   "rank": 22,
+   "rarity": "Corrupted"
+  }
+ ]
+}

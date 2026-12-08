@@ -1,0 +1,2155 @@
+{
+ "theme": "vinyl",
+ "core_concept": "reactor",
+ "colors": {
+  "Body": [
+   0.94,
+   0.88,
+   0.74
+  ],
+  "Body2": [
+   0.1,
+   0.1,
+   0.12
+  ],
+  "Body3": [
+   0.9,
+   0.22,
+   0.24
+  ],
+  "Body4": [
+   0.76,
+   0.78,
+   0.82
+  ],
+  "Dark": [
+   0.2,
+   0.17,
+   0.16
+  ],
+  "Ring1": [
+   0.1,
+   0.1,
+   0.12
+  ],
+  "Ring2": [
+   0.9,
+   0.22,
+   0.24
+  ]
+ },
+ "items": {
+  "gpu_vinyl": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "motherboard_vinyl": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "cpu_vinyl": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "ram_vinyl": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "storage_vinyl": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "psu_vinyl": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "cooling_vinyl": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 15,
+   "rarity": "Overmind",
+   "tint": "#b07af0"
+  },
+  "case_vinyl": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_vinyl_ArmL_Accent",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmL_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    2.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    1.399999976158142,
+    0.7749999761581421
+   ],
+   "tris": 56,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmL_Paint2_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    1.8460369110107422,
+    0.01021304726600647
+   ],
+   "s": [
+    0.9562499523162842,
+    1.367073893547058,
+    0.829573929309845
+   ],
+   "tris": 132,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmL_Paint3_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.4453125,
+    2.106250047683716,
+    0.16351446509361267
+   ],
+   "s": [
+    0.6656250953674316,
+    0.3125,
+    0.5979710817337036
+   ],
+   "tris": 80,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmL_Paint4_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    1.7726211547851562,
+    0.2088702768087387
+   ],
+   "s": [
+    0.9999999403953552,
+    1.0952423810958862,
+    0.4822594225406647
+   ],
+   "tris": 136,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmL_Dark",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3312499523162842,
+    2.424999952316284,
+    0.01874999701976776
+   ],
+   "s": [
+    0.887499988079071,
+    2.4749999046325684,
+    0.7875000238418579
+   ],
+   "tris": 276,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmL_Glow",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3937499523162842,
+    2.6593751907348633,
+    0.05625000596046448
+   ],
+   "s": [
+    0.7624999284744263,
+    1.8562500476837158,
+    0.737500011920929
+   ],
+   "tris": 240,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Accent",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    2.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    1.399999976158142,
+    0.7749999761581421
+   ],
+   "tris": 56,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Paint2_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    1.8460369110107422,
+    0.01021304726600647
+   ],
+   "s": [
+    0.9562499523162842,
+    1.367073893547058,
+    0.829573929309845
+   ],
+   "tris": 132,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Paint3_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.4453125,
+    2.106250047683716,
+    0.16351446509361267
+   ],
+   "s": [
+    0.6656250953674316,
+    0.3125,
+    0.5979710817337036
+   ],
+   "tris": 80,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Paint4_Body",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    1.7726211547851562,
+    0.2088702768087387
+   ],
+   "s": [
+    0.9999999403953552,
+    1.0952423810958862,
+    0.4822594225406647
+   ],
+   "tris": 136,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Dark",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3312499523162842,
+    2.424999952316284,
+    0.01874999701976776
+   ],
+   "s": [
+    0.887499988079071,
+    2.4749999046325684,
+    0.7875000238418579
+   ],
+   "tris": 276,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "ram_vinyl_ArmR_Glow",
+   "item": "ram_vinyl",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3937499523162842,
+    2.6593751907348633,
+    0.05625000596046448
+   ],
+   "s": [
+    0.7624999284744263,
+    1.8562500476837158,
+    0.737500011920929
+   ],
+   "tris": 240,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "case_vinyl_Accent",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.9390625953674316,
+    0.3500000238418579
+   ],
+   "s": [
+    0.5427792072296143,
+    0.7281248569488525,
+    0.5427792072296143
+   ],
+   "tris": 248,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Body",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.918750047683716,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5196822285652161,
+    0.75,
+    0.5196822285652161
+   ],
+   "tris": 116,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Paint2_Body",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.25745612382888794,
+    0.3156249523162842,
+    0.25745612382888794
+   ],
+   "tris": 180,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Paint3_Body",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.08620887994766235,
+    0.3250000476837158,
+    0.08620887994766235
+   ],
+   "tris": 132,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Paint4_Body",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.027063293382525444,
+    0.46875,
+    0.03125
+   ],
+   "tris": 80,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Dark",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.8968749046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5658761858940125,
+    0.8374998569488525,
+    0.5658761858940125
+   ],
+   "tris": 436,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Glow",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.910937547683716,
+    0.3962547481060028
+   ],
+   "s": [
+    0.3712310492992401,
+    0.8218750953674316,
+    0.4637405276298523
+   ],
+   "tris": 756,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_vinyl_Ring1",
+   "item": "case_vinyl",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3500000238418579
+   ],
+   "s": [
+    0.675000011920929,
+    0.6749999523162842,
+    0.06874999403953552
+   ],
+   "tris": 288,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cpu_vinyl_Body",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.090975761413574,
+    -0.010535508394241333
+   ],
+   "s": [
+    0.8250000476837158,
+    0.5569515228271484,
+    0.7960709929466248
+   ],
+   "tris": 88,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cpu_vinyl_Paint2_Body",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.3731560707092285,
+    0.09706930816173553
+   ],
+   "s": [
+    1.0750000476837158,
+    1.0338122844696045,
+    0.7816386222839355
+   ],
+   "tris": 320,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cpu_vinyl_Paint3_Body",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.393750190734863,
+    0.02622915804386139
+   ],
+   "s": [
+    1.1124999523162842,
+    0.9625000953674316,
+    0.6274583339691162
+   ],
+   "tris": 308,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cpu_vinyl_Paint4_Body",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.14585018157959,
+    0.014297902584075928
+   ],
+   "s": [
+    0.800000011920929,
+    0.591700553894043,
+    0.6921130418777466
+   ],
+   "tris": 160,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cpu_vinyl_Dark",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    -0.026656419038772583,
+    4.030437469482422,
+    0.07220131158828735
+   ],
+   "s": [
+    0.6783128380775452,
+    0.7108747959136963,
+    0.6805973649024963
+   ],
+   "tris": 216,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cpu_vinyl_Eyes",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.006249904632568,
+    0.42500001192092896
+   ],
+   "s": [
+    0.5,
+    0.11249995231628418,
+    0.025000005960464478
+   ],
+   "tris": 24,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cpu_vinyl_Glow",
+   "item": "cpu_vinyl",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -0.009540200233459473,
+    4.040691375732422,
+    -0.0
+   ],
+   "s": [
+    0.5065804123878479,
+    0.6063826084136963,
+    0.48750001192092896
+   ],
+   "tris": 204,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegL_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.44999998807907104,
+    0.9624999761581421,
+    0.09375
+   ],
+   "s": [
+    0.75,
+    1.5,
+    1.1875
+   ],
+   "tris": 196,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegL_Paint2_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.45000001788139343,
+    0.550000011920929,
+    0.08125001192092896
+   ],
+   "s": [
+    0.800000011920929,
+    1.100000023841858,
+    1.287500023841858
+   ],
+   "tris": 108,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegL_Paint3_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.44843751192092896,
+    0.8062499761581421,
+    0.08125001192092896
+   ],
+   "s": [
+    0.8218749761581421,
+    1.4375,
+    1.3125
+   ],
+   "tris": 80,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegL_Paint4_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.5406250357627869,
+    0.844440221786499,
+    0.17721594870090485
+   ],
+   "s": [
+    0.6812500357627869,
+    1.1113803386688232,
+    0.5205681324005127
+   ],
+   "tris": 84,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegL_Dark",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4906249940395355,
+    0.9872885346412659,
+    -0.0
+   ],
+   "s": [
+    0.731249988079071,
+    1.6254228353500366,
+    0.75
+   ],
+   "tris": 360,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegL_Glow",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.4781250059604645,
+    0.859375,
+    0.2109375149011612
+   ],
+   "s": [
+    0.581250011920929,
+    1.5062499046325684,
+    1.0906250476837158
+   ],
+   "tris": 96,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegR_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.44999998807907104,
+    0.9624999761581421,
+    0.09375
+   ],
+   "s": [
+    0.75,
+    1.5,
+    1.1875
+   ],
+   "tris": 196,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegR_Paint2_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.45000001788139343,
+    0.550000011920929,
+    0.08125001192092896
+   ],
+   "s": [
+    0.800000011920929,
+    1.100000023841858,
+    1.287500023841858
+   ],
+   "tris": 108,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegR_Paint3_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.44843751192092896,
+    0.8062499761581421,
+    0.08125001192092896
+   ],
+   "s": [
+    0.8218749761581421,
+    1.4375,
+    1.3125
+   ],
+   "tris": 80,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegR_Paint4_Body",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.5406250357627869,
+    0.844440221786499,
+    0.17721594870090485
+   ],
+   "s": [
+    0.6812500357627869,
+    1.1113803386688232,
+    0.5205681324005127
+   ],
+   "tris": 84,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegR_Dark",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4906249940395355,
+    0.9872885346412659,
+    -0.0
+   ],
+   "s": [
+    0.731249988079071,
+    1.6254228353500366,
+    0.75
+   ],
+   "tris": 360,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "gpu_vinyl_LegR_Glow",
+   "item": "gpu_vinyl",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.4781250059604645,
+    0.859375,
+    0.2109375149011612
+   ],
+   "s": [
+    0.581250011920929,
+    1.5062499046325684,
+    1.0906250476837158
+   ],
+   "tris": 96,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Accent",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Body",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.7437499761581421
+   ],
+   "s": [
+    1.2000000476837158,
+    1.125,
+    0.26249998807907104
+   ],
+   "tris": 108,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Paint2_Body",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    3.0,
+    -1.0625
+   ],
+   "s": [
+    1.4711779356002808,
+    1.4711780548095703,
+    0.15000003576278687
+   ],
+   "tris": 72,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Paint3_Body",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.25809445977211,
+    3.383094310760498,
+    -1.0453124046325684
+   ],
+   "s": [
+    1.008811116218567,
+    1.2588109970092773,
+    0.1343749761581421
+   ],
+   "tris": 116,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Paint4_Body",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.30047574639320374,
+    3.261843204498291,
+    -0.9734370112419128
+   ],
+   "s": [
+    0.7857274413108826,
+    1.162992238998413,
+    0.30937397480010986
+   ],
+   "tris": 88,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Dark",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.9633708000183105,
+    -0.784375011920929
+   ],
+   "s": [
+    1.3534836769104004,
+    1.4267418384552002,
+    0.5187500715255737
+   ],
+   "tris": 540,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "psu_vinyl_Glow",
+   "item": "psu_vinyl",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.9780325889587402,
+    -0.8656250238418579
+   ],
+   "s": [
+    1.1437499523162842,
+    0.9560651779174805,
+    0.3562500476837158
+   ],
+   "tris": 216,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadL_Accent",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    4.03125,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    0.0625,
+    0.699999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadL_Body",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    4.074999809265137,
+    -0.0
+   ],
+   "s": [
+    1.0250000953674316,
+    1.124999761581421,
+    0.949999988079071
+   ],
+   "tris": 56,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadL_Paint2_Body",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.3156249523162842,
+    4.040937900543213,
+    -0.0031249970197677612
+   ],
+   "s": [
+    1.03125,
+    1.006882905960083,
+    0.8687499761581421
+   ],
+   "tris": 100,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadL_Paint4_Body",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.426773190498352,
+    4.0431108474731445,
+    0.08863426744937897
+   ],
+   "s": [
+    0.8339536190032959,
+    1.0691850185394287,
+    0.7102314233779907
+   ],
+   "tris": 288,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadL_Dark",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.296875,
+    4.056250095367432,
+    -0.0
+   ],
+   "s": [
+    1.1187500953674316,
+    1.2375001907348633,
+    1.0
+   ],
+   "tris": 108,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadL_Glow",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3781249523162842,
+    3.9157800674438477,
+    0.05312499403953552
+   ],
+   "s": [
+    1.006250023841858,
+    0.906559944152832,
+    0.856249988079071
+   ],
+   "tris": 80,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadR_Accent",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    4.03125,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    0.0625,
+    0.699999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadR_Body",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    4.074999809265137,
+    -0.0
+   ],
+   "s": [
+    1.0250000953674316,
+    1.124999761581421,
+    0.949999988079071
+   ],
+   "tris": 56,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadR_Paint2_Body",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.3156249523162842,
+    4.040937900543213,
+    -0.0031249970197677612
+   ],
+   "s": [
+    1.03125,
+    1.006882905960083,
+    0.8687499761581421
+   ],
+   "tris": 100,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadR_Paint4_Body",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.426773190498352,
+    4.0431108474731445,
+    0.08863426744937897
+   ],
+   "s": [
+    0.8339536190032959,
+    1.0691850185394287,
+    0.7102314233779907
+   ],
+   "tris": 288,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadR_Dark",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.296875,
+    4.056250095367432,
+    -0.0
+   ],
+   "s": [
+    1.1187500953674316,
+    1.2375001907348633,
+    1.0
+   ],
+   "tris": 108,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "storage_vinyl_PadR_Glow",
+   "item": "storage_vinyl",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3781249523162842,
+    3.9157800674438477,
+    0.05312499403953552
+   ],
+   "s": [
+    1.006250023841858,
+    0.906559944152832,
+    0.856249988079071
+   ],
+   "tris": 80,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Accent",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.11835937201976776
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.036718726158142
+   ],
+   "tris": 132,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Body",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.0625
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.125
+   ],
+   "tris": 252,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Paint2_Body",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.6062498092651367,
+    0.3812499940395355
+   ],
+   "s": [
+    1.6749999523162842,
+    1.7374999523162842,
+    0.26249998807907104
+   ],
+   "tris": 180,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Paint3_Body",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.26875001192092896,
+    2.768749952316284,
+    0.4468750059604645
+   ],
+   "s": [
+    1.0625,
+    1.3125,
+    0.16874998807907104
+   ],
+   "tris": 60,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Paint4_Body",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.22812500596046448,
+    2.6961288452148438,
+    0.4375
+   ],
+   "s": [
+    1.0812499523162842,
+    1.1827423572540283,
+    0.1875
+   ],
+   "tris": 92,
+   "color": [
+    0.76,
+    0.78,
+    0.82
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Dark",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.04843750596046448
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.1593749523162842
+   ],
+   "tris": 612,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "motherboard_vinyl_Glow",
+   "item": "motherboard_vinyl",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    -0.04062500596046448
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    1.1437499523162842
+   ],
+   "tris": 288,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingL_Accent",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingL_Body",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.76883065700531,
+    3.6932291984558105,
+    -1.03125
+   ],
+   "s": [
+    0.5622022151947021,
+    1.735780954360962,
+    0.11249995231628418
+   ],
+   "tris": 120,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingL_Paint2_Body",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4407460689544678,
+    3.8743019104003906,
+    -1.037500023841858
+   ],
+   "s": [
+    0.896007776260376,
+    1.3138959407806396,
+    0.09999996423721313
+   ],
+   "tris": 144,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingL_Paint3_Body",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.629492998123169,
+    3.6503677368164062,
+    -1.037500023841858
+   ],
+   "s": [
+    0.77851402759552,
+    1.2580430507659912,
+    0.09999996423721313
+   ],
+   "tris": 168,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingL_Dark",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingL_Glow",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.2873674631118774,
+    3.695129156112671,
+    -1.053125023841858
+   ],
+   "s": [
+    1.4497349262237549,
+    1.58573579788208,
+    0.08124995231628418
+   ],
+   "tris": 300,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingR_Accent",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.6901960784313725,
+    0.47843137254901963,
+    0.9411764705882353
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingR_Body",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.76883065700531,
+    3.6932291984558105,
+    -1.03125
+   ],
+   "s": [
+    0.5622022151947021,
+    1.735780954360962,
+    0.11249995231628418
+   ],
+   "tris": 120,
+   "color": [
+    0.94,
+    0.88,
+    0.74
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingR_Paint2_Body",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4407460689544678,
+    3.8743019104003906,
+    -1.037500023841858
+   ],
+   "s": [
+    0.896007776260376,
+    1.3138959407806396,
+    0.09999996423721313
+   ],
+   "tris": 144,
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingR_Paint3_Body",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.629492998123169,
+    3.6503677368164062,
+    -1.037500023841858
+   ],
+   "s": [
+    0.77851402759552,
+    1.2580430507659912,
+    0.09999996423721313
+   ],
+   "tris": 168,
+   "color": [
+    0.9,
+    0.22,
+    0.24
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingR_Dark",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.2,
+    0.17,
+    0.16
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  },
+  {
+   "name": "cooling_vinyl_WingR_Glow",
+   "item": "cooling_vinyl",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.2873674631118774,
+    3.695129156112671,
+    -1.053125023841858
+   ],
+   "s": [
+    1.4497349262237549,
+    1.58573579788208,
+    0.08124995231628418
+   ],
+   "tris": 300,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 15,
+   "rarity": "Overmind"
+  }
+ ]
+}

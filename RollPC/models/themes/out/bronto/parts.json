@@ -1,0 +1,2072 @@
+{
+ "theme": "bronto",
+ "core_concept": "crystal",
+ "colors": {
+  "Body": [
+   0.3,
+   0.7,
+   0.48
+  ],
+  "Body2": [
+   0.96,
+   0.89,
+   0.68
+  ],
+  "Body3": [
+   0.15,
+   0.44,
+   0.33
+  ],
+  "Body4": [
+   0.98,
+   0.55,
+   0.18
+  ],
+  "Dark": [
+   0.1,
+   0.15,
+   0.12
+  ],
+  "Ring1": [
+   0.98,
+   0.55,
+   0.18
+  ]
+ },
+ "items": {
+  "gpu_bronto": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "motherboard_bronto": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "cpu_bronto": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "ram_bronto": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "storage_bronto": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "psu_bronto": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "cooling_bronto": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "case_bronto": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 6,
+   "rarity": "Cracked",
+   "tint": "#e5489a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_bronto_ArmL_Accent",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmL_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.265625,
+    2.2437500953674316,
+    0.012500002980232239
+   ],
+   "s": [
+    0.8812499642372131,
+    1.8624999523162842,
+    0.8250000476837158
+   ],
+   "tris": 88,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmL_Paint2_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2937500476837158,
+    1.7937499284744263,
+    0.3767286241054535
+   ],
+   "s": [
+    0.737500011920929,
+    1.2374999523162842,
+    0.4034572243690491
+   ],
+   "tris": 84,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmL_Paint3_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3250000476837158,
+    2.2074999809265137,
+    -0.0
+   ],
+   "s": [
+    0.800000011920929,
+    1.7899999618530273,
+    0.699999988079071
+   ],
+   "tris": 60,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmL_Paint4_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.7865290641784668,
+    2.1010005474090576,
+    -0.0624999962747097
+   ],
+   "s": [
+    0.22070562839508057,
+    0.3852534294128418,
+    0.19999998807907104
+   ],
+   "tris": 32,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmL_Dark",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    2.6812500953674316,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    1.9624998569488525,
+    0.75
+   ],
+   "tris": 48,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmL_Glow",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    2.8499999046325684,
+    0.12187500298023224
+   ],
+   "s": [
+    0.5625,
+    1.4750001430511475,
+    0.6187499761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Accent",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.265625,
+    2.2437500953674316,
+    0.012500002980232239
+   ],
+   "s": [
+    0.8812499642372131,
+    1.8624999523162842,
+    0.8250000476837158
+   ],
+   "tris": 88,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Paint2_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2937500476837158,
+    1.7937499284744263,
+    0.3767286241054535
+   ],
+   "s": [
+    0.737500011920929,
+    1.2374999523162842,
+    0.4034572243690491
+   ],
+   "tris": 84,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Paint3_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3250000476837158,
+    2.2074999809265137,
+    -0.0
+   ],
+   "s": [
+    0.800000011920929,
+    1.7899999618530273,
+    0.699999988079071
+   ],
+   "tris": 60,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Paint4_Body",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.7865290641784668,
+    2.1010005474090576,
+    -0.0624999962747097
+   ],
+   "s": [
+    0.22070562839508057,
+    0.3852534294128418,
+    0.19999998807907104
+   ],
+   "tris": 32,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Dark",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    2.6812500953674316,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    1.9624998569488525,
+    0.75
+   ],
+   "tris": 48,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_bronto_ArmR_Glow",
+   "item": "ram_bronto",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    2.8499999046325684,
+    0.12187500298023224
+   ],
+   "s": [
+    0.5625,
+    1.4750001430511475,
+    0.6187499761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "case_bronto_Accent",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.77734375,
+    0.3500000238418579
+   ],
+   "s": [
+    0.625,
+    0.5578126907348633,
+    0.625
+   ],
+   "tris": 288,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_bronto_Body",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.5843749046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.09375,
+    0.5374999642372131
+   ],
+   "tris": 12,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_bronto_Paint2_Body",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.26249998807907104,
+    0.375,
+    0.26249998807907104
+   ],
+   "tris": 72,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_bronto_Paint3_Body",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.009375002235174179,
+    2.9156250953674316,
+    0.39531248807907104
+   ],
+   "s": [
+    0.2562499940395355,
+    0.2625000476837158,
+    0.17812499403953552
+   ],
+   "tris": 48,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_bronto_Dark",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7515625953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.612500011920929,
+    0.546875,
+    0.612500011920929
+   ],
+   "tris": 216,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_bronto_Glow",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.8046875,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5874999761581421,
+    0.47812509536743164,
+    0.5875000357627869
+   ],
+   "tris": 192,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_bronto_Ring1",
+   "item": "case_bronto",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.7250000238418579,
+    0.7250001430511475,
+    0.043749988079071045
+   ],
+   "tris": 288,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "cpu_bronto_Body",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.212500095367432,
+    0.16875001788139343
+   ],
+   "s": [
+    0.7749999761581421,
+    0.7749998569488525,
+    1.1124999523162842
+   ],
+   "tris": 48,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_bronto_Paint2_Body",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.15625,
+    0.41874998807907104
+   ],
+   "s": [
+    0.675000011920929,
+    0.6875,
+    0.5874999761581421
+   ],
+   "tris": 36,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_bronto_Paint3_Body",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.012499995529651642,
+    4.609375,
+    -0.0
+   ],
+   "s": [
+    0.38749998807907104,
+    0.01875019073486328,
+    0.2150000035762787
+   ],
+   "tris": 24,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_bronto_Paint4_Body",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.8125,
+    -0.16249999403953552
+   ],
+   "s": [
+    0.07500000298023224,
+    0.5,
+    0.699999988079071
+   ],
+   "tris": 48,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_bronto_Dark",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.050000190734863,
+    0.2593749761581421
+   ],
+   "s": [
+    0.574999988079071,
+    0.7500002384185791,
+    0.96875
+   ],
+   "tris": 96,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_bronto_Eyes",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.393750190734863,
+    0.29374998807907104
+   ],
+   "s": [
+    0.574999988079071,
+    0.13750028610229492,
+    0.03749999403953552
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_bronto_Glow",
+   "item": "cpu_bronto",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.337500095367432,
+    -0.0
+   ],
+   "s": [
+    0.48750001192092896,
+    1.2000000476837158,
+    0.48750001192092896
+   ],
+   "tris": 20,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegL_Body",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.9124999642372131,
+    0.056249991059303284
+   ],
+   "s": [
+    0.9249999523162842,
+    1.600000023841858,
+    0.9375
+   ],
+   "tris": 116,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegL_Paint2_Body",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.7562500238418579,
+    0.4937500059604645
+   ],
+   "s": [
+    0.6875,
+    1.4375,
+    0.23750001192092896
+   ],
+   "tris": 84,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegL_Paint3_Body",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.4375,
+    1.0125000476837158,
+    0.050000011920928955
+   ],
+   "s": [
+    0.9500000476837158,
+    1.274999976158142,
+    0.9750000238418579
+   ],
+   "tris": 152,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegL_Dark",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.8999999761581421,
+    0.0625
+   ],
+   "s": [
+    0.9750000238418579,
+    1.7999999523162842,
+    1.0
+   ],
+   "tris": 136,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegL_Glow",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.5531250238418579,
+    1.09375,
+    0.029687508940696716
+   ],
+   "s": [
+    0.6812499761581421,
+    1.0374999046325684,
+    0.7281249761581421
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegR_Body",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.9124999642372131,
+    0.056249991059303284
+   ],
+   "s": [
+    0.9249999523162842,
+    1.600000023841858,
+    0.9375
+   ],
+   "tris": 116,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegR_Paint2_Body",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.7562500238418579,
+    0.4937500059604645
+   ],
+   "s": [
+    0.6875,
+    1.4375,
+    0.23750001192092896
+   ],
+   "tris": 84,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegR_Paint3_Body",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.4375,
+    1.0125000476837158,
+    0.050000011920928955
+   ],
+   "s": [
+    0.9500000476837158,
+    1.274999976158142,
+    0.9750000238418579
+   ],
+   "tris": 152,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegR_Dark",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.8999999761581421,
+    0.0625
+   ],
+   "s": [
+    0.9750000238418579,
+    1.7999999523162842,
+    1.0
+   ],
+   "tris": 136,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_bronto_LegR_Glow",
+   "item": "gpu_bronto",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.5531250238418579,
+    1.09375,
+    0.029687508940696716
+   ],
+   "s": [
+    0.6812499761581421,
+    1.0374999046325684,
+    0.7281249761581421
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Accent",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Body",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.7625000476837158
+   ],
+   "s": [
+    1.2000000476837158,
+    1.125,
+    0.30000001192092896
+   ],
+   "tris": 144,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Paint2_Body",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    3.5,
+    -0.8125
+   ],
+   "s": [
+    0.550000011920929,
+    0.7750000953674316,
+    0.4500000476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Paint3_Body",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.01874999701976776,
+    3.549999952316284,
+    -0.859375
+   ],
+   "s": [
+    0.4375,
+    0.5625,
+    0.5062499642372131
+   ],
+   "tris": 48,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Paint4_Body",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.96875,
+    -0.8125
+   ],
+   "s": [
+    1.1749999523162842,
+    0.0625,
+    0.375
+   ],
+   "tris": 12,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Dark",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.768750011920929
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.48750007152557373
+   ],
+   "tris": 240,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_bronto_Glow",
+   "item": "psu_bronto",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.0196123123168945,
+    -0.8687499761581421
+   ],
+   "s": [
+    1.1437499523162842,
+    1.1892244815826416,
+    0.3624999523162842
+   ],
+   "tris": 72,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Accent",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.950000047683716,
+    -0.0781250149011612
+   ],
+   "s": [
+    0.7875000238418579,
+    0.22499990463256836,
+    0.8562500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.84375,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6625001430511475,
+    0.949999988079071
+   ],
+   "tris": 36,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Paint2_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.5999999046325684,
+    0.48750001192092896
+   ],
+   "s": [
+    0.9125000238418579,
+    0.07500004768371582,
+    0.025000005960464478
+   ],
+   "tris": 12,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Paint3_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.7843749523162842,
+    3.768749952316284,
+    0.01874999701976776
+   ],
+   "s": [
+    0.01875007152557373,
+    0.1875,
+    0.5375000238418579
+   ],
+   "tris": 24,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Paint4_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.350114345550537,
+    4.313072204589844,
+    -0.03749999403953552
+   ],
+   "s": [
+    0.3237335681915283,
+    0.4233078956604004,
+    0.625
+   ],
+   "tris": 32,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Dark",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.23749995231628418,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadL_Glow",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    3.947382688522339,
+    -0.05937500298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    0.9697651863098145,
+    0.8687499761581421
+   ],
+   "tris": 32,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Accent",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.950000047683716,
+    -0.0781250149011612
+   ],
+   "s": [
+    0.7875000238418579,
+    0.22499990463256836,
+    0.8562500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.84375,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6625001430511475,
+    0.949999988079071
+   ],
+   "tris": 36,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Paint2_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.5999999046325684,
+    0.48750001192092896
+   ],
+   "s": [
+    0.9125000238418579,
+    0.07500004768371582,
+    0.025000005960464478
+   ],
+   "tris": 12,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Paint3_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.7843749523162842,
+    3.768749952316284,
+    0.01874999701976776
+   ],
+   "s": [
+    0.01875007152557373,
+    0.1875,
+    0.5375000238418579
+   ],
+   "tris": 24,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Paint4_Body",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.350114345550537,
+    4.313072204589844,
+    -0.03749999403953552
+   ],
+   "s": [
+    0.3237335681915283,
+    0.4233078956604004,
+    0.625
+   ],
+   "tris": 32,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Dark",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.23749995231628418,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_bronto_PadR_Glow",
+   "item": "storage_bronto",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    3.947382688522339,
+    -0.05937500298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    0.9697651863098145,
+    0.8687499761581421
+   ],
+   "tris": 32,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Accent",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.030859380960464478
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.2117187976837158
+   ],
+   "tris": 156,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Body",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.050000011920928955
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.149999976158142
+   ],
+   "tris": 276,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Paint2_Body",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.1062498092651367,
+    0.3812499940395355
+   ],
+   "s": [
+    0.925000011920929,
+    0.7374999523162842,
+    0.26249998807907104
+   ],
+   "tris": 48,
+   "color": [
+    0.96,
+    0.89,
+    0.68
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Paint3_Body",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.12187501788139343,
+    3.007500171661377,
+    0.12812501192092896
+   ],
+   "s": [
+    1.6437499523162842,
+    0.8650000095367432,
+    1.006250023841858
+   ],
+   "tris": 60,
+   "color": [
+    0.15,
+    0.44,
+    0.33
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Paint4_Body",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.6687498092651367,
+    -0.5874999761581421
+   ],
+   "s": [
+    0.0625,
+    0.3875000476837158,
+    0.22499999403953552
+   ],
+   "tris": 32,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Dark",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.0078125
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.240625023841858
+   ],
+   "tris": 684,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_bronto_Glow",
+   "item": "motherboard_bronto",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    0.3062500059604645
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    0.3125
+   ],
+   "tris": 108,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingL_Accent",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingL_Body",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.1362038850784302,
+    3.6454267501831055,
+    -1.0
+   ],
+   "s": [
+    1.421805739402771,
+    1.2491176128387451,
+    0.11249995231628418
+   ],
+   "tris": 48,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingL_Paint4_Body",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.2092912197113037,
+    3.8922531604766846,
+    -1.0
+   ],
+   "s": [
+    1.8436241149902344,
+    1.9131684303283691,
+    0.08750003576278687
+   ],
+   "tris": 48,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingL_Dark",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingL_Glow",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.226527452468872,
+    3.8091859817504883,
+    -1.0
+   ],
+   "s": [
+    1.493599772453308,
+    1.4361345767974854,
+    0.11249995231628418
+   ],
+   "tris": 36,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingR_Accent",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.12156862745098039,
+    0.7607843137254902,
+    0.8196078431372549
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingR_Body",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.1362038850784302,
+    3.6454267501831055,
+    -1.0
+   ],
+   "s": [
+    1.421805739402771,
+    1.2491176128387451,
+    0.11249995231628418
+   ],
+   "tris": 48,
+   "color": [
+    0.3,
+    0.7,
+    0.48
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingR_Paint4_Body",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.2092912197113037,
+    3.8922531604766846,
+    -1.0
+   ],
+   "s": [
+    1.8436241149902344,
+    1.9131684303283691,
+    0.08750003576278687
+   ],
+   "tris": 48,
+   "color": [
+    0.98,
+    0.55,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingR_Dark",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.1,
+    0.15,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_bronto_WingR_Glow",
+   "item": "cooling_bronto",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.226527452468872,
+    3.8091859817504883,
+    -1.0
+   ],
+   "s": [
+    1.493599772453308,
+    1.4361345767974854,
+    0.11249995231628418
+   ],
+   "tris": 36,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+00:00.032  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+C:\Projects\Roblox\RollPC\models\gardengear\src\render_gear.py:22: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']
+C:\Projects\Roblox\RollPC\models\gardengear\src\render_gear.py:35: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('n' + hexc); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
+C:\Projects\Roblox\RollPC\models\gardengear\src\render_gear.py:74: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
+01:24.672  render           | Saved: 'C:\Projects\Roblox\RollPC\renders\gardengear\gardengear_sheet_v1.png'
+SHEET C:\Projects\Roblox\RollPC\renders\gardengear\gardengear_sheet_v1.png
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

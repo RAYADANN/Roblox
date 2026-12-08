@@ -1,0 +1,2207 @@
+{
+ "theme": "unicorn",
+ "core_concept": "crystal",
+ "colors": {
+  "Body": [
+   0.97,
+   0.95,
+   0.99
+  ],
+  "Body2": [
+   0.98,
+   0.5,
+   0.78
+  ],
+  "Body3": [
+   1.0,
+   0.8,
+   0.3
+  ],
+  "Body4": [
+   0.66,
+   0.54,
+   0.98
+  ],
+  "Dark": [
+   0.24,
+   0.16,
+   0.34
+  ],
+  "Ring1": [
+   1.0,
+   0.8,
+   0.3
+  ],
+  "Ring2": [
+   0.98,
+   0.5,
+   0.78
+  ]
+ },
+ "items": {
+  "gpu_unicorn": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "motherboard_unicorn": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "cpu_unicorn": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "ram_unicorn": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "storage_unicorn": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "psu_unicorn": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "cooling_unicorn": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 18,
+   "rarity": "Firmware",
+   "tint": "#7fd3ff"
+  },
+  "case_unicorn": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 14,
+   "rarity": "Blackhat",
+   "tint": "#5b6b8c"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_unicorn_ArmL_Accent",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmL_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.256250023841858,
+    2.168750047683716,
+    -0.0
+   ],
+   "s": [
+    0.8875000476837158,
+    2.0124998092651367,
+    0.7749999761581421
+   ],
+   "tris": 100,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmL_Paint2_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2520473003387451,
+    2.59311580657959,
+    0.035784170031547546
+   ],
+   "s": [
+    0.49760282039642334,
+    1.2146129608154297,
+    0.8034316301345825
+   ],
+   "tris": 216,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmL_Paint3_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.326492428779602,
+    1.8562500476837158,
+    0.012500002980232239
+   ],
+   "s": [
+    1.0529849529266357,
+    1.2624999284744263,
+    0.8500000238418579
+   ],
+   "tris": 284,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmL_Paint4_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    2.263341188430786,
+    0.05765916407108307
+   ],
+   "s": [
+    0.2615405321121216,
+    1.8741620779037476,
+    0.8471816778182983
+   ],
+   "tris": 136,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmL_Dark",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    2.424999952316284,
+    -0.0
+   ],
+   "s": [
+    0.824999988079071,
+    2.4749999046325684,
+    0.75
+   ],
+   "tris": 72,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmL_Glow",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.4551481008529663,
+    2.4934239387512207,
+    -0.046875
+   ],
+   "s": [
+    0.7852962017059326,
+    2.1881520748138428,
+    0.71875
+   ],
+   "tris": 348,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Accent",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.256250023841858,
+    2.168750047683716,
+    -0.0
+   ],
+   "s": [
+    0.8875000476837158,
+    2.0124998092651367,
+    0.7749999761581421
+   ],
+   "tris": 100,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Paint2_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2520473003387451,
+    2.59311580657959,
+    0.035784170031547546
+   ],
+   "s": [
+    0.49760282039642334,
+    1.2146129608154297,
+    0.8034316301345825
+   ],
+   "tris": 216,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Paint3_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.326492428779602,
+    1.8562500476837158,
+    0.012500002980232239
+   ],
+   "s": [
+    1.0529849529266357,
+    1.2624999284744263,
+    0.8500000238418579
+   ],
+   "tris": 284,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Paint4_Body",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    2.263341188430786,
+    0.05765916407108307
+   ],
+   "s": [
+    0.2615405321121216,
+    1.8741620779037476,
+    0.8471816778182983
+   ],
+   "tris": 136,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Dark",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    2.424999952316284,
+    -0.0
+   ],
+   "s": [
+    0.824999988079071,
+    2.4749999046325684,
+    0.75
+   ],
+   "tris": 72,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "ram_unicorn_ArmR_Glow",
+   "item": "ram_unicorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.4551481008529663,
+    2.4934239387512207,
+    -0.046875
+   ],
+   "s": [
+    0.7852962017059326,
+    2.1881520748138428,
+    0.71875
+   ],
+   "tris": 348,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "case_unicorn_Accent",
+   "item": "case_unicorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.77734375,
+    0.3500000238418579
+   ],
+   "s": [
+    0.625,
+    0.5578126907348633,
+    0.625
+   ],
+   "tris": 288,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 14,
+   "rarity": "Blackhat"
+  },
+  {
+   "name": "case_unicorn_Body",
+   "item": "case_unicorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.5843749046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.09375,
+    0.5374999642372131
+   ],
+   "tris": 12,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 14,
+   "rarity": "Blackhat"
+  },
+  {
+   "name": "case_unicorn_Paint2_Body",
+   "item": "case_unicorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.9047746658325195,
+    0.3812499940395355
+   ],
+   "s": [
+    0.3451056480407715,
+    0.15295100212097168,
+    0.015625
+   ],
+   "tris": 112,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 14,
+   "rarity": "Blackhat"
+  },
+  {
+   "name": "case_unicorn_Paint3_Body",
+   "item": "case_unicorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.9124999046325684,
+    0.3500000238418579
+   ],
+   "s": [
+    0.15013042092323303,
+    0.41250014305114746,
+    0.15013042092323303
+   ],
+   "tris": 168,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 14,
+   "rarity": "Blackhat"
+  },
+  {
+   "name": "case_unicorn_Dark",
+   "item": "case_unicorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7515625953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.612500011920929,
+    0.546875,
+    0.612500011920929
+   ],
+   "tris": 216,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 14,
+   "rarity": "Blackhat"
+  },
+  {
+   "name": "case_unicorn_Glow",
+   "item": "case_unicorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.8282079696655273,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5874999761581421,
+    0.5251662731170654,
+    0.5875000357627869
+   ],
+   "tris": 456,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 14,
+   "rarity": "Blackhat"
+  },
+  {
+   "name": "cpu_unicorn_Body",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.28125,
+    0.2345563918352127
+   ],
+   "s": [
+    0.625,
+    0.9375,
+    1.1691128015518188
+   ],
+   "tris": 48,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cpu_unicorn_Paint2_Body",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.317249774932861,
+    0.03140521049499512
+   ],
+   "s": [
+    0.5,
+    0.7155005931854248,
+    1.5371896028518677
+   ],
+   "tris": 316,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cpu_unicorn_Paint3_Body",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.760956764221191,
+    0.2211942970752716
+   ],
+   "s": [
+    0.2078728973865509,
+    0.709414005279541,
+    0.35026150941848755
+   ],
+   "tris": 168,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cpu_unicorn_Paint4_Body",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.08127561211585999,
+    4.159271240234375,
+    -0.1998264342546463
+   ],
+   "s": [
+    0.3472787141799927,
+    0.8841843605041504,
+    1.0392718315124512
+   ],
+   "tris": 280,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cpu_unicorn_Dark",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.047234535217285,
+    0.034292638301849365
+   ],
+   "s": [
+    0.574999988079071,
+    0.744469404220581,
+    0.5185852646827698
+   ],
+   "tris": 108,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cpu_unicorn_Eyes",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.287500381469727,
+    0.26249998807907104
+   ],
+   "s": [
+    0.550000011920929,
+    0.09999990463256836,
+    0.025000005960464478
+   ],
+   "tris": 24,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cpu_unicorn_Glow",
+   "item": "cpu_unicorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -0.06562499701976776,
+    4.399038314819336,
+    0.06902851164340973
+   ],
+   "s": [
+    0.6187499761581421,
+    1.3230769634246826,
+    0.6255570650100708
+   ],
+   "tris": 416,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegL_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.9312499761581421,
+    0.03749999403953552
+   ],
+   "s": [
+    0.7250000238418579,
+    1.5625,
+    0.800000011920929
+   ],
+   "tris": 168,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegL_Paint2_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.887499988079071,
+    0.0625
+   ],
+   "s": [
+    0.9360466003417969,
+    0.9750000238418579,
+    0.9025529623031616
+   ],
+   "tris": 416,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegL_Paint3_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.4444696009159088,
+    0.824999988079071,
+    0.0625
+   ],
+   "s": [
+    0.7985607981681824,
+    1.649999976158142,
+    0.824999988079071
+   ],
+   "tris": 148,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegL_Paint4_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.8047890067100525,
+    0.03768366575241089
+   ],
+   "s": [
+    0.8334444761276245,
+    0.8095780611038208,
+    0.8495835065841675
+   ],
+   "tris": 368,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegL_Dark",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.8968749642372131,
+    0.05625000596046448
+   ],
+   "s": [
+    0.737068772315979,
+    1.806249976158142,
+    0.862500011920929
+   ],
+   "tris": 144,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegL_Glow",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.515625,
+    0.8687499761581421,
+    0.07343749701976776
+   ],
+   "s": [
+    0.6062500476837158,
+    1.4874999523162842,
+    0.8156249523162842
+   ],
+   "tris": 108,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegR_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.9312499761581421,
+    0.03749999403953552
+   ],
+   "s": [
+    0.7250000238418579,
+    1.5625,
+    0.800000011920929
+   ],
+   "tris": 168,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegR_Paint2_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.887499988079071,
+    0.0625
+   ],
+   "s": [
+    0.9360466003417969,
+    0.9750000238418579,
+    0.9025529623031616
+   ],
+   "tris": 416,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegR_Paint3_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.4444696009159088,
+    0.824999988079071,
+    0.0625
+   ],
+   "s": [
+    0.7985607981681824,
+    1.649999976158142,
+    0.824999988079071
+   ],
+   "tris": 148,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegR_Paint4_Body",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.8047890067100525,
+    0.03768366575241089
+   ],
+   "s": [
+    0.8334444761276245,
+    0.8095780611038208,
+    0.8495835065841675
+   ],
+   "tris": 368,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegR_Dark",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.8968749642372131,
+    0.05625000596046448
+   ],
+   "s": [
+    0.737068772315979,
+    1.806249976158142,
+    0.862500011920929
+   ],
+   "tris": 144,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "gpu_unicorn_LegR_Glow",
+   "item": "gpu_unicorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.515625,
+    0.8687499761581421,
+    0.07343749701976776
+   ],
+   "s": [
+    0.6062500476837158,
+    1.4874999523162842,
+    0.8156249523162842
+   ],
+   "tris": 108,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Accent",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Body",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    -0.03670686483383179,
+    2.7569401264190674,
+    -0.8887224197387695
+   ],
+   "s": [
+    1.2734137773513794,
+    1.2611198425292969,
+    0.5524448752403259
+   ],
+   "tris": 228,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Paint2_Body",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.050245851278305054,
+    2.7646617889404297,
+    -1.0001342296600342
+   ],
+   "s": [
+    1.1348304748535156,
+    1.1678783893585205,
+    0.3603644371032715
+   ],
+   "tris": 676,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Paint3_Body",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.1875,
+    -0.9375
+   ],
+   "s": [
+    0.34645482897758484,
+    0.3464546203613281,
+    0.125
+   ],
+   "tris": 28,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Paint4_Body",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0761648565530777,
+    2.747581958770752,
+    -1.0001342296600342
+   ],
+   "s": [
+    1.1348837614059448,
+    1.1868596076965332,
+    0.3603644371032715
+   ],
+   "tris": 512,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Dark",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.71875
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.3875000476837158
+   ],
+   "tris": 156,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "psu_unicorn_Glow",
+   "item": "psu_unicorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.03125,
+    -0.8812500238418579
+   ],
+   "s": [
+    1.1437499523162842,
+    1.2249999046325684,
+    0.3875000476837158
+   ],
+   "tris": 156,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Accent",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    4.050000190734863,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.6406249403953552,
+    0.4249997138977051,
+    0.7937500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Paint2_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4699985980987549,
+    4.020101070404053,
+    -0.0
+   ],
+   "s": [
+    0.9661689400672913,
+    0.7562999725341797,
+    0.9176510572433472
+   ],
+   "tris": 588,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Paint3_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.25,
+    4.521485328674316,
+    -0.0
+   ],
+   "s": [
+    0.4279754161834717,
+    0.4070286750793457,
+    0.0625
+   ],
+   "tris": 56,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Paint4_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.4706765413284302,
+    4.0201005935668945,
+    -0.0
+   ],
+   "s": [
+    0.9648129940032959,
+    0.7562990188598633,
+    0.56242835521698
+   ],
+   "tris": 392,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Dark",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.23749995231628418,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadL_Glow",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    4.074999809265137,
+    -0.04375000298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    1.2249999046325684,
+    0.8999999761581421
+   ],
+   "tris": 136,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Accent",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    4.050000190734863,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.6406249403953552,
+    0.4249997138977051,
+    0.7937500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Paint2_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4699985980987549,
+    4.020101070404053,
+    -0.0
+   ],
+   "s": [
+    0.9661689400672913,
+    0.7562999725341797,
+    0.9176510572433472
+   ],
+   "tris": 588,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Paint3_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.25,
+    4.521485328674316,
+    -0.0
+   ],
+   "s": [
+    0.4279754161834717,
+    0.4070286750793457,
+    0.0625
+   ],
+   "tris": 56,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Paint4_Body",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.4706765413284302,
+    4.0201005935668945,
+    -0.0
+   ],
+   "s": [
+    0.9648129940032959,
+    0.7562990188598633,
+    0.56242835521698
+   ],
+   "tris": 392,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Dark",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.23749995231628418,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "storage_unicorn_PadR_Glow",
+   "item": "storage_unicorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    4.074999809265137,
+    -0.04375000298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    1.2249999046325684,
+    0.8999999761581421
+   ],
+   "tris": 136,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Accent",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.030859380960464478
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.2117187976837158
+   ],
+   "tris": 156,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Body",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.050000011920928955
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.149999976158142
+   ],
+   "tris": 276,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Paint2_Body",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.026101231575012207,
+    2.9465384483337402,
+    -0.190598726272583
+   ],
+   "s": [
+    1.0709234476089478,
+    1.6716485023498535,
+    1.218697428703308
+   ],
+   "tris": 384,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Paint3_Body",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.6812500953674316,
+    0.5187499523162842
+   ],
+   "s": [
+    1.6816462278366089,
+    1.4874999523162842,
+    0.26249998807907104
+   ],
+   "tris": 124,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Paint4_Body",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.021844923496246338,
+    2.7599313259124756,
+    -0.143723726272583
+   ],
+   "s": [
+    1.0794360637664795,
+    2.044862747192383,
+    1.312447428703308
+   ],
+   "tris": 384,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Dark",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.0078125
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.240625023841858
+   ],
+   "tris": 660,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "motherboard_unicorn_Glow",
+   "item": "motherboard_unicorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    0.028124988079071045
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    1.28125
+   ],
+   "tris": 460,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Accent",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.303433895111084,
+    3.700892448425293,
+    -1.0125000476837158
+   ],
+   "s": [
+    1.3807874917984009,
+    0.5656709671020508,
+    0.24952399730682373
+   ],
+   "tris": 140,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Paint2_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2015125751495361,
+    3.989065647125244,
+    -1.0125000476837158
+   ],
+   "s": [
+    1.243198275566101,
+    1.253540277481079,
+    0.24973422288894653
+   ],
+   "tris": 280,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Paint3_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.6068289279937744,
+    4.111238479614258,
+    -1.0750000476837158
+   ],
+   "s": [
+    0.9113420248031616,
+    1.3545093536376953,
+    0.05000007152557373
+   ],
+   "tris": 224,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Paint4_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.2087328433990479,
+    3.9621336460113525,
+    -1.0125000476837158
+   ],
+   "s": [
+    1.24094820022583,
+    1.0324015617370605,
+    0.2488943338394165
+   ],
+   "tris": 140,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Dark",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingL_Glow",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.1936309337615967,
+    3.9124999046325684,
+    -1.0562500953674316
+   ],
+   "s": [
+    1.2622617483139038,
+    1.1999998092651367,
+    0.08749997615814209
+   ],
+   "tris": 100,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Accent",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.4980392156862745,
+    0.8274509803921568,
+    1.0
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.303433895111084,
+    3.700892448425293,
+    -1.0125000476837158
+   ],
+   "s": [
+    1.3807874917984009,
+    0.5656709671020508,
+    0.24952399730682373
+   ],
+   "tris": 140,
+   "color": [
+    0.97,
+    0.95,
+    0.99
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Paint2_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2015125751495361,
+    3.989065647125244,
+    -1.0125000476837158
+   ],
+   "s": [
+    1.243198275566101,
+    1.253540277481079,
+    0.24973422288894653
+   ],
+   "tris": 280,
+   "color": [
+    0.98,
+    0.5,
+    0.78
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Paint3_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.6068289279937744,
+    4.111238479614258,
+    -1.0750000476837158
+   ],
+   "s": [
+    0.9113420248031616,
+    1.3545093536376953,
+    0.05000007152557373
+   ],
+   "tris": 224,
+   "color": [
+    1.0,
+    0.8,
+    0.3
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Paint4_Body",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.2087328433990479,
+    3.9621336460113525,
+    -1.0125000476837158
+   ],
+   "s": [
+    1.24094820022583,
+    1.0324015617370605,
+    0.2488943338394165
+   ],
+   "tris": 140,
+   "color": [
+    0.66,
+    0.54,
+    0.98
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Dark",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.24,
+    0.16,
+    0.34
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  },
+  {
+   "name": "cooling_unicorn_WingR_Glow",
+   "item": "cooling_unicorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.1936309337615967,
+    3.9124999046325684,
+    -1.0562500953674316
+   ],
+   "s": [
+    1.2622617483139038,
+    1.1999998092651367,
+    0.08749997615814209
+   ],
+   "tris": 100,
+   "color": [
+    0.3568627450980392,
+    0.4196078431372549,
+    0.5490196078431373
+   ],
+   "rank": 18,
+   "rarity": "Firmware"
+  }
+ ]
+}

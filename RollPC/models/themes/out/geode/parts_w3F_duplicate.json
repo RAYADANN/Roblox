@@ -1,0 +1,2285 @@
+{
+ "theme": "geode",
+ "core_concept": "crystal",
+ "colors": {
+  "Body": [
+   0.47,
+   0.41,
+   0.39
+  ],
+  "Body2": [
+   0.56,
+   0.24,
+   0.86
+  ],
+  "Body3": [
+   0.86,
+   0.74,
+   1.0
+  ],
+  "Body4": [
+   0.93,
+   0.84,
+   0.66
+  ],
+  "Dark": [
+   0.13,
+   0.11,
+   0.15
+  ],
+  "Ring1": [
+   0.56,
+   0.24,
+   0.86
+  ],
+  "Ring2": [
+   0.86,
+   0.74,
+   1.0
+  ]
+ },
+ "items": {
+  "gpu_geode": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "motherboard_geode": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "cpu_geode": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "ram_geode": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "storage_geode": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "psu_geode": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "cooling_geode": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  },
+  "case_geode": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 21,
+   "rarity": "Bricked",
+   "tint": "#f03acb"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_geode_ArmL_Accent",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmL_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3057684898376465,
+    2.1624999046325684,
+    0.019999995827674866
+   ],
+   "s": [
+    0.7990368604660034,
+    2.0250000953674316,
+    0.7599999904632568
+   ],
+   "tris": 128,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmL_Paint2_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.5002431869506836,
+    1.9333457946777344,
+    0.16230320930480957
+   ],
+   "s": [
+    0.7003751993179321,
+    1.019692301750183,
+    0.8231613636016846
+   ],
+   "tris": 198,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmL_Paint3_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.393965482711792,
+    1.9047014713287354,
+    0.1540011763572693
+   ],
+   "s": [
+    0.9129308462142944,
+    0.9608383178710938,
+    0.8122955560684204
+   ],
+   "tris": 176,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmL_Paint4_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3624999523162842,
+    2.4510915279388428,
+    -0.0
+   ],
+   "s": [
+    0.7749999761581421,
+    1.2228169441223145,
+    0.6000000238418579
+   ],
+   "tris": 132,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmL_Dark",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    2.5687499046325684,
+    -0.0
+   ],
+   "s": [
+    0.824999988079071,
+    2.1875,
+    0.75
+   ],
+   "tris": 60,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmL_Glow",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3937499523162842,
+    2.6593751907348633,
+    0.046875
+   ],
+   "s": [
+    0.6625000238418579,
+    1.8562500476837158,
+    0.71875
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Accent",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3057684898376465,
+    2.1624999046325684,
+    0.019999995827674866
+   ],
+   "s": [
+    0.7990368604660034,
+    2.0250000953674316,
+    0.7599999904632568
+   ],
+   "tris": 128,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Paint2_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.5002431869506836,
+    1.9333457946777344,
+    0.16230320930480957
+   ],
+   "s": [
+    0.7003751993179321,
+    1.019692301750183,
+    0.8231613636016846
+   ],
+   "tris": 198,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Paint3_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.393965482711792,
+    1.9047014713287354,
+    0.1540011763572693
+   ],
+   "s": [
+    0.9129308462142944,
+    0.9608383178710938,
+    0.8122955560684204
+   ],
+   "tris": 176,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Paint4_Body",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3624999523162842,
+    2.4510915279388428,
+    -0.0
+   ],
+   "s": [
+    0.7749999761581421,
+    1.2228169441223145,
+    0.6000000238418579
+   ],
+   "tris": 132,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Dark",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    2.5687499046325684,
+    -0.0
+   ],
+   "s": [
+    0.824999988079071,
+    2.1875,
+    0.75
+   ],
+   "tris": 60,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "ram_geode_ArmR_Glow",
+   "item": "ram_geode",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3937499523162842,
+    2.6593751907348633,
+    0.046875
+   ],
+   "s": [
+    0.6625000238418579,
+    1.8562500476837158,
+    0.71875
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Accent",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.58984375,
+    0.3500000238418579
+   ],
+   "s": [
+    0.625,
+    0.18281269073486328,
+    0.625
+   ],
+   "tris": 144,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Body",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.677187442779541,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.2793750762939453,
+    0.5374999642372131
+   ],
+   "tris": 46,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Paint2_Body",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.0341169610619545,
+    2.8974642753601074,
+    0.37633395195007324
+   ],
+   "s": [
+    0.22816284000873566,
+    0.20888328552246094,
+    0.28795862197875977
+   ],
+   "tris": 44,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Paint3_Body",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.01469411700963974,
+    2.897346258163452,
+    0.3225783705711365
+   ],
+   "s": [
+    0.32876771688461304,
+    0.20911931991577148,
+    0.2857832908630371
+   ],
+   "tris": 66,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Paint4_Body",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.8156251907348633,
+    0.3500000238418579
+   ],
+   "s": [
+    0.3125,
+    0.01874995231628418,
+    0.3125000298023224
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Dark",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.5703125,
+    0.3499999940395355
+   ],
+   "s": [
+    0.612500011920929,
+    0.18437480926513672,
+    0.612500011920929
+   ],
+   "tris": 120,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Glow",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.8890624046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5874999761581421,
+    0.6468751430511475,
+    0.5875000357627869
+   ],
+   "tris": 70,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Ring1",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3500000238418579
+   ],
+   "s": [
+    0.721875011920929,
+    0.7218749523162842,
+    0.021874994039535522
+   ],
+   "tris": 144,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "case_geode_Ring2",
+   "item": "case_geode",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring2",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.8875000476837158,
+    0.7685976028442383,
+    0.050000011920928955
+   ],
+   "tris": 132,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Body",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.16172456741333,
+    0.021851137280464172
+   ],
+   "s": [
+    1.100000023841858,
+    0.6990509033203125,
+    0.8737022876739502
+   ],
+   "tris": 88,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Paint2_Body",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.012825652956962585,
+    4.6926422119140625,
+    -0.07508674263954163
+   ],
+   "s": [
+    0.9516276121139526,
+    0.4573674201965332,
+    0.5005428194999695
+   ],
+   "tris": 66,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Paint3_Body",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.550870895385742,
+    -0.01389157772064209
+   ],
+   "s": [
+    1.4312591552734375,
+    0.6949973106384277,
+    0.659466028213501
+   ],
+   "tris": 132,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Paint4_Body",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.228121280670166,
+    0.0031249970197677612
+   ],
+   "s": [
+    1.1375000476837158,
+    0.6187572479248047,
+    0.8062499761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Dark",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.112500190734863,
+    0.04999999701976776
+   ],
+   "s": [
+    0.824999988079071,
+    0.8750002384185791,
+    0.7250000238418579
+   ],
+   "tris": 36,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Eyes",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.231249809265137,
+    0.4312499761581421
+   ],
+   "s": [
+    0.6499999761581421,
+    0.125,
+    0.03749999403953552
+   ],
+   "tris": 24,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cpu_geode_Glow",
+   "item": "cpu_geode",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.418656349182129,
+    -0.0
+   ],
+   "s": [
+    0.48750001192092896,
+    1.3623125553131104,
+    0.48750001192092896
+   ],
+   "tris": 34,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegL_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4529634714126587,
+    0.899074912071228,
+    0.0625
+   ],
+   "s": [
+    0.8583066463470459,
+    1.6268501281738281,
+    1.1475000381469727
+   ],
+   "tris": 188,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegL_Paint2_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.6035691499710083,
+    0.9173914194107056,
+    0.2971247434616089
+   ],
+   "s": [
+    0.9820756912231445,
+    1.5723240375518799,
+    1.0572378635406494
+   ],
+   "tris": 132,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegL_Paint3_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.65949946641922,
+    0.8921448588371277,
+    0.26161837577819824
+   ],
+   "s": [
+    0.7326925992965698,
+    1.5192097425460815,
+    1.133848786354065
+   ],
+   "tris": 132,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegL_Paint4_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.9093788862228394,
+    0.050000011920928955
+   ],
+   "s": [
+    0.8250000476837158,
+    1.5937578678131104,
+    1.274999976158142
+   ],
+   "tris": 96,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegL_Dark",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.8999999761581421,
+    0.0625
+   ],
+   "s": [
+    0.875,
+    1.7999999523162842,
+    1.3250000476837158
+   ],
+   "tris": 108,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegL_Glow",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.6659029126167297,
+    0.9000000357627869,
+    0.14889967441558838
+   ],
+   "s": [
+    0.9068058729171753,
+    1.524999976158142,
+    1.1727993488311768
+   ],
+   "tris": 128,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegR_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4529634714126587,
+    0.899074912071228,
+    0.0625
+   ],
+   "s": [
+    0.8583066463470459,
+    1.6268501281738281,
+    1.1475000381469727
+   ],
+   "tris": 188,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegR_Paint2_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.6035691499710083,
+    0.9173914194107056,
+    0.2971247434616089
+   ],
+   "s": [
+    0.9820756912231445,
+    1.5723240375518799,
+    1.0572378635406494
+   ],
+   "tris": 132,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegR_Paint3_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.65949946641922,
+    0.8921448588371277,
+    0.26161837577819824
+   ],
+   "s": [
+    0.7326925992965698,
+    1.5192097425460815,
+    1.133848786354065
+   ],
+   "tris": 132,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegR_Paint4_Body",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.9093788862228394,
+    0.050000011920928955
+   ],
+   "s": [
+    0.8250000476837158,
+    1.5937578678131104,
+    1.274999976158142
+   ],
+   "tris": 96,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegR_Dark",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.8999999761581421,
+    0.0625
+   ],
+   "s": [
+    0.875,
+    1.7999999523162842,
+    1.3250000476837158
+   ],
+   "tris": 108,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "gpu_geode_LegR_Glow",
+   "item": "gpu_geode",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.6659029126167297,
+    0.9000000357627869,
+    0.14889967441558838
+   ],
+   "s": [
+    0.9068058729171753,
+    1.524999976158142,
+    1.1727993488311768
+   ],
+   "tris": 128,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Accent",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Body",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.9492619037628174,
+    -0.824999988079071
+   ],
+   "s": [
+    1.2000000476837158,
+    1.3735237121582031,
+    0.4950000047683716
+   ],
+   "tris": 162,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Paint2_Body",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.012499988079071045,
+    3.0457773208618164,
+    -0.9332514405250549
+   ],
+   "s": [
+    1.5417190790176392,
+    1.4209840297698975,
+    0.4758347272872925
+   ],
+   "tris": 220,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Paint3_Body",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.01995149254798889,
+    3.011251211166382,
+    -0.932029128074646
+   ],
+   "s": [
+    1.28544020652771,
+    1.3350844383239746,
+    0.47827935218811035
+   ],
+   "tris": 176,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Paint4_Body",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.9375,
+    -1.03125
+   ],
+   "s": [
+    0.949999988079071,
+    0.9499998092651367,
+    0.03749990463256836
+   ],
+   "tris": 144,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Dark",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.71875
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.3875000476837158
+   ],
+   "tris": 156,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "psu_geode_Glow",
+   "item": "psu_geode",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.825624942779541,
+    -0.8062499761581421
+   ],
+   "s": [
+    1.1437499523162842,
+    0.651249885559082,
+    0.23750001192092896
+   ],
+   "tris": 52,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Accent",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.950000047683716,
+    -0.0781250149011612
+   ],
+   "s": [
+    0.7875000238418579,
+    0.22499990463256836,
+    0.8562500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.271875023841858,
+    3.796848773956299,
+    0.010792329907417297
+   ],
+   "s": [
+    1.0187499523162842,
+    0.5686972141265869,
+    0.971584677696228
+   ],
+   "tris": 56,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Paint2_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4148063659667969,
+    4.1731672286987305,
+    0.0452369749546051
+   ],
+   "s": [
+    0.8035188913345337,
+    0.8757193088531494,
+    0.8482270836830139
+   ],
+   "tris": 110,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Paint3_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.4157472848892212,
+    4.075329303741455,
+    -0.038529932498931885
+   ],
+   "s": [
+    0.9420108795166016,
+    0.6802072525024414,
+    0.7525590062141418
+   ],
+   "tris": 110,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Paint4_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    3.7972898483276367,
+    0.028124988079071045
+   ],
+   "s": [
+    1.0,
+    0.380420446395874,
+    0.9312499761581421
+   ],
+   "tris": 48,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Dark",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.23749995231628418,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadL_Glow",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.4168477058410645,
+    4.034375190734863,
+    -0.04051639139652252
+   ],
+   "s": [
+    1.0836955308914185,
+    1.143749713897705,
+    0.9064671993255615
+   ],
+   "tris": 68,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Accent",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.950000047683716,
+    -0.0781250149011612
+   ],
+   "s": [
+    0.7875000238418579,
+    0.22499990463256836,
+    0.8562500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.271875023841858,
+    3.796848773956299,
+    0.010792329907417297
+   ],
+   "s": [
+    1.0187499523162842,
+    0.5686972141265869,
+    0.971584677696228
+   ],
+   "tris": 56,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Paint2_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4148063659667969,
+    4.1731672286987305,
+    0.0452369749546051
+   ],
+   "s": [
+    0.8035188913345337,
+    0.8757193088531494,
+    0.8482270836830139
+   ],
+   "tris": 110,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Paint3_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.4157472848892212,
+    4.075329303741455,
+    -0.038529932498931885
+   ],
+   "s": [
+    0.9420108795166016,
+    0.6802072525024414,
+    0.7525590062141418
+   ],
+   "tris": 110,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Paint4_Body",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    3.7972898483276367,
+    0.028124988079071045
+   ],
+   "s": [
+    1.0,
+    0.380420446395874,
+    0.9312499761581421
+   ],
+   "tris": 48,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Dark",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.23749995231628418,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "storage_geode_PadR_Glow",
+   "item": "storage_geode",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.4168477058410645,
+    4.034375190734863,
+    -0.04051639139652252
+   ],
+   "s": [
+    1.0836955308914185,
+    1.143749713897705,
+    0.9064671993255615
+   ],
+   "tris": 68,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Accent",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.11835937201976776
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.036718726158142
+   ],
+   "tris": 132,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Body",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.05625000596046448
+   ],
+   "s": [
+    1.975000023841858,
+    1.9624998569488525,
+    1.1375000476837158
+   ],
+   "tris": 458,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Paint2_Body",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.03417888283729553,
+    3.071134567260742,
+    0.14542829990386963
+   ],
+   "s": [
+    1.6786303520202637,
+    1.4433825016021729,
+    0.8174495697021484
+   ],
+   "tris": 198,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Paint3_Body",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.011434733867645264,
+    3.0171761512756348,
+    0.09853360056877136
+   ],
+   "s": [
+    2.0058231353759766,
+    1.335395336151123,
+    0.9113290905952454
+   ],
+   "tris": 242,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Paint4_Body",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.8199727535247803,
+    0.39375001192092896
+   ],
+   "s": [
+    1.5499999523162842,
+    1.4274606704711914,
+    0.1875
+   ],
+   "tris": 204,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Dark",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.04843750596046448
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.1593749523162842
+   ],
+   "tris": 588,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "motherboard_geode_Glow",
+   "item": "motherboard_geode",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.797626495361328,
+    -0.046875
+   ],
+   "s": [
+    1.932753086090088,
+    2.0952529907226562,
+    1.131250023841858
+   ],
+   "tris": 296,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Accent",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.6875,
+    3.5625,
+    -1.0151180028915405
+   ],
+   "s": [
+    0.382500022649765,
+    0.5625,
+    0.29773610830307007
+   ],
+   "tris": 36,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Paint2_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.3780925273895264,
+    3.9408786296844482,
+    -1.0970171689987183
+   ],
+   "s": [
+    1.393176555633545,
+    1.8097443580627441,
+    0.3511194586753845
+   ],
+   "tris": 44,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Paint3_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.4254803657531738,
+    4.148623466491699,
+    -1.100330114364624
+   ],
+   "s": [
+    1.6206245422363281,
+    1.379086971282959,
+    0.31807130575180054
+   ],
+   "tris": 44,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Paint4_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.7312500476837158,
+    3.625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.23750001192092896,
+    0.6500000953674316,
+    0.17500001192092896
+   ],
+   "tris": 48,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Dark",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingL_Glow",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3041949272155762,
+    3.896515130996704,
+    -1.1035099029541016
+   ],
+   "s": [
+    1.4833898544311523,
+    1.6328797340393066,
+    0.18876957893371582
+   ],
+   "tris": 100,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Accent",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.6875,
+    3.5625,
+    -1.0151180028915405
+   ],
+   "s": [
+    0.382500022649765,
+    0.5625,
+    0.29773610830307007
+   ],
+   "tris": 36,
+   "color": [
+    0.47,
+    0.41,
+    0.39
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Paint2_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.3780925273895264,
+    3.9408786296844482,
+    -1.0970171689987183
+   ],
+   "s": [
+    1.393176555633545,
+    1.8097443580627441,
+    0.3511194586753845
+   ],
+   "tris": 44,
+   "color": [
+    0.56,
+    0.24,
+    0.86
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Paint3_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.4254803657531738,
+    4.148623466491699,
+    -1.100330114364624
+   ],
+   "s": [
+    1.6206245422363281,
+    1.379086971282959,
+    0.31807130575180054
+   ],
+   "tris": 44,
+   "color": [
+    0.86,
+    0.74,
+    1.0
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Paint4_Body",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.7312500476837158,
+    3.625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.23750001192092896,
+    0.6500000953674316,
+    0.17500001192092896
+   ],
+   "tris": 48,
+   "color": [
+    0.93,
+    0.84,
+    0.66
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Dark",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.11,
+    0.15
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  },
+  {
+   "name": "cooling_geode_WingR_Glow",
+   "item": "cooling_geode",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3041949272155762,
+    3.896515130996704,
+    -1.1035099029541016
+   ],
+   "s": [
+    1.4833898544311523,
+    1.6328797340393066,
+    0.18876957893371582
+   ],
+   "tris": 100,
+   "color": [
+    0.9411764705882353,
+    0.22745098039215686,
+    0.796078431372549
+   ],
+   "rank": 21,
+   "rarity": "Bricked"
+  }
+ ]
+}

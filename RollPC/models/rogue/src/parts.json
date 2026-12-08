@@ -1,0 +1,941 @@
+{
+ "parts": [
+  {
+   "name": "RB_botnet_boss_Body",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    0.0,
+    3.0,
+    1.2
+   ],
+   "s": [
+    21.75939483642578,
+    17.2,
+    16.941522216796876
+   ],
+   "tris": 132
+  },
+  {
+   "name": "RB_botnet_boss_Body2",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    0.0,
+    5.878713989257813,
+    1.2
+   ],
+   "s": [
+    22.116683959960938,
+    17.957427978515625,
+    17.298809814453126
+   ],
+   "tris": 360
+  },
+  {
+   "name": "RB_botnet_boss_Body3",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    4.0,
+    3.95,
+    1.0
+   ],
+   "s": [
+    4.0,
+    15.1,
+    7.2
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_botnet_boss_Dark",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    0.0021305084228515625,
+    3.9071395874023436,
+    1.1716453552246093
+   ],
+   "s": [
+    17.772259521484376,
+    25.014279174804688,
+    13.00701446533203
+   ],
+   "tris": 432
+  },
+  {
+   "name": "RB_botnet_boss_Eyes",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    6.075,
+    1.1999996185302735
+   ],
+   "s": [
+    21.859803771972658,
+    17.95,
+    16.4626220703125
+   ],
+   "tris": 84
+  },
+  {
+   "name": "RB_botnet_boss_Glow",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    0.0,
+    3.9,
+    1.2000001907348632
+   ],
+   "s": [
+    19.159394836425783,
+    26.1,
+    14.341522216796875
+   ],
+   "tris": 84
+  },
+  {
+   "name": "RB_botnet_boss_Glow2",
+   "fam": "botnet",
+   "model": "boss",
+   "kind": "Glow2",
+   "c": [
+    0.0,
+    8.59000015258789,
+    4.8
+   ],
+   "s": [
+    3.1089599609375,
+    0.41343994140625,
+    0.11999969482421875
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_botnet_minion",
+   "fam": "botnet",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.0,
+    0.225,
+    -0.0
+   ],
+   "s": [
+    4.0,
+    3.35,
+    4.0
+   ],
+   "tris": 108
+  },
+  {
+   "name": "RB_cryptojacker_boss_Body",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    -2.2,
+    3.25,
+    0.4
+   ],
+   "s": [
+    18.4,
+    17.3,
+    10.8
+   ],
+   "tris": 96
+  },
+  {
+   "name": "RB_cryptojacker_boss_Body2",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    -0.7994918823242188,
+    1.4375659942626953,
+    1.5300621032714843
+   ],
+   "s": [
+    30.11394348144531,
+    20.475131225585937,
+    13.260124206542969
+   ],
+   "tris": 360
+  },
+  {
+   "name": "RB_cryptojacker_boss_Body3",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    0.9171634674072265,
+    2.040261650085449,
+    -0.2388824462890625
+   ],
+   "s": [
+    25.332647705078124,
+    15.214273071289062,
+    15.122235107421876
+   ],
+   "tris": 96
+  },
+  {
+   "name": "RB_cryptojacker_boss_Dark",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    -0.6902839660644531,
+    0.4,
+    0.4
+   ],
+   "s": [
+    23.419432067871092,
+    20.4,
+    10.8
+   ],
+   "tris": 312
+  },
+  {
+   "name": "RB_cryptojacker_boss_Eyes",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    7.263999938964844,
+    4.6
+   ],
+   "s": [
+    4.505440139770508,
+    1.271600341796875,
+    0.3599998474121094
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_cryptojacker_boss_Glow",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    0.19999980926513672,
+    5.35,
+    -0.7374046325683594
+   ],
+   "s": [
+    6.5969482421875,
+    11.7,
+    12.774809265136719
+   ],
+   "tris": 72
+  },
+  {
+   "name": "RB_cryptojacker_boss_Glow2",
+   "fam": "cryptojacker",
+   "model": "boss",
+   "kind": "Glow2",
+   "c": [
+    0.0,
+    7.569999694824219,
+    4.8
+   ],
+   "s": [
+    2.9332799911499023,
+    0.3699195861816406,
+    0.11999969482421875
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_cryptojacker_minion",
+   "fam": "cryptojacker",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.7014829635620117,
+    0.2545620918273926,
+    0.09500000476837159
+   ],
+   "s": [
+    4.636544418334961,
+    3.7427024841308594,
+    1.2899999618530273
+   ],
+   "tris": 192
+  },
+  {
+   "name": "RB_meltdown_boss_Body",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "s": [
+    12.4,
+    15.2,
+    11.2
+   ],
+   "tris": 84
+  },
+  {
+   "name": "RB_meltdown_boss_Body2",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    0.0,
+    3.05,
+    0.125
+   ],
+   "s": [
+    18.98823699951172,
+    19.3,
+    12.05
+   ],
+   "tris": 180
+  },
+  {
+   "name": "RB_meltdown_boss_Body3",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    0.0,
+    4.775,
+    -1.025
+   ],
+   "s": [
+    16.0,
+    7.15,
+    6.45
+   ],
+   "tris": 48
+  },
+  {
+   "name": "RB_meltdown_boss_Dark",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    0.0,
+    0.1,
+    0.26000003814697265
+   ],
+   "s": [
+    21.2,
+    23.8,
+    11.080000305175782
+   ],
+   "tris": 192
+  },
+  {
+   "name": "RB_meltdown_boss_Eyes",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    2.8559999465942383,
+    5.2
+   ],
+   "s": [
+    4.781760025024414,
+    1.3464000701904297,
+    0.3599998474121094
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_meltdown_boss_Glow",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    0.0,
+    1.9329315185546876,
+    1.0756084442138671
+   ],
+   "s": [
+    14.2,
+    28.565863037109374,
+    9.748783111572266
+   ],
+   "tris": 132
+  },
+  {
+   "name": "RB_meltdown_boss_Glow2",
+   "fam": "meltdown",
+   "model": "boss",
+   "kind": "Glow2",
+   "c": [
+    0.0,
+    3.1799999237060548,
+    5.4
+   ],
+   "s": [
+    3.1171199798583986,
+    0.3916799545288086,
+    0.11999969482421875
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_meltdown_minion",
+   "fam": "meltdown",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.0,
+    0.9020896911621094,
+    0.04000000953674317
+   ],
+   "s": [
+    2.8,
+    4.604179382324219,
+    2.6799999237060548
+   ],
+   "tris": 96
+  },
+  {
+   "name": "RB_memoryleak_boss_Body",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    0.7970542907714844,
+    -2.0067298889160154,
+    0.8715869903564453
+   ],
+   "s": [
+    18.128317260742186,
+    22.013459777832033,
+    17.456826782226564
+   ],
+   "tris": 156
+  },
+  {
+   "name": "RB_memoryleak_boss_Body2",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    -0.125,
+    0.7900638580322266,
+    1.9888565063476562
+   ],
+   "s": [
+    14.05,
+    20.219873046875,
+    14.822286987304688
+   ],
+   "tris": 264
+  },
+  {
+   "name": "RB_memoryleak_boss_Body3",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    -3.2,
+    8.6,
+    1.6
+   ],
+   "s": [
+    2.4,
+    1.0,
+    3.2
+   ],
+   "tris": 12
+  },
+  {
+   "name": "RB_memoryleak_boss_Dark",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    0.29933013916015627,
+    -2.1029876708984374,
+    1.8630294799804688
+   ],
+   "s": [
+    18.146469116210938,
+    21.805975341796874,
+    16.913941955566408
+   ],
+   "tris": 108
+  },
+  {
+   "name": "RB_memoryleak_boss_Eyes",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    7.072000122070312,
+    10.0
+   ],
+   "s": [
+    4.997119903564453,
+    1.1968002319335938,
+    0.3600006103515625
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_memoryleak_boss_Glow",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    -0.125,
+    1.0650638580322265,
+    -2.72302188873291
+   ],
+   "s": [
+    14.25,
+    18.969873046875,
+    15.870146179199219
+   ],
+   "tris": 120
+  },
+  {
+   "name": "RB_memoryleak_boss_Glow2",
+   "fam": "memoryleak",
+   "model": "boss",
+   "kind": "Glow2",
+   "c": [
+    0.0,
+    7.3599998474121096,
+    10.2
+   ],
+   "s": [
+    3.5174400329589846,
+    0.3481597900390625,
+    0.11999969482421875
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_memoryleak_minion",
+   "fam": "memoryleak",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.0,
+    0.375,
+    -0.6056921005249023
+   ],
+   "s": [
+    2.4,
+    2.45,
+    5.6113842010498045
+   ],
+   "tris": 108
+  },
+  {
+   "name": "RB_ransomware_boss_Body",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    0.0,
+    -1.0,
+    -0.060000038146972655
+   ],
+   "s": [
+    16.0,
+    13.6,
+    10.11999969482422
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_ransomware_boss_Body2",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    0.0,
+    2.65,
+    2.654163360595703
+   ],
+   "s": [
+    27.2,
+    21.9,
+    15.908326721191406
+   ],
+   "tris": 276
+  },
+  {
+   "name": "RB_ransomware_boss_Body3",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    0.375,
+    1.0,
+    0.05
+   ],
+   "s": [
+    14.05,
+    14.8,
+    10.7
+   ],
+   "tris": 48
+  },
+  {
+   "name": "RB_ransomware_boss_Dark",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    0.0,
+    -3.2,
+    1.4599998474121094
+   ],
+   "s": [
+    25.700518798828124,
+    15.2,
+    8.919999694824218
+   ],
+   "tris": 276
+  },
+  {
+   "name": "RB_ransomware_boss_Eyes",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    2.4559999465942384,
+    5.6
+   ],
+   "s": [
+    5.933760070800782,
+    1.3464000701904297,
+    0.3599998474121094
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_ransomware_boss_Glow",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    0.0,
+    1.275,
+    0.725
+   ],
+   "s": [
+    25.0,
+    25.25,
+    11.75
+   ],
+   "tris": 84
+  },
+  {
+   "name": "RB_ransomware_boss_Glow2",
+   "fam": "ransomware",
+   "model": "boss",
+   "kind": "Glow2",
+   "c": [
+    0.0,
+    2.779999923706055,
+    5.8
+   ],
+   "s": [
+    4.2691200256347654,
+    0.3916799545288086,
+    0.11999969482421875
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_ransomware_minion",
+   "fam": "ransomware",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.0,
+    0.175,
+    0.09000000953674317
+   ],
+   "s": [
+    2.8,
+    3.55,
+    1.7799999237060546
+   ],
+   "tris": 96
+  },
+  {
+   "name": "RB_surge_boss_Body",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    0.0,
+    -1.2,
+    -0.0
+   ],
+   "s": [
+    13.6,
+    11.6,
+    8.4
+   ],
+   "tris": 12
+  },
+  {
+   "name": "RB_surge_boss_Body2",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    0.0,
+    5.975,
+    -0.775
+   ],
+   "s": [
+    22.0,
+    16.95,
+    9.45
+   ],
+   "tris": 204
+  },
+  {
+   "name": "RB_surge_boss_Body3",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    -4.6,
+    2.4,
+    3.9
+   ],
+   "s": [
+    2.4,
+    2.0,
+    0.4
+   ],
+   "tris": 12
+  },
+  {
+   "name": "RB_surge_boss_Dark",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    0.0,
+    1.95,
+    0.8599998474121093
+   ],
+   "s": [
+    24.2,
+    27.1,
+    6.919999694824218
+   ],
+   "tris": 168
+  },
+  {
+   "name": "RB_surge_boss_Eyes",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    7.272000122070312,
+    4.0
+   ],
+   "s": [
+    4.037120056152344,
+    1.1968002319335938,
+    0.3599998474121094
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_surge_boss_Glow",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    0.0,
+    3.55,
+    -0.525
+   ],
+   "s": [
+    23.8,
+    26.5,
+    10.75
+   ],
+   "tris": 108
+  },
+  {
+   "name": "RB_surge_boss_Glow2",
+   "fam": "surge",
+   "model": "boss",
+   "kind": "Glow2",
+   "c": [
+    0.0,
+    7.55999984741211,
+    4.2
+   ],
+   "s": [
+    2.557439994812012,
+    0.3481597900390625,
+    0.11999969482421875
+   ],
+   "tris": 24
+  },
+  {
+   "name": "RB_surge_minion",
+   "fam": "surge",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.0,
+    0.7823672294616699,
+    0.08000001907348633
+   ],
+   "s": [
+    3.4378890991210938,
+    4.464734649658203,
+    2.7600000381469725
+   ],
+   "tris": 180
+  },
+  {
+   "name": "RB_rootkit_boss_Body",
+   "fam": "rootkit",
+   "model": "boss",
+   "kind": "Body",
+   "c": [
+    0.0,
+    2.2,
+    0.5
+   ],
+   "s": [
+    14.4,
+    10.0,
+    16.2
+   ],
+   "tris": 84
+  },
+  {
+   "name": "RB_rootkit_boss_Body2",
+   "fam": "rootkit",
+   "model": "boss",
+   "kind": "Body2",
+   "c": [
+    0.0,
+    -1.073545265197754,
+    0.9222908020019531
+   ],
+   "s": [
+    15.2,
+    3.9470905303955077,
+    17.844581604003906
+   ],
+   "tris": 36
+  },
+  {
+   "name": "RB_rootkit_boss_Body3",
+   "fam": "rootkit",
+   "model": "boss",
+   "kind": "Body3",
+   "c": [
+    0.0,
+    -1.5775314331054688,
+    -0.6
+   ],
+   "s": [
+    19.539091491699217,
+    15.155062866210937,
+    21.510125732421876
+   ],
+   "tris": 156
+  },
+  {
+   "name": "RB_rootkit_boss_Dark",
+   "fam": "rootkit",
+   "model": "boss",
+   "kind": "Dark",
+   "c": [
+    0.0,
+    -0.48719635009765627,
+    -0.6
+   ],
+   "s": [
+    19.464923095703124,
+    23.816455078125,
+    21.40360870361328
+   ],
+   "tris": 588
+  },
+  {
+   "name": "RB_rootkit_boss_Eyes",
+   "fam": "rootkit",
+   "model": "boss",
+   "kind": "Eyes",
+   "c": [
+    0.0,
+    1.25,
+    8.85
+   ],
+   "s": [
+    6.8,
+    2.9,
+    0.4
+   ],
+   "tris": 48
+  },
+  {
+   "name": "RB_rootkit_boss_Glow",
+   "fam": "rootkit",
+   "model": "boss",
+   "kind": "Glow",
+   "c": [
+    0.0,
+    -0.525,
+    -0.6
+   ],
+   "s": [
+    15.302816772460938,
+    26.45,
+    17.1
+   ],
+   "tris": 144
+  },
+  {
+   "name": "RB_rootkit_minion",
+   "fam": "rootkit",
+   "model": "minion",
+   "kind": "Palette",
+   "c": [
+    0.0,
+    -0.09644756317138672,
+    0.08528447151184082
+   ],
+   "s": [
+    3.1388620376586913,
+    2.852895164489746,
+    3.3094310760498047
+   ],
+   "tris": 300
+  }
+ ],
+ "boss_sp": 44.0,
+ "min_z": 30.0
+}

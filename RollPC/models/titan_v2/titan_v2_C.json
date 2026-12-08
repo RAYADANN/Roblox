@@ -1,0 +1,526 @@
+{
+ "variant": "C",
+ "tris": 10158,
+ "meshparts": [
+  "Titan_Accent",
+  "Titan_Body",
+  "Titan_Body2",
+  "Titan_Body3",
+  "Titan_Dark",
+  "Titan_Eyes",
+  "Titan_Glow",
+  "Core_Eyes",
+  "Core_Heart",
+  "Core_Ring1",
+  "Core_Ring2",
+  "Amb_Accent",
+  "Amb_AmbDark",
+  "Amb_AmbGlow",
+  "Amb_AmbMetal",
+  "Amb_Dark",
+  "Amb_Rock",
+  "Shards_Shard"
+ ],
+ "units": "1 blender unit = 1.6 studs (scale x1.6 on import)",
+ "colors_srgb": {
+  "Body": [
+   0.17,
+   0.165,
+   0.2
+  ],
+  "Body2": [
+   0.2,
+   0.11,
+   0.32
+  ],
+  "Body3": [
+   0.33,
+   0.32,
+   0.38
+  ],
+  "Dark": [
+   0.06,
+   0.055,
+   0.08
+  ],
+  "Accent": [
+   0.45,
+   0.16,
+   0.75
+  ],
+  "Glow": [
+   0.62,
+   0.2,
+   1.0
+  ],
+  "Eyes": [
+   1.0,
+   0.18,
+   0.8
+  ],
+  "Rock": [
+   0.14,
+   0.13,
+   0.16
+  ],
+  "AmbDark": [
+   0.05,
+   0.045,
+   0.06
+  ],
+  "AmbMetal": [
+   0.25,
+   0.24,
+   0.29
+  ],
+  "AmbGlow": [
+   0.62,
+   0.2,
+   1.0
+  ],
+  "Shard": [
+   0.86,
+   0.32,
+   1.0
+  ],
+  "Ring1": [
+   0.45,
+   0.16,
+   0.75
+  ],
+  "Ring2": [
+   0.06,
+   0.055,
+   0.08
+  ],
+  "Heart": [
+   0.8,
+   0.35,
+   1.0
+  ]
+ },
+ "neon_kinds": [
+  "Glow",
+  "Eyes",
+  "AmbGlow",
+  "Shard",
+  "Heart"
+ ],
+ "fx": [
+  {
+   "type": "portal_swirl",
+   "pos": [
+    0,
+    5.5,
+    14.88
+   ],
+   "note": "vertical swirl particles + light beams on the portal plane"
+  },
+  {
+   "type": "exhaust_smoke",
+   "pos": [
+    -6.8,
+    83.87,
+    -18.23
+   ],
+   "note": "dark purple smoke + embers rising from back stacks"
+  },
+  {
+   "type": "exhaust_smoke",
+   "pos": [
+    6.8,
+    83.87,
+    -18.23
+   ],
+   "note": "dark purple smoke + embers rising from back stacks"
+  },
+  {
+   "type": "cable_sparks",
+   "pos": [
+    -34.0,
+    53.02,
+    -5.52
+   ],
+   "note": "dripping sparks from the loose shoulder cables"
+  },
+  {
+   "type": "core_pulse",
+   "pos": [
+    0.0,
+    61.72,
+    9.34
+   ],
+   "note": "pulsing purple glow sphere; Core_Ring1/2 spin"
+  },
+  {
+   "type": "warning_beacon",
+   "pos": [
+    -36.0,
+    101.2,
+    -26.0
+   ],
+   "note": "rotating purple beacon light (SpotLight spin)"
+  },
+  {
+   "type": "warning_beacon",
+   "pos": [
+    36.0,
+    101.2,
+    -26.0
+   ],
+   "note": "rotating purple beacon light (SpotLight spin)"
+  },
+  {
+   "type": "warning_beacon",
+   "pos": [
+    -36.0,
+    101.2,
+    20.0
+   ],
+   "note": "rotating purple beacon light (SpotLight spin)"
+  },
+  {
+   "type": "warning_beacon",
+   "pos": [
+    36.0,
+    101.2,
+    20.0
+   ],
+   "note": "rotating purple beacon light (SpotLight spin)"
+  },
+  {
+   "type": "crane_hook_sway",
+   "pos": [
+    -27.0,
+    84.0,
+    -2.0
+   ],
+   "note": "slow sway of the hanging pauldron (animate, not physics)"
+  },
+  {
+   "type": "weld_sparks",
+   "pos": [
+    13.8,
+    60.0,
+    11.0
+   ],
+   "note": "bright weld flash (flicker light) + spark shower falling to the deck"
+  },
+  {
+   "type": "scan_ring",
+   "pos": [
+    0,
+    58.0,
+    -3.0
+   ],
+   "note": "hologram scan ring sweeping feet->head (tween Y) with faint vertical scan beams"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    -44.0,
+    5.0,
+    -4.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    44.0,
+    6.0,
+    -6.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    0.0,
+    6.0,
+    -40.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "ground_embers",
+   "pos": [
+    0,
+    0.5,
+    30
+   ],
+   "note": "embers/sparks drifting from fissures"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    8.74,
+    90.95,
+    -2.63
+   ],
+   "note": "bob + spin"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    -27.39,
+    72.38,
+    -12.62
+   ],
+   "note": "bob + spin"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    6.01,
+    80.77,
+    4.16
+   ],
+   "note": "bob + spin"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    7.25,
+    75.79,
+    -7.45
+   ],
+   "note": "bob + spin"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    12.8,
+    84.41,
+    -21.44
+   ],
+   "note": "bob + spin"
+  }
+ ],
+ "lights": [
+  {
+   "pos": [
+    0,
+    5.5,
+    19.48
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 26,
+   "brightness": 3
+  },
+  {
+   "pos": [
+    0.0,
+    61.62,
+    14.34
+   ],
+   "color": [
+    0.75,
+    0.3,
+    1.0
+   ],
+   "range": 45,
+   "brightness": 5
+  },
+  {
+   "pos": [
+    0.0,
+    78.73,
+    8.68
+   ],
+   "color": [
+    1.0,
+    0.2,
+    0.8
+   ],
+   "range": 20,
+   "brightness": 2
+  },
+  {
+   "pos": [
+    -36.0,
+    103.0,
+    -26.0
+   ],
+   "color": [
+    0.8,
+    0.25,
+    1.0
+   ],
+   "range": 18,
+   "brightness": 2
+  },
+  {
+   "pos": [
+    36.0,
+    103.0,
+    -26.0
+   ],
+   "color": [
+    0.8,
+    0.25,
+    1.0
+   ],
+   "range": 18,
+   "brightness": 2
+  },
+  {
+   "pos": [
+    -36.0,
+    103.0,
+    20.0
+   ],
+   "color": [
+    0.8,
+    0.25,
+    1.0
+   ],
+   "range": 18,
+   "brightness": 2
+  },
+  {
+   "pos": [
+    36.0,
+    103.0,
+    20.0
+   ],
+   "color": [
+    0.8,
+    0.25,
+    1.0
+   ],
+   "range": 18,
+   "brightness": 2
+  },
+  {
+   "pos": [
+    14.0,
+    60.0,
+    13.0
+   ],
+   "color": [
+    0.95,
+    0.45,
+    1.0
+   ],
+   "range": 24,
+   "brightness": 4
+  },
+  {
+   "pos": [
+    -33.0,
+    32.0,
+    0.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 18,
+   "brightness": 1.2
+  },
+  {
+   "pos": [
+    -33.0,
+    64.0,
+    0.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 18,
+   "brightness": 1.2
+  },
+  {
+   "pos": [
+    -44.0,
+    6.0,
+    -4.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    44.0,
+    7.0,
+    -6.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    0.0,
+    7.0,
+    -40.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    0,
+    5.0,
+    26.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 30,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    26,
+    6.0,
+    16.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 24,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    -26,
+    6.0,
+    16.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 24,
+   "brightness": 1.5
+  }
+ ]
+}

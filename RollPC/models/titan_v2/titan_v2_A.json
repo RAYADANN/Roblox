@@ -1,0 +1,491 @@
+{
+ "variant": "A",
+ "tris": 11226,
+ "meshparts": [
+  "Titan_Accent",
+  "Titan_Body",
+  "Titan_Body2",
+  "Titan_Body3",
+  "Titan_Dark",
+  "Titan_Eyes",
+  "Titan_Glow",
+  "Core_Eyes",
+  "Core_Heart",
+  "Core_Ring1",
+  "Core_Ring2",
+  "Amb_AmbDark",
+  "Amb_AmbGlow",
+  "Amb_AmbMetal",
+  "Amb_Rock",
+  "Shards_Shard"
+ ],
+ "units": "1 blender unit = 1.6 studs (scale x1.6 on import)",
+ "colors_srgb": {
+  "Body": [
+   0.17,
+   0.165,
+   0.2
+  ],
+  "Body2": [
+   0.2,
+   0.11,
+   0.32
+  ],
+  "Body3": [
+   0.33,
+   0.32,
+   0.38
+  ],
+  "Dark": [
+   0.06,
+   0.055,
+   0.08
+  ],
+  "Accent": [
+   0.45,
+   0.16,
+   0.75
+  ],
+  "Glow": [
+   0.62,
+   0.2,
+   1.0
+  ],
+  "Eyes": [
+   1.0,
+   0.18,
+   0.8
+  ],
+  "Rock": [
+   0.14,
+   0.13,
+   0.16
+  ],
+  "AmbDark": [
+   0.05,
+   0.045,
+   0.06
+  ],
+  "AmbMetal": [
+   0.25,
+   0.24,
+   0.29
+  ],
+  "AmbGlow": [
+   0.62,
+   0.2,
+   1.0
+  ],
+  "Shard": [
+   0.86,
+   0.32,
+   1.0
+  ],
+  "Ring1": [
+   0.45,
+   0.16,
+   0.75
+  ],
+  "Ring2": [
+   0.06,
+   0.055,
+   0.08
+  ],
+  "Heart": [
+   0.8,
+   0.35,
+   1.0
+  ]
+ },
+ "neon_kinds": [
+  "Glow",
+  "Eyes",
+  "AmbGlow",
+  "Shard",
+  "Heart"
+ ],
+ "fx": [
+  {
+   "type": "portal_swirl",
+   "pos": [
+    0,
+    5.5,
+    8.49
+   ],
+   "note": "vertical swirl particles + light beams on the portal plane"
+  },
+  {
+   "type": "halo_arcs",
+   "pos": [
+    0.0,
+    71.0,
+    -30.0
+   ],
+   "note": "slow-rotating halo: lightning arcs around ring, purple light beams from spire tips"
+  },
+  {
+   "type": "exhaust_smoke",
+   "pos": [
+    -6.8,
+    61.8,
+    -25.08
+   ],
+   "note": "dark purple smoke + embers rising from back stacks"
+  },
+  {
+   "type": "exhaust_smoke",
+   "pos": [
+    6.8,
+    61.8,
+    -25.08
+   ],
+   "note": "dark purple smoke + embers rising from back stacks"
+  },
+  {
+   "type": "core_pulse",
+   "pos": [
+    0.0,
+    37.52,
+    0.63
+   ],
+   "note": "pulsing purple glow sphere + orbiting sparks; Core_Ring1/2 spin"
+  },
+  {
+   "type": "eye_glint",
+   "pos": [
+    0.0,
+    57.82,
+    -1.36
+   ],
+   "note": "magenta eye glow trails"
+  },
+  {
+   "type": "ground_embers",
+   "pos": [
+    0,
+    0.5,
+    30
+   ],
+   "note": "embers rising slowly from fissures (spread over ring r 22-46)"
+  },
+  {
+   "type": "chain_energy",
+   "pos": [
+    42.0,
+    12.0,
+    18.0
+   ],
+   "note": "purple energy crawling along each chain (Beam per chain)"
+  },
+  {
+   "type": "cable_pulse",
+   "pos": [
+    0,
+    14,
+    -32
+   ],
+   "note": "glow pulses travelling down the back cables into the sockets"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    -33.0,
+    6.0,
+    -36.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    33.0,
+    5.0,
+    -30.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    -44.0,
+    5.0,
+    6.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "steam_vent",
+   "pos": [
+    45.0,
+    6.0,
+    4.0
+   ],
+   "note": "purple-tinted steam column, periodic burst"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    26.25,
+    71.0,
+    -31.04
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    22.32,
+    87.86,
+    -33.21
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    5.09,
+    96.99,
+    -34.39
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    -13.21,
+    91.59,
+    -27.78
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    -25.39,
+    79.32,
+    -27.77
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    -23.59,
+    63.27,
+    -33.55
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    -12.98,
+    50.77,
+    -30.4
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    4.94,
+    45.8,
+    -31.14
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  },
+  {
+   "type": "shard_glow",
+   "pos": [
+    21.28,
+    54.93,
+    -31.15
+   ],
+   "note": "orbit the halo slowly, bob, sparkle trail"
+  }
+ ],
+ "lights": [
+  {
+   "pos": [
+    0,
+    5.5,
+    13.09
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 26,
+   "brightness": 3
+  },
+  {
+   "pos": [
+    0.0,
+    71.0,
+    -26.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 40,
+   "brightness": 3
+  },
+  {
+   "pos": [
+    0.0,
+    37.02,
+    5.6
+   ],
+   "color": [
+    0.75,
+    0.3,
+    1.0
+   ],
+   "range": 45,
+   "brightness": 5
+  },
+  {
+   "pos": [
+    0.0,
+    54.53,
+    1.33
+   ],
+   "color": [
+    1.0,
+    0.2,
+    0.8
+   ],
+   "range": 20,
+   "brightness": 2
+  },
+  {
+   "pos": [
+    -42.0,
+    5.0,
+    26.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.2
+  },
+  {
+   "pos": [
+    42.0,
+    5.0,
+    26.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.2
+  },
+  {
+   "pos": [
+    -33.0,
+    7.0,
+    -36.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    33.0,
+    6.0,
+    -30.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    -44.0,
+    6.0,
+    6.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    45.0,
+    7.0,
+    4.0
+   ],
+   "color": [
+    0.6,
+    0.2,
+    1.0
+   ],
+   "range": 14,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    0,
+    5.0,
+    26.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 30,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    -28,
+    6.0,
+    16.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 24,
+   "brightness": 1.5
+  },
+  {
+   "pos": [
+    28,
+    6.0,
+    16.0
+   ],
+   "color": [
+    0.7,
+    0.25,
+    1.0
+   ],
+   "range": 24,
+   "brightness": 1.5
+  }
+ ]
+}

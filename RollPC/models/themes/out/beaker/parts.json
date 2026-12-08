@@ -1,0 +1,2280 @@
+{
+ "theme": "beaker",
+ "core_concept": "crystal",
+ "colors": {
+  "Body": [
+   0.93,
+   0.95,
+   0.96
+  ],
+  "Body2": [
+   0.55,
+   0.86,
+   0.94
+  ],
+  "Body3": [
+   0.42,
+   0.92,
+   0.24
+  ],
+  "Body4": [
+   1.0,
+   0.46,
+   0.14
+  ],
+  "Dark": [
+   0.12,
+   0.16,
+   0.2
+  ],
+  "Ring1": [
+   0.55,
+   0.86,
+   0.94
+  ]
+ },
+ "items": {
+  "gpu_beaker": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "motherboard_beaker": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "cpu_beaker": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "ram_beaker": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "storage_beaker": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "psu_beaker": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "cooling_beaker": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 13,
+   "rarity": "Exploit",
+   "tint": "#d9472b"
+  },
+  "case_beaker": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_beaker_ArmL_Accent",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.3499999046325684,
+    2.934375047683716,
+    -0.1494096964597702
+   ],
+   "s": [
+    0.4750000238418579,
+    1.15625,
+    1.161319375038147
+   ],
+   "tris": 60,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmL_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    2.1812500953674316,
+    -0.012500002980232239
+   ],
+   "s": [
+    0.84375,
+    1.9874999523162842,
+    0.8999999761581421
+   ],
+   "tris": 144,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmL_Paint2_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4343750476837158,
+    2.0,
+    0.03749999403953552
+   ],
+   "s": [
+    0.9187499284744263,
+    1.875,
+    0.75
+   ],
+   "tris": 48,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmL_Paint3_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.424187421798706,
+    1.8799999952316284,
+    0.05625000596046448
+   ],
+   "s": [
+    0.9233750104904175,
+    1.6150000095367432,
+    0.737500011920929
+   ],
+   "tris": 48,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmL_Paint4_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.4371874332427979,
+    2.112499952316284,
+    -0.0
+   ],
+   "s": [
+    0.9243749380111694,
+    1.8499999046325684,
+    0.7250000238418579
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmL_Dark",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.353124976158142,
+    2.581249952316284,
+    0.0031249970197677612
+   ],
+   "s": [
+    0.9562499523162842,
+    2.1624999046325684,
+    0.8812500238418579
+   ],
+   "tris": 240,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmL_Glow",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.321874976158142,
+    2.65625,
+    0.03749999403953552
+   ],
+   "s": [
+    0.8687500357627869,
+    1.8625000715255737,
+    0.875
+   ],
+   "tris": 84,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Accent",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.3499999046325684,
+    2.934375047683716,
+    -0.1494096964597702
+   ],
+   "s": [
+    0.4750000238418579,
+    1.15625,
+    1.161319375038147
+   ],
+   "tris": 60,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    2.1812500953674316,
+    -0.012500002980232239
+   ],
+   "s": [
+    0.84375,
+    1.9874999523162842,
+    0.8999999761581421
+   ],
+   "tris": 144,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Paint2_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4343750476837158,
+    2.0,
+    0.03749999403953552
+   ],
+   "s": [
+    0.9187499284744263,
+    1.875,
+    0.75
+   ],
+   "tris": 48,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Paint3_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.424187421798706,
+    1.8799999952316284,
+    0.05625000596046448
+   ],
+   "s": [
+    0.9233750104904175,
+    1.6150000095367432,
+    0.737500011920929
+   ],
+   "tris": 48,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Paint4_Body",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.4371874332427979,
+    2.112499952316284,
+    -0.0
+   ],
+   "s": [
+    0.9243749380111694,
+    1.8499999046325684,
+    0.7250000238418579
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Dark",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.353124976158142,
+    2.581249952316284,
+    0.0031249970197677612
+   ],
+   "s": [
+    0.9562499523162842,
+    2.1624999046325684,
+    0.8812500238418579
+   ],
+   "tris": 240,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "ram_beaker_ArmR_Glow",
+   "item": "ram_beaker",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.321874976158142,
+    2.65625,
+    0.03749999403953552
+   ],
+   "s": [
+    0.8687500357627869,
+    1.8625000715255737,
+    0.875
+   ],
+   "tris": 84,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "case_beaker_Accent",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.77734375,
+    0.3500000238418579
+   ],
+   "s": [
+    0.625,
+    0.5578126907348633,
+    0.625
+   ],
+   "tris": 288,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_beaker_Body",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.5843749046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.09375,
+    0.5374999642372131
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_beaker_Paint2_Body",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.8843750953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.2874999940395355,
+    0.40625,
+    0.2875000238418579
+   ],
+   "tris": 72,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_beaker_Paint4_Body",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.109375,
+    0.3499999940395355
+   ],
+   "s": [
+    0.11249999701976776,
+    0.06874990463256836,
+    0.11250001192092896
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_beaker_Dark",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7515625953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.612500011920929,
+    0.546875,
+    0.612500011920929
+   ],
+   "tris": 216,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_beaker_Glow",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.8046875,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5874999761581421,
+    0.47812509536743164,
+    0.5875000357627869
+   ],
+   "tris": 144,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_beaker_Ring1",
+   "item": "case_beaker",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3499999940395355
+   ],
+   "s": [
+    0.762499988079071,
+    0.7625000476837158,
+    0.03125
+   ],
+   "tris": 192,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cpu_beaker_Body",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    -0.08750000596046448,
+    4.390104293823242,
+    -0.012500002980232239
+   ],
+   "s": [
+    1.2000000476837158,
+    0.6447916030883789,
+    0.8500000238418579
+   ],
+   "tris": 68,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cpu_beaker_Paint2_Body",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.443749904632568,
+    -0.012500002980232239
+   ],
+   "s": [
+    0.949999988079071,
+    1.2374999523162842,
+    0.7749999761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cpu_beaker_Paint3_Body",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.417500019073486,
+    -0.012500002980232239
+   ],
+   "s": [
+    0.9750000238418579,
+    1.1100003719329834,
+    0.7999999523162842
+   ],
+   "tris": 24,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cpu_beaker_Paint4_Body",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.699999809265137,
+    -0.0
+   ],
+   "s": [
+    0.42500001192092896,
+    0.125,
+    0.375
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cpu_beaker_Dark",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.081770896911621,
+    0.012500002980232239
+   ],
+   "s": [
+    0.9750000238418579,
+    0.8135416507720947,
+    0.9249999523162842
+   ],
+   "tris": 192,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cpu_beaker_Eyes",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.300000190734863,
+    0.4312500059604645
+   ],
+   "s": [
+    0.7749999761581421,
+    0.20000028610229492,
+    0.0625
+   ],
+   "tris": 24,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cpu_beaker_Glow",
+   "item": "cpu_beaker",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.353125095367432,
+    0.010937497019767761
+   ],
+   "s": [
+    0.987500011920929,
+    1.2312500476837158,
+    0.8406250476837158
+   ],
+   "tris": 132,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Accent",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.598854124546051,
+    0.9931249618530273,
+    -0.1249999850988388
+   ],
+   "s": [
+    0.6997916102409363,
+    1.6112499237060547,
+    1.1749999523162842
+   ],
+   "tris": 192,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.46718746423721313,
+    0.9375,
+    0.11874997615814209
+   ],
+   "s": [
+    0.8843749761581421,
+    1.625,
+    1.3125
+   ],
+   "tris": 156,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Paint2_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.53125,
+    1.0499999523162842,
+    0.23124998807907104
+   ],
+   "s": [
+    0.8875000476837158,
+    0.7749999761581421,
+    0.5874999761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Paint3_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.5206249952316284,
+    0.9212499856948853,
+    0.24187500774860382
+   ],
+   "s": [
+    0.8912500143051147,
+    0.4425000548362732,
+    0.5912500023841858
+   ],
+   "tris": 24,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Paint4_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.5531250238418579,
+    0.96875,
+    0.328125
+   ],
+   "s": [
+    0.8562500476837158,
+    1.1375000476837158,
+    0.7937500476837158
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Dark",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4937500059604645,
+    0.8999999761581421,
+    0.05625000596046448
+   ],
+   "s": [
+    1.0125000476837158,
+    1.7999999523162842,
+    1.4625000953674316
+   ],
+   "tris": 456,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegL_Glow",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.518750011920929,
+    1.1124999523162842,
+    0.028124988079071045
+   ],
+   "s": [
+    0.6625000238418579,
+    1.0750000476837158,
+    1.131250023841858
+   ],
+   "tris": 132,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Accent",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.598854124546051,
+    0.9931249618530273,
+    -0.1249999850988388
+   ],
+   "s": [
+    0.6997916102409363,
+    1.6112499237060547,
+    1.1749999523162842
+   ],
+   "tris": 192,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.46718746423721313,
+    0.9375,
+    0.11874997615814209
+   ],
+   "s": [
+    0.8843749761581421,
+    1.625,
+    1.3125
+   ],
+   "tris": 156,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Paint2_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.53125,
+    1.0499999523162842,
+    0.23124998807907104
+   ],
+   "s": [
+    0.8875000476837158,
+    0.7749999761581421,
+    0.5874999761581421
+   ],
+   "tris": 24,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Paint3_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.5206249952316284,
+    0.9212499856948853,
+    0.24187500774860382
+   ],
+   "s": [
+    0.8912500143051147,
+    0.4425000548362732,
+    0.5912500023841858
+   ],
+   "tris": 24,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Paint4_Body",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.5531250238418579,
+    0.96875,
+    0.328125
+   ],
+   "s": [
+    0.8562500476837158,
+    1.1375000476837158,
+    0.7937500476837158
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Dark",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4937500059604645,
+    0.8999999761581421,
+    0.05625000596046448
+   ],
+   "s": [
+    1.0125000476837158,
+    1.7999999523162842,
+    1.4625000953674316
+   ],
+   "tris": 456,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "gpu_beaker_LegR_Glow",
+   "item": "gpu_beaker",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.518750011920929,
+    1.1124999523162842,
+    0.028124988079071045
+   ],
+   "s": [
+    0.6625000238418579,
+    1.0750000476837158,
+    1.131250023841858
+   ],
+   "tris": 132,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Accent",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Body",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.7437499761581421
+   ],
+   "s": [
+    1.2000000476837158,
+    1.125,
+    0.26249998807907104
+   ],
+   "tris": 108,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Paint2_Body",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.875
+   ],
+   "s": [
+    1.1375000476837158,
+    1.5,
+    0.39000004529953003
+   ],
+   "tris": 84,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Paint3_Body",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.7274999618530273,
+    -0.875
+   ],
+   "s": [
+    1.1182500123977661,
+    0.7949998378753662,
+    0.375
+   ],
+   "tris": 36,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Paint4_Body",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.5537500381469727,
+    -0.9003125429153442
+   ],
+   "s": [
+    1.1512500047683716,
+    0.7674999237060547,
+    0.22562503814697266
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Dark",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.793749988079071
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.5375000238418579
+   ],
+   "tris": 192,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "psu_beaker_Glow",
+   "item": "psu_beaker",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.824999988079071
+   ],
+   "s": [
+    1.1437499523162842,
+    0.6500000953674316,
+    0.2749999761581421
+   ],
+   "tris": 60,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Accent",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.396093726158142,
+    3.9812498092651367,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.895312488079071,
+    0.5624997615814209,
+    0.7937500476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Paint2_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    4.412499904632568,
+    -0.0
+   ],
+   "s": [
+    0.6500000357627869,
+    0.5749998092651367,
+    0.574999988079071
+   ],
+   "tris": 72,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Paint3_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    4.256249904632568,
+    -0.0
+   ],
+   "s": [
+    0.574999988079071,
+    0.1875,
+    0.5249999761581421
+   ],
+   "tris": 12,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Paint4_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.2750000953674316,
+    4.699999809265137,
+    -0.0
+   ],
+   "s": [
+    0.2250000238418579,
+    0.09999990463256836,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Dark",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    3.6937499046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.5125000476837158,
+    1.0
+   ],
+   "tris": 72,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadL_Glow",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.368749976158142,
+    3.9765625,
+    -0.04375000298023224
+   ],
+   "s": [
+    0.9874999523162842,
+    1.0281248092651367,
+    0.8999999761581421
+   ],
+   "tris": 84,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Accent",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.396093726158142,
+    3.9812498092651367,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.895312488079071,
+    0.5624997615814209,
+    0.7937500476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Paint2_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    4.412499904632568,
+    -0.0
+   ],
+   "s": [
+    0.6500000357627869,
+    0.5749998092651367,
+    0.574999988079071
+   ],
+   "tris": 72,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Paint3_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    4.256249904632568,
+    -0.0
+   ],
+   "s": [
+    0.574999988079071,
+    0.1875,
+    0.5249999761581421
+   ],
+   "tris": 12,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Paint4_Body",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.2750000953674316,
+    4.699999809265137,
+    -0.0
+   ],
+   "s": [
+    0.2250000238418579,
+    0.09999990463256836,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Dark",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    3.6937499046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.5125000476837158,
+    1.0
+   ],
+   "tris": 72,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "storage_beaker_PadR_Glow",
+   "item": "storage_beaker",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.368749976158142,
+    3.9765625,
+    -0.04375000298023224
+   ],
+   "s": [
+    0.9874999523162842,
+    1.0281248092651367,
+    0.8999999761581421
+   ],
+   "tris": 84,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Accent",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.030859380960464478
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.2117187976837158
+   ],
+   "tris": 156,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Body",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.05625000596046448
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.1375000476837158
+   ],
+   "tris": 336,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Paint2_Body",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.8312501907348633,
+    0.42500001192092896
+   ],
+   "s": [
+    1.774999976158142,
+    1.6375000476837158,
+    0.42499998211860657
+   ],
+   "tris": 132,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Paint3_Body",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.724062442779541,
+    0.5090000033378601
+   ],
+   "s": [
+    1.6359999179840088,
+    1.3231251239776611,
+    0.24300003051757812
+   ],
+   "tris": 60,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Paint4_Body",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.75,
+    0.5712499618530273
+   ],
+   "s": [
+    1.6600000858306885,
+    2.0,
+    0.14249998331069946
+   ],
+   "tris": 60,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Dark",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.0015625059604644775
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.2531249523162842
+   ],
+   "tris": 696,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "motherboard_beaker_Glow",
+   "item": "motherboard_beaker",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    0.009375005960464478
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    1.2437500953674316
+   ],
+   "tris": 288,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Accent",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.78125,
+    3.5,
+    -1.0499999523162842
+   ],
+   "s": [
+    0.3125,
+    0.625,
+    0.1499999761581421
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Paint2_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.472877860069275,
+    3.888486385345459,
+    -1.100000023841858
+   ],
+   "s": [
+    1.3698475360870361,
+    1.6781015396118164,
+    0.21249991655349731
+   ],
+   "tris": 48,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Paint3_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.6072275638580322,
+    3.8799586296081543,
+    -1.100000023841858
+   ],
+   "s": [
+    1.0544919967651367,
+    1.6577558517456055,
+    0.18274998664855957
+   ],
+   "tris": 48,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Paint4_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.8707607984542847,
+    3.5211844444274902,
+    -1.100000023841858
+   ],
+   "s": [
+    0.26512765884399414,
+    0.32732415199279785,
+    0.2337501049041748
+   ],
+   "tris": 48,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Dark",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingL_Glow",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.9768909811973572,
+    3.6640801429748535,
+    -1.0187499523162842
+   ],
+   "s": [
+    0.8287819623947144,
+    0.710191011428833,
+    0.03750002384185791
+   ],
+   "tris": 60,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Accent",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.8509803921568627,
+    0.2784313725490196,
+    0.16862745098039217
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.78125,
+    3.5,
+    -1.0499999523162842
+   ],
+   "s": [
+    0.3125,
+    0.625,
+    0.1499999761581421
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Paint2_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.472877860069275,
+    3.888486385345459,
+    -1.100000023841858
+   ],
+   "s": [
+    1.3698475360870361,
+    1.6781015396118164,
+    0.21249991655349731
+   ],
+   "tris": 48,
+   "color": [
+    0.55,
+    0.86,
+    0.94
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Paint3_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.6072275638580322,
+    3.8799586296081543,
+    -1.100000023841858
+   ],
+   "s": [
+    1.0544919967651367,
+    1.6577558517456055,
+    0.18274998664855957
+   ],
+   "tris": 48,
+   "color": [
+    0.42,
+    0.92,
+    0.24
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Paint4_Body",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.8707607984542847,
+    3.5211844444274902,
+    -1.100000023841858
+   ],
+   "s": [
+    0.26512765884399414,
+    0.32732415199279785,
+    0.2337501049041748
+   ],
+   "tris": 48,
+   "color": [
+    1.0,
+    0.46,
+    0.14
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Dark",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.12,
+    0.16,
+    0.2
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  },
+  {
+   "name": "cooling_beaker_WingR_Glow",
+   "item": "cooling_beaker",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.9768909811973572,
+    3.6640801429748535,
+    -1.0187499523162842
+   ],
+   "s": [
+    0.8287819623947144,
+    0.710191011428833,
+    0.03750002384185791
+   ],
+   "tris": 60,
+   "color": [
+    0.9568627450980393,
+    0.8274509803921568,
+    0.3686274509803922
+   ],
+   "rank": 13,
+   "rarity": "Exploit"
+  }
+ ]
+}

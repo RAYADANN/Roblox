@@ -1,0 +1,2155 @@
+{
+ "theme": "woofer",
+ "core_concept": "cell",
+ "colors": {
+  "Body": [
+   0.15,
+   0.17,
+   0.22
+  ],
+  "Body2": [
+   0.42,
+   0.44,
+   0.5
+  ],
+  "Body3": [
+   0.8,
+   0.82,
+   0.86
+  ],
+  "Body4": [
+   1.0,
+   0.5,
+   0.12
+  ],
+  "Dark": [
+   0.06,
+   0.06,
+   0.08
+  ],
+  "Ring1": [
+   1.0,
+   0.5,
+   0.12
+  ],
+  "Ring2": [
+   0.8,
+   0.82,
+   0.86
+  ]
+ },
+ "items": {
+  "gpu_woofer": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "motherboard_woofer": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "cpu_woofer": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "ram_woofer": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "storage_woofer": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "psu_woofer": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "cooling_woofer": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 12,
+   "rarity": "Kernel",
+   "tint": "#3ec98f"
+  },
+  "case_woofer": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 10,
+   "rarity": "Root",
+   "tint": "#7b6cff"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_woofer_ArmL_Accent",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmL_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.256250023841858,
+    2.168750047683716,
+    0.0062499940395355225
+   ],
+   "s": [
+    0.8875000476837158,
+    2.0124998092651367,
+    0.762499988079071
+   ],
+   "tris": 84,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmL_Paint2_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4665775299072266,
+    2.117500066757202,
+    0.10565491020679474
+   ],
+   "s": [
+    0.4918450117111206,
+    0.3950001001358032,
+    0.5536901950836182
+   ],
+   "tris": 72,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmL_Paint3_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3312499523162842,
+    2.1624999046325684,
+    0.03125
+   ],
+   "s": [
+    0.8625000715255737,
+    0.6249998807907104,
+    0.8374999761581421
+   ],
+   "tris": 300,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmL_Paint4_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.243749976158142,
+    1.6009840965270996,
+    0.22187499701976776
+   ],
+   "s": [
+    0.887499988079071,
+    0.7519681453704834,
+    0.4437499940395355
+   ],
+   "tris": 88,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmL_Dark",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3125,
+    2.424999952316284,
+    0.011250004172325134
+   ],
+   "s": [
+    0.8499999642372131,
+    2.4749999046325684,
+    0.7725000381469727
+   ],
+   "tris": 412,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmL_Glow",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.6375000476837158,
+    2.6593751907348633,
+    -0.0
+   ],
+   "s": [
+    0.2749999761581421,
+    1.8562500476837158,
+    0.625
+   ],
+   "tris": 192,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Accent",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.256250023841858,
+    2.168750047683716,
+    0.0062499940395355225
+   ],
+   "s": [
+    0.8875000476837158,
+    2.0124998092651367,
+    0.762499988079071
+   ],
+   "tris": 84,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Paint2_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4665775299072266,
+    2.117500066757202,
+    0.10565491020679474
+   ],
+   "s": [
+    0.4918450117111206,
+    0.3950001001358032,
+    0.5536901950836182
+   ],
+   "tris": 72,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Paint3_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3312499523162842,
+    2.1624999046325684,
+    0.03125
+   ],
+   "s": [
+    0.8625000715255737,
+    0.6249998807907104,
+    0.8374999761581421
+   ],
+   "tris": 300,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Paint4_Body",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.243749976158142,
+    1.6009840965270996,
+    0.22187499701976776
+   ],
+   "s": [
+    0.887499988079071,
+    0.7519681453704834,
+    0.4437499940395355
+   ],
+   "tris": 88,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Dark",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3125,
+    2.424999952316284,
+    0.011250004172325134
+   ],
+   "s": [
+    0.8499999642372131,
+    2.4749999046325684,
+    0.7725000381469727
+   ],
+   "tris": 412,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "ram_woofer_ArmR_Glow",
+   "item": "ram_woofer",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.6375000476837158,
+    2.6593751907348633,
+    -0.0
+   ],
+   "s": [
+    0.2749999761581421,
+    1.8562500476837158,
+    0.625
+   ],
+   "tris": 192,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "case_woofer_Accent",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.9359374046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.546875,
+    0.7718751430511475,
+    0.45625001192092896
+   ],
+   "tris": 564,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "case_woofer_Body",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.8859376907348633,
+    0.34562498331069946
+   ],
+   "s": [
+    0.5249999761581421,
+    0.6218750476837158,
+    0.35874998569488525
+   ],
+   "tris": 156,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "case_woofer_Paint2_Body",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.862499952316284,
+    0.5249999761581421
+   ],
+   "s": [
+    0.1883091926574707,
+    0.1979999542236328,
+    0.012499988079071045
+   ],
+   "tris": 36,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "case_woofer_Paint3_Body",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.862499952316284,
+    0.5406249761581421
+   ],
+   "s": [
+    0.2615405321121216,
+    0.27500009536743164,
+    0.03125
+   ],
+   "tris": 120,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "case_woofer_Paint4_Body",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.0562500953674316,
+    0.5343749523162842
+   ],
+   "s": [
+    0.16249999403953552,
+    0.0625,
+    0.018750011920928955
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "case_woofer_Dark",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.903125047683716,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5625,
+    0.8499999046325684,
+    0.47499996423721313
+   ],
+   "tris": 720,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "case_woofer_Glow",
+   "item": "case_woofer",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.9447498321533203,
+    0.3578124940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.4230000972747803,
+    0.42812496423721313
+   ],
+   "tris": 252,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 10,
+   "rarity": "Root"
+  },
+  {
+   "name": "cpu_woofer_Body",
+   "item": "cpu_woofer",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.137499809265137,
+    -0.006250008940696716
+   ],
+   "s": [
+    1.274999976158142,
+    0.6249997615814209,
+    0.7124999761581421
+   ],
+   "tris": 84,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cpu_woofer_Paint3_Body",
+   "item": "cpu_woofer",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.459030628204346,
+    0.14999999105930328
+   ],
+   "s": [
+    1.2061840295791626,
+    1.1430613994598389,
+    0.4749999940395355
+   ],
+   "tris": 108,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cpu_woofer_Paint4_Body",
+   "item": "cpu_woofer",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.399770736694336,
+    0.10189762711524963
+   ],
+   "s": [
+    1.212499976158142,
+    1.1245408058166504,
+    0.8219819664955139
+   ],
+   "tris": 156,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cpu_woofer_Dark",
+   "item": "cpu_woofer",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.05130206048488617,
+    4.074999809265137,
+    0.044621869921684265
+   ],
+   "s": [
+    1.090104103088379,
+    0.7999999523162842,
+    0.864243745803833
+   ],
+   "tris": 176,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cpu_woofer_Eyes",
+   "item": "cpu_woofer",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.1875,
+    0.3968749940395355
+   ],
+   "s": [
+    0.5,
+    0.25,
+    0.018750011920928955
+   ],
+   "tris": 72,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cpu_woofer_Glow",
+   "item": "cpu_woofer",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.9961938858032227,
+    -0.0
+   ],
+   "s": [
+    1.3125,
+    0.517388105392456,
+    0.48750001192092896
+   ],
+   "tris": 68,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegL_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.893750011920929,
+    0.043749988079071045
+   ],
+   "s": [
+    0.7749999761581421,
+    1.6374999284744263,
+    0.9624999761581421
+   ],
+   "tris": 84,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegL_Paint2_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    1.1827499866485596,
+    0.3500000238418579
+   ],
+   "s": [
+    0.3081423044204712,
+    0.8394999504089355,
+    0.025000005960464478
+   ],
+   "tris": 72,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegL_Paint3_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.46562501788139343,
+    0.9519030451774597,
+    0.13750000298023224
+   ],
+   "s": [
+    0.831250011920929,
+    1.4961940050125122,
+    0.9750000238418579
+   ],
+   "tris": 364,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegL_Paint4_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.6898787617683411,
+    0.453125
+   ],
+   "s": [
+    0.7749999761581421,
+    0.970242440700531,
+    0.33124998211860657
+   ],
+   "tris": 116,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegL_Dark",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.8999999761581421,
+    0.04999999701976776
+   ],
+   "s": [
+    0.8250000476837158,
+    1.7999999523162842,
+    1.0499999523162842
+   ],
+   "tris": 552,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegL_Glow",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.5093749761581421,
+    1.0,
+    0.1171875149011612
+   ],
+   "s": [
+    0.71875,
+    1.2249999046325684,
+    0.9031250476837158
+   ],
+   "tris": 228,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegR_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.893750011920929,
+    0.043749988079071045
+   ],
+   "s": [
+    0.7749999761581421,
+    1.6374999284744263,
+    0.9624999761581421
+   ],
+   "tris": 84,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegR_Paint2_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    1.1827499866485596,
+    0.3500000238418579
+   ],
+   "s": [
+    0.3081423044204712,
+    0.8394999504089355,
+    0.025000005960464478
+   ],
+   "tris": 72,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegR_Paint3_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.46562501788139343,
+    0.9519030451774597,
+    0.13750000298023224
+   ],
+   "s": [
+    0.831250011920929,
+    1.4961940050125122,
+    0.9750000238418579
+   ],
+   "tris": 364,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegR_Paint4_Body",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.6898787617683411,
+    0.453125
+   ],
+   "s": [
+    0.7749999761581421,
+    0.970242440700531,
+    0.33124998211860657
+   ],
+   "tris": 116,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegR_Dark",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.8999999761581421,
+    0.04999999701976776
+   ],
+   "s": [
+    0.8250000476837158,
+    1.7999999523162842,
+    1.0499999523162842
+   ],
+   "tris": 552,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "gpu_woofer_LegR_Glow",
+   "item": "gpu_woofer",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.5093749761581421,
+    1.0,
+    0.1171875149011612
+   ],
+   "s": [
+    0.71875,
+    1.2249999046325684,
+    0.9031250476837158
+   ],
+   "tris": 228,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Accent",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Body",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.8812499046325684,
+    -0.8374999761581421
+   ],
+   "s": [
+    1.2000000476837158,
+    1.2374999523162842,
+    0.44999998807907104
+   ],
+   "tris": 120,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Paint2_Body",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.75,
+    -1.0625
+   ],
+   "s": [
+    0.5649275779724121,
+    0.5939998626708984,
+    0.029999971389770508
+   ],
+   "tris": 36,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Paint3_Body",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.9250001907348633,
+    -0.9812500476837158
+   ],
+   "s": [
+    1.100000023841858,
+    1.1749999523162842,
+    0.3125000596046448
+   ],
+   "tris": 324,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Paint4_Body",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.3125,
+    -1.087499976158142
+   ],
+   "s": [
+    0.31929096579551697,
+    0.0692911148071289,
+    0.04999995231628418
+   ],
+   "tris": 84,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Dark",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.8162499666213989
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.5824999809265137
+   ],
+   "tris": 368,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "psu_woofer_Glow",
+   "item": "psu_woofer",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.731250047683716,
+    -0.918749988079071
+   ],
+   "s": [
+    1.1437499523162842,
+    0.8375000953674316,
+    0.4624999761581421
+   ],
+   "tris": 192,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Accent",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    4.03125,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    0.0625,
+    0.699999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    4.068749904632568,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    1.1124999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Paint2_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4431549310684204,
+    4.313750267028809,
+    0.11705368757247925
+   ],
+   "s": [
+    0.6786901950836182,
+    0.46250009536743164,
+    0.4908926486968994
+   ],
+   "tris": 108,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Paint3_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.424867868423462,
+    4.287499904632568,
+    0.1170884519815445
+   ],
+   "s": [
+    0.7752641439437866,
+    0.5500001907348633,
+    0.5908230543136597
+   ],
+   "tris": 432,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Paint4_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.28125,
+    4.3125,
+    0.3374999761581421
+   ],
+   "s": [
+    0.9375,
+    0.625,
+    0.09999999403953552
+   ],
+   "tris": 32,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Dark",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    4.050000190734863,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    1.2249999046325684,
+    1.0
+   ],
+   "tris": 544,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadL_Glow",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    3.9800000190734863,
+    0.05937500298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    1.0349998474121094,
+    0.8687499761581421
+   ],
+   "tris": 180,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Accent",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    4.03125,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    0.0625,
+    0.699999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    4.068749904632568,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    1.1124999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Paint2_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4431549310684204,
+    4.313750267028809,
+    0.11705368757247925
+   ],
+   "s": [
+    0.6786901950836182,
+    0.46250009536743164,
+    0.4908926486968994
+   ],
+   "tris": 108,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Paint3_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.424867868423462,
+    4.287499904632568,
+    0.1170884519815445
+   ],
+   "s": [
+    0.7752641439437866,
+    0.5500001907348633,
+    0.5908230543136597
+   ],
+   "tris": 432,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Paint4_Body",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.28125,
+    4.3125,
+    0.3374999761581421
+   ],
+   "s": [
+    0.9375,
+    0.625,
+    0.09999999403953552
+   ],
+   "tris": 32,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Dark",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    4.050000190734863,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    1.2249999046325684,
+    1.0
+   ],
+   "tris": 544,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "storage_woofer_PadR_Glow",
+   "item": "storage_woofer",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    3.9800000190734863,
+    0.05937500298023224
+   ],
+   "s": [
+    0.8312499523162842,
+    1.0349998474121094,
+    0.8687499761581421
+   ],
+   "tris": 180,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Accent",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.11835937201976776
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.036718726158142
+   ],
+   "tris": 132,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Body",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.05625000596046448
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.1375000476837158
+   ],
+   "tris": 360,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Paint2_Body",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.262500047683716,
+    0.2874999940395355
+   ],
+   "s": [
+    1.7883092164993286,
+    0.1979999542236328,
+    0.014999985694885254
+   ],
+   "tris": 72,
+   "color": [
+    0.42,
+    0.44,
+    0.5
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Paint3_Body",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.671875,
+    0.07187499105930328
+   ],
+   "s": [
+    1.8615405559539795,
+    1.2937498092651367,
+    0.96875
+   ],
+   "tris": 684,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Paint4_Body",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.769906759262085,
+    0.421875
+   ],
+   "s": [
+    1.7032500505447388,
+    1.2226862907409668,
+    0.26874998211860657
+   ],
+   "tris": 160,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Dark",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.04843750596046448
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.1593749523162842
+   ],
+   "tris": 976,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "motherboard_woofer_Glow",
+   "item": "motherboard_woofer",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    -0.028125017881393433
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    1.1687500476837158
+   ],
+   "tris": 336,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingL_Accent",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingL_Body",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.6596969366073608,
+    3.59375,
+    -1.068750023841858
+   ],
+   "s": [
+    0.24439388513565063,
+    0.5625,
+    0.1875
+   ],
+   "tris": 12,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingL_Paint3_Body",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.7859847545623779,
+    3.5999999046325684,
+    -1.0625
+   ],
+   "s": [
+    0.24696946144104004,
+    0.5750000476837158,
+    0.4500000476837158
+   ],
+   "tris": 12,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingL_Paint4_Body",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.4105451107025146,
+    3.6000001430511475,
+    -1.0625
+   ],
+   "s": [
+    0.7723448276519775,
+    1.8924431800842285,
+    0.0625
+   ],
+   "tris": 144,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingL_Dark",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingL_Glow",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.5999999046325684,
+    -1.053125023841858
+   ],
+   "s": [
+    1.5,
+    2.4008281230926514,
+    0.08124995231628418
+   ],
+   "tris": 156,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingR_Accent",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.24313725490196078,
+    0.788235294117647,
+    0.5607843137254902
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingR_Body",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.6596969366073608,
+    3.59375,
+    -1.068750023841858
+   ],
+   "s": [
+    0.24439388513565063,
+    0.5625,
+    0.1875
+   ],
+   "tris": 12,
+   "color": [
+    0.15,
+    0.17,
+    0.22
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingR_Paint3_Body",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.7859847545623779,
+    3.5999999046325684,
+    -1.0625
+   ],
+   "s": [
+    0.24696946144104004,
+    0.5750000476837158,
+    0.4500000476837158
+   ],
+   "tris": 12,
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingR_Paint4_Body",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.4105451107025146,
+    3.6000001430511475,
+    -1.0625
+   ],
+   "s": [
+    0.7723448276519775,
+    1.8924431800842285,
+    0.0625
+   ],
+   "tris": 144,
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingR_Dark",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  },
+  {
+   "name": "cooling_woofer_WingR_Glow",
+   "item": "cooling_woofer",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.5999999046325684,
+    -1.053125023841858
+   ],
+   "s": [
+    1.5,
+    2.4008281230926514,
+    0.08124995231628418
+   ],
+   "tris": 156,
+   "color": [
+    0.4823529411764706,
+    0.4235294117647059,
+    1.0
+   ],
+   "rank": 12,
+   "rarity": "Kernel"
+  }
+ ]
+}

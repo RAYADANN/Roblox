@@ -1,0 +1,1395 @@
+{
+ "tag": "v1",
+ "objets": {
+  "firewallVisor": {
+   "label": "Straw Sun Hat",
+   "rarity": "common",
+   "set": "Yard",
+   "glow": "#FFE56B",
+   "tris": 1000
+  },
+  "dataRunners": {
+   "label": "Frog Rain Boots",
+   "rarity": "legendary",
+   "set": "Yard",
+   "glow": "#7FE0FF",
+   "tris": 704
+  },
+  "rgbWristbands": {
+   "label": "Rose Bracers",
+   "rarity": "uncommon",
+   "set": "Thorn",
+   "glow": "#FF5A7A",
+   "tris": 656
+  },
+  "controllerHolster": {
+   "label": "Pruning Shears Belt",
+   "rarity": "mythic",
+   "set": "Thorn",
+   "glow": "#FF4F7A",
+   "tris": 372
+  },
+  "hackerHoodie": {
+   "label": "Frog Gardener Apron",
+   "rarity": "rare",
+   "set": "Swamp",
+   "glow": "#B6FF5A",
+   "tris": 452
+  },
+  "katanaExe": {
+   "label": "Watering Can Pack",
+   "rarity": "mythic",
+   "set": "Swamp",
+   "glow": "#5FE6FF",
+   "tris": 552
+  },
+  "minersHelmet": {
+   "label": "Mushroom Lamp Helmet",
+   "rarity": "uncommon",
+   "set": "Mines",
+   "glow": "#FFE37A",
+   "tris": 628
+  },
+  "coldWalletBelt": {
+   "label": "Seed Pouch Belt",
+   "rarity": "epic",
+   "set": "Mines",
+   "glow": "#FFB347",
+   "tris": 736
+  },
+  "heatsinkGauntlets": {
+   "label": "Sunflower Gloves",
+   "rarity": "rare",
+   "set": "Meadow",
+   "glow": "#FFD23F",
+   "tris": 776
+  },
+  "liquidCooledBoots": {
+   "label": "Dewdrop Boots",
+   "rarity": "legendary",
+   "set": "Meadow",
+   "glow": "#7FE8FF",
+   "tris": 760
+  },
+  "neckHeadset": {
+   "label": "Ivy Scarf & Bumblebee",
+   "rarity": "epic",
+   "set": "Grove",
+   "glow": "#C6FF6A",
+   "tris": 640
+  },
+  "controllerChain": {
+   "label": "Glowing Acorn Amulet",
+   "rarity": "mythic",
+   "set": "Grove",
+   "glow": "#FFC94A",
+   "tris": 740
+  },
+  "endlessCoat": {
+   "label": "Topiary Hedge Coat",
+   "rarity": "epic",
+   "set": "Maze",
+   "glow": "#58B947",
+   "tris": 972
+  },
+  "singularityWings": {
+   "label": "Butterfly Wings",
+   "rarity": "secret",
+   "set": "Maze",
+   "glow": "#FF7AE6",
+   "tris": 588
+  },
+  "weldGloves": {
+   "label": "Plant Doctor Gloves",
+   "rarity": "rare",
+   "set": "Blight",
+   "glow": "#B5FF3A",
+   "tris": 440
+  },
+  "magnetBoots": {
+   "label": "Toadstool Boots",
+   "rarity": "epic",
+   "set": "Blight",
+   "glow": "#C0FF3A",
+   "tris": 680
+  },
+  "platedVest": {
+   "label": "Bark Armor Vest",
+   "rarity": "legendary",
+   "set": "Blight",
+   "glow": "#A6FF3A",
+   "tris": 588
+  },
+  "scannerVisor": {
+   "label": "Nightbloom Flower Crown",
+   "rarity": "mythic",
+   "set": "Blight",
+   "glow": "#E07BFF",
+   "tris": 1044
+  },
+  "cableCape": {
+   "label": "Thornvine Leaf Cape",
+   "rarity": "secret",
+   "set": "Blight",
+   "glow": "#9DFF4A",
+   "tris": 732
+  }
+ },
+ "meshes": [
+  {
+   "objet": "firewallVisor",
+   "nom": "visiere",
+   "partie": "visiere",
+   "neon": false,
+   "centre": [
+    0.0,
+    5.437683582305908,
+    -0.0
+   ],
+   "taille": [
+    2.550044298171997,
+    1.0153675079345703,
+    2.550044298171997
+   ],
+   "tris": 980,
+   "couleur": null,
+   "obj": "firewallVisor__visiere"
+  },
+  {
+   "objet": "firewallVisor",
+   "nom": "visiere_Neon",
+   "partie": "visiere",
+   "neon": true,
+   "centre": [
+    0.41999998688697815,
+    5.240000009536743,
+    0.7750000059604645
+   ],
+   "taille": [
+    0.16211992502212524,
+    0.18720006942749023,
+    0.0899999737739563
+   ],
+   "tris": 20,
+   "couleur": "#FFE56B",
+   "obj": "firewallVisor__visiere_Neon"
+  },
+  {
+   "objet": "dataRunners",
+   "nom": "piedG",
+   "partie": "piedG",
+   "neon": false,
+   "centre": [
+    0.6372789740562439,
+    0.9218006636947393,
+    0.10971060395240784
+   ],
+   "taille": [
+    1.2745579481124878,
+    1.883601326495409,
+    1.740578830242157
+   ],
+   "tris": 316,
+   "couleur": null,
+   "obj": "dataRunners__piedG"
+  },
+  {
+   "objet": "dataRunners",
+   "nom": "piedG_Neon",
+   "partie": "piedG",
+   "neon": true,
+   "centre": [
+    0.5600000070407987,
+    0.5799999982118607,
+    0.20000001788139343
+   ],
+   "taille": [
+    1.1000000145286322,
+    0.8400000035762787,
+    1.300000011920929
+   ],
+   "tris": 36,
+   "couleur": "#7FE0FF",
+   "obj": "dataRunners__piedG_Neon"
+  },
+  {
+   "objet": "dataRunners",
+   "nom": "piedD",
+   "partie": "piedD",
+   "neon": false,
+   "centre": [
+    -0.6372789740562439,
+    0.9218006636947393,
+    0.10971060395240784
+   ],
+   "taille": [
+    1.2745579481124878,
+    1.883601326495409,
+    1.740578830242157
+   ],
+   "tris": 316,
+   "couleur": null,
+   "obj": "dataRunners__piedD"
+  },
+  {
+   "objet": "dataRunners",
+   "nom": "piedD_Neon",
+   "partie": "piedD",
+   "neon": true,
+   "centre": [
+    -0.5600000070407987,
+    0.5799999982118607,
+    0.20000001788139343
+   ],
+   "taille": [
+    1.1000000145286322,
+    0.8400000035762787,
+    1.300000011920929
+   ],
+   "tris": 36,
+   "couleur": "#7FE0FF",
+   "obj": "dataRunners__piedD_Neon"
+  },
+  {
+   "objet": "rgbWristbands",
+   "nom": "brasG",
+   "partie": "brasG",
+   "neon": false,
+   "centre": [
+    1.664999932050705,
+    2.5,
+    0.0907798707485199
+   ],
+   "taille": [
+    1.4099999070167542,
+    0.6399998664855957,
+    1.5015597939491272
+   ],
+   "tris": 304,
+   "couleur": null,
+   "obj": "rgbWristbands__brasG"
+  },
+  {
+   "objet": "rgbWristbands",
+   "nom": "brasG_Neon",
+   "partie": "brasG",
+   "neon": true,
+   "centre": [
+    1.7500000596046448,
+    2.5,
+    0.4350000023841858
+   ],
+   "taille": [
+    1.3000000715255737,
+    0.07999992370605469,
+    0.5099999904632568
+   ],
+   "tris": 24,
+   "couleur": "#FF5A7A",
+   "obj": "rgbWristbands__brasG_Neon"
+  },
+  {
+   "objet": "rgbWristbands",
+   "nom": "brasD",
+   "partie": "brasD",
+   "neon": false,
+   "centre": [
+    -1.664999932050705,
+    2.5,
+    0.0907798707485199
+   ],
+   "taille": [
+    1.4099999070167542,
+    0.6399998664855957,
+    1.5015597939491272
+   ],
+   "tris": 304,
+   "couleur": null,
+   "obj": "rgbWristbands__brasD"
+  },
+  {
+   "objet": "rgbWristbands",
+   "nom": "brasD_Neon",
+   "partie": "brasD",
+   "neon": true,
+   "centre": [
+    -1.7500000596046448,
+    2.5,
+    0.4350000023841858
+   ],
+   "taille": [
+    1.3000000715255737,
+    0.07999992370605469,
+    0.5099999904632568
+   ],
+   "tris": 24,
+   "couleur": "#FF5A7A",
+   "obj": "rgbWristbands__brasD_Neon"
+  },
+  {
+   "objet": "controllerHolster",
+   "nom": "ceinture",
+   "partie": "ceinture",
+   "neon": false,
+   "centre": [
+    -0.10500001907348633,
+    1.6500000357627869,
+    0.09000000357627869
+   ],
+   "taille": [
+    2.5299999713897705,
+    1.0200001001358032,
+    1.4599999785423279
+   ],
+   "tris": 248,
+   "couleur": null,
+   "obj": "controllerHolster__ceinture"
+  },
+  {
+   "objet": "controllerHolster",
+   "nom": "ceinture_Neon",
+   "partie": "ceinture",
+   "neon": true,
+   "centre": [
+    0.0,
+    1.89000004529953,
+    0.8299999833106995
+   ],
+   "taille": [
+    0.10000000149011612,
+    0.10000002384185791,
+    0.019999980926513672
+   ],
+   "tris": 12,
+   "couleur": "#FF4F7A",
+   "obj": "controllerHolster__ceinture_Neon"
+  },
+  {
+   "objet": "controllerHolster",
+   "nom": "manette",
+   "partie": "manette",
+   "neon": false,
+   "centre": [
+    -1.399999976158142,
+    1.4106155931949615,
+    -0.0
+   ],
+   "taille": [
+    0.20000004768371582,
+    1.2288195490837097,
+    0.6314473748207092
+   ],
+   "tris": 112,
+   "couleur": null,
+   "obj": "controllerHolster__manette"
+  },
+  {
+   "objet": "hackerHoodie",
+   "nom": "corps",
+   "partie": "corps",
+   "neon": false,
+   "centre": [
+    0.0,
+    2.7399999499320984,
+    0.03999999165534973
+   ],
+   "taille": [
+    2.1600000858306885,
+    2.6399999856948853,
+    1.4000000357627869
+   ],
+   "tris": 296,
+   "couleur": null,
+   "obj": "hackerHoodie__corps"
+  },
+  {
+   "objet": "hackerHoodie",
+   "nom": "corps_Neon",
+   "partie": "corps",
+   "neon": true,
+   "centre": [
+    -0.35999999940395355,
+    3.649999976158142,
+    0.7300000190734863
+   ],
+   "taille": [
+    0.1199999749660492,
+    0.18000006675720215,
+    0.019999980926513672
+   ],
+   "tris": 12,
+   "couleur": "#B6FF5A",
+   "obj": "hackerHoodie__corps_Neon"
+  },
+  {
+   "objet": "hackerHoodie",
+   "nom": "capuche",
+   "partie": "capuche",
+   "neon": false,
+   "centre": [
+    0.0,
+    3.720000147819519,
+    -0.8600000143051147
+   ],
+   "taille": [
+    1.2400000095367432,
+    1.1600000858306885,
+    0.48000001907348633
+   ],
+   "tris": 120,
+   "couleur": null,
+   "obj": "hackerHoodie__capuche"
+  },
+  {
+   "objet": "hackerHoodie",
+   "nom": "capuche_Neon",
+   "partie": "capuche",
+   "neon": true,
+   "centre": [
+    0.0,
+    4.1499998569488525,
+    -1.1100000143051147
+   ],
+   "taille": [
+    0.46000000834465027,
+    0.09999990463256836,
+    0.019999980926513672
+   ],
+   "tris": 24,
+   "couleur": "#B6FF5A",
+   "obj": "hackerHoodie__capuche_Neon"
+  },
+  {
+   "objet": "katanaExe",
+   "nom": "fourreau",
+   "partie": "fourreau",
+   "neon": false,
+   "centre": [
+    0.0,
+    3.1799999475479126,
+    -0.7541190423071384
+   ],
+   "taille": [
+    1.2564761638641357,
+    1.7599999904632568,
+    1.7482380792498589
+   ],
+   "tris": 392,
+   "couleur": null,
+   "obj": "katanaExe__fourreau"
+  },
+  {
+   "objet": "katanaExe",
+   "nom": "lame",
+   "partie": "lame",
+   "neon": false,
+   "centre": [
+    -0.7964020669460297,
+    3.5152924060821533,
+    -1.0
+   ],
+   "taille": [
+    0.9737029671669006,
+    2.1359219551086426,
+    0.2999999523162842
+   ],
+   "tris": 112,
+   "couleur": null,
+   "obj": "katanaExe__lame"
+  },
+  {
+   "objet": "katanaExe",
+   "nom": "lame_Neon",
+   "partie": "lame",
+   "neon": true,
+   "centre": [
+    -0.9482222944498062,
+    3.7858123779296875,
+    -0.949999988079071
+   ],
+   "taille": [
+    0.9435553252696991,
+    2.0883750915527344,
+    0.1799999475479126
+   ],
+   "tris": 48,
+   "couleur": "#5FE6FF",
+   "obj": "katanaExe__lame_Neon"
+  },
+  {
+   "objet": "minersHelmet",
+   "nom": "casque",
+   "partie": "casque",
+   "neon": false,
+   "centre": [
+    0.0,
+    5.28000020980835,
+    0.04999998211860657
+   ],
+   "taille": [
+    2.0091257095336914,
+    0.9600000381469727,
+    2.0091256499290466
+   ],
+   "tris": 496,
+   "couleur": null,
+   "obj": "minersHelmet__casque"
+  },
+  {
+   "objet": "minersHelmet",
+   "nom": "casque_Neon",
+   "partie": "casque",
+   "neon": true,
+   "centre": [
+    0.800000011920929,
+    5.390000104904175,
+    0.4299999997019768
+   ],
+   "taille": [
+    0.3464101552963257,
+    0.17999982833862305,
+    0.3999999910593033
+   ],
+   "tris": 40,
+   "couleur": "#FFE37A",
+   "obj": "minersHelmet__casque_Neon"
+  },
+  {
+   "objet": "minersHelmet",
+   "nom": "piece",
+   "partie": "piece",
+   "neon": false,
+   "centre": [
+    0.0625,
+    5.4375,
+    0.875
+   ],
+   "taille": [
+    0.6000000238418579,
+    0.579615592956543,
+    0.13999998569488525
+   ],
+   "tris": 92,
+   "couleur": null,
+   "obj": "minersHelmet__piece"
+  },
+  {
+   "objet": "coldWalletBelt",
+   "nom": "ceinture",
+   "partie": "ceinture",
+   "neon": false,
+   "centre": [
+    0.0,
+    1.6749999523162842,
+    0.06499999761581421
+   ],
+   "taille": [
+    2.640000104904175,
+    0.75,
+    1.4700000286102295
+   ],
+   "tris": 364,
+   "couleur": null,
+   "obj": "coldWalletBelt__ceinture"
+  },
+  {
+   "objet": "coldWalletBelt",
+   "nom": "pieces",
+   "partie": "pieces",
+   "neon": false,
+   "centre": [
+    0.0,
+    1.2183333039283752,
+    0.7100000083446503
+   ],
+   "taille": [
+    1.8833333253860474,
+    0.6766666173934937,
+    0.21999996900558472
+   ],
+   "tris": 288,
+   "couleur": null,
+   "obj": "coldWalletBelt__pieces"
+  },
+  {
+   "objet": "coldWalletBelt",
+   "nom": "wallet",
+   "partie": "wallet",
+   "neon": false,
+   "centre": [
+    0.05999999865889549,
+    1.6200000047683716,
+    0.7699999809265137
+   ],
+   "taille": [
+    0.35999999195337296,
+    0.7999999523162842,
+    0.25999999046325684
+   ],
+   "tris": 72,
+   "couleur": null,
+   "obj": "coldWalletBelt__wallet"
+  },
+  {
+   "objet": "coldWalletBelt",
+   "nom": "wallet_Neon",
+   "partie": "wallet",
+   "neon": true,
+   "centre": [
+    0.06000000424683094,
+    1.4399999976158142,
+    0.875
+   ],
+   "taille": [
+    0.24000000581145287,
+    0.36000001430511475,
+    0.029999971389770508
+   ],
+   "tris": 12,
+   "couleur": "#FFB347",
+   "obj": "coldWalletBelt__wallet_Neon"
+  },
+  {
+   "objet": "heatsinkGauntlets",
+   "nom": "gantG",
+   "partie": "gantG",
+   "neon": false,
+   "centre": [
+    1.5800000131130219,
+    2.534271776676178,
+    0.026747405529022217
+   ],
+   "taille": [
+    1.3199999928474426,
+    1.3885434865951538,
+    1.3934948444366455
+   ],
+   "tris": 336,
+   "couleur": null,
+   "obj": "heatsinkGauntlets__gantG"
+  },
+  {
+   "objet": "heatsinkGauntlets",
+   "nom": "gantG_Neon",
+   "partie": "gantG",
+   "neon": true,
+   "centre": [
+    1.8349999785423279,
+    2.4884254932403564,
+    0.2734254188835621
+   ],
+   "taille": [
+    0.8700000047683716,
+    0.3831491470336914,
+    0.7131491526961327
+   ],
+   "tris": 52,
+   "couleur": "#FFD23F",
+   "obj": "heatsinkGauntlets__gantG_Neon"
+  },
+  {
+   "objet": "heatsinkGauntlets",
+   "nom": "gantD",
+   "partie": "gantD",
+   "neon": false,
+   "centre": [
+    -1.5800000131130219,
+    2.534271776676178,
+    0.026747405529022217
+   ],
+   "taille": [
+    1.3199999928474426,
+    1.3885434865951538,
+    1.3934948444366455
+   ],
+   "tris": 336,
+   "couleur": null,
+   "obj": "heatsinkGauntlets__gantD"
+  },
+  {
+   "objet": "heatsinkGauntlets",
+   "nom": "gantD_Neon",
+   "partie": "gantD",
+   "neon": true,
+   "centre": [
+    -1.8349999785423279,
+    2.4884254932403564,
+    0.2734254188835621
+   ],
+   "taille": [
+    0.8700000047683716,
+    0.3831491470336914,
+    0.7131491526961327
+   ],
+   "tris": 52,
+   "couleur": "#FFD23F",
+   "obj": "heatsinkGauntlets__gantD_Neon"
+  },
+  {
+   "objet": "liquidCooledBoots",
+   "nom": "botteG",
+   "partie": "botteG",
+   "neon": false,
+   "centre": [
+    0.5599999874830246,
+    0.7400000095367432,
+    0.11500000953674316
+   ],
+   "taille": [
+    1.4399999678134918,
+    1.4800000190734863,
+    1.7899999618530273
+   ],
+   "tris": 296,
+   "couleur": null,
+   "obj": "liquidCooledBoots__botteG"
+  },
+  {
+   "objet": "liquidCooledBoots",
+   "nom": "vapeurG",
+   "partie": "vapeurG",
+   "neon": true,
+   "centre": [
+    0.5625000074505806,
+    -0.12499999953433871,
+    0.0625
+   ],
+   "taille": [
+    0.7200000137090683,
+    0.21999999973922968,
+    0.6396152377128601
+   ],
+   "tris": 84,
+   "couleur": "#7FE8FF",
+   "obj": "liquidCooledBoots__vapeurG"
+  },
+  {
+   "objet": "liquidCooledBoots",
+   "nom": "botteD",
+   "partie": "botteD",
+   "neon": false,
+   "centre": [
+    -0.5599999874830246,
+    0.7400000095367432,
+    0.11500000953674316
+   ],
+   "taille": [
+    1.4399999678134918,
+    1.4800000190734863,
+    1.7899999618530273
+   ],
+   "tris": 296,
+   "couleur": null,
+   "obj": "liquidCooledBoots__botteD"
+  },
+  {
+   "objet": "liquidCooledBoots",
+   "nom": "vapeurD",
+   "partie": "vapeurD",
+   "neon": true,
+   "centre": [
+    -0.5625000074505806,
+    -0.12499999953433871,
+    0.0625
+   ],
+   "taille": [
+    0.7200000137090683,
+    0.21999999973922968,
+    0.6396152377128601
+   ],
+   "tris": 84,
+   "couleur": "#7FE8FF",
+   "obj": "liquidCooledBoots__vapeurD"
+  },
+  {
+   "objet": "neckHeadset",
+   "nom": "casque",
+   "partie": "casque",
+   "neon": false,
+   "centre": [
+    0.029691606760025024,
+    3.5772429704666138,
+    -0.018059760332107544
+   ],
+   "taille": [
+    1.7485572695732117,
+    1.6344859600067139,
+    1.8361194729804993
+   ],
+   "tris": 496,
+   "couleur": null,
+   "obj": "neckHeadset__casque"
+  },
+  {
+   "objet": "neckHeadset",
+   "nom": "casque_Neon",
+   "partie": "casque",
+   "neon": true,
+   "centre": [
+    0.07000002264976501,
+    3.7699999809265137,
+    0.6850000023841858
+   ],
+   "taille": [
+    1.199999988079071,
+    1.0399999618530273,
+    0.11000001430511475
+   ],
+   "tris": 36,
+   "couleur": "#C6FF6A",
+   "obj": "neckHeadset__casque_Neon"
+  },
+  {
+   "objet": "neckHeadset",
+   "nom": "micro",
+   "partie": "micro",
+   "neon": false,
+   "centre": [
+    0.8749999701976776,
+    4.272500038146973,
+    0.689999982714653
+   ],
+   "taille": [
+    0.34999996423721313,
+    0.25500011444091797,
+    0.41999998688697815
+   ],
+   "tris": 84,
+   "couleur": null,
+   "obj": "neckHeadset__micro"
+  },
+  {
+   "objet": "neckHeadset",
+   "nom": "micro_Neon",
+   "partie": "micro",
+   "neon": true,
+   "centre": [
+    0.875,
+    4.275000095367432,
+    0.9099999964237213
+   ],
+   "taille": [
+    0.12999999523162842,
+    0.05000019073486328,
+    0.020000040531158447
+   ],
+   "tris": 24,
+   "couleur": "#C6FF6A",
+   "obj": "neckHeadset__micro_Neon"
+  },
+  {
+   "objet": "controllerChain",
+   "nom": "chaine",
+   "partie": "chaine",
+   "neon": false,
+   "centre": [
+    0.0,
+    3.768749952316284,
+    -0.011250019073486328
+   ],
+   "taille": [
+    1.757605791091919,
+    0.7774996757507324,
+    1.3825000524520874
+   ],
+   "tris": 468,
+   "couleur": null,
+   "obj": "controllerChain__chaine"
+  },
+  {
+   "objet": "controllerChain",
+   "nom": "manette",
+   "partie": "manette",
+   "neon": false,
+   "centre": [
+    0.0,
+    2.9800000190734863,
+    0.6599999964237213
+   ],
+   "taille": [
+    0.6158501505851746,
+    0.9200000762939453,
+    0.6158501505851746
+   ],
+   "tris": 248,
+   "couleur": null,
+   "obj": "controllerChain__manette"
+  },
+  {
+   "objet": "controllerChain",
+   "nom": "manette_Neon",
+   "partie": "manette",
+   "neon": true,
+   "centre": [
+    0.0,
+    2.7899999618530273,
+    0.9099999964237213
+   ],
+   "taille": [
+    0.20000000298023224,
+    0.3400001525878906,
+    0.04000002145767212
+   ],
+   "tris": 24,
+   "couleur": "#FFC94A",
+   "obj": "controllerChain__manette_Neon"
+  },
+  {
+   "objet": "endlessCoat",
+   "nom": "corps",
+   "partie": "corps",
+   "neon": false,
+   "centre": [
+    0.0,
+    3.0399999618530273,
+    0.03999999165534973
+   ],
+   "taille": [
+    2.1600000858306885,
+    2.1599998474121094,
+    1.4799999594688416
+   ],
+   "tris": 516,
+   "couleur": null,
+   "obj": "endlessCoat__corps"
+  },
+  {
+   "objet": "endlessCoat",
+   "nom": "col",
+   "partie": "col",
+   "neon": false,
+   "centre": [
+    0.0,
+    4.269999980926514,
+    -0.17999999225139618
+   ],
+   "taille": [
+    1.5199999809265137,
+    0.4200000762939453,
+    1.1599999964237213
+   ],
+   "tris": 192,
+   "couleur": null,
+   "obj": "endlessCoat__col"
+  },
+  {
+   "objet": "endlessCoat",
+   "nom": "panG",
+   "partie": "panG",
+   "neon": false,
+   "centre": [
+    0.574999988079071,
+    1.3300000131130219,
+    -0.06999999284744263
+   ],
+   "taille": [
+    1.149999976158142,
+    1.3399999737739563,
+    1.2599999904632568
+   ],
+   "tris": 132,
+   "couleur": null,
+   "obj": "endlessCoat__panG"
+  },
+  {
+   "objet": "endlessCoat",
+   "nom": "panD",
+   "partie": "panD",
+   "neon": false,
+   "centre": [
+    -0.574999988079071,
+    1.3300000131130219,
+    -0.06999999284744263
+   ],
+   "taille": [
+    1.149999976158142,
+    1.3399999737739563,
+    1.2599999904632568
+   ],
+   "tris": 132,
+   "couleur": null,
+   "obj": "endlessCoat__panD"
+  },
+  {
+   "objet": "singularityWings",
+   "nom": "aileG",
+   "partie": "aileG",
+   "neon": false,
+   "centre": [
+    1.9049999713897705,
+    3.9000000953674316,
+    -0.8600000143051147
+   ],
+   "taille": [
+    3.2899999618530273,
+    3.8000001907348633,
+    0.48000001907348633
+   ],
+   "tris": 196,
+   "couleur": null,
+   "obj": "singularityWings__aileG"
+  },
+  {
+   "objet": "singularityWings",
+   "nom": "trouNoir",
+   "partie": "trouNoir",
+   "neon": false,
+   "centre": [
+    0.06249997019767761,
+    3.4375,
+    -0.7600000202655792
+   ],
+   "taille": [
+    0.8854976296424866,
+    0.7935419082641602,
+    0.3199999928474426
+   ],
+   "tris": 168,
+   "couleur": null,
+   "obj": "singularityWings__trouNoir"
+  },
+  {
+   "objet": "singularityWings",
+   "nom": "trouNoir_Neon",
+   "partie": "trouNoir",
+   "neon": true,
+   "centre": [
+    0.06250000186264515,
+    3.4375,
+    -0.929999977350235
+   ],
+   "taille": [
+    0.2402086816728115,
+    0.24020862579345703,
+    0.06000000238418579
+   ],
+   "tris": 28,
+   "couleur": "#FF7AE6",
+   "obj": "singularityWings__trouNoir_Neon"
+  },
+  {
+   "objet": "singularityWings",
+   "nom": "aileD",
+   "partie": "aileD",
+   "neon": false,
+   "centre": [
+    -1.9049999713897705,
+    3.9000000953674316,
+    -0.8600000143051147
+   ],
+   "taille": [
+    3.2899999618530273,
+    3.8000001907348633,
+    0.48000001907348633
+   ],
+   "tris": 196,
+   "couleur": null,
+   "obj": "singularityWings__aileD"
+  },
+  {
+   "objet": "weldGloves",
+   "nom": "gantG",
+   "partie": "gantG",
+   "neon": false,
+   "centre": [
+    1.60999995470047,
+    2.5000000596046448,
+    -0.0
+   ],
+   "taille": [
+    1.4199999570846558,
+    1.28000009059906,
+    1.399999976158142
+   ],
+   "tris": 196,
+   "couleur": null,
+   "obj": "weldGloves__gantG"
+  },
+  {
+   "objet": "weldGloves",
+   "nom": "gantG_Neon",
+   "partie": "gantG",
+   "neon": true,
+   "centre": [
+    2.2450000047683716,
+    2.4399999380111694,
+    0.11000000312924385
+   ],
+   "taille": [
+    0.18999981880187988,
+    0.6400001049041748,
+    0.46000000089406967
+   ],
+   "tris": 24,
+   "couleur": "#B5FF3A",
+   "obj": "weldGloves__gantG_Neon"
+  },
+  {
+   "objet": "weldGloves",
+   "nom": "gantD",
+   "partie": "gantD",
+   "neon": false,
+   "centre": [
+    -1.60999995470047,
+    2.5000000596046448,
+    -0.0
+   ],
+   "taille": [
+    1.4199999570846558,
+    1.28000009059906,
+    1.399999976158142
+   ],
+   "tris": 196,
+   "couleur": null,
+   "obj": "weldGloves__gantD"
+  },
+  {
+   "objet": "weldGloves",
+   "nom": "gantD_Neon",
+   "partie": "gantD",
+   "neon": true,
+   "centre": [
+    -2.2450000047683716,
+    2.4399999380111694,
+    0.11000000312924385
+   ],
+   "taille": [
+    0.18999981880187988,
+    0.6400001049041748,
+    0.46000000089406967
+   ],
+   "tris": 24,
+   "couleur": "#B5FF3A",
+   "obj": "weldGloves__gantD_Neon"
+  },
+  {
+   "objet": "magnetBoots",
+   "nom": "botteG",
+   "partie": "botteG",
+   "neon": false,
+   "centre": [
+    0.6750000212341547,
+    0.5799999833106995,
+    0.1850000023841858
+   ],
+   "taille": [
+    1.310000043362379,
+    1.159999966621399,
+    1.6100000143051147
+   ],
+   "tris": 268,
+   "couleur": null,
+   "obj": "magnetBoots__botteG"
+  },
+  {
+   "objet": "magnetBoots",
+   "nom": "botteG_Neon",
+   "partie": "botteG",
+   "neon": true,
+   "centre": [
+    0.6800000118091702,
+    0.5049999915063381,
+    0.22499999403953552
+   ],
+   "taille": [
+    1.3400000240653753,
+    0.7699999883770943,
+    1.449999988079071
+   ],
+   "tris": 72,
+   "couleur": "#C0FF3A",
+   "obj": "magnetBoots__botteG_Neon"
+  },
+  {
+   "objet": "magnetBoots",
+   "nom": "botteD",
+   "partie": "botteD",
+   "neon": false,
+   "centre": [
+    -0.6750000212341547,
+    0.5799999833106995,
+    0.1850000023841858
+   ],
+   "taille": [
+    1.310000043362379,
+    1.159999966621399,
+    1.6100000143051147
+   ],
+   "tris": 268,
+   "couleur": null,
+   "obj": "magnetBoots__botteD"
+  },
+  {
+   "objet": "magnetBoots",
+   "nom": "botteD_Neon",
+   "partie": "botteD",
+   "neon": true,
+   "centre": [
+    -0.6800000118091702,
+    0.5049999915063381,
+    0.22499999403953552
+   ],
+   "taille": [
+    1.3400000240653753,
+    0.7699999883770943,
+    1.449999988079071
+   ],
+   "tris": 72,
+   "couleur": "#C0FF3A",
+   "obj": "magnetBoots__botteD_Neon"
+  },
+  {
+   "objet": "platedVest",
+   "nom": "corps",
+   "partie": "corps",
+   "neon": false,
+   "centre": [
+    0.0,
+    3.0199999809265137,
+    0.07500001788139343
+   ],
+   "taille": [
+    2.200000047683716,
+    2.0399999618530273,
+    1.550000011920929
+   ],
+   "tris": 420,
+   "couleur": null,
+   "obj": "platedVest__corps"
+  },
+  {
+   "objet": "platedVest",
+   "nom": "corps_Neon",
+   "partie": "corps",
+   "neon": true,
+   "centre": [
+    0.0,
+    3.1399999856948853,
+    0.6899999976158142
+   ],
+   "taille": [
+    1.8799999952316284,
+    1.6800000667572021,
+    0.1799999475479126
+   ],
+   "tris": 60,
+   "couleur": "#A6FF3A",
+   "obj": "platedVest__corps_Neon"
+  },
+  {
+   "objet": "platedVest",
+   "nom": "col",
+   "partie": "col",
+   "neon": false,
+   "centre": [
+    0.0,
+    4.201376438140869,
+    0.03196614980697632
+   ],
+   "taille": [
+    1.3200000524520874,
+    0.4427528381347656,
+    1.4239323139190674
+   ],
+   "tris": 108,
+   "couleur": null,
+   "obj": "platedVest__col"
+  },
+  {
+   "objet": "scannerVisor",
+   "nom": "visiere",
+   "partie": "visiere",
+   "neon": false,
+   "centre": [
+    0.06056612730026245,
+    5.200000047683716,
+    0.005806922912597656
+   ],
+   "taille": [
+    1.9852312803268433,
+    0.6228995323181152,
+    2.02243971824646
+   ],
+   "tris": 892,
+   "couleur": null,
+   "obj": "scannerVisor__visiere"
+  },
+  {
+   "objet": "scannerVisor",
+   "nom": "visiere_Neon",
+   "partie": "visiere",
+   "neon": true,
+   "centre": [
+    0.0,
+    5.230000019073486,
+    0.04836246371269226
+   ],
+   "taille": [
+    1.6508172750473022,
+    0.1400003433227539,
+    1.6432750821113586
+   ],
+   "tris": 152,
+   "couleur": "#E07BFF",
+   "obj": "scannerVisor__visiere_Neon"
+  },
+  {
+   "objet": "cableCape",
+   "nom": "epaules",
+   "partie": "epaules",
+   "neon": false,
+   "centre": [
+    0.0,
+    3.8546502590179443,
+    -0.25245028734207153
+   ],
+   "taille": [
+    2.097987413406372,
+    0.5893006324768066,
+    1.104900598526001
+   ],
+   "tris": 200,
+   "couleur": null,
+   "obj": "cableCape__epaules"
+  },
+  {
+   "objet": "cableCape",
+   "nom": "cape",
+   "partie": "cape",
+   "neon": false,
+   "centre": [
+    0.0,
+    2.414223074913025,
+    -0.7424972057342529
+   ],
+   "taille": [
+    2.0547242164611816,
+    2.3315536975860596,
+    0.28499436378479004
+   ],
+   "tris": 376,
+   "couleur": null,
+   "obj": "cableCape__cape"
+  },
+  {
+   "objet": "cableCape",
+   "nom": "cape_Neon",
+   "partie": "cape",
+   "neon": true,
+   "centre": [
+    0.0,
+    2.059999942779541,
+    -0.8199999928474426
+   ],
+   "taille": [
+    1.718000054359436,
+    1.5799999237060547,
+    0.15999996662139893
+   ],
+   "tris": 156,
+   "couleur": "#9DFF4A",
+   "obj": "cableCape__cape_Neon"
+  }
+ ],
+ "bad": []
+}

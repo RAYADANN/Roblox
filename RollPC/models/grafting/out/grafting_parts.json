@@ -1,0 +1,749 @@
+{
+ "tag": "v1",
+ "objet": "fuseMachine",
+ "missing": [],
+ "extra": [],
+ "tris": 10152,
+ "meshes": [
+  {
+   "objet": "fuseMachine",
+   "nom": "socle",
+   "partie": "socle",
+   "neon": false,
+   "centre": [
+    0.0,
+    6.0,
+    -0.30499982833862305
+   ],
+   "taille": [
+    18.1200008392334,
+    12.0,
+    14.789999961853027
+   ],
+   "tris": 3436,
+   "couleur": null,
+   "obj": "fuseMachine__socle",
+   "racine": true
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "socle_Neon",
+   "partie": "socle",
+   "neon": true,
+   "centre": [
+    -1.781229019165039,
+    4.5999999940395355,
+    -0.17499995231628418
+   ],
+   "taille": [
+    13.662458419799805,
+    7.300000011920929,
+    13.610000133514404
+   ],
+   "tris": 252,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__socle_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ventiloG",
+   "partie": "ventiloG",
+   "neon": false,
+   "centre": [
+    -3.0000000298023224,
+    4.5,
+    -4.75
+   ],
+   "taille": [
+    4.3000001311302185,
+    4.2131500244140625,
+    0.46000003814697266
+   ],
+   "tris": 516,
+   "couleur": null,
+   "obj": "fuseMachine__ventiloG",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ventiloG_Neon",
+   "partie": "ventiloG",
+   "neon": true,
+   "centre": [
+    -3.0,
+    4.425516724586487,
+    -4.542500019073486
+   ],
+   "taille": [
+    1.4836483001708984,
+    1.4110333919525146,
+    0.08500003814697266
+   ],
+   "tris": 116,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__ventiloG_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ventiloD",
+   "partie": "ventiloD",
+   "neon": false,
+   "centre": [
+    3.0000000298023224,
+    4.5,
+    -4.75
+   ],
+   "taille": [
+    4.3000001311302185,
+    4.2131500244140625,
+    0.46000003814697266
+   ],
+   "tris": 516,
+   "couleur": null,
+   "obj": "fuseMachine__ventiloD",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ventiloD_Neon",
+   "partie": "ventiloD",
+   "neon": true,
+   "centre": [
+    3.0,
+    4.425516724586487,
+    -4.542500019073486
+   ],
+   "taille": [
+    1.4836483001708984,
+    1.4110333919525146,
+    0.08500003814697266
+   ],
+   "tris": 116,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__ventiloD_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "dock1",
+   "partie": "dock1",
+   "neon": false,
+   "centre": [
+    -5.75,
+    1.9250000417232513,
+    3.0
+   ],
+   "taille": [
+    4.0,
+    1.9500001072883606,
+    3.0
+   ],
+   "tris": 200,
+   "couleur": null,
+   "obj": "fuseMachine__dock1",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "dock1_Neon",
+   "partie": "dock1",
+   "neon": true,
+   "centre": [
+    -3.7899999618530273,
+    1.6649999618530273,
+    3.0
+   ],
+   "taille": [
+    0.15999984741210938,
+    0.23000001907348633,
+    1.5999999046325684
+   ],
+   "tris": 12,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__dock1_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "dock2",
+   "partie": "dock2",
+   "neon": false,
+   "centre": [
+    0.0,
+    1.9250000417232513,
+    -2.75
+   ],
+   "taille": [
+    3.0,
+    1.9500001072883606,
+    4.0
+   ],
+   "tris": 184,
+   "couleur": null,
+   "obj": "fuseMachine__dock2",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "dock2_Neon",
+   "partie": "dock2",
+   "neon": true,
+   "centre": [
+    0.0,
+    1.6649999618530273,
+    -0.7899999916553497
+   ],
+   "taille": [
+    1.600000023841858,
+    0.23000001907348633,
+    0.1600000262260437
+   ],
+   "tris": 12,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__dock2_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "dock3",
+   "partie": "dock3",
+   "neon": false,
+   "centre": [
+    5.75,
+    1.9250000417232513,
+    3.0
+   ],
+   "taille": [
+    4.0,
+    1.9500001072883606,
+    3.0
+   ],
+   "tris": 200,
+   "couleur": null,
+   "obj": "fuseMachine__dock3",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "dock3_Neon",
+   "partie": "dock3",
+   "neon": true,
+   "centre": [
+    3.7899999618530273,
+    1.6649999618530273,
+    3.0
+   ],
+   "taille": [
+    0.15999984741210938,
+    0.23000001907348633,
+    1.5999999046325684
+   ],
+   "tris": 12,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__dock3_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "pince1",
+   "partie": "pince1",
+   "neon": false,
+   "centre": [
+    -4.25,
+    2.8850001096725464,
+    3.0
+   ],
+   "taille": [
+    0.39999961853027344,
+    2.330000162124634,
+    2.5
+   ],
+   "tris": 120,
+   "couleur": null,
+   "obj": "fuseMachine__pince1",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "pince3",
+   "partie": "pince3",
+   "neon": false,
+   "centre": [
+    4.25,
+    2.8850001096725464,
+    3.0
+   ],
+   "taille": [
+    0.39999961853027344,
+    2.330000162124634,
+    2.5
+   ],
+   "tris": 120,
+   "couleur": null,
+   "obj": "fuseMachine__pince3",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "pince2",
+   "partie": "pince2",
+   "neon": false,
+   "centre": [
+    0.0,
+    2.8850001096725464,
+    -1.25
+   ],
+   "taille": [
+    2.5,
+    2.330000162124634,
+    0.40000009536743164
+   ],
+   "tris": 120,
+   "couleur": null,
+   "obj": "fuseMachine__pince2",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "plateforme",
+   "partie": "plateforme",
+   "neon": false,
+   "centre": [
+    0.0,
+    1.2750000059604645,
+    3.000000089406967
+   ],
+   "taille": [
+    3.89933180809021,
+    1.949999988079071,
+    4.100000202655792
+   ],
+   "tris": 504,
+   "couleur": null,
+   "obj": "fuseMachine__plateforme",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "plateforme_Neon",
+   "partie": "plateforme",
+   "neon": true,
+   "centre": [
+    0.0,
+    1.815000057220459,
+    3.0000000596046448
+   ],
+   "taille": [
+    3.5379302501678467,
+    0.7300000190734863,
+    3.720000147819519
+   ],
+   "tris": 216,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__plateforme_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "plaque",
+   "partie": "plaque",
+   "neon": false,
+   "centre": [
+    0.0,
+    2.7100000381469727,
+    3.0699999034404755
+   ],
+   "taille": [
+    4.032479763031006,
+    0.9800000190734863,
+    4.29999977350235
+   ],
+   "tris": 180,
+   "couleur": null,
+   "obj": "fuseMachine__plaque",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ram1",
+   "partie": "ram1",
+   "neon": false,
+   "centre": [
+    -3.2500001192092896,
+    1.4650000035762787,
+    6.424999952316284
+   ],
+   "taille": [
+    2.6000001430511475,
+    1.0300000309944153,
+    0.9500002861022949
+   ],
+   "tris": 84,
+   "couleur": null,
+   "obj": "fuseMachine__ram1",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ram1_Neon",
+   "partie": "ram1",
+   "neon": true,
+   "centre": [
+    -3.2499998807907104,
+    2.0787351727485657,
+    6.440000057220459
+   ],
+   "taille": [
+    2.3466665744781494,
+    0.28252971172332764,
+    0.06000041961669922
+   ],
+   "tris": 96,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__ram1_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ram2",
+   "partie": "ram2",
+   "neon": false,
+   "centre": [
+    0.0,
+    1.4650000035762787,
+    6.424999952316284
+   ],
+   "taille": [
+    2.5999999046325684,
+    1.0300000309944153,
+    0.9500002861022949
+   ],
+   "tris": 84,
+   "couleur": null,
+   "obj": "fuseMachine__ram2",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ram2_Neon",
+   "partie": "ram2",
+   "neon": true,
+   "centre": [
+    0.0,
+    2.0787351727485657,
+    6.440000057220459
+   ],
+   "taille": [
+    2.3466665744781494,
+    0.28252971172332764,
+    0.06000041961669922
+   ],
+   "tris": 96,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__ram2_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ram3",
+   "partie": "ram3",
+   "neon": false,
+   "centre": [
+    3.2500001192092896,
+    1.4650000035762787,
+    6.424999952316284
+   ],
+   "taille": [
+    2.6000001430511475,
+    1.0300000309944153,
+    0.9500002861022949
+   ],
+   "tris": 84,
+   "couleur": null,
+   "obj": "fuseMachine__ram3",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ram3_Neon",
+   "partie": "ram3",
+   "neon": true,
+   "centre": [
+    3.2499998807907104,
+    2.0787351727485657,
+    6.440000057220459
+   ],
+   "taille": [
+    2.3466665744781494,
+    0.28252971172332764,
+    0.06000041961669922
+   ],
+   "tris": 96,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__ram3_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "levier",
+   "partie": "levier",
+   "neon": false,
+   "centre": [
+    3.1386488676071167,
+    4.660203993320465,
+    5.616284132003784
+   ],
+   "taille": [
+    0.6472976207733154,
+    5.620407938957214,
+    1.3825678825378418
+   ],
+   "tris": 92,
+   "couleur": null,
+   "obj": "fuseMachine__levier",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "levier_Neon",
+   "partie": "levier",
+   "neon": true,
+   "centre": [
+    3.125,
+    6.859999895095825,
+    6.125
+   ],
+   "taille": [
+    0.7391037940979004,
+    0.7199997901916504,
+    0.7391033172607422
+   ],
+   "tris": 84,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__levier_Neon",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "ecran",
+   "partie": "ecran",
+   "neon": false,
+   "centre": [
+    0.0,
+    10.378331422805786,
+    -4.389999985694885
+   ],
+   "taille": [
+    9.749279022216797,
+    7.143336772918701,
+    1.2200000286102295
+   ],
+   "tris": 772,
+   "couleur": null,
+   "obj": "fuseMachine__ecran",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_neutre",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.25,
+    -4.0299999713897705
+   ],
+   "taille": [
+    4.0,
+    2.0,
+    0.17999982833862305
+   ],
+   "tris": 156,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_neutre",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_cligne",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.125,
+    -4.0299999713897705
+   ],
+   "taille": [
+    3.5,
+    1.75,
+    0.17999982833862305
+   ],
+   "tris": 96,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_cligne",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_miam",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.5,
+    -4.0299999713897705
+   ],
+   "taille": [
+    4.0,
+    2.0,
+    0.17999982833862305
+   ],
+   "tris": 192,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_miam",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_regard",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.125,
+    10.375,
+    -4.0299999713897705
+   ],
+   "taille": [
+    3.75,
+    1.75,
+    0.17999982833862305
+   ],
+   "tris": 156,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_regard",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_effort",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.375,
+    -4.0299999713897705
+   ],
+   "taille": [
+    3.5,
+    2.25,
+    0.17999982833862305
+   ],
+   "tris": 204,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_effort",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_ravi",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.375,
+    -4.0299999713897705
+   ],
+   "taille": [
+    5.0,
+    2.25,
+    0.17999982833862305
+   ],
+   "tris": 240,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_ravi",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_fache",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.625,
+    -4.0299999713897705
+   ],
+   "taille": [
+    4.0,
+    2.25,
+    0.17999982833862305
+   ],
+   "tris": 180,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_fache",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "visage_sablier",
+   "partie": "ecran",
+   "neon": true,
+   "centre": [
+    0.0,
+    10.5,
+    -4.0299999713897705
+   ],
+   "taille": [
+    2.0,
+    2.5,
+    0.17999982833862305
+   ],
+   "tris": 180,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__visage_sablier",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "anneau",
+   "partie": "anneau",
+   "neon": false,
+   "centre": [
+    0.0,
+    0.25999999046325684,
+    10.0
+   ],
+   "taille": [
+    4.850388050079346,
+    0.5199999809265137,
+    5.100000381469727
+   ],
+   "tris": 228,
+   "couleur": null,
+   "obj": "fuseMachine__anneau",
+   "racine": false
+  },
+  {
+   "objet": "fuseMachine",
+   "nom": "anneau_Neon",
+   "partie": "anneau",
+   "neon": true,
+   "centre": [
+    0.0,
+    0.5349999964237213,
+    10.0
+   ],
+   "taille": [
+    3.328697919845581,
+    0.17000001668930054,
+    3.5
+   ],
+   "tris": 200,
+   "couleur": "#3BE8FF",
+   "obj": "fuseMachine__anneau_Neon",
+   "racine": false
+  }
+ ]
+}

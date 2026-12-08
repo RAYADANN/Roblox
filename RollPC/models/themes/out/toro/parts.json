@@ -1,0 +1,1765 @@
+{
+ "theme": "toro",
+ "core_concept": "cell",
+ "colors": {
+  "Body": [
+   0.34,
+   0.19,
+   0.12
+  ],
+  "Body2": [
+   0.82,
+   0.1,
+   0.12
+  ],
+  "Body3": [
+   0.95,
+   0.9,
+   0.76
+  ],
+  "Body4": [
+   0.92,
+   0.7,
+   0.22
+  ],
+  "Dark": [
+   0.1,
+   0.08,
+   0.07
+  ],
+  "Ring1": [
+   0.92,
+   0.7,
+   0.22
+  ],
+  "Ring2": [
+   0.82,
+   0.1,
+   0.12
+  ]
+ },
+ "items": {
+  "gpu_toro": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "motherboard_toro": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "cpu_toro": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "ram_toro": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "storage_toro": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "psu_toro": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "cooling_toro": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "case_toro": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_toro_ArmL_Accent",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmL_Body",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3554130792617798,
+    2.28125,
+    -0.0
+   ],
+   "s": [
+    0.8733262419700623,
+    1.8125,
+    0.7749999761581421
+   ],
+   "tris": 156,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmL_Paint2_Body",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    2.3125,
+    -0.0
+   ],
+   "s": [
+    0.7852975726127625,
+    0.07499980926513672,
+    0.7852976322174072
+   ],
+   "tris": 96,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmL_Paint4_Body",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    1.662500023841858,
+    -0.0
+   ],
+   "s": [
+    0.7852975726127625,
+    0.5750000476837158,
+    0.7852976322174072
+   ],
+   "tris": 108,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmL_Dark",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    2.4124999046325684,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    2.5,
+    0.75
+   ],
+   "tris": 136,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmR_Accent",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.418750047683716,
+    -0.0
+   ],
+   "s": [
+    0.04999995231628418,
+    0.1875,
+    0.22499999403953552
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmR_Body",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3554130792617798,
+    2.28125,
+    -0.0
+   ],
+   "s": [
+    0.8733262419700623,
+    1.8125,
+    0.7749999761581421
+   ],
+   "tris": 156,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmR_Paint2_Body",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    2.3125,
+    -0.0
+   ],
+   "s": [
+    0.7852975726127625,
+    0.07499980926513672,
+    0.7852976322174072
+   ],
+   "tris": 96,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmR_Paint4_Body",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    1.662500023841858,
+    -0.0
+   ],
+   "s": [
+    0.7852975726127625,
+    0.5750000476837158,
+    0.7852976322174072
+   ],
+   "tris": 108,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_toro_ArmR_Dark",
+   "item": "ram_toro",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    2.4124999046325684,
+    -0.0
+   ],
+   "s": [
+    0.7875000238418579,
+    2.5,
+    0.75
+   ],
+   "tris": 136,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "case_toro_Accent",
+   "item": "case_toro",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.9359374046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.546875,
+    0.7718751430511475,
+    0.45625001192092896
+   ],
+   "tris": 576,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "case_toro_Body",
+   "item": "case_toro",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.9078125953674316,
+    0.34562498331069946
+   ],
+   "s": [
+    0.5249999761581421,
+    0.6656248569488525,
+    0.35874998569488525
+   ],
+   "tris": 212,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "case_toro_Paint3_Body",
+   "item": "case_toro",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.926210403442383,
+    0.3970320224761963
+   ],
+   "s": [
+    0.46432390809059143,
+    0.3899204730987549,
+    0.15593591332435608
+   ],
+   "tris": 164,
+   "color": [
+    0.95,
+    0.9,
+    0.76
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "case_toro_Paint4_Body",
+   "item": "case_toro",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.71875,
+    0.46875
+   ],
+   "s": [
+    0.00937500037252903,
+    0.06351661682128906,
+    0.06351673603057861
+   ],
+   "tris": 96,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "case_toro_Dark",
+   "item": "case_toro",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.903125047683716,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5625,
+    0.8499999046325684,
+    0.47499996423721313
+   ],
+   "tris": 588,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "case_toro_Glow",
+   "item": "case_toro",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.0859375,
+    0.3578124940395355
+   ],
+   "s": [
+    0.5375000238418579,
+    0.359375,
+    0.42812496423721313
+   ],
+   "tris": 132,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "cpu_toro_Accent",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.75,
+    -0.0
+   ],
+   "s": [
+    0.48750001192092896,
+    0.02500009536743164,
+    0.48750001192092896
+   ],
+   "tris": 12,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_toro_Body",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.246874809265137,
+    0.13124999403953552
+   ],
+   "s": [
+    1.2427328824996948,
+    0.8437497615814209,
+    1.0374999046325684
+   ],
+   "tris": 304,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_toro_Paint2_Body",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.293749809265137,
+    -0.18125000596046448
+   ],
+   "s": [
+    1.2000000476837158,
+    0.0625,
+    0.0625
+   ],
+   "tris": 24,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_toro_Paint3_Body",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.448324680328369,
+    0.29068511724472046
+   ],
+   "s": [
+    1.8769738674163818,
+    1.1966495513916016,
+    0.8436297178268433
+   ],
+   "tris": 268,
+   "color": [
+    0.95,
+    0.9,
+    0.76
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_toro_Paint4_Body",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.9250001907348633,
+    0.7124999761581421
+   ],
+   "s": [
+    0.03125,
+    0.2500002384185791,
+    0.2377641201019287
+   ],
+   "tris": 120,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_toro_Dark",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.145242214202881,
+    0.25
+   ],
+   "s": [
+    0.7875000238418579,
+    0.9404847621917725,
+    0.9500000476837158
+   ],
+   "tris": 252,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_toro_Eyes",
+   "item": "cpu_toro",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    -0.0062499940395355225,
+    4.368750095367432,
+    0.25
+   ],
+   "s": [
+    0.612500011920929,
+    0.0625,
+    0.024999991059303284
+   ],
+   "tris": 24,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegL_Body",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4625000059604645,
+    1.053125023841858,
+    0.07801942527294159
+   ],
+   "s": [
+    0.8499999642372131,
+    1.4437499046325684,
+    0.9810388088226318
+   ],
+   "tris": 232,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegL_Paint2_Body",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    1.0437500476837158,
+    -0.0
+   ],
+   "s": [
+    0.625,
+    0.0625,
+    0.6499999761581421
+   ],
+   "tris": 12,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegL_Paint4_Body",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.75,
+    0.037500008940696716
+   ],
+   "s": [
+    0.6181867122650146,
+    0.7000000476837158,
+    0.6499999761581421
+   ],
+   "tris": 132,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegL_Dark",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.8999999761581421,
+    0.03749999403953552
+   ],
+   "s": [
+    0.7000000476837158,
+    1.7999999523162842,
+    1.0750000476837158
+   ],
+   "tris": 208,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegR_Body",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4625000059604645,
+    1.053125023841858,
+    0.07801942527294159
+   ],
+   "s": [
+    0.8499999642372131,
+    1.4437499046325684,
+    0.9810388088226318
+   ],
+   "tris": 232,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegR_Paint2_Body",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    1.0437500476837158,
+    -0.0
+   ],
+   "s": [
+    0.625,
+    0.0625,
+    0.6499999761581421
+   ],
+   "tris": 12,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegR_Paint4_Body",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.75,
+    0.037500008940696716
+   ],
+   "s": [
+    0.6181867122650146,
+    0.7000000476837158,
+    0.6499999761581421
+   ],
+   "tris": 132,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_toro_LegR_Dark",
+   "item": "gpu_toro",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.8999999761581421,
+    0.03749999403953552
+   ],
+   "s": [
+    0.7000000476837158,
+    1.7999999523162842,
+    1.0750000476837158
+   ],
+   "tris": 208,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_toro_Accent",
+   "item": "psu_toro",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_toro_Body",
+   "item": "psu_toro",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.7437499761581421
+   ],
+   "s": [
+    1.2000000476837158,
+    1.125,
+    0.26249998807907104
+   ],
+   "tris": 108,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_toro_Paint2_Body",
+   "item": "psu_toro",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.862499952316284,
+    -1.0499999523162842
+   ],
+   "s": [
+    1.25,
+    1.0999999046325684,
+    0.24999994039535522
+   ],
+   "tris": 36,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_toro_Paint4_Body",
+   "item": "psu_toro",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.84375,
+    -1.011273980140686
+   ],
+   "s": [
+    1.5,
+    1.3375000953674316,
+    0.2024518847465515
+   ],
+   "tris": 184,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_toro_Dark",
+   "item": "psu_toro",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.825000047683716,
+    -0.71875
+   ],
+   "s": [
+    1.225000023841858,
+    1.1500000953674316,
+    0.3875000476837158
+   ],
+   "tris": 180,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadL_Accent",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.950000047683716,
+    -0.0781250149011612
+   ],
+   "s": [
+    0.7875000238418579,
+    0.22499990463256836,
+    0.8562500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadL_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2625000476837158,
+    3.8874998092651367,
+    -0.019014135003089905
+   ],
+   "s": [
+    1.0749999284744263,
+    0.7499997615814209,
+    0.9880282878875732
+   ],
+   "tris": 72,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadL_Paint2_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.28125,
+    4.181613922119141,
+    -0.0
+   ],
+   "s": [
+    0.9375,
+    0.7882285118103027,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadL_Paint3_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.6356480121612549,
+    4.283939361572266,
+    0.0719444677233696
+   ],
+   "s": [
+    0.4546797275543213,
+    0.35825204849243164,
+    0.19195277988910675
+   ],
+   "tris": 56,
+   "color": [
+    0.95,
+    0.9,
+    0.76
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadL_Paint4_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3125,
+    4.208469390869141,
+    -0.0
+   ],
+   "s": [
+    1.0250000953674316,
+    0.8919389247894287,
+    1.024999976158142
+   ],
+   "tris": 132,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadL_Dark",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.8615810871124268,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.8481621742248535,
+    1.0
+   ],
+   "tris": 120,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadR_Accent",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.950000047683716,
+    -0.0781250149011612
+   ],
+   "s": [
+    0.7875000238418579,
+    0.22499990463256836,
+    0.8562500476837158
+   ],
+   "tris": 60,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadR_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2625000476837158,
+    3.8874998092651367,
+    -0.019014135003089905
+   ],
+   "s": [
+    1.0749999284744263,
+    0.7499997615814209,
+    0.9880282878875732
+   ],
+   "tris": 72,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadR_Paint2_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.28125,
+    4.181613922119141,
+    -0.0
+   ],
+   "s": [
+    0.9375,
+    0.7882285118103027,
+    1.0
+   ],
+   "tris": 24,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadR_Paint3_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.6356480121612549,
+    4.283939361572266,
+    0.0719444677233696
+   ],
+   "s": [
+    0.4546797275543213,
+    0.35825204849243164,
+    0.19195277988910675
+   ],
+   "tris": 56,
+   "color": [
+    0.95,
+    0.9,
+    0.76
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadR_Paint4_Body",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3125,
+    4.208469390869141,
+    -0.0
+   ],
+   "s": [
+    1.0250000953674316,
+    0.8919389247894287,
+    1.024999976158142
+   ],
+   "tris": 132,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_toro_PadR_Dark",
+   "item": "storage_toro",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.8615810871124268,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.8481621742248535,
+    1.0
+   ],
+   "tris": 120,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_toro_Accent",
+   "item": "motherboard_toro",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.11835937201976776
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.036718726158142
+   ],
+   "tris": 132,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_toro_Body",
+   "item": "motherboard_toro",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6187500953674316,
+    -0.025000005960464478
+   ],
+   "s": [
+    1.9249999523162842,
+    1.9624998569488525,
+    1.2000000476837158
+   ],
+   "tris": 324,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_toro_Paint2_Body",
+   "item": "motherboard_toro",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    1.9874999523162842,
+    -0.0
+   ],
+   "s": [
+    1.3250000476837158,
+    0.125,
+    0.824999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_toro_Paint3_Body",
+   "item": "motherboard_toro",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.0875000953674316,
+    0.3812499940395355
+   ],
+   "s": [
+    1.0,
+    0.7000000476837158,
+    0.26249998807907104
+   ],
+   "tris": 84,
+   "color": [
+    0.95,
+    0.9,
+    0.76
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_toro_Paint4_Body",
+   "item": "motherboard_toro",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.7270853519439697,
+    0.4787379503250122
+   ],
+   "s": [
+    1.3112499713897705,
+    1.6791706085205078,
+    0.15747591853141785
+   ],
+   "tris": 252,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_toro_Dark",
+   "item": "motherboard_toro",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.04843750596046448
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.1593749523162842
+   ],
+   "tris": 612,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingL_Accent",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6312500238418579,
+    3.53125,
+    -1.037500023841858
+   ],
+   "s": [
+    0.13749998807907104,
+    0.4375,
+    0.04999995231628418
+   ],
+   "tris": 24,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingL_Body",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.78125,
+    3.7249999046325684,
+    -1.0374999046325684
+   ],
+   "s": [
+    0.3731434941291809,
+    0.294755220413208,
+    0.11250007152557373
+   ],
+   "tris": 12,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingL_Paint2_Body",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.34375,
+    3.7125000953674316,
+    -1.037500023841858
+   ],
+   "s": [
+    1.1875,
+    1.4250001907348633,
+    0.11250001192092896
+   ],
+   "tris": 48,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingL_Paint4_Body",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3415378332138062,
+    3.7969863414764404,
+    -1.037500023841858
+   ],
+   "s": [
+    1.416924238204956,
+    1.6060271263122559,
+    0.1299038529396057
+   ],
+   "tris": 156,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingL_Dark",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingR_Accent",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6312500238418579,
+    3.53125,
+    -1.037500023841858
+   ],
+   "s": [
+    0.13749998807907104,
+    0.4375,
+    0.04999995231628418
+   ],
+   "tris": 24,
+   "color": [
+    0.9411764705882353,
+    0.48627450980392156,
+    0.1803921568627451
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingR_Body",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.78125,
+    3.7249999046325684,
+    -1.0374999046325684
+   ],
+   "s": [
+    0.3731434941291809,
+    0.294755220413208,
+    0.11250007152557373
+   ],
+   "tris": 12,
+   "color": [
+    0.34,
+    0.19,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingR_Paint2_Body",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.34375,
+    3.7125000953674316,
+    -1.037500023841858
+   ],
+   "s": [
+    1.1875,
+    1.4250001907348633,
+    0.11250001192092896
+   ],
+   "tris": 48,
+   "color": [
+    0.82,
+    0.1,
+    0.12
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingR_Paint4_Body",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3415378332138062,
+    3.7969863414764404,
+    -1.037500023841858
+   ],
+   "s": [
+    1.416924238204956,
+    1.6060271263122559,
+    0.1299038529396057
+   ],
+   "tris": 156,
+   "color": [
+    0.92,
+    0.7,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_toro_WingR_Dark",
+   "item": "cooling_toro",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  }
+ ]
+}

@@ -1,0 +1,2155 @@
+{
+ "theme": "yeti",
+ "core_concept": "reactor",
+ "colors": {
+  "Body": [
+   0.94,
+   0.97,
+   1.0
+  ],
+  "Body2": [
+   0.36,
+   0.66,
+   0.96
+  ],
+  "Body3": [
+   0.14,
+   0.24,
+   0.54
+  ],
+  "Body4": [
+   0.68,
+   0.93,
+   1.0
+  ],
+  "Dark": [
+   0.08,
+   0.1,
+   0.16
+  ],
+  "Ring1": [
+   0.68,
+   0.93,
+   1.0
+  ],
+  "Ring2": [
+   0.94,
+   0.97,
+   1.0
+  ]
+ },
+ "items": {
+  "gpu_yeti": {
+   "cat": "gpu",
+   "slot": "legs",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "motherboard_yeti": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "cpu_yeti": {
+   "cat": "cpu",
+   "slot": "head",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "ram_yeti": {
+   "cat": "ram",
+   "slot": "arms",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "storage_yeti": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "psu_yeti": {
+   "cat": "psu",
+   "slot": "reactor",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "cooling_yeti": {
+   "cat": "cooling",
+   "slot": "wings",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  },
+  "case_yeti": {
+   "cat": "case",
+   "slot": "core",
+   "rank": 24,
+   "rarity": "Core Dump",
+   "tint": "#00e5ff"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_yeti_ArmL_Accent",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.3937499523162842,
+    2.674999952316284,
+    -0.1415971964597702
+   ],
+   "s": [
+    0.8374999761581421,
+    1.6750000715255737,
+    1.176944375038147
+   ],
+   "tris": 120,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmL_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3271875381469727,
+    2.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.1143749952316284,
+    1.2374999523162842,
+    1.068750023841858
+   ],
+   "tris": 624,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmL_Paint2_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.256250023841858,
+    1.3624999523162842,
+    0.01874999701976776
+   ],
+   "s": [
+    1.0125000476837158,
+    0.44999992847442627,
+    0.8374999761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.36,
+    0.66,
+    0.96
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmL_Paint3_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.321874976158142,
+    1.9249999523162842,
+    0.050000011920928955
+   ],
+   "s": [
+    0.90625,
+    1.0999999046325684,
+    0.875
+   ],
+   "tris": 96,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmL_Paint4_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.4032996892929077,
+    1.940252423286438,
+    0.19386683404445648
+   ],
+   "s": [
+    1.331599473953247,
+    1.505504846572876,
+    0.940520167350769
+   ],
+   "tris": 180,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmL_Dark",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    2.549999952316284,
+    -0.0062499940395355225
+   ],
+   "s": [
+    0.9125000238418579,
+    2.2249999046325684,
+    0.862500011920929
+   ],
+   "tris": 168,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmL_Glow",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.375,
+    2.512500047683716,
+    0.04999999701976776
+   ],
+   "s": [
+    0.9749999642372131,
+    2.1500000953674316,
+    0.8999999761581421
+   ],
+   "tris": 156,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Accent",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.3937499523162842,
+    2.674999952316284,
+    -0.1415971964597702
+   ],
+   "s": [
+    0.8374999761581421,
+    1.6750000715255737,
+    1.176944375038147
+   ],
+   "tris": 120,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3271875381469727,
+    2.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.1143749952316284,
+    1.2374999523162842,
+    1.068750023841858
+   ],
+   "tris": 624,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Paint2_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.256250023841858,
+    1.3624999523162842,
+    0.01874999701976776
+   ],
+   "s": [
+    1.0125000476837158,
+    0.44999992847442627,
+    0.8374999761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.36,
+    0.66,
+    0.96
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Paint3_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.321874976158142,
+    1.9249999523162842,
+    0.050000011920928955
+   ],
+   "s": [
+    0.90625,
+    1.0999999046325684,
+    0.875
+   ],
+   "tris": 96,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Paint4_Body",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.4032996892929077,
+    1.940252423286438,
+    0.19386683404445648
+   ],
+   "s": [
+    1.331599473953247,
+    1.505504846572876,
+    0.940520167350769
+   ],
+   "tris": 180,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Dark",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    2.549999952316284,
+    -0.0062499940395355225
+   ],
+   "s": [
+    0.9125000238418579,
+    2.2249999046325684,
+    0.862500011920929
+   ],
+   "tris": 168,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "ram_yeti_ArmR_Glow",
+   "item": "ram_yeti",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.375,
+    2.512500047683716,
+    0.04999999701976776
+   ],
+   "s": [
+    0.9749999642372131,
+    2.1500000953674316,
+    0.8999999761581421
+   ],
+   "tris": 156,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Accent",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.9390625953674316,
+    0.3500000238418579
+   ],
+   "s": [
+    0.5427792072296143,
+    0.7281248569488525,
+    0.5427792072296143
+   ],
+   "tris": 248,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Body",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.3000001907348633,
+    0.3500000238418579
+   ],
+   "s": [
+    0.2750000059604645,
+    0.04999995231628418,
+    0.2750000059604645
+   ],
+   "tris": 12,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Paint3_Body",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.0256686210632324,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5196822285652161,
+    0.9638369083404541,
+    0.5196822285652161
+   ],
+   "tris": 188,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Paint4_Body",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.1304311752319336,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5297112464904785,
+    0.7983622550964355,
+    0.2573557496070862
+   ],
+   "tris": 240,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Dark",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.8968749046325684,
+    0.3499999940395355
+   ],
+   "s": [
+    0.5658761858940125,
+    0.8374998569488525,
+    0.5658761858940125
+   ],
+   "tris": 492,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Glow",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.910937547683716,
+    0.3962547481060028
+   ],
+   "s": [
+    0.3712310492992401,
+    0.8218750953674316,
+    0.4637405276298523
+   ],
+   "tris": 208,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "case_yeti_Ring1",
+   "item": "case_yeti",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    2.9000000953674316,
+    0.3500000238418579
+   ],
+   "s": [
+    0.675000011920929,
+    0.6749999523162842,
+    0.06874999403953552
+   ],
+   "tris": 288,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Body",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.393750190734863,
+    0.05828124284744263
+   ],
+   "s": [
+    1.1762499809265137,
+    1.362499713897705,
+    1.1346875429153442
+   ],
+   "tris": 828,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Paint2_Body",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.118750095367432,
+    0.4624999761581421
+   ],
+   "s": [
+    0.75,
+    0.5625,
+    0.22499999403953552
+   ],
+   "tris": 24,
+   "color": [
+    0.36,
+    0.66,
+    0.96
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Paint3_Body",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.474999904632568,
+    0.2187499850988388
+   ],
+   "s": [
+    1.2000000476837158,
+    0.3000001907348633,
+    0.7374999523162842
+   ],
+   "tris": 36,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Paint4_Body",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.481805801391602,
+    0.23702576756477356
+   ],
+   "s": [
+    1.9502872228622437,
+    1.2046453952789307,
+    0.811817467212677
+   ],
+   "tris": 352,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Dark",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.309004306793213,
+    0.05625000596046448
+   ],
+   "s": [
+    1.9276841878890991,
+    1.2680089473724365,
+    1.1124999523162842
+   ],
+   "tris": 144,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Eyes",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Eyes",
+   "side": "",
+   "c": [
+    0.0,
+    4.25,
+    0.5
+   ],
+   "s": [
+    0.6376415491104126,
+    0.1941986083984375,
+    0.05000004172325134
+   ],
+   "tris": 24,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cpu_yeti_Glow",
+   "item": "cpu_yeti",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.143750190734863,
+    -0.10781249403953552
+   ],
+   "s": [
+    1.2374999523162842,
+    0.8125002384185791,
+    0.703125
+   ],
+   "tris": 48,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Accent",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.5556249618530273,
+    0.9931249618530273,
+    0.03480210900306702
+   ],
+   "s": [
+    0.7862499952316284,
+    1.6112499237060547,
+    1.4946041107177734
+   ],
+   "tris": 216,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4417187571525574,
+    1.056249976158142,
+    0.042187511920928955
+   ],
+   "s": [
+    1.0434374809265137,
+    1.3875000476837158,
+    1.134374976158142
+   ],
+   "tris": 912,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Paint2_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.26875001192092896,
+    0.17500001192092896
+   ],
+   "s": [
+    0.875,
+    0.2874999940395355,
+    1.475000023841858
+   ],
+   "tris": 84,
+   "color": [
+    0.36,
+    0.66,
+    0.96
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Paint3_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.918749988079071,
+    0.05625000596046448
+   ],
+   "s": [
+    0.9500000476837158,
+    1.587499976158142,
+    1.2874999046325684
+   ],
+   "tris": 36,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Paint4_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.5865964889526367,
+    0.979865550994873,
+    0.5238215327262878
+   ],
+   "s": [
+    0.9856929779052734,
+    1.7741546630859375,
+    1.2103699445724487
+   ],
+   "tris": 120,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Dark",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.5199291706085205,
+    0.8999999761581421,
+    0.04999998211860657
+   ],
+   "s": [
+    1.0648584365844727,
+    1.7999999523162842,
+    1.4500000476837158
+   ],
+   "tris": 372,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegL_Glow",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.5093749761581421,
+    1.125,
+    0.03437498211860657
+   ],
+   "s": [
+    0.84375,
+    1.0999999046325684,
+    1.1437499523162842
+   ],
+   "tris": 144,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Accent",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.5556249618530273,
+    0.9931249618530273,
+    0.03480210900306702
+   ],
+   "s": [
+    0.7862499952316284,
+    1.6112499237060547,
+    1.4946041107177734
+   ],
+   "tris": 216,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4417187571525574,
+    1.056249976158142,
+    0.042187511920928955
+   ],
+   "s": [
+    1.0434374809265137,
+    1.3875000476837158,
+    1.134374976158142
+   ],
+   "tris": 912,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Paint2_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.26875001192092896,
+    0.17500001192092896
+   ],
+   "s": [
+    0.875,
+    0.2874999940395355,
+    1.475000023841858
+   ],
+   "tris": 84,
+   "color": [
+    0.36,
+    0.66,
+    0.96
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Paint3_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.918749988079071,
+    0.05625000596046448
+   ],
+   "s": [
+    0.9500000476837158,
+    1.587499976158142,
+    1.2874999046325684
+   ],
+   "tris": 36,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Paint4_Body",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.5865964889526367,
+    0.979865550994873,
+    0.5238215327262878
+   ],
+   "s": [
+    0.9856929779052734,
+    1.7741546630859375,
+    1.2103699445724487
+   ],
+   "tris": 120,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Dark",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.5199291706085205,
+    0.8999999761581421,
+    0.04999998211860657
+   ],
+   "s": [
+    1.0648584365844727,
+    1.7999999523162842,
+    1.4500000476837158
+   ],
+   "tris": 372,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "gpu_yeti_LegR_Glow",
+   "item": "gpu_yeti",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.5093749761581421,
+    1.125,
+    0.03437498211860657
+   ],
+   "s": [
+    0.84375,
+    1.0999999046325684,
+    1.1437499523162842
+   ],
+   "tris": 144,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "psu_yeti_Accent",
+   "item": "psu_yeti",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    3.2562499046325684,
+    -0.9281250238418579
+   ],
+   "s": [
+    0.7437499761581421,
+    0.04375004768371582,
+    0.03125
+   ],
+   "tris": 60,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "psu_yeti_Body",
+   "item": "psu_yeti",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.8499999046325684,
+    -0.90625
+   ],
+   "s": [
+    1.2000000476837158,
+    1.3250000476837158,
+    0.4375
+   ],
+   "tris": 120,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "psu_yeti_Paint3_Body",
+   "item": "psu_yeti",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.84375,
+    -0.8502871990203857
+   ],
+   "s": [
+    1.125,
+    1.1624999046325684,
+    0.4755743145942688
+   ],
+   "tris": 112,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "psu_yeti_Paint4_Body",
+   "item": "psu_yeti",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    -0.11250001192092896,
+    3.206249952316284,
+    -1.0
+   ],
+   "s": [
+    1.225000023841858,
+    1.0374999046325684,
+    0.25
+   ],
+   "tris": 92,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "psu_yeti_Dark",
+   "item": "psu_yeti",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.9437499046325684,
+    -0.8294121623039246
+   ],
+   "s": [
+    1.225000023841858,
+    1.5625,
+    0.6088243722915649
+   ],
+   "tris": 260,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "psu_yeti_Glow",
+   "item": "psu_yeti",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.84375,
+    -0.8817909359931946
+   ],
+   "s": [
+    1.1437499523162842,
+    0.7375001907348633,
+    0.38858187198638916
+   ],
+   "tris": 76,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadL_Accent",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.396093726158142,
+    3.9812498092651367,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.895312488079071,
+    0.5624997615814209,
+    0.7937500476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadL_Body",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3171875476837158,
+    3.9745001792907715,
+    0.008437514305114746
+   ],
+   "s": [
+    1.1843749284744263,
+    0.5260002613067627,
+    1.2018749713897705
+   ],
+   "tris": 408,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadL_Paint3_Body",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadL_Paint4_Body",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3875000476837158,
+    4.032458782196045,
+    0.09122680127620697
+   ],
+   "s": [
+    1.0999999046325684,
+    1.4149177074432373,
+    0.9675463438034058
+   ],
+   "tris": 228,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadL_Dark",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.274999976158142,
+    3.862499952316284,
+    0.012499988079071045
+   ],
+   "s": [
+    1.0750000476837158,
+    0.8499999046325684,
+    1.024999976158142
+   ],
+   "tris": 96,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadL_Glow",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.368749976158142,
+    3.8843750953674316,
+    -0.004687502980232239
+   ],
+   "s": [
+    0.9874999523162842,
+    0.84375,
+    0.9781249761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadR_Accent",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.396093726158142,
+    3.9812498092651367,
+    -0.1093750149011612
+   ],
+   "s": [
+    0.895312488079071,
+    0.5624997615814209,
+    0.7937500476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadR_Body",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3171875476837158,
+    3.9745001792907715,
+    0.008437514305114746
+   ],
+   "s": [
+    1.1843749284744263,
+    0.5260002613067627,
+    1.2018749713897705
+   ],
+   "tris": 408,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadR_Paint3_Body",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.2687499523162842,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    0.6749999523162842,
+    0.949999988079071
+   ],
+   "tris": 24,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadR_Paint4_Body",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3875000476837158,
+    4.032458782196045,
+    0.09122680127620697
+   ],
+   "s": [
+    1.0999999046325684,
+    1.4149177074432373,
+    0.9675463438034058
+   ],
+   "tris": 228,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadR_Dark",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.274999976158142,
+    3.862499952316284,
+    0.012499988079071045
+   ],
+   "s": [
+    1.0750000476837158,
+    0.8499999046325684,
+    1.024999976158142
+   ],
+   "tris": 96,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "storage_yeti_PadR_Glow",
+   "item": "storage_yeti",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.368749976158142,
+    3.8843750953674316,
+    -0.004687502980232239
+   ],
+   "s": [
+    0.9874999523162842,
+    0.84375,
+    0.9781249761581421
+   ],
+   "tris": 72,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Accent",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.030859380960464478
+   ],
+   "s": [
+    1.912500023841858,
+    1.875,
+    1.2117187976837158
+   ],
+   "tris": 156,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Body",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.5999999046325684,
+    -0.01656249165534973
+   ],
+   "s": [
+    1.9249999523162842,
+    2.0250000953674316,
+    1.2768750190734863
+   ],
+   "tris": 1296,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Paint2_Body",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.0875000953674316,
+    0.3812499940395355
+   ],
+   "s": [
+    1.0,
+    0.7000000476837158,
+    0.26249998807907104
+   ],
+   "tris": 84,
+   "color": [
+    0.36,
+    0.66,
+    0.96
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Paint3_Body",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    0.04999998211860657
+   ],
+   "s": [
+    1.774999976158142,
+    1.6250001192092896,
+    0.949999988079071
+   ],
+   "tris": 36,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Paint4_Body",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.5999999046325684,
+    0.36507827043533325
+   ],
+   "s": [
+    2.2324233055114746,
+    1.3749998807907104,
+    0.5573434829711914
+   ],
+   "tris": 324,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Dark",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    2.7125000953674316,
+    -0.0078125
+   ],
+   "s": [
+    1.9500000476837158,
+    2.075000047683716,
+    1.240625023841858
+   ],
+   "tris": 672,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "motherboard_yeti_Glow",
+   "item": "motherboard_yeti",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.6937499046325684,
+    0.025000005960464478
+   ],
+   "s": [
+    1.899999976158142,
+    1.8875000476837158,
+    1.2750000953674316
+   ],
+   "tris": 300,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingL_Accent",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingL_Body",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.7378125190734863,
+    3.46875,
+    -1.114687442779541
+   ],
+   "s": [
+    0.40062499046325684,
+    0.6875,
+    0.27937495708465576
+   ],
+   "tris": 132,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingL_Paint3_Body",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.7967160940170288,
+    3.5865941047668457,
+    -1.1124999523162842
+   ],
+   "s": [
+    0.3296944499015808,
+    0.44635510444641113,
+    0.17500007152557373
+   ],
+   "tris": 60,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingL_Paint4_Body",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.4059970378875732,
+    3.826057195663452,
+    -1.1062500476837158
+   ],
+   "s": [
+    1.5250154733657837,
+    1.4551472663879395,
+    0.1499999761581421
+   ],
+   "tris": 288,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingL_Dark",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingL_Glow",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.2108752727508545,
+    3.7634072303771973,
+    -1.107812523841858
+   ],
+   "s": [
+    1.296750545501709,
+    1.063187599182129,
+    0.19062495231628418
+   ],
+   "tris": 72,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingR_Accent",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6437499523162842,
+    3.5625,
+    -1.037500023841858
+   ],
+   "s": [
+    0.11250001192092896,
+    0.125,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingR_Body",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.7378125190734863,
+    3.46875,
+    -1.114687442779541
+   ],
+   "s": [
+    0.40062499046325684,
+    0.6875,
+    0.27937495708465576
+   ],
+   "tris": 132,
+   "color": [
+    0.94,
+    0.97,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingR_Paint3_Body",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.7967160940170288,
+    3.5865941047668457,
+    -1.1124999523162842
+   ],
+   "s": [
+    0.3296944499015808,
+    0.44635510444641113,
+    0.17500007152557373
+   ],
+   "tris": 60,
+   "color": [
+    0.14,
+    0.24,
+    0.54
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingR_Paint4_Body",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.4059970378875732,
+    3.826057195663452,
+    -1.1062500476837158
+   ],
+   "s": [
+    1.5250154733657837,
+    1.4551472663879395,
+    0.1499999761581421
+   ],
+   "tris": 288,
+   "color": [
+    0.68,
+    0.93,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingR_Dark",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45625001192092896,
+    3.53125,
+    -0.8031250238418579
+   ],
+   "s": [
+    0.5375000238418579,
+    0.6875,
+    0.4187500476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.08,
+    0.1,
+    0.16
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  },
+  {
+   "name": "cooling_yeti_WingR_Glow",
+   "item": "cooling_yeti",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.2108752727508545,
+    3.7634072303771973,
+    -1.107812523841858
+   ],
+   "s": [
+    1.296750545501709,
+    1.063187599182129,
+    0.19062495231628418
+   ],
+   "tris": 72,
+   "color": [
+    0.0,
+    0.8980392156862745,
+    1.0
+   ],
+   "rank": 24,
+   "rarity": "Core Dump"
+  }
+ ]
+}

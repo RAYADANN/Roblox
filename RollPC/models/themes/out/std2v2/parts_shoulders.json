@@ -1,0 +1,4159 @@
+{
+ "theme": "generic",
+ "group": "shoulders",
+ "colors": {
+  "Body": [
+   0.8,
+   0.82,
+   0.85
+  ],
+  "Body2": [
+   0.4,
+   0.43,
+   0.48
+  ],
+  "Body3": [
+   0.93,
+   0.68,
+   0.16
+  ],
+  "Dark": [
+   0.13,
+   0.14,
+   0.16
+  ],
+  "Ring1": [
+   0.8,
+   0.82,
+   0.85
+  ],
+  "Ring2": [
+   0.4,
+   0.43,
+   0.48
+  ]
+ },
+ "glow": [
+  0.43529411764705883,
+  0.9019607843137255,
+  1.0
+ ],
+ "items": {
+  "storage_card_common": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "card",
+   "colors": {
+    "Body": [
+     0.541176,
+     0.568627,
+     0.611765
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3247,
+     0.3412,
+     0.3671
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.541176,
+     0.568627,
+     0.611765
+    ]
+   }
+  },
+  "storage_ext_common": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "ext",
+   "colors": {
+    "Body": [
+     0.541176,
+     0.568627,
+     0.611765
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3247,
+     0.3412,
+     0.3671
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.541176,
+     0.568627,
+     0.611765
+    ]
+   }
+  },
+  "storage_ext_rare": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "ext",
+   "colors": {
+    "Body": [
+     0.184314,
+     0.498039,
+     0.819608
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.1106,
+     0.2988,
+     0.4918
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.184314,
+     0.498039,
+     0.819608
+    ]
+   }
+  },
+  "storage_ext_uncommon": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "ext",
+   "colors": {
+    "Body": [
+     0.247059,
+     0.639216,
+     0.301961
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.1482,
+     0.3835,
+     0.1812
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.247059,
+     0.639216,
+     0.301961
+    ]
+   }
+  },
+  "storage_hdd_common": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "hdd",
+   "colors": {
+    "Body": [
+     0.541176,
+     0.568627,
+     0.611765
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3247,
+     0.3412,
+     0.3671
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.541176,
+     0.568627,
+     0.611765
+    ]
+   }
+  },
+  "storage_hdd_epic": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "hdd",
+   "colors": {
+    "Body": [
+     0.545098,
+     0.270588,
+     0.839216
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3271,
+     0.1624,
+     0.5035
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.545098,
+     0.270588,
+     0.839216
+    ]
+   }
+  },
+  "storage_hdd_rare": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "hdd",
+   "colors": {
+    "Body": [
+     0.184314,
+     0.498039,
+     0.819608
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.1106,
+     0.2988,
+     0.4918
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.184314,
+     0.498039,
+     0.819608
+    ]
+   }
+  },
+  "storage_hdd_uncommon": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "hdd",
+   "colors": {
+    "Body": [
+     0.247059,
+     0.639216,
+     0.301961
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.1482,
+     0.3835,
+     0.1812
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.247059,
+     0.639216,
+     0.301961
+    ]
+   }
+  },
+  "storage_m2_epic": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "m2",
+   "colors": {
+    "Body": [
+     0.545098,
+     0.270588,
+     0.839216
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3271,
+     0.1624,
+     0.5035
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.545098,
+     0.270588,
+     0.839216
+    ]
+   }
+  },
+  "storage_m2_legendary": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 4,
+   "rarity": "Legendary",
+   "tint": "#e0a33a",
+   "format": "m2",
+   "colors": {
+    "Body": [
+     0.878431,
+     0.639216,
+     0.227451
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.5271,
+     0.3835,
+     0.1365
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.878431,
+     0.639216,
+     0.227451
+    ]
+   }
+  },
+  "storage_ssd_common": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "ssd",
+   "colors": {
+    "Body": [
+     0.541176,
+     0.568627,
+     0.611765
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3247,
+     0.3412,
+     0.3671
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.541176,
+     0.568627,
+     0.611765
+    ]
+   }
+  },
+  "storage_ssd_epic": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "ssd",
+   "colors": {
+    "Body": [
+     0.545098,
+     0.270588,
+     0.839216
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.3271,
+     0.1624,
+     0.5035
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.545098,
+     0.270588,
+     0.839216
+    ]
+   }
+  },
+  "storage_ssd_rare": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "ssd",
+   "colors": {
+    "Body": [
+     0.184314,
+     0.498039,
+     0.819608
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.1106,
+     0.2988,
+     0.4918
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.184314,
+     0.498039,
+     0.819608
+    ]
+   }
+  },
+  "storage_ssd_uncommon": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "ssd",
+   "colors": {
+    "Body": [
+     0.247059,
+     0.639216,
+     0.301961
+    ],
+    "Body2": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Body3": [
+     0.1482,
+     0.3835,
+     0.1812
+    ],
+    "Body4": [
+     0.97,
+     0.78,
+     0.2
+    ],
+    "Dark": [
+     0.13,
+     0.14,
+     0.16
+    ],
+    "Ring1": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "Ring2": [
+     0.247059,
+     0.639216,
+     0.301961
+    ]
+   }
+  }
+ },
+ "parts": [
+  {
+   "name": "storage_card_common_PadL_Body",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3562500476837158,
+    3.5687499046325684,
+    -0.0
+   ],
+   "s": [
+    1.1124999523162842,
+    0.3125,
+    0.7749999761581421
+   ],
+   "tris": 68,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadL_Paint2_Body",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.6124999523162842,
+    3.5875000953674316,
+    -0.0
+   ],
+   "s": [
+    0.2250000238418579,
+    0.14999985694885254,
+    0.699999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadL_Paint4_Body",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.118749976158142,
+    3.5999999046325684,
+    0.3968749940395355
+   ],
+   "s": [
+    0.46250003576278687,
+    0.125,
+    0.018750011920928955
+   ],
+   "tris": 60,
+   "color": [
+    0.97,
+    0.78,
+    0.2
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadL_Dark",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.25,
+    4.034375190734863,
+    -0.006444305181503296
+   ],
+   "s": [
+    0.8250000476837158,
+    1.1937499046325684,
+    0.8378885984420776
+   ],
+   "tris": 72,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadR_Body",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3562500476837158,
+    3.5687499046325684,
+    -0.0
+   ],
+   "s": [
+    1.1124999523162842,
+    0.3125,
+    0.7749999761581421
+   ],
+   "tris": 68,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadR_Paint2_Body",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.6124999523162842,
+    3.5875000953674316,
+    -0.0
+   ],
+   "s": [
+    0.2250000238418579,
+    0.14999985694885254,
+    0.699999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadR_Paint4_Body",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.118749976158142,
+    3.5999999046325684,
+    0.3968749940395355
+   ],
+   "s": [
+    0.46250003576278687,
+    0.125,
+    0.018750011920928955
+   ],
+   "tris": 60,
+   "color": [
+    0.97,
+    0.78,
+    0.2
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_card_common_PadR_Dark",
+   "item": "storage_card_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.25,
+    4.034375190734863,
+    -0.006444305181503296
+   ],
+   "s": [
+    0.8250000476837158,
+    1.1937499046325684,
+    0.8378885984420776
+   ],
+   "tris": 72,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_common_PadL_Body",
+   "item": "storage_ext_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.7375001907348633,
+    -0.0
+   ],
+   "s": [
+    1.0499999523162842,
+    0.5750000476837158,
+    1.0
+   ],
+   "tris": 72,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_common_PadL_Paint2_Body",
+   "item": "storage_ext_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.831249952316284,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.6624999046325684,
+    0.9750000238418579
+   ],
+   "tris": 76,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_common_PadL_Dark",
+   "item": "storage_ext_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3406250476837158,
+    3.75,
+    0.046875014901161194
+   ],
+   "s": [
+    1.006250023841858,
+    0.625,
+    0.9187500476837158
+   ],
+   "tris": 232,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_common_PadR_Body",
+   "item": "storage_ext_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.7375001907348633,
+    -0.0
+   ],
+   "s": [
+    1.0499999523162842,
+    0.5750000476837158,
+    1.0
+   ],
+   "tris": 72,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_common_PadR_Paint2_Body",
+   "item": "storage_ext_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.831249952316284,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.6624999046325684,
+    0.9750000238418579
+   ],
+   "tris": 76,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_common_PadR_Dark",
+   "item": "storage_ext_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3406250476837158,
+    3.75,
+    0.046875014901161194
+   ],
+   "s": [
+    1.006250023841858,
+    0.625,
+    0.9187500476837158
+   ],
+   "tris": 232,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ext_rare_PadL_Accent",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2874999046325684,
+    4.0,
+    -0.0
+   ],
+   "s": [
+    0.38110029697418213,
+    0.3811004161834717,
+    0.30000001192092896
+   ],
+   "tris": 288,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadL_Body",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.8539364337921143,
+    -0.0
+   ],
+   "s": [
+    1.0,
+    0.7078728675842285,
+    0.925000011920929
+   ],
+   "tris": 68,
+   "color": [
+    0.184314,
+    0.498039,
+    0.819608
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadL_Paint2_Body",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4079687595367432,
+    3.8765251636505127,
+    -0.14515626430511475
+   ],
+   "s": [
+    0.8090624809265137,
+    0.6280503273010254,
+    0.9153125286102295
+   ],
+   "tris": 240,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadL_Dark",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.25,
+    3.768749952316284,
+    -0.06087501347064972
+   ],
+   "s": [
+    0.8250000476837158,
+    0.6624999046325684,
+    1.0832500457763672
+   ],
+   "tris": 124,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadL_Glow",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.427583932876587,
+    3.8005409240722656,
+    -0.0
+   ],
+   "s": [
+    0.557331919670105,
+    0.676081657409668,
+    0.75
+   ],
+   "tris": 40,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadR_Accent",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2874999046325684,
+    4.0,
+    -0.0
+   ],
+   "s": [
+    0.38110029697418213,
+    0.3811004161834717,
+    0.30000001192092896
+   ],
+   "tris": 288,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadR_Body",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.8539364337921143,
+    -0.0
+   ],
+   "s": [
+    1.0,
+    0.7078728675842285,
+    0.925000011920929
+   ],
+   "tris": 68,
+   "color": [
+    0.184314,
+    0.498039,
+    0.819608
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadR_Paint2_Body",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4079687595367432,
+    3.8765251636505127,
+    -0.14515626430511475
+   ],
+   "s": [
+    0.8090624809265137,
+    0.6280503273010254,
+    0.9153125286102295
+   ],
+   "tris": 240,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadR_Dark",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.25,
+    3.768749952316284,
+    -0.06087501347064972
+   ],
+   "s": [
+    0.8250000476837158,
+    0.6624999046325684,
+    1.0832500457763672
+   ],
+   "tris": 124,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_rare_PadR_Glow",
+   "item": "storage_ext_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.427583932876587,
+    3.8005409240722656,
+    -0.0
+   ],
+   "s": [
+    0.557331919670105,
+    0.676081657409668,
+    0.75
+   ],
+   "tris": 40,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ext_uncommon_PadL_Accent",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    3.78125,
+    0.550000011920929
+   ],
+   "s": [
+    0.9750000238418579,
+    0.0625,
+    0.02499997615814209
+   ],
+   "tris": 12,
+   "color": [
+    0.24705882352941178,
+    0.6392156862745098,
+    0.30196078431372547
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadL_Body",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    3.6875,
+    -0.0
+   ],
+   "s": [
+    1.2125000953674316,
+    0.375,
+    1.0750000476837158
+   ],
+   "tris": 12,
+   "color": [
+    0.247059,
+    0.639216,
+    0.301961
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadL_Paint2_Body",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    4.162499904632568,
+    -0.0
+   ],
+   "s": [
+    0.7250000238418579,
+    0.05000019073486328,
+    0.5
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadL_Paint3_Body",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    4.006249904632568,
+    -0.0
+   ],
+   "s": [
+    0.9750000238418579,
+    0.2624998092651367,
+    0.8500000238418579
+   ],
+   "tris": 12,
+   "color": [
+    0.1482,
+    0.3835,
+    0.1812
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadL_Dark",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3062500953674316,
+    3.674999952316284,
+    0.0062499940395355225
+   ],
+   "s": [
+    1.287500023841858,
+    0.47499990463256836,
+    1.1624999046325684
+   ],
+   "tris": 112,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadL_Glow",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.696874976158142,
+    3.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.01874995231628418,
+    0.02499985694885254,
+    0.75
+   ],
+   "tris": 12,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadR_Accent",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    3.78125,
+    0.550000011920929
+   ],
+   "s": [
+    0.9750000238418579,
+    0.0625,
+    0.02499997615814209
+   ],
+   "tris": 12,
+   "color": [
+    0.24705882352941178,
+    0.6392156862745098,
+    0.30196078431372547
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadR_Body",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    3.6875,
+    -0.0
+   ],
+   "s": [
+    1.2125000953674316,
+    0.375,
+    1.0750000476837158
+   ],
+   "tris": 12,
+   "color": [
+    0.247059,
+    0.639216,
+    0.301961
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadR_Paint2_Body",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    4.162499904632568,
+    -0.0
+   ],
+   "s": [
+    0.7250000238418579,
+    0.05000019073486328,
+    0.5
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadR_Paint3_Body",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    4.006249904632568,
+    -0.0
+   ],
+   "s": [
+    0.9750000238418579,
+    0.2624998092651367,
+    0.8500000238418579
+   ],
+   "tris": 12,
+   "color": [
+    0.1482,
+    0.3835,
+    0.1812
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadR_Dark",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3062500953674316,
+    3.674999952316284,
+    0.0062499940395355225
+   ],
+   "s": [
+    1.287500023841858,
+    0.47499990463256836,
+    1.1624999046325684
+   ],
+   "tris": 112,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ext_uncommon_PadR_Glow",
+   "item": "storage_ext_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.696874976158142,
+    3.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.01874995231628418,
+    0.02499985694885254,
+    0.75
+   ],
+   "tris": 12,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_common_PadL_Body",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.7249999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.4249999523162842,
+    1.0
+   ],
+   "tris": 12,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadL_Paint2_Body",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.9749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.6278517842292786,
+    0.03125,
+    0.6278517842292786
+   ],
+   "tris": 44,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadL_Paint4_Body",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.8375000953674316,
+    3.71875,
+    -0.0
+   ],
+   "s": [
+    0.02499997615814209,
+    0.21250009536743164,
+    0.875
+   ],
+   "tris": 48,
+   "color": [
+    0.97,
+    0.78,
+    0.2
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadL_Dark",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.7874999046325684,
+    -0.0
+   ],
+   "s": [
+    1.125,
+    0.6999998092651367,
+    1.0499999523162842
+   ],
+   "tris": 204,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadR_Body",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.7249999046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.4249999523162842,
+    1.0
+   ],
+   "tris": 12,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadR_Paint2_Body",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.9749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.6278517842292786,
+    0.03125,
+    0.6278517842292786
+   ],
+   "tris": 44,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadR_Paint4_Body",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.8375000953674316,
+    3.71875,
+    -0.0
+   ],
+   "s": [
+    0.02499997615814209,
+    0.21250009536743164,
+    0.875
+   ],
+   "tris": 48,
+   "color": [
+    0.97,
+    0.78,
+    0.2
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_common_PadR_Dark",
+   "item": "storage_hdd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.7874999046325684,
+    -0.0
+   ],
+   "s": [
+    1.125,
+    0.6999998092651367,
+    1.0499999523162842
+   ],
+   "tris": 204,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_hdd_epic_PadL_Accent",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.5386247634887695,
+    4.317440509796143,
+    -0.1539577692747116
+   ],
+   "s": [
+    0.9478278160095215,
+    0.6294698715209961,
+    0.45643356442451477
+   ],
+   "tris": 24,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadL_Body",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.856250047683716,
+    -0.0
+   ],
+   "s": [
+    1.25,
+    0.7125000953674316,
+    1.125
+   ],
+   "tris": 24,
+   "color": [
+    0.545098,
+    0.270588,
+    0.839216
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadL_Paint2_Body",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    4.275000095367432,
+    -0.0
+   ],
+   "s": [
+    0.482962965965271,
+    0.03125,
+    0.4829629063606262
+   ],
+   "tris": 44,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadL_Paint3_Body",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.2999999523162842,
+    3.9624998569488525,
+    -0.0
+   ],
+   "s": [
+    1.0500000715255737,
+    0.22499990463256836,
+    0.925000011920929
+   ],
+   "tris": 12,
+   "color": [
+    0.3271,
+    0.1624,
+    0.5035
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadL_Dark",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.8499999046325684,
+    0.00625002384185791
+   ],
+   "s": [
+    1.2999999523162842,
+    0.8249998092651367,
+    1.1875
+   ],
+   "tris": 116,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadL_Glow",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.384374976158142,
+    3.885937452316284,
+    0.10312500596046448
+   ],
+   "s": [
+    1.1437499523162842,
+    0.8468747138977051,
+    0.956250011920929
+   ],
+   "tris": 180,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadR_Accent",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.5386247634887695,
+    4.317440509796143,
+    -0.1539577692747116
+   ],
+   "s": [
+    0.9478278160095215,
+    0.6294698715209961,
+    0.45643356442451477
+   ],
+   "tris": 24,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadR_Body",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.856250047683716,
+    -0.0
+   ],
+   "s": [
+    1.25,
+    0.7125000953674316,
+    1.125
+   ],
+   "tris": 24,
+   "color": [
+    0.545098,
+    0.270588,
+    0.839216
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadR_Paint2_Body",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    4.275000095367432,
+    -0.0
+   ],
+   "s": [
+    0.482962965965271,
+    0.03125,
+    0.4829629063606262
+   ],
+   "tris": 44,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadR_Paint3_Body",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.2999999523162842,
+    3.9624998569488525,
+    -0.0
+   ],
+   "s": [
+    1.0500000715255737,
+    0.22499990463256836,
+    0.925000011920929
+   ],
+   "tris": 12,
+   "color": [
+    0.3271,
+    0.1624,
+    0.5035
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadR_Dark",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.8499999046325684,
+    0.00625002384185791
+   ],
+   "s": [
+    1.2999999523162842,
+    0.8249998092651367,
+    1.1875
+   ],
+   "tris": 116,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_epic_PadR_Glow",
+   "item": "storage_hdd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.384374976158142,
+    3.885937452316284,
+    0.10312500596046448
+   ],
+   "s": [
+    1.1437499523162842,
+    0.8468747138977051,
+    0.956250011920929
+   ],
+   "tris": 180,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_hdd_rare_PadL_Accent",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    4.074999809265137,
+    -0.0
+   ],
+   "s": [
+    0.5312306880950928,
+    0.03749990463256836,
+    0.5312307476997375
+   ],
+   "tris": 96,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadL_Body",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2874999046325684,
+    3.75,
+    -0.0
+   ],
+   "s": [
+    1.024999976158142,
+    0.5,
+    1.024999976158142
+   ],
+   "tris": 28,
+   "color": [
+    0.184314,
+    0.498039,
+    0.819608
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadL_Paint2_Body",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    3.75,
+    0.0031249821186065674
+   ],
+   "s": [
+    1.0750000476837158,
+    0.5,
+    1.0812499523162842
+   ],
+   "tris": 92,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadL_Paint3_Body",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.2874999046325684,
+    4.037499904632568,
+    -0.0
+   ],
+   "s": [
+    0.7749999761581421,
+    0.07499980926513672,
+    0.7749999761581421
+   ],
+   "tris": 28,
+   "color": [
+    0.1106,
+    0.2988,
+    0.4918
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadL_Dark",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.287500023841858,
+    4.003236770629883,
+    0.02310660481452942
+   ],
+   "s": [
+    1.020073413848877,
+    1.1314735412597656,
+    1.0662868022918701
+   ],
+   "tris": 252,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadL_Glow",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.453125,
+    4.0625,
+    0.09062498807907104
+   ],
+   "s": [
+    0.5062499046325684,
+    1.1999998092651367,
+    0.9312499761581421
+   ],
+   "tris": 60,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadR_Accent",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    4.074999809265137,
+    -0.0
+   ],
+   "s": [
+    0.5312306880950928,
+    0.03749990463256836,
+    0.5312307476997375
+   ],
+   "tris": 96,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadR_Body",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2874999046325684,
+    3.75,
+    -0.0
+   ],
+   "s": [
+    1.024999976158142,
+    0.5,
+    1.024999976158142
+   ],
+   "tris": 28,
+   "color": [
+    0.184314,
+    0.498039,
+    0.819608
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadR_Paint2_Body",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    3.75,
+    0.0031249821186065674
+   ],
+   "s": [
+    1.0750000476837158,
+    0.5,
+    1.0812499523162842
+   ],
+   "tris": 92,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadR_Paint3_Body",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.2874999046325684,
+    4.037499904632568,
+    -0.0
+   ],
+   "s": [
+    0.7749999761581421,
+    0.07499980926513672,
+    0.7749999761581421
+   ],
+   "tris": 28,
+   "color": [
+    0.1106,
+    0.2988,
+    0.4918
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadR_Dark",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.287500023841858,
+    4.003236770629883,
+    0.02310660481452942
+   ],
+   "s": [
+    1.020073413848877,
+    1.1314735412597656,
+    1.0662868022918701
+   ],
+   "tris": 252,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_rare_PadR_Glow",
+   "item": "storage_hdd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.453125,
+    4.0625,
+    0.09062498807907104
+   ],
+   "s": [
+    0.5062499046325684,
+    1.1999998092651367,
+    0.9312499761581421
+   ],
+   "tris": 60,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadL_Accent",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    2.0687499046325684,
+    3.4437499046325684,
+    -0.0
+   ],
+   "s": [
+    0.03750014305114746,
+    0.11249995231628418,
+    0.9750000238418579
+   ],
+   "tris": 8,
+   "color": [
+    0.24705882352941178,
+    0.6392156862745098,
+    0.30196078431372547
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadL_Body",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.399999976158142,
+    3.7750000953674316,
+    -0.0
+   ],
+   "s": [
+    1.2999999523162842,
+    0.7749998569488525,
+    1.0750000476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.247059,
+    0.639216,
+    0.301961
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadL_Paint2_Body",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4312500953674316,
+    3.7874999046325684,
+    -0.0
+   ],
+   "s": [
+    0.5375000238418579,
+    0.375,
+    1.024999976158142
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadL_Dark",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2062499523162842,
+    3.8375000953674316,
+    -0.0
+   ],
+   "s": [
+    0.9125000238418579,
+    0.8000001907348633,
+    0.824999988079071
+   ],
+   "tris": 36,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadL_Glow",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.696874976158142,
+    3.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.01874995231628418,
+    0.02499985694885254,
+    0.75
+   ],
+   "tris": 12,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadR_Accent",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -2.0687499046325684,
+    3.4437499046325684,
+    -0.0
+   ],
+   "s": [
+    0.03750014305114746,
+    0.11249995231628418,
+    0.9750000238418579
+   ],
+   "tris": 8,
+   "color": [
+    0.24705882352941178,
+    0.6392156862745098,
+    0.30196078431372547
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadR_Body",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.399999976158142,
+    3.7750000953674316,
+    -0.0
+   ],
+   "s": [
+    1.2999999523162842,
+    0.7749998569488525,
+    1.0750000476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.247059,
+    0.639216,
+    0.301961
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadR_Paint2_Body",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4312500953674316,
+    3.7874999046325684,
+    -0.0
+   ],
+   "s": [
+    0.5375000238418579,
+    0.375,
+    1.024999976158142
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadR_Dark",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2062499523162842,
+    3.8375000953674316,
+    -0.0
+   ],
+   "s": [
+    0.9125000238418579,
+    0.8000001907348633,
+    0.824999988079071
+   ],
+   "tris": 36,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_hdd_uncommon_PadR_Glow",
+   "item": "storage_hdd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.696874976158142,
+    3.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    0.01874995231628418,
+    0.02499985694885254,
+    0.75
+   ],
+   "tris": 12,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_m2_epic_PadL_Body",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.28125,
+    4.03125,
+    -0.06875000894069672
+   ],
+   "s": [
+    0.9375,
+    1.0625,
+    0.9375
+   ],
+   "tris": 52,
+   "color": [
+    0.545098,
+    0.270588,
+    0.839216
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadL_Paint2_Body",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4874999523162842,
+    4.087500095367432,
+    -0.08125001192092896
+   ],
+   "s": [
+    0.08749997615814209,
+    0.7000000476837158,
+    0.9125000238418579
+   ],
+   "tris": 8,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadL_Dark",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    3.5625,
+    -0.0
+   ],
+   "s": [
+    0.9375,
+    0.25,
+    0.824999988079071
+   ],
+   "tris": 48,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadL_Glow",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.3126388788223267,
+    3.981250047683716,
+    -0.05625000596046448
+   ],
+   "s": [
+    0.787222146987915,
+    1.0374999046325684,
+    0.887499988079071
+   ],
+   "tris": 172,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadR_Body",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.28125,
+    4.03125,
+    -0.06875000894069672
+   ],
+   "s": [
+    0.9375,
+    1.0625,
+    0.9375
+   ],
+   "tris": 52,
+   "color": [
+    0.545098,
+    0.270588,
+    0.839216
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadR_Paint2_Body",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4874999523162842,
+    4.087500095367432,
+    -0.08125001192092896
+   ],
+   "s": [
+    0.08749997615814209,
+    0.7000000476837158,
+    0.9125000238418579
+   ],
+   "tris": 8,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadR_Dark",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    3.5625,
+    -0.0
+   ],
+   "s": [
+    0.9375,
+    0.25,
+    0.824999988079071
+   ],
+   "tris": 48,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_epic_PadR_Glow",
+   "item": "storage_m2_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.3126388788223267,
+    3.981250047683716,
+    -0.05625000596046448
+   ],
+   "s": [
+    0.787222146987915,
+    1.0374999046325684,
+    0.887499988079071
+   ],
+   "tris": 172,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_m2_legendary_PadL_Accent",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.9039790630340576,
+    3.8428051471710205,
+    -0.06830214709043503
+   ],
+   "s": [
+    0.3637351989746094,
+    0.45695066452026367,
+    0.25227636098861694
+   ],
+   "tris": 12,
+   "color": [
+    0.8784313725490196,
+    0.6392156862745098,
+    0.22745098039215686
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadL_Body",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2937500476837158,
+    3.9405555725097656,
+    -0.0
+   ],
+   "s": [
+    1.162500023841858,
+    0.8811111450195312,
+    1.024999976158142
+   ],
+   "tris": 80,
+   "color": [
+    0.878431,
+    0.639216,
+    0.227451
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadL_Paint2_Body",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2937500476837158,
+    3.9124999046325684,
+    -0.0
+   ],
+   "s": [
+    0.9624999761581421,
+    0.07500004768371582,
+    0.824999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadL_Paint3_Body",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.2937500476837158,
+    4.165555477142334,
+    -0.06875000149011612
+   ],
+   "s": [
+    0.7624999284744263,
+    0.43111109733581543,
+    0.612500011920929
+   ],
+   "tris": 36,
+   "color": [
+    0.5271,
+    0.3835,
+    0.1365
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadL_Dark",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2937500476837158,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.212499976158142,
+    0.23749995231628418,
+    1.0750000476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadL_Glow",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.310009241104126,
+    4.09375,
+    -0.0
+   ],
+   "s": [
+    1.1674814224243164,
+    1.2624998092651367,
+    1.134962797164917
+   ],
+   "tris": 198,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadR_Accent",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.9039790630340576,
+    3.8428051471710205,
+    -0.06830214709043503
+   ],
+   "s": [
+    0.3637351989746094,
+    0.45695066452026367,
+    0.25227636098861694
+   ],
+   "tris": 12,
+   "color": [
+    0.8784313725490196,
+    0.6392156862745098,
+    0.22745098039215686
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadR_Body",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2937500476837158,
+    3.9405555725097656,
+    -0.0
+   ],
+   "s": [
+    1.162500023841858,
+    0.8811111450195312,
+    1.024999976158142
+   ],
+   "tris": 80,
+   "color": [
+    0.878431,
+    0.639216,
+    0.227451
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadR_Paint2_Body",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2937500476837158,
+    3.9124999046325684,
+    -0.0
+   ],
+   "s": [
+    0.9624999761581421,
+    0.07500004768371582,
+    0.824999988079071
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadR_Paint3_Body",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.2937500476837158,
+    4.165555477142334,
+    -0.06875000149011612
+   ],
+   "s": [
+    0.7624999284744263,
+    0.43111109733581543,
+    0.612500011920929
+   ],
+   "tris": 36,
+   "color": [
+    0.5271,
+    0.3835,
+    0.1365
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadR_Dark",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2937500476837158,
+    3.5562500953674316,
+    -0.0
+   ],
+   "s": [
+    1.212499976158142,
+    0.23749995231628418,
+    1.0750000476837158
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_m2_legendary_PadR_Glow",
+   "item": "storage_m2_legendary",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.310009241104126,
+    4.09375,
+    -0.0
+   ],
+   "s": [
+    1.1674814224243164,
+    1.2624998092651367,
+    1.134962797164917
+   ],
+   "tris": 198,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 4,
+   "rarity": "Legendary"
+  },
+  {
+   "name": "storage_ssd_common_PadL_Body",
+   "item": "storage_ssd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.350000023841858,
+    3.706249952316284,
+    0.037500008940696716
+   ],
+   "s": [
+    1.1749999523162842,
+    0.46250009536743164,
+    1.0
+   ],
+   "tris": 18,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ssd_common_PadL_Paint2_Body",
+   "item": "storage_ssd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.3624999523162842,
+    3.7874999046325684,
+    0.04999999701976776
+   ],
+   "s": [
+    1.100000023841858,
+    0.33749985694885254,
+    0.3499999940395355
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ssd_common_PadL_Dark",
+   "item": "storage_ssd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.34375,
+    3.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    1.2125000953674316,
+    0.07500004768371582,
+    0.875
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ssd_common_PadR_Body",
+   "item": "storage_ssd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.350000023841858,
+    3.706249952316284,
+    0.037500008940696716
+   ],
+   "s": [
+    1.1749999523162842,
+    0.46250009536743164,
+    1.0
+   ],
+   "tris": 18,
+   "color": [
+    0.541176,
+    0.568627,
+    0.611765
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ssd_common_PadR_Paint2_Body",
+   "item": "storage_ssd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.3624999523162842,
+    3.7874999046325684,
+    0.04999999701976776
+   ],
+   "s": [
+    1.100000023841858,
+    0.33749985694885254,
+    0.3499999940395355
+   ],
+   "tris": 12,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ssd_common_PadR_Dark",
+   "item": "storage_ssd_common",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.34375,
+    3.4749999046325684,
+    -0.0
+   ],
+   "s": [
+    1.2125000953674316,
+    0.07500004768371582,
+    0.875
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 0,
+   "rarity": "Common"
+  },
+  {
+   "name": "storage_ssd_epic_PadL_Accent",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.4529696702957153,
+    3.9416093826293945,
+    -0.050218015909194946
+   ],
+   "s": [
+    0.9850659370422363,
+    0.8542816638946533,
+    0.6629360318183899
+   ],
+   "tris": 104,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadL_Body",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3624999523162842,
+    3.75,
+    -0.0
+   ],
+   "s": [
+    1.274999976158142,
+    0.75,
+    1.125
+   ],
+   "tris": 12,
+   "color": [
+    0.545098,
+    0.270588,
+    0.839216
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadL_Paint2_Body",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.443750023841858,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.2374999523162842,
+    0.9499998092651367,
+    1.0750000476837158
+   ],
+   "tris": 20,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadL_Paint3_Body",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.125,
+    4.268750190734863,
+    -0.07500000298023224
+   ],
+   "s": [
+    0.5499999523162842,
+    0.33750009536743164,
+    0.7250000238418579
+   ],
+   "tris": 12,
+   "color": [
+    0.3271,
+    0.1624,
+    0.5035
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadL_Dark",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.25,
+    3.9134840965270996,
+    -0.0
+   ],
+   "s": [
+    0.8250000476837158,
+    0.9519681930541992,
+    0.824999988079071
+   ],
+   "tris": 136,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadL_Glow",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.290624976158142,
+    3.799999952316284,
+    -0.0
+   ],
+   "s": [
+    0.8312499523162842,
+    0.6749997138977051,
+    0.75
+   ],
+   "tris": 24,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadR_Accent",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.4529696702957153,
+    3.9416093826293945,
+    -0.050218015909194946
+   ],
+   "s": [
+    0.9850659370422363,
+    0.8542816638946533,
+    0.6629360318183899
+   ],
+   "tris": 104,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadR_Body",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3624999523162842,
+    3.75,
+    -0.0
+   ],
+   "s": [
+    1.274999976158142,
+    0.75,
+    1.125
+   ],
+   "tris": 12,
+   "color": [
+    0.545098,
+    0.270588,
+    0.839216
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadR_Paint2_Body",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.443750023841858,
+    3.8499999046325684,
+    -0.0
+   ],
+   "s": [
+    1.2374999523162842,
+    0.9499998092651367,
+    1.0750000476837158
+   ],
+   "tris": 20,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadR_Paint3_Body",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.125,
+    4.268750190734863,
+    -0.07500000298023224
+   ],
+   "s": [
+    0.5499999523162842,
+    0.33750009536743164,
+    0.7250000238418579
+   ],
+   "tris": 12,
+   "color": [
+    0.3271,
+    0.1624,
+    0.5035
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadR_Dark",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.25,
+    3.9134840965270996,
+    -0.0
+   ],
+   "s": [
+    0.8250000476837158,
+    0.9519681930541992,
+    0.824999988079071
+   ],
+   "tris": 136,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_epic_PadR_Glow",
+   "item": "storage_ssd_epic",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.290624976158142,
+    3.799999952316284,
+    -0.0
+   ],
+   "s": [
+    0.8312499523162842,
+    0.6749997138977051,
+    0.75
+   ],
+   "tris": 24,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "storage_ssd_rare_PadL_Accent",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.15625,
+    4.168749809265137,
+    0.38749998807907104
+   ],
+   "s": [
+    0.1501305103302002,
+    0.1501307487487793,
+    0.03125
+   ],
+   "tris": 96,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadL_Body",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.7562499046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.4375,
+    0.925000011920929
+   ],
+   "tris": 24,
+   "color": [
+    0.184314,
+    0.498039,
+    0.819608
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadL_Paint2_Body",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.306249976158142,
+    3.8937501907348633,
+    -0.0
+   ],
+   "s": [
+    0.9375,
+    0.4375002384185791,
+    0.8500000238418579
+   ],
+   "tris": 24,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadL_Dark",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.2374999523162842,
+    3.8375000953674316,
+    -0.0
+   ],
+   "s": [
+    0.8500000238418579,
+    0.8000001907348633,
+    0.824999988079071
+   ],
+   "tris": 48,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadL_Glow",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.4081530570983887,
+    3.838721990585327,
+    0.012500002980232239
+   ],
+   "s": [
+    0.5961939096450806,
+    0.752443790435791,
+    0.7749999761581421
+   ],
+   "tris": 40,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadR_Accent",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.15625,
+    4.168749809265137,
+    0.38749998807907104
+   ],
+   "s": [
+    0.1501305103302002,
+    0.1501307487487793,
+    0.03125
+   ],
+   "tris": 96,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadR_Body",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.7562499046325684,
+    -0.0
+   ],
+   "s": [
+    1.0750000476837158,
+    0.4375,
+    0.925000011920929
+   ],
+   "tris": 24,
+   "color": [
+    0.184314,
+    0.498039,
+    0.819608
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadR_Paint2_Body",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.306249976158142,
+    3.8937501907348633,
+    -0.0
+   ],
+   "s": [
+    0.9375,
+    0.4375002384185791,
+    0.8500000238418579
+   ],
+   "tris": 24,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadR_Dark",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.2374999523162842,
+    3.8375000953674316,
+    -0.0
+   ],
+   "s": [
+    0.8500000238418579,
+    0.8000001907348633,
+    0.824999988079071
+   ],
+   "tris": 48,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_rare_PadR_Glow",
+   "item": "storage_ssd_rare",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.4081530570983887,
+    3.838721990585327,
+    0.012500002980232239
+   ],
+   "s": [
+    0.5961939096450806,
+    0.752443790435791,
+    0.7749999761581421
+   ],
+   "tris": 40,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadL_Body",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.28125,
+    4.0,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    1.0,
+    0.875
+   ],
+   "tris": 56,
+   "color": [
+    0.247059,
+    0.639216,
+    0.301961
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadL_Paint2_Body",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.28125,
+    3.956249952316284,
+    0.17499999701976776
+   ],
+   "s": [
+    0.21250009536743164,
+    0.33750009536743164,
+    0.22499999403953552
+   ],
+   "tris": 6,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadL_Dark",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.28125,
+    3.53125,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.1875,
+    0.925000011920929
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadL_Glow",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.4375,
+    3.856250047683716,
+    -0.0
+   ],
+   "s": [
+    0.5374999046325684,
+    0.7874999046325684,
+    0.75
+   ],
+   "tris": 36,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadR_Body",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.28125,
+    4.0,
+    -0.0
+   ],
+   "s": [
+    1.0125000476837158,
+    1.0,
+    0.875
+   ],
+   "tris": 56,
+   "color": [
+    0.247059,
+    0.639216,
+    0.301961
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadR_Paint2_Body",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.28125,
+    3.956249952316284,
+    0.17499999701976776
+   ],
+   "s": [
+    0.21250009536743164,
+    0.33750009536743164,
+    0.22499999403953552
+   ],
+   "tris": 6,
+   "color": [
+    0.93,
+    0.91,
+    0.86
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadR_Dark",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.28125,
+    3.53125,
+    -0.0
+   ],
+   "s": [
+    1.0625,
+    0.1875,
+    0.925000011920929
+   ],
+   "tris": 24,
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  },
+  {
+   "name": "storage_ssd_uncommon_PadR_Glow",
+   "item": "storage_ssd_uncommon",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.4375,
+    3.856250047683716,
+    -0.0
+   ],
+   "s": [
+    0.5374999046325684,
+    0.7874999046325684,
+    0.75
+   ],
+   "tris": 36,
+   "color": [
+    0.43529411764705883,
+    0.9019607843137255,
+    1.0
+   ],
+   "rank": 1,
+   "rarity": "Uncommon"
+  }
+ ]
+}
