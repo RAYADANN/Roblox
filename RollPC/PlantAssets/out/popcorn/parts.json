@@ -1,0 +1,2312 @@
+{
+ "theme": "popcorn",
+ "core_concept": "seed",
+ "plant": true,
+ "colors": {
+  "Body": [
+   1.0,
+   0.95,
+   0.8
+  ],
+  "Body2": [
+   0.3,
+   0.66,
+   0.22
+  ],
+  "Body3": [
+   1.0,
+   0.8,
+   0.18
+  ],
+  "Body4": [
+   0.9,
+   0.1,
+   0.14
+  ],
+  "Dark": [
+   0.12,
+   0.06,
+   0.04
+  ],
+  "Ring1": [
+   1.0,
+   0.95,
+   0.8
+  ],
+  "Ring2": [
+   0.9,
+   0.1,
+   0.14
+  ]
+ },
+ "slot_colors": {
+  "legs": {
+   "Body": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "Body2": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "Body3": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "Body4": [
+    1.0,
+    0.8,
+    0.18
+   ]
+  },
+  "torso": {
+   "Body": [
+    0.9,
+    0.7,
+    0.3
+   ],
+   "Body2": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "Body3": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "Body4": [
+    0.9,
+    0.1,
+    0.14
+   ]
+  },
+  "arms": {
+   "Body": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "Body2": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "Body3": [
+    0.9,
+    0.7,
+    0.3
+   ],
+   "Body4": [
+    0.9,
+    0.1,
+    0.14
+   ]
+  },
+  "shoulders": {
+   "Body": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "Body2": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "Body3": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "Body4": [
+    0.98,
+    0.58,
+    0.1
+   ]
+  },
+  "reactor": {
+   "Body": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "Body2": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "Body3": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "Body4": [
+    1.0,
+    0.8,
+    0.18
+   ]
+  },
+  "wings": {
+   "Body": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "Body2": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "Body3": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "Body4": [
+    0.9,
+    0.1,
+    0.14
+   ]
+  },
+  "core": {
+   "Body": [
+    0.98,
+    0.58,
+    0.1
+   ],
+   "Body2": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "Body3": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "Body4": [
+    0.9,
+    0.1,
+    0.14
+   ]
+  }
+ },
+ "items": {
+  "gpu_popcorn": {
+   "cat": "gpu",
+   "slot": "legs",
+   "plant": "pot",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f",
+   "pivot": {
+    "L": [
+     0.4,
+     1.8,
+     0.0
+    ],
+    "R": [
+     -0.4,
+     1.8,
+     0.0
+    ]
+   }
+  },
+  "motherboard_popcorn": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "plant": "stem",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f"
+  },
+  "cpu_popcorn": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f"
+  },
+  "ram_popcorn": {
+   "cat": "ram",
+   "slot": "arms",
+   "plant": "leaves",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f",
+   "pivot": {
+    "L": [
+     0.125,
+     3.375,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.375,
+     0.0
+    ]
+   }
+  },
+  "storage_popcorn": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "plant": "fruits",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f",
+   "pivot": {
+    "L": [
+     0.125,
+     3.719,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.719,
+     0.0
+    ]
+   }
+  },
+  "psu_popcorn": {
+   "cat": "psu",
+   "slot": "reactor",
+   "plant": "frond",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f"
+  },
+  "cooling_popcorn": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f",
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "case_popcorn": {
+   "cat": "case",
+   "slot": "core",
+   "plant": "seed",
+   "rank": 23,
+   "rarity": "Meltdown",
+   "tint": "#ff6a1f"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_popcorn_ArmL_Accent",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2732601165771484,
+    3.1604065895080566,
+    0.03309980034828186
+   ],
+   "s": [
+    0.6398981809616089,
+    0.4853334426879883,
+    0.13519389927387238
+   ],
+   "tris": 24,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmL_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.0094016790390015,
+    3.288590431213379,
+    -0.1607721745967865
+   ],
+   "s": [
+    1.8827778100967407,
+    0.5491669178009033,
+    1.1348414421081543
+   ],
+   "tris": 204,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmL_Paint2_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.0655577182769775,
+    3.402538299560547,
+    -0.09357623755931854
+   ],
+   "s": [
+    1.295440673828125,
+    0.40089845657348633,
+    0.8598529100418091
+   ],
+   "tris": 256,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmL_Paint3_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.0537265539169312,
+    3.3753981590270996,
+    -0.12196147441864014
+   ],
+   "s": [
+    1.2830870151519775,
+    0.47773075103759766,
+    0.742913544178009
+   ],
+   "tris": 272,
+   "color": [
+    0.9,
+    0.7,
+    0.3
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmL_Paint4_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.7453291416168213,
+    3.1120846271514893,
+    -0.5151708722114563
+   ],
+   "s": [
+    0.26442575454711914,
+    0.15413713455200195,
+    0.19262418150901794
+   ],
+   "tris": 12,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmL_Glow",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.9455713629722595,
+    3.2884092330932617,
+    0.1090785562992096
+   ],
+   "s": [
+    1.4286426305770874,
+    0.5481812953948975,
+    0.3588988184928894
+   ],
+   "tris": 76,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmR_Accent",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2732601165771484,
+    3.1604065895080566,
+    0.03309980034828186
+   ],
+   "s": [
+    0.6398981809616089,
+    0.4853334426879883,
+    0.13519389927387238
+   ],
+   "tris": 24,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmR_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.0094016790390015,
+    3.288590431213379,
+    -0.1607721745967865
+   ],
+   "s": [
+    1.8827778100967407,
+    0.5491669178009033,
+    1.1348414421081543
+   ],
+   "tris": 204,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmR_Paint2_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.0655577182769775,
+    3.402538299560547,
+    -0.09357623755931854
+   ],
+   "s": [
+    1.295440673828125,
+    0.40089845657348633,
+    0.8598529100418091
+   ],
+   "tris": 256,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmR_Paint3_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.0537265539169312,
+    3.3753981590270996,
+    -0.12196147441864014
+   ],
+   "s": [
+    1.2830870151519775,
+    0.47773075103759766,
+    0.742913544178009
+   ],
+   "tris": 272,
+   "color": [
+    0.9,
+    0.7,
+    0.3
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmR_Paint4_Body",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.7453291416168213,
+    3.1120846271514893,
+    -0.5151708722114563
+   ],
+   "s": [
+    0.26442575454711914,
+    0.15413713455200195,
+    0.19262418150901794
+   ],
+   "tris": 12,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "ram_popcorn_ArmR_Glow",
+   "item": "ram_popcorn",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.9455713629722595,
+    3.2884092330932617,
+    0.1090785562992096
+   ],
+   "s": [
+    1.4286426305770874,
+    0.5481812953948975,
+    0.3588988184928894
+   ],
+   "tris": 76,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Accent",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.01562635600566864,
+    1.9334697723388672,
+    0.5485676527023315
+   ],
+   "s": [
+    0.4450516402721405,
+    0.30856192111968994,
+    0.4955379366874695
+   ],
+   "tris": 32,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Body",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    1.796875,
+    0.512499988079071
+   ],
+   "s": [
+    0.5,
+    0.5625,
+    0.5
+   ],
+   "tris": 154,
+   "color": [
+    0.98,
+    0.58,
+    0.1
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Paint2_Body",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.014163389801979065,
+    2.161978244781494,
+    0.4887033700942993
+   ],
+   "s": [
+    0.3843575417995453,
+    0.2048041820526123,
+    0.3751765489578247
+   ],
+   "tris": 832,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Paint3_Body",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.006934702396392822,
+    2.1627707481384277,
+    0.512499988079071
+   ],
+   "s": [
+    0.388165682554245,
+    0.17554116249084473,
+    0.37429627776145935
+   ],
+   "tris": 204,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Paint4_Body",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    1.546875,
+    0.512499988079071
+   ],
+   "s": [
+    0.10392304509878159,
+    0.07500004768371582,
+    0.12000000476837158
+   ],
+   "tris": 48,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Dark",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    1.649999976158142,
+    0.5125000476837158
+   ],
+   "s": [
+    0.35800331830978394,
+    0.04375004768371582,
+    0.35800331830978394
+   ],
+   "tris": 28,
+   "color": [
+    0.12,
+    0.06,
+    0.04
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Glow",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -0.0018239840865135193,
+    1.9303724765777588,
+    0.5162218809127808
+   ],
+   "s": [
+    0.4754406213760376,
+    0.2987804412841797,
+    0.5630189776420593
+   ],
+   "tris": 80,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Ring1",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    -0.019221574068069458,
+    1.8630692958831787,
+    0.5126233100891113
+   ],
+   "s": [
+    0.8565651774406433,
+    0.826050877571106,
+    0.15908271074295044
+   ],
+   "tris": 1120,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "case_popcorn_Ring2",
+   "item": "case_popcorn",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring2",
+   "side": "",
+   "c": [
+    0.007609575986862183,
+    1.8434021472930908,
+    0.5141373872756958
+   ],
+   "s": [
+    0.8705199360847473,
+    0.8838368654251099,
+    0.15259963274002075
+   ],
+   "tris": 800,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cpu_popcorn_Accent",
+   "item": "cpu_popcorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    -0.22421878576278687,
+    4.732396602630615,
+    -0.0
+   ],
+   "s": [
+    2.0634374618530273,
+    0.7264318466186523,
+    2.1479504108428955
+   ],
+   "tris": 56,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cpu_popcorn_Body",
+   "item": "cpu_popcorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    -0.005375862121582031,
+    4.577528953552246,
+    0.08395406603813171
+   ],
+   "s": [
+    2.1870696544647217,
+    0.9925570487976074,
+    1.1427409648895264
+   ],
+   "tris": 2676,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cpu_popcorn_Paint2_Body",
+   "item": "cpu_popcorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -3.853440284729004e-05,
+    3.942951202392578,
+    0.000134199857711792
+   ],
+   "s": [
+    1.1315069198608398,
+    0.3984029293060303,
+    1.1157035827636719
+   ],
+   "tris": 196,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cpu_popcorn_Paint3_Body",
+   "item": "cpu_popcorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.5630035400390625,
+    -0.2653423547744751
+   ],
+   "s": [
+    2.195936918258667,
+    0.9642009735107422,
+    1.926300048828125
+   ],
+   "tris": 708,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cpu_popcorn_Paint4_Body",
+   "item": "cpu_popcorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.561652183532715,
+    0.2802150547504425
+   ],
+   "s": [
+    2.195936918258667,
+    0.4528384208679199,
+    1.896554708480835
+   ],
+   "tris": 24,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cpu_popcorn_Glow",
+   "item": "cpu_popcorn",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.20609378814697266,
+    4.736152648925781,
+    -0.0
+   ],
+   "s": [
+    2.0996875762939453,
+    0.7339444160461426,
+    2.1479504108428955
+   ],
+   "tris": 664,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Accent",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    0.6890391111373901,
+    1.8250000476837158,
+    -0.0
+   ],
+   "s": [
+    0.053003013134002686,
+    0.08749997615814209,
+    0.9141216278076172
+   ],
+   "tris": 16,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.41875001788139343,
+    0.7999999523162842,
+    -0.0
+   ],
+   "s": [
+    0.8375000357627869,
+    1.5999999046325684,
+    1.6750000715255737
+   ],
+   "tris": 48,
+   "color": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Paint2_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.45000001788139343,
+    0.9832248687744141,
+    -0.0
+   ],
+   "s": [
+    0.9000000357627869,
+    1.5335502624511719,
+    1.8000000715255737
+   ],
+   "tris": 108,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Paint3_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.36373984813690186,
+    1.7368040084838867,
+    -0.050519466400146484
+   ],
+   "s": [
+    0.5961053371429443,
+    0.27307212352752686,
+    0.958375096321106
+   ],
+   "tris": 848,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Paint4_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.46864718198776245,
+    1.2720928192138672,
+    0.10843303799629211
+   ],
+   "s": [
+    0.5806227922439575,
+    1.165590763092041,
+    1.050912857055664
+   ],
+   "tris": 232,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Dark",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.3812500238418579,
+    1.5499999523162842,
+    -0.0
+   ],
+   "s": [
+    0.7625000476837158,
+    0.2250000238418579,
+    1.5250000953674316
+   ],
+   "tris": 24,
+   "color": [
+    0.12,
+    0.06,
+    0.04
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegL_Glow",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.4519679844379425,
+    0.981249988079071,
+    -0.0
+   ],
+   "s": [
+    0.903935968875885,
+    1.774999976158142,
+    1.684622883796692
+   ],
+   "tris": 144,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Accent",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -0.6890391111373901,
+    1.8250000476837158,
+    -0.0
+   ],
+   "s": [
+    0.053003013134002686,
+    0.08749997615814209,
+    0.9141216278076172
+   ],
+   "tris": 16,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.41875001788139343,
+    0.7999999523162842,
+    -0.0
+   ],
+   "s": [
+    0.8375000357627869,
+    1.5999999046325684,
+    1.6750000715255737
+   ],
+   "tris": 48,
+   "color": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Paint2_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.45000001788139343,
+    0.9832248687744141,
+    -0.0
+   ],
+   "s": [
+    0.9000000357627869,
+    1.5335502624511719,
+    1.8000000715255737
+   ],
+   "tris": 108,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Paint3_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.36373984813690186,
+    1.7368040084838867,
+    -0.050519466400146484
+   ],
+   "s": [
+    0.5961053371429443,
+    0.27307212352752686,
+    0.958375096321106
+   ],
+   "tris": 848,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Paint4_Body",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.46864718198776245,
+    1.2720928192138672,
+    0.10843303799629211
+   ],
+   "s": [
+    0.5806227922439575,
+    1.165590763092041,
+    1.050912857055664
+   ],
+   "tris": 232,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Dark",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.3812500238418579,
+    1.5499999523162842,
+    -0.0
+   ],
+   "s": [
+    0.7625000476837158,
+    0.2250000238418579,
+    1.5250000953674316
+   ],
+   "tris": 24,
+   "color": [
+    0.12,
+    0.06,
+    0.04
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "gpu_popcorn_LegR_Glow",
+   "item": "gpu_popcorn",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.4519679844379425,
+    0.981249988079071,
+    -0.0
+   ],
+   "s": [
+    0.903935968875885,
+    1.774999976158142,
+    1.684622883796692
+   ],
+   "tris": 144,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Accent",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    -0.11995674669742584,
+    3.5625,
+    -0.90625
+   ],
+   "s": [
+    0.8750865459442139,
+    0.9801521301269531,
+    0.05250006914138794
+   ],
+   "tris": 24,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Body",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.40946102142334,
+    -0.47187498211860657
+   ],
+   "s": [
+    1.0062429904937744,
+    1.3060779571533203,
+    0.5937499403953552
+   ],
+   "tris": 84,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Paint2_Body",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    3.3446834087371826,
+    -0.7250000238418579
+   ],
+   "s": [
+    0.8431493043899536,
+    1.153327465057373,
+    0.1124998927116394
+   ],
+   "tris": 68,
+   "color": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Paint3_Body",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.011837124824523926,
+    3.9683780670166016,
+    -0.7676620483398438
+   ],
+   "s": [
+    1.2301775217056274,
+    0.549551248550415,
+    0.27779555320739746
+   ],
+   "tris": 1000,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Paint4_Body",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    -0.029900193214416504,
+    3.414702892303467,
+    -0.7715331315994263
+   ],
+   "s": [
+    1.208470106124878,
+    1.6281986236572266,
+    0.2319338321685791
+   ],
+   "tris": 272,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Dark",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.6312500238418579
+   ],
+   "s": [
+    0.22500000894069672,
+    0.3125,
+    0.037499964237213135
+   ],
+   "tris": 12,
+   "color": [
+    0.12,
+    0.06,
+    0.04
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "psu_popcorn_Glow",
+   "item": "psu_popcorn",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.11995674669742584,
+    3.3887882232666016,
+    -0.8875000476837158
+   ],
+   "s": [
+    0.8750865459442139,
+    1.327575922012329,
+    0.10271412134170532
+   ],
+   "tris": 64,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadL_Accent",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.0136409997940063,
+    3.4599127769470215,
+    0.03107544779777527
+   ],
+   "s": [
+    0.3963736891746521,
+    0.25966525077819824,
+    0.6070137023925781
+   ],
+   "tris": 24,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadL_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.1593749523162842,
+    3.730914354324341,
+    0.003125004470348358
+   ],
+   "s": [
+    0.9937500357627869,
+    0.6631712913513184,
+    0.3062499761581421
+   ],
+   "tris": 416,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadL_Paint2_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.873664379119873,
+    3.9343738555908203,
+    -0.018865816295146942
+   ],
+   "s": [
+    1.6195704936981201,
+    0.5812475681304932,
+    0.3428539037704468
+   ],
+   "tris": 204,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadL_Paint3_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.1654326915740967,
+    3.4798097610473633,
+    0.00391046330332756
+   ],
+   "s": [
+    0.8861199617385864,
+    0.2852766513824463,
+    0.1894427239894867
+   ],
+   "tris": 400,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadL_Paint4_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.162405252456665,
+    3.78125,
+    0.006155233830213547
+   ],
+   "s": [
+    0.9270849227905273,
+    0.5625,
+    0.23958483338356018
+   ],
+   "tris": 336,
+   "color": [
+    0.98,
+    0.58,
+    0.1
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadL_Glow",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.237187385559082,
+    3.5093045234680176,
+    0.1402500718832016
+   ],
+   "s": [
+    0.7713745832443237,
+    0.4686095714569092,
+    0.27797654271125793
+   ],
+   "tris": 104,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadR_Accent",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.0136409997940063,
+    3.4599127769470215,
+    0.03107544779777527
+   ],
+   "s": [
+    0.3963736891746521,
+    0.25966525077819824,
+    0.6070137023925781
+   ],
+   "tris": 24,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadR_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.1593749523162842,
+    3.730914354324341,
+    0.003125004470348358
+   ],
+   "s": [
+    0.9937500357627869,
+    0.6631712913513184,
+    0.3062499761581421
+   ],
+   "tris": 416,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadR_Paint2_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.873664379119873,
+    3.9343738555908203,
+    -0.018865816295146942
+   ],
+   "s": [
+    1.6195704936981201,
+    0.5812475681304932,
+    0.3428539037704468
+   ],
+   "tris": 204,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadR_Paint3_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.1654326915740967,
+    3.4798097610473633,
+    0.00391046330332756
+   ],
+   "s": [
+    0.8861199617385864,
+    0.2852766513824463,
+    0.1894427239894867
+   ],
+   "tris": 400,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadR_Paint4_Body",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.162405252456665,
+    3.78125,
+    0.006155233830213547
+   ],
+   "s": [
+    0.9270849227905273,
+    0.5625,
+    0.23958483338356018
+   ],
+   "tris": 336,
+   "color": [
+    0.98,
+    0.58,
+    0.1
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "storage_popcorn_PadR_Glow",
+   "item": "storage_popcorn",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.237187385559082,
+    3.5093045234680176,
+    0.1402500718832016
+   ],
+   "s": [
+    0.7713745832443237,
+    0.4686095714569092,
+    0.27797654271125793
+   ],
+   "tris": 104,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "motherboard_popcorn_Accent",
+   "item": "motherboard_popcorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    -0.023601308465003967,
+    3.0550246238708496,
+    0.07897070050239563
+   ],
+   "s": [
+    0.7327334880828857,
+    0.3717339038848877,
+    0.7690580487251282
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "motherboard_popcorn_Body",
+   "item": "motherboard_popcorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.6406257152557373,
+    -0.0
+   ],
+   "s": [
+    0.5820440649986267,
+    2.400001049041748,
+    0.5820440649986267
+   ],
+   "tris": 364,
+   "color": [
+    0.9,
+    0.7,
+    0.3
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "motherboard_popcorn_Paint2_Body",
+   "item": "motherboard_popcorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.012841880321502686,
+    2.8783576488494873,
+    0.08087794482707977
+   ],
+   "s": [
+    1.0473761558532715,
+    1.8432846069335938,
+    0.8621459007263184
+   ],
+   "tris": 92,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "motherboard_popcorn_Paint3_Body",
+   "item": "motherboard_popcorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.04361617565155029,
+    2.703125,
+    0.06470608711242676
+   ],
+   "s": [
+    0.5491721034049988,
+    1.5437499284744263,
+    0.5913519263267517
+   ],
+   "tris": 312,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "motherboard_popcorn_Paint4_Body",
+   "item": "motherboard_popcorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.2611883282661438,
+    2.775758743286133,
+    0.211625337600708
+   ],
+   "s": [
+    0.09117443859577179,
+    0.10500025749206543,
+    0.09586650133132935
+   ],
+   "tris": 40,
+   "color": [
+    0.9,
+    0.1,
+    0.14
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "motherboard_popcorn_Glow",
+   "item": "motherboard_popcorn",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.07543006539344788,
+    2.7375001907348633,
+    0.01812317967414856
+   ],
+   "s": [
+    0.7026438117027283,
+    1.9500004053115845,
+    1.0274183750152588
+   ],
+   "tris": 1060,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingL_Accent",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.6670501232147217,
+    3.6584811210632324,
+    -0.7264055013656616
+   ],
+   "s": [
+    0.45200467109680176,
+    0.7415726184844971,
+    0.5837940573692322
+   ],
+   "tris": 32,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingL_Body",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9820047616958618,
+    3.562499523162842,
+    -0.5635371208190918
+   ],
+   "s": [
+    1.9109907150268555,
+    1.8750007152557373,
+    0.9354257583618164
+   ],
+   "tris": 828,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingL_Paint2_Body",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.604580044746399,
+    3.5617265701293945,
+    -0.9177800416946411
+   ],
+   "s": [
+    0.9109804630279541,
+    2.1159136295318604,
+    0.5046115517616272
+   ],
+   "tris": 816,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingL_Paint3_Body",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3676083087921143,
+    3.5358123779296875,
+    -0.7929068803787231
+   ],
+   "s": [
+    1.262362003326416,
+    2.1267378330230713,
+    0.6602830290794373
+   ],
+   "tris": 312,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingL_Glow",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.107380986213684,
+    3.6571497917175293,
+    -0.9500224590301514
+   ],
+   "s": [
+    1.5272619724273682,
+    1.0620005130767822,
+    0.6242334842681885
+   ],
+   "tris": 132,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingR_Accent",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.6670501232147217,
+    3.6584811210632324,
+    -0.7264055013656616
+   ],
+   "s": [
+    0.45200467109680176,
+    0.7415726184844971,
+    0.5837940573692322
+   ],
+   "tris": 32,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingR_Body",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9820047616958618,
+    3.562499523162842,
+    -0.5635371208190918
+   ],
+   "s": [
+    1.9109907150268555,
+    1.8750007152557373,
+    0.9354257583618164
+   ],
+   "tris": 828,
+   "color": [
+    0.3,
+    0.66,
+    0.22
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingR_Paint2_Body",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.604580044746399,
+    3.5617265701293945,
+    -0.9177800416946411
+   ],
+   "s": [
+    0.9109804630279541,
+    2.1159136295318604,
+    0.5046115517616272
+   ],
+   "tris": 816,
+   "color": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingR_Paint3_Body",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3676083087921143,
+    3.5358123779296875,
+    -0.7929068803787231
+   ],
+   "s": [
+    1.262362003326416,
+    2.1267378330230713,
+    0.6602830290794373
+   ],
+   "tris": 312,
+   "color": [
+    1.0,
+    0.8,
+    0.18
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  },
+  {
+   "name": "cooling_popcorn_WingR_Glow",
+   "item": "cooling_popcorn",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.107380986213684,
+    3.6571497917175293,
+    -0.9500224590301514
+   ],
+   "s": [
+    1.5272619724273682,
+    1.0620005130767822,
+    0.6242334842681885
+   ],
+   "tris": 132,
+   "color": [
+    1.0,
+    0.41568627450980394,
+    0.12156862745098039
+   ],
+   "rank": 23,
+   "rarity": "Meltdown"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

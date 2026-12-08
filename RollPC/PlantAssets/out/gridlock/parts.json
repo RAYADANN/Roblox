@@ -1,0 +1,1964 @@
+{
+ "theme": "gridlock",
+ "core_concept": "seed",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.22,
+   0.6,
+   0.26
+  ],
+  "Body2": [
+   0.4,
+   0.76,
+   0.3
+  ],
+  "Body3": [
+   0.95,
+   0.95,
+   0.9
+  ],
+  "Body4": [
+   1.0,
+   0.42,
+   0.62
+  ],
+  "Dark": [
+   0.2,
+   0.13,
+   0.1
+  ]
+ },
+ "slot_colors": {
+  "legs": {
+   "Body": [
+    0.28,
+    0.4,
+    0.62
+   ],
+   "Body2": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "Body3": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "Body4": [
+    0.4,
+    0.54,
+    0.76
+   ]
+  },
+  "torso": {
+   "Body": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "Body2": [
+    0.48,
+    0.32,
+    0.18
+   ],
+   "Body3": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "Body4": [
+    0.4,
+    0.76,
+    0.3
+   ]
+  },
+  "head": {
+   "Body": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "Body2": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "Body3": [
+    0.15,
+    0.44,
+    0.22
+   ],
+   "Body4": [
+    1.0,
+    0.42,
+    0.62
+   ]
+  },
+  "shoulders": {
+   "Body": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "Body2": [
+    0.8,
+    0.22,
+    0.45
+   ],
+   "Body3": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "Body4": [
+    0.4,
+    0.76,
+    0.3
+   ]
+  },
+  "reactor": {
+   "Body": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "Body2": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "Body3": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "Body4": [
+    1.0,
+    0.42,
+    0.62
+   ]
+  },
+  "wings": {
+   "Body": [
+    0.15,
+    0.44,
+    0.22
+   ],
+   "Body2": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "Body3": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "Body4": [
+    1.0,
+    0.42,
+    0.62
+   ]
+  },
+  "core": {
+   "Body": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "Body2": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "Body3": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "Body4": [
+    1.0,
+    0.42,
+    0.62
+   ]
+  }
+ },
+ "items": {
+  "gpu_gridlock": {
+   "cat": "gpu",
+   "slot": "legs",
+   "plant": "pot",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.4,
+     1.8,
+     0.0
+    ],
+    "R": [
+     -0.4,
+     1.8,
+     0.0
+    ]
+   }
+  },
+  "motherboard_gridlock": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "plant": "stem",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "cpu_gridlock": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "ram_gridlock": {
+   "cat": "ram",
+   "slot": "arms",
+   "plant": "leaves",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.125,
+     3.375,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.375,
+     0.0
+    ]
+   }
+  },
+  "storage_gridlock": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "plant": "fruits",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.125,
+     3.719,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.719,
+     0.0
+    ]
+   }
+  },
+  "psu_gridlock": {
+   "cat": "psu",
+   "slot": "reactor",
+   "plant": "frond",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "cooling_gridlock": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "case_gridlock": {
+   "cat": "case",
+   "slot": "core",
+   "plant": "seed",
+   "rank": 6,
+   "rarity": "Cracked",
+   "tint": "#e5489a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_gridlock_ArmL_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9862392544746399,
+    3.3499999046325684,
+    0.09375
+   ],
+   "s": [
+    1.852521300315857,
+    1.3374996185302734,
+    0.699999988079071
+   ],
+   "tris": 324,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmL_Paint2_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.244985580444336,
+    3.3374998569488525,
+    0.09375
+   ],
+   "s": [
+    1.3350285291671753,
+    1.362499713897705,
+    0.699999988079071
+   ],
+   "tris": 288,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmL_Paint3_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.3249998092651367,
+    0.26249998807907104
+   ],
+   "s": [
+    0.05625009536743164,
+    0.05624985694885254,
+    0.05625000596046448
+   ],
+   "tris": 12,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmL_Paint4_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.5625,
+    3.3249998092651367,
+    0.19999998807907104
+   ],
+   "s": [
+    0.125,
+    0.1250002384185791,
+    0.1249999850988388
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmL_Glow",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.5625,
+    2.96875,
+    0.0937500074505806
+   ],
+   "s": [
+    0.6624999046325684,
+    0.5625,
+    0.6625000238418579
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmR_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9862392544746399,
+    3.3499999046325684,
+    0.09375
+   ],
+   "s": [
+    1.852521300315857,
+    1.3374996185302734,
+    0.699999988079071
+   ],
+   "tris": 324,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmR_Paint2_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.244985580444336,
+    3.3374998569488525,
+    0.09375
+   ],
+   "s": [
+    1.3350285291671753,
+    1.362499713897705,
+    0.699999988079071
+   ],
+   "tris": 288,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmR_Paint3_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.3249998092651367,
+    0.26249998807907104
+   ],
+   "s": [
+    0.05625009536743164,
+    0.05624985694885254,
+    0.05625000596046448
+   ],
+   "tris": 12,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmR_Paint4_Body",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.5625,
+    3.3249998092651367,
+    0.19999998807907104
+   ],
+   "s": [
+    0.125,
+    0.1250002384185791,
+    0.1249999850988388
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_gridlock_ArmR_Glow",
+   "item": "ram_gridlock",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.5625,
+    2.96875,
+    0.0937500074505806
+   ],
+   "s": [
+    0.6624999046325684,
+    0.5625,
+    0.6625000238418579
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "case_gridlock_Body",
+   "item": "case_gridlock",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    1.9149971008300781,
+    0.512499988079071
+   ],
+   "s": [
+    0.6028243899345398,
+    0.5674940347671509,
+    0.6028243899345398
+   ],
+   "tris": 336,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_gridlock_Paint2_Body",
+   "item": "case_gridlock",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    1.9468750953674316,
+    0.512499988079071
+   ],
+   "s": [
+    0.6028243899345398,
+    0.6312500238418579,
+    0.6028243899345398
+   ],
+   "tris": 252,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_gridlock_Paint3_Body",
+   "item": "case_gridlock",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    1.828125,
+    0.512499988079071
+   ],
+   "s": [
+    0.5634855031967163,
+    0.41249990463256836,
+    0.5634855031967163
+   ],
+   "tris": 12,
+   "color": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_gridlock_Dark",
+   "item": "case_gridlock",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    1.649999976158142,
+    0.5125000476837158
+   ],
+   "s": [
+    0.35800331830978394,
+    0.04375004768371582,
+    0.35800331830978394
+   ],
+   "tris": 28,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_gridlock_Glow",
+   "item": "case_gridlock",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.10546877235174179,
+    1.828125,
+    0.6951771974563599
+   ],
+   "s": [
+    0.3619229197502136,
+    0.41249990463256836,
+    0.2143690586090088
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "cpu_gridlock_Body",
+   "item": "cpu_gridlock",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.428124904632568,
+    -0.0
+   ],
+   "s": [
+    1.2625000476837158,
+    1.3562498092651367,
+    1.2625000476837158
+   ],
+   "tris": 204,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_gridlock_Paint2_Body",
+   "item": "cpu_gridlock",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.453333377838135,
+    -0.0
+   ],
+   "s": [
+    1.2625000476837158,
+    1.3433332443237305,
+    1.2625000476837158
+   ],
+   "tris": 192,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_gridlock_Paint3_Body",
+   "item": "cpu_gridlock",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.359375,
+    -0.0
+   ],
+   "s": [
+    1.2625000476837158,
+    1.2312500476837158,
+    1.2625000476837158
+   ],
+   "tris": 208,
+   "color": [
+    0.15,
+    0.44,
+    0.22
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_gridlock_Paint4_Body",
+   "item": "cpu_gridlock",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.359375,
+    0.2562499940395355
+   ],
+   "s": [
+    1.4249999523162842,
+    0.6187496185302734,
+    0.9124999642372131
+   ],
+   "tris": 60,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_gridlock_Glow",
+   "item": "cpu_gridlock",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.34375,
+    0.06687501072883606
+   ],
+   "s": [
+    1.4925000667572021,
+    1.0687499046325684,
+    1.3587501049041748
+   ],
+   "tris": 108,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegL_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.40625,
+    0.8500000238418579,
+    -0.0
+   ],
+   "s": [
+    0.8125,
+    1.4249999523162842,
+    1.625
+   ],
+   "tris": 12,
+   "color": [
+    0.28,
+    0.4,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegL_Paint2_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4437499940395355,
+    1.03125,
+    -0.0
+   ],
+   "s": [
+    0.887499988079071,
+    1.4375,
+    1.774999976158142
+   ],
+   "tris": 252,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegL_Paint3_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.5625,
+    1.100000023841858,
+    0.2718749940395355
+   ],
+   "s": [
+    0.7000000476837158,
+    1.5,
+    1.3062500953674316
+   ],
+   "tris": 60,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegL_Paint4_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.421875,
+    0.08124999701976776,
+    -0.0
+   ],
+   "s": [
+    0.84375,
+    0.16249999403953552,
+    1.6875
+   ],
+   "tris": 36,
+   "color": [
+    0.4,
+    0.54,
+    0.76
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegL_Dark",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.36249998211860657,
+    1.5187499523162842,
+    -0.0
+   ],
+   "s": [
+    0.7249999642372131,
+    0.2875000238418579,
+    1.4499999284744263
+   ],
+   "tris": 12,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegL_Glow",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.42500001192092896,
+    1.4625000953674316,
+    0.034375011920928955
+   ],
+   "s": [
+    0.8500000238418579,
+    0.05000007152557373,
+    1.631250023841858
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegR_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.40625,
+    0.8500000238418579,
+    -0.0
+   ],
+   "s": [
+    0.8125,
+    1.4249999523162842,
+    1.625
+   ],
+   "tris": 12,
+   "color": [
+    0.28,
+    0.4,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegR_Paint2_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4437499940395355,
+    1.03125,
+    -0.0
+   ],
+   "s": [
+    0.887499988079071,
+    1.4375,
+    1.774999976158142
+   ],
+   "tris": 252,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegR_Paint3_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.5625,
+    1.100000023841858,
+    0.2718749940395355
+   ],
+   "s": [
+    0.7000000476837158,
+    1.5,
+    1.3062500953674316
+   ],
+   "tris": 60,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegR_Paint4_Body",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.421875,
+    0.08124999701976776,
+    -0.0
+   ],
+   "s": [
+    0.84375,
+    0.16249999403953552,
+    1.6875
+   ],
+   "tris": 36,
+   "color": [
+    0.4,
+    0.54,
+    0.76
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegR_Dark",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.36249998211860657,
+    1.5187499523162842,
+    -0.0
+   ],
+   "s": [
+    0.7249999642372131,
+    0.2875000238418579,
+    1.4499999284744263
+   ],
+   "tris": 12,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_gridlock_LegR_Glow",
+   "item": "gpu_gridlock",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.42500001192092896,
+    1.4625000953674316,
+    0.034375011920928955
+   ],
+   "s": [
+    0.8500000238418579,
+    0.05000007152557373,
+    1.631250023841858
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_gridlock_Body",
+   "item": "psu_gridlock",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.234375,
+    -0.5249999761581421
+   ],
+   "s": [
+    1.3249999284744263,
+    2.15625,
+    0.699999988079071
+   ],
+   "tris": 156,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_gridlock_Paint2_Body",
+   "item": "psu_gridlock",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.03437499701976776,
+    3.1031248569488525,
+    -0.699999988079071
+   ],
+   "s": [
+    0.9187500476837158,
+    1.2562499046325684,
+    0.3500000238418579
+   ],
+   "tris": 36,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_gridlock_Paint3_Body",
+   "item": "psu_gridlock",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.34375,
+    3.9375,
+    -0.7124999761581421
+   ],
+   "s": [
+    0.22500000894069672,
+    0.22500038146972656,
+    0.22500008344650269
+   ],
+   "tris": 12,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_gridlock_Paint4_Body",
+   "item": "psu_gridlock",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.09375,
+    -0.71875
+   ],
+   "s": [
+    0.14999999105930328,
+    0.15000009536743164,
+    0.15000003576278687
+   ],
+   "tris": 12,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_gridlock_Dark",
+   "item": "psu_gridlock",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.6312500238418579
+   ],
+   "s": [
+    0.22500000894069672,
+    0.3125,
+    0.037499964237213135
+   ],
+   "tris": 12,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_gridlock_Glow",
+   "item": "psu_gridlock",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.203125,
+    -0.768750011920929
+   ],
+   "s": [
+    1.2874999046325684,
+    1.46875,
+    0.02499997615814209
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadL_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.147125005722046,
+    3.723875045776367,
+    0.0312500074505806
+   ],
+   "s": [
+    1.0392500162124634,
+    0.5277502536773682,
+    0.4950000047683716
+   ],
+   "tris": 120,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadL_Paint2_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.147125005722046,
+    3.7748751640319824,
+    0.0312500074505806
+   ],
+   "s": [
+    1.0392500162124634,
+    0.4257500171661377,
+    0.4950000047683716
+   ],
+   "tris": 96,
+   "color": [
+    0.8,
+    0.22,
+    0.45
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadL_Paint3_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.7741002440452576,
+    3.92185115814209,
+    0.006228405982255936
+   ],
+   "s": [
+    1.4142993688583374,
+    0.5562021732330322,
+    0.1749567985534668
+   ],
+   "tris": 96,
+   "color": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadL_Paint4_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.1581249237060547,
+    3.9906249046325684,
+    0.03312499821186066
+   ],
+   "s": [
+    0.8412500619888306,
+    0.10624980926513672,
+    0.2787500023841858
+   ],
+   "tris": 24,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadL_Glow",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.1568750143051147,
+    3.71067476272583,
+    0.03187500312924385
+   ],
+   "s": [
+    0.8637500405311584,
+    0.35735011100769043,
+    0.30125001072883606
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadR_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.147125005722046,
+    3.723875045776367,
+    0.0312500074505806
+   ],
+   "s": [
+    1.0392500162124634,
+    0.5277502536773682,
+    0.4950000047683716
+   ],
+   "tris": 120,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadR_Paint2_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.147125005722046,
+    3.7748751640319824,
+    0.0312500074505806
+   ],
+   "s": [
+    1.0392500162124634,
+    0.4257500171661377,
+    0.4950000047683716
+   ],
+   "tris": 96,
+   "color": [
+    0.8,
+    0.22,
+    0.45
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadR_Paint3_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.7741002440452576,
+    3.92185115814209,
+    0.006228405982255936
+   ],
+   "s": [
+    1.4142993688583374,
+    0.5562021732330322,
+    0.1749567985534668
+   ],
+   "tris": 96,
+   "color": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadR_Paint4_Body",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.1581249237060547,
+    3.9906249046325684,
+    0.03312499821186066
+   ],
+   "s": [
+    0.8412500619888306,
+    0.10624980926513672,
+    0.2787500023841858
+   ],
+   "tris": 24,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_gridlock_PadR_Glow",
+   "item": "storage_gridlock",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.1568750143051147,
+    3.71067476272583,
+    0.03187500312924385
+   ],
+   "s": [
+    0.8637500405311584,
+    0.35735011100769043,
+    0.30125001072883606
+   ],
+   "tris": 24,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_gridlock_Body",
+   "item": "motherboard_gridlock",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.5547287464141846,
+    -0.0
+   ],
+   "s": [
+    0.3959798216819763,
+    2.2282071113586426,
+    0.3959798216819763
+   ],
+   "tris": 84,
+   "color": [
+    0.6,
+    0.42,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_gridlock_Paint2_Body",
+   "item": "motherboard_gridlock",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    2.6945085525512695,
+    -0.0
+   ],
+   "s": [
+    0.4619397521018982,
+    2.2922332286834717,
+    0.4619397521018982
+   ],
+   "tris": 100,
+   "color": [
+    0.48,
+    0.32,
+    0.18
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_gridlock_Paint3_Body",
+   "item": "motherboard_gridlock",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    2.3031249046325684,
+    -0.0
+   ],
+   "s": [
+    0.8500000238418579,
+    1.3062498569488525,
+    0.8500000238418579
+   ],
+   "tris": 312,
+   "color": [
+    0.22,
+    0.6,
+    0.26
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_gridlock_Paint4_Body",
+   "item": "motherboard_gridlock",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.560333251953125,
+    -0.0
+   ],
+   "s": [
+    0.8500000238418579,
+    0.7918334007263184,
+    0.8500000238418579
+   ],
+   "tris": 264,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_gridlock_Glow",
+   "item": "motherboard_gridlock",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.7380001544952393,
+    -0.0
+   ],
+   "s": [
+    0.8125,
+    1.9510005712509155,
+    0.8125
+   ],
+   "tris": 840,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingL_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.0820046663284302,
+    3.6500000953674316,
+    -0.7041621208190918
+   ],
+   "s": [
+    2.1109907627105713,
+    1.8500001430511475,
+    1.2166757583618164
+   ],
+   "tris": 264,
+   "color": [
+    0.15,
+    0.44,
+    0.22
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingL_Paint2_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.30803382396698,
+    3.7152981758117676,
+    -0.9375534057617188
+   ],
+   "s": [
+    1.8266046047210693,
+    1.9565963745117188,
+    0.755065381526947
+   ],
+   "tris": 252,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingL_Paint3_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.234375,
+    3.6875,
+    -0.984375
+   ],
+   "s": [
+    1.1187498569488525,
+    1.7750003337860107,
+    0.4312499165534973
+   ],
+   "tris": 48,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingL_Paint4_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    2.0625,
+    4.018749713897705,
+    -1.15625
+   ],
+   "s": [
+    0.39999985694885254,
+    0.3624999523162842,
+    0.40000009536743164
+   ],
+   "tris": 252,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingL_Glow",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.046875,
+    4.074999809265137,
+    -0.8718750476837158
+   ],
+   "s": [
+    1.40625,
+    1.0875000953674316,
+    0.40625
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingR_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.0820046663284302,
+    3.6500000953674316,
+    -0.7041621208190918
+   ],
+   "s": [
+    2.1109907627105713,
+    1.8500001430511475,
+    1.2166757583618164
+   ],
+   "tris": 264,
+   "color": [
+    0.15,
+    0.44,
+    0.22
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingR_Paint2_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.30803382396698,
+    3.7152981758117676,
+    -0.9375534057617188
+   ],
+   "s": [
+    1.8266046047210693,
+    1.9565963745117188,
+    0.755065381526947
+   ],
+   "tris": 252,
+   "color": [
+    0.4,
+    0.76,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingR_Paint3_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.234375,
+    3.6875,
+    -0.984375
+   ],
+   "s": [
+    1.1187498569488525,
+    1.7750003337860107,
+    0.4312499165534973
+   ],
+   "tris": 48,
+   "color": [
+    0.95,
+    0.95,
+    0.9
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingR_Paint4_Body",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -2.0625,
+    4.018749713897705,
+    -1.15625
+   ],
+   "s": [
+    0.39999985694885254,
+    0.3624999523162842,
+    0.40000009536743164
+   ],
+   "tris": 252,
+   "color": [
+    1.0,
+    0.42,
+    0.62
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_gridlock_WingR_Glow",
+   "item": "cooling_gridlock",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.046875,
+    4.074999809265137,
+    -0.8718750476837158
+   ],
+   "s": [
+    1.40625,
+    1.0875000953674316,
+    0.40625
+   ],
+   "tris": 48,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

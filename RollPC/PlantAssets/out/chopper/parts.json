@@ -1,0 +1,1894 @@
+{
+ "theme": "chopper",
+ "core_concept": "seed",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.88,
+   0.22,
+   0.12
+  ],
+  "Body2": [
+   0.98,
+   0.52,
+   0.14
+  ],
+  "Body3": [
+   1.0,
+   0.78,
+   0.24
+  ],
+  "Body4": [
+   0.86,
+   0.68,
+   0.42
+  ],
+  "Dark": [
+   0.2,
+   0.13,
+   0.1
+  ]
+ },
+ "slot_colors": {
+  "legs": {
+   "Body": [
+    0.72,
+    0.5,
+    0.28
+   ],
+   "Body2": [
+    0.55,
+    0.36,
+    0.2
+   ],
+   "Body3": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "Body4": [
+    1.0,
+    0.62,
+    0.15
+   ]
+  },
+  "torso": {
+   "Body": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "Body2": [
+    0.38,
+    0.33,
+    0.3
+   ],
+   "Body3": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "Body4": [
+    0.86,
+    0.68,
+    0.42
+   ]
+  },
+  "shoulders": {
+   "Body": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "Body2": [
+    0.7,
+    0.5,
+    0.28
+   ],
+   "Body3": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "Body4": [
+    0.88,
+    0.22,
+    0.12
+   ]
+  },
+  "wings": {
+   "Body": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "Body2": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "Body3": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "Body4": [
+    0.88,
+    0.22,
+    0.12
+   ]
+  },
+  "core": {
+   "Body": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "Body2": [
+    0.7,
+    0.5,
+    0.28
+   ],
+   "Body3": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "Body4": [
+    0.98,
+    0.52,
+    0.14
+   ]
+  }
+ },
+ "items": {
+  "gpu_chopper": {
+   "cat": "gpu",
+   "slot": "legs",
+   "plant": "pot",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.4,
+     1.8,
+     0.0
+    ],
+    "R": [
+     -0.4,
+     1.8,
+     0.0
+    ]
+   }
+  },
+  "motherboard_chopper": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "plant": "stem",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "cpu_chopper": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "ram_chopper": {
+   "cat": "ram",
+   "slot": "arms",
+   "plant": "leaves",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.125,
+     3.375,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.375,
+     0.0
+    ]
+   }
+  },
+  "storage_chopper": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "plant": "fruits",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.125,
+     3.719,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.719,
+     0.0
+    ]
+   }
+  },
+  "psu_chopper": {
+   "cat": "psu",
+   "slot": "reactor",
+   "plant": "frond",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1"
+  },
+  "cooling_chopper": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 7,
+   "rarity": "Hacked",
+   "tint": "#1fc2d1",
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "case_chopper": {
+   "cat": "case",
+   "slot": "core",
+   "plant": "seed",
+   "rank": 6,
+   "rarity": "Cracked",
+   "tint": "#e5489a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_chopper_ArmL_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2874541282653809,
+    2.92262601852417,
+    0.14786125719547272
+   ],
+   "s": [
+    0.8147984743118286,
+    0.8189399242401123,
+    0.15806835889816284
+   ],
+   "tris": 192,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmL_Paint2_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.121160626411438,
+    3.369039535522461,
+    0.10894574970006943
+   ],
+   "s": [
+    1.258277416229248,
+    1.4574415683746338,
+    0.23278622329235077
+   ],
+   "tris": 312,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmL_Paint3_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.177652359008789,
+    3.6851186752319336,
+    0.05630866438150406
+   ],
+   "s": [
+    1.2493529319763184,
+    0.6981782913208008,
+    0.23834417760372162
+   ],
+   "tris": 252,
+   "color": [
+    1.0,
+    0.78,
+    0.24
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmL_Paint4_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.6813381910324097,
+    3.094417095184326,
+    0.05370578169822693
+   ],
+   "s": [
+    1.242192029953003,
+    1.329711675643921,
+    0.31991156935691833
+   ],
+   "tris": 96,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmL_Glow",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.9375,
+    3.40625,
+    0.14999999105930328
+   ],
+   "s": [
+    0.0625,
+    0.0625,
+    0.0624999925494194
+   ],
+   "tris": 12,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmR_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2874541282653809,
+    2.92262601852417,
+    0.14786125719547272
+   ],
+   "s": [
+    0.8147984743118286,
+    0.8189399242401123,
+    0.15806835889816284
+   ],
+   "tris": 192,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmR_Paint2_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.121160626411438,
+    3.369039535522461,
+    0.10894574970006943
+   ],
+   "s": [
+    1.258277416229248,
+    1.4574415683746338,
+    0.23278622329235077
+   ],
+   "tris": 312,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmR_Paint3_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.177652359008789,
+    3.6851186752319336,
+    0.05630866438150406
+   ],
+   "s": [
+    1.2493529319763184,
+    0.6981782913208008,
+    0.23834417760372162
+   ],
+   "tris": 252,
+   "color": [
+    1.0,
+    0.78,
+    0.24
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmR_Paint4_Body",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.6813381910324097,
+    3.094417095184326,
+    0.05370578169822693
+   ],
+   "s": [
+    1.242192029953003,
+    1.329711675643921,
+    0.31991156935691833
+   ],
+   "tris": 96,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "ram_chopper_ArmR_Glow",
+   "item": "ram_chopper",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.9375,
+    3.40625,
+    0.14999999105930328
+   ],
+   "s": [
+    0.0625,
+    0.0625,
+    0.0624999925494194
+   ],
+   "tris": 12,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "case_chopper_Body",
+   "item": "case_chopper",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.024600759148597717,
+    1.957411289215088,
+    0.5125000476837158
+   ],
+   "s": [
+    0.602460503578186,
+    0.49225914478302,
+    0.018750011920928955
+   ],
+   "tris": 40,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_chopper_Paint2_Body",
+   "item": "case_chopper",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.008047521114349365,
+    1.8640919923782349,
+    0.512499988079071
+   ],
+   "s": [
+    0.5135721564292908,
+    0.5656840801239014,
+    0.19955798983573914
+   ],
+   "tris": 184,
+   "color": [
+    0.7,
+    0.5,
+    0.28
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_chopper_Paint3_Body",
+   "item": "case_chopper",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    1.909749984741211,
+    0.518750011920929
+   ],
+   "s": [
+    0.13053900003433228,
+    0.2569999694824219,
+    0.03750002384185791
+   ],
+   "tris": 204,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_chopper_Dark",
+   "item": "case_chopper",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    1.649999976158142,
+    0.5125000476837158
+   ],
+   "s": [
+    0.35800331830978394,
+    0.04375004768371582,
+    0.35800331830978394
+   ],
+   "tris": 28,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "case_chopper_Glow",
+   "item": "case_chopper",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.04867906868457794,
+    1.967516303062439,
+    0.5249999761581421
+   ],
+   "s": [
+    0.43686947226524353,
+    0.32591891288757324,
+    0.004687488079071045
+   ],
+   "tris": 72,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 6,
+   "rarity": "Cracked"
+  },
+  {
+   "name": "cpu_chopper_Body",
+   "item": "cpu_chopper",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.006708920001983643,
+    4.502269744873047,
+    0.034863173961639404
+   ],
+   "s": [
+    1.5265971422195435,
+    1.0920398235321045,
+    1.4754639863967896
+   ],
+   "tris": 1008,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_chopper_Paint2_Body",
+   "item": "cpu_chopper",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.07220876216888428,
+    4.61476993560791,
+    0.01664215326309204
+   ],
+   "s": [
+    1.3722240924835205,
+    0.867039680480957,
+    1.5119060277938843
+   ],
+   "tris": 648,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_chopper_Paint3_Body",
+   "item": "cpu_chopper",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.005843311548233032,
+    4.6440300941467285,
+    0.007574260234832764
+   ],
+   "s": [
+    1.5283281803131104,
+    0.8085193634033203,
+    1.4786163568496704
+   ],
+   "tris": 756,
+   "color": [
+    1.0,
+    0.78,
+    0.24
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_chopper_Paint4_Body",
+   "item": "cpu_chopper",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.447361946105957,
+    -0.0
+   ],
+   "s": [
+    2.2722978591918945,
+    1.407224416732788,
+    2.1472976207733154
+   ],
+   "tris": 396,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cpu_chopper_Glow",
+   "item": "cpu_chopper",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -2.9802322387695312e-08,
+    5.019237518310547,
+    -2.9802322387695312e-08
+   ],
+   "s": [
+    1.948167324066162,
+    0.11347436904907227,
+    1.823167324066162
+   ],
+   "tris": 172,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegL_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.41875001788139343,
+    0.7999999523162842,
+    -0.0
+   ],
+   "s": [
+    0.8375000357627869,
+    1.5999999046325684,
+    1.6750000715255737
+   ],
+   "tris": 48,
+   "color": [
+    0.72,
+    0.5,
+    0.28
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegL_Paint2_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    0.9260416626930237,
+    0.015405535697937012
+   ],
+   "s": [
+    0.875,
+    1.6645833253860474,
+    1.780811071395874
+   ],
+   "tris": 240,
+   "color": [
+    0.55,
+    0.36,
+    0.2
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegL_Paint3_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.42579448223114014,
+    0.828125,
+    -0.0
+   ],
+   "s": [
+    0.8515889644622803,
+    1.21875,
+    1.7031779289245605
+   ],
+   "tris": 336,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegL_Paint4_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.41794225573539734,
+    1.6906249523162842,
+    -0.05937501788139343
+   ],
+   "s": [
+    0.5483844876289368,
+    0.0787498950958252,
+    0.893750011920929
+   ],
+   "tris": 260,
+   "color": [
+    1.0,
+    0.62,
+    0.15
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegL_Dark",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.3812500238418579,
+    1.5499999523162842,
+    -0.0
+   ],
+   "s": [
+    0.7625000476837158,
+    0.2250000238418579,
+    1.5250000953674316
+   ],
+   "tris": 24,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegL_Glow",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.4032309353351593,
+    0.956250011920929,
+    0.049640953540802
+   ],
+   "s": [
+    0.8064618706703186,
+    0.1625000238418579,
+    1.7122056484222412
+   ],
+   "tris": 120,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegR_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.41875001788139343,
+    0.7999999523162842,
+    -0.0
+   ],
+   "s": [
+    0.8375000357627869,
+    1.5999999046325684,
+    1.6750000715255737
+   ],
+   "tris": 48,
+   "color": [
+    0.72,
+    0.5,
+    0.28
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegR_Paint2_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    0.9260416626930237,
+    0.015405535697937012
+   ],
+   "s": [
+    0.875,
+    1.6645833253860474,
+    1.780811071395874
+   ],
+   "tris": 240,
+   "color": [
+    0.55,
+    0.36,
+    0.2
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegR_Paint3_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.42579448223114014,
+    0.828125,
+    -0.0
+   ],
+   "s": [
+    0.8515889644622803,
+    1.21875,
+    1.7031779289245605
+   ],
+   "tris": 336,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegR_Paint4_Body",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.41794225573539734,
+    1.6906249523162842,
+    -0.05937501788139343
+   ],
+   "s": [
+    0.5483844876289368,
+    0.0787498950958252,
+    0.893750011920929
+   ],
+   "tris": 260,
+   "color": [
+    1.0,
+    0.62,
+    0.15
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegR_Dark",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.3812500238418579,
+    1.5499999523162842,
+    -0.0
+   ],
+   "s": [
+    0.7625000476837158,
+    0.2250000238418579,
+    1.5250000953674316
+   ],
+   "tris": 24,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "gpu_chopper_LegR_Glow",
+   "item": "gpu_chopper",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.4032309353351593,
+    0.956250011920929,
+    0.049640953540802
+   ],
+   "s": [
+    0.8064618706703186,
+    0.1625000238418579,
+    1.7122056484222412
+   ],
+   "tris": 120,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_chopper_Body",
+   "item": "psu_chopper",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.90625,
+    -0.84375
+   ],
+   "s": [
+    0.7532002925872803,
+    0.7500002384185791,
+    0.04999995231628418
+   ],
+   "tris": 192,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_chopper_Paint2_Body",
+   "item": "psu_chopper",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.028778374195098877,
+    3.4823429584503174,
+    -0.765625
+   ],
+   "s": [
+    1.1473684310913086,
+    1.3728137016296387,
+    0.11250001192092896
+   ],
+   "tris": 312,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_chopper_Paint3_Body",
+   "item": "psu_chopper",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.028778374195098877,
+    3.0237362384796143,
+    -0.7421875
+   ],
+   "s": [
+    1.1473684310913086,
+    0.4556002616882324,
+    0.06562495231628418
+   ],
+   "tris": 252,
+   "color": [
+    1.0,
+    0.78,
+    0.24
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_chopper_Paint4_Body",
+   "item": "psu_chopper",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.152430534362793,
+    -0.504006564617157
+   ],
+   "s": [
+    0.4797038733959198,
+    0.6790835857391357,
+    0.6580131649971008
+   ],
+   "tris": 48,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_chopper_Dark",
+   "item": "psu_chopper",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.6312500238418579
+   ],
+   "s": [
+    0.22500000894069672,
+    0.3125,
+    0.037499964237213135
+   ],
+   "tris": 12,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "psu_chopper_Glow",
+   "item": "psu_chopper",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    3.71875,
+    -0.793749988079071
+   ],
+   "s": [
+    0.08749999850988388,
+    0.08749985694885254,
+    0.04999995231628418
+   ],
+   "tris": 12,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadL_Body",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.1294788122177124,
+    3.663529872894287,
+    0.10625000298023224
+   ],
+   "s": [
+    1.1049745082855225,
+    0.601506233215332,
+    0.07500001788139343
+   ],
+   "tris": 80,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadL_Paint2_Body",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.1535391807556152,
+    3.84432315826416,
+    0.09652777016162872
+   ],
+   "s": [
+    1.0320488214492798,
+    0.861353874206543,
+    0.21250000596046448
+   ],
+   "tris": 252,
+   "color": [
+    0.7,
+    0.5,
+    0.28
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadL_Paint3_Body",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.8014018535614014,
+    3.956477165222168,
+    0.014960944652557373
+   ],
+   "s": [
+    1.4826350212097168,
+    0.6254546642303467,
+    0.19242188334465027
+   ],
+   "tris": 96,
+   "color": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadL_Glow",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.110863447189331,
+    3.671903610229492,
+    0.13125000894069672
+   ],
+   "s": [
+    0.9821348786354065,
+    0.4401111602783203,
+    0.0468750074505806
+   ],
+   "tris": 144,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadR_Body",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.1294788122177124,
+    3.663529872894287,
+    0.10625000298023224
+   ],
+   "s": [
+    1.1049745082855225,
+    0.601506233215332,
+    0.07500001788139343
+   ],
+   "tris": 80,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadR_Paint2_Body",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.1535391807556152,
+    3.84432315826416,
+    0.09652777016162872
+   ],
+   "s": [
+    1.0320488214492798,
+    0.861353874206543,
+    0.21250000596046448
+   ],
+   "tris": 252,
+   "color": [
+    0.7,
+    0.5,
+    0.28
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadR_Paint3_Body",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.8014018535614014,
+    3.956477165222168,
+    0.014960944652557373
+   ],
+   "s": [
+    1.4826350212097168,
+    0.6254546642303467,
+    0.19242188334465027
+   ],
+   "tris": 96,
+   "color": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "storage_chopper_PadR_Glow",
+   "item": "storage_chopper",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.110863447189331,
+    3.671903610229492,
+    0.13125000894069672
+   ],
+   "s": [
+    0.9821348786354065,
+    0.4401111602783203,
+    0.0468750074505806
+   ],
+   "tris": 144,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_chopper_Body",
+   "item": "motherboard_chopper",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0008402764797210693,
+    2.640625,
+    -0.0
+   ],
+   "s": [
+    0.7777393460273743,
+    2.4000000953674316,
+    0.7760587930679321
+   ],
+   "tris": 276,
+   "color": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_chopper_Paint2_Body",
+   "item": "motherboard_chopper",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.005386769771575928,
+    2.682155132293701,
+    0.025731801986694336
+   ],
+   "s": [
+    0.5829562544822693,
+    2.235689640045166,
+    0.6085236072540283
+   ],
+   "tris": 272,
+   "color": [
+    0.38,
+    0.33,
+    0.3
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_chopper_Paint3_Body",
+   "item": "motherboard_chopper",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.32499998807907104,
+    3.445455551147461,
+    0.32822084426879883
+   ],
+   "s": [
+    0.2492195963859558,
+    0.24152779579162598,
+    0.09833875298500061
+   ],
+   "tris": 192,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_chopper_Paint4_Body",
+   "item": "motherboard_chopper",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    -0.18765968084335327,
+    3.028751850128174,
+    0.2721998989582062
+   ],
+   "s": [
+    0.12109434604644775,
+    0.288860559463501,
+    0.15590281784534454
+   ],
+   "tris": 20,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_chopper_Dark",
+   "item": "motherboard_chopper",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    -0.10367484390735626,
+    2.46875,
+    0.284844309091568
+   ],
+   "s": [
+    0.13670021295547485,
+    0.16249990463256836,
+    0.09561020135879517
+   ],
+   "tris": 12,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "motherboard_chopper_Glow",
+   "item": "motherboard_chopper",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -0.013220667839050293,
+    2.7380001544952393,
+    0.01757514476776123
+   ],
+   "s": [
+    0.5922760963439941,
+    1.9510005712509155,
+    0.6204776167869568
+   ],
+   "tris": 912,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingL_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.1247671842575073,
+    3.638786792755127,
+    -0.6576343178749084
+   ],
+   "s": [
+    2.1965157985687256,
+    2.117353677749634,
+    1.1236201524734497
+   ],
+   "tris": 516,
+   "color": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingL_Paint2_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.06613028049469,
+    4.2747979164123535,
+    -0.90625
+   ],
+   "s": [
+    0.3148345351219177,
+    0.31717872619628906,
+    0.04999995231628418
+   ],
+   "tris": 192,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingL_Paint3_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.7939887046813965,
+    3.6207141876220703,
+    -1.0285624265670776
+   ],
+   "s": [
+    0.8828868865966797,
+    2.14626145362854,
+    0.2928749918937683
+   ],
+   "tris": 100,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingL_Paint4_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.0388380289077759,
+    3.7238879203796387,
+    -0.9296875
+   ],
+   "s": [
+    0.291317880153656,
+    1.336564064025879,
+    0.12812495231628418
+   ],
+   "tris": 252,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingL_Glow",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.2508187294006348,
+    3.645505666732788,
+    -0.90234375
+   ],
+   "s": [
+    1.8141374588012695,
+    2.085750102996826,
+    0.46718740463256836
+   ],
+   "tris": 192,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingR_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.1247671842575073,
+    3.638786792755127,
+    -0.6576343178749084
+   ],
+   "s": [
+    2.1965157985687256,
+    2.117353677749634,
+    1.1236201524734497
+   ],
+   "tris": 516,
+   "color": [
+    0.5,
+    0.44,
+    0.4
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingR_Paint2_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.06613028049469,
+    4.2747979164123535,
+    -0.90625
+   ],
+   "s": [
+    0.3148345351219177,
+    0.31717872619628906,
+    0.04999995231628418
+   ],
+   "tris": 192,
+   "color": [
+    0.98,
+    0.52,
+    0.14
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingR_Paint3_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.7939887046813965,
+    3.6207141876220703,
+    -1.0285624265670776
+   ],
+   "s": [
+    0.8828868865966797,
+    2.14626145362854,
+    0.2928749918937683
+   ],
+   "tris": 100,
+   "color": [
+    0.86,
+    0.68,
+    0.42
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingR_Paint4_Body",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.0388380289077759,
+    3.7238879203796387,
+    -0.9296875
+   ],
+   "s": [
+    0.291317880153656,
+    1.336564064025879,
+    0.12812495231628418
+   ],
+   "tris": 252,
+   "color": [
+    0.88,
+    0.22,
+    0.12
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  },
+  {
+   "name": "cooling_chopper_WingR_Glow",
+   "item": "cooling_chopper",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.2508187294006348,
+    3.645505666732788,
+    -0.90234375
+   ],
+   "s": [
+    1.8141374588012695,
+    2.085750102996826,
+    0.46718740463256836
+   ],
+   "tris": 192,
+   "color": [
+    0.8980392156862745,
+    0.2823529411764706,
+    0.6039215686274509
+   ],
+   "rank": 7,
+   "rarity": "Hacked"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

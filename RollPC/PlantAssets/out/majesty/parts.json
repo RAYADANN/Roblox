@@ -1,0 +1,1926 @@
+{
+ "theme": "majesty",
+ "core_concept": "seed",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.3,
+   0.52,
+   0.34
+  ],
+  "Body2": [
+   0.46,
+   0.66,
+   0.42
+  ],
+  "Body3": [
+   0.82,
+   0.24,
+   0.42
+  ],
+  "Body4": [
+   1.0,
+   0.78,
+   0.22
+  ],
+  "Dark": [
+   0.2,
+   0.13,
+   0.1
+  ],
+  "Ring1": [
+   1.0,
+   0.78,
+   0.22
+  ]
+ },
+ "slot_colors": {
+  "legs": {
+   "Body": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "Body2": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "Body3": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "Body4": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "Dark": [
+    0.1,
+    0.08,
+    0.1
+   ]
+  },
+  "head": {
+   "Body": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "Body2": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "Body3": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "Body4": [
+    1.0,
+    0.78,
+    0.22
+   ]
+  },
+  "shoulders": {
+   "Body": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "Body2": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "Body3": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "Body4": [
+    1.0,
+    0.78,
+    0.22
+   ]
+  },
+  "reactor": {
+   "Body": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "Body2": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "Body3": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "Body4": [
+    1.0,
+    0.78,
+    0.22
+   ]
+  },
+  "wings": {
+   "Body": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "Body2": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "Body3": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "Body4": [
+    1.0,
+    0.78,
+    0.22
+   ]
+  },
+  "core": {
+   "Body": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "Body2": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "Body3": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "Body4": [
+    1.0,
+    0.78,
+    0.22
+   ]
+  }
+ },
+ "items": {
+  "gpu_majesty": {
+   "cat": "gpu",
+   "slot": "legs",
+   "plant": "pot",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a",
+   "pivot": {
+    "L": [
+     0.4,
+     1.8,
+     0.0
+    ],
+    "R": [
+     -0.4,
+     1.8,
+     0.0
+    ]
+   }
+  },
+  "motherboard_majesty": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "plant": "stem",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "cpu_majesty": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "ram_majesty": {
+   "cat": "ram",
+   "slot": "arms",
+   "plant": "leaves",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a",
+   "pivot": {
+    "L": [
+     0.125,
+     3.375,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.375,
+     0.0
+    ]
+   }
+  },
+  "storage_majesty": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "plant": "fruits",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a",
+   "pivot": {
+    "L": [
+     0.125,
+     3.719,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.719,
+     0.0
+    ]
+   }
+  },
+  "psu_majesty": {
+   "cat": "psu",
+   "slot": "reactor",
+   "plant": "frond",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  },
+  "cooling_majesty": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a",
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "case_majesty": {
+   "cat": "case",
+   "slot": "core",
+   "plant": "seed",
+   "rank": 9,
+   "rarity": "Overflow",
+   "tint": "#9ed33a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_majesty_ArmL_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8816400170326233,
+    3.4238150119781494,
+    0.1372717320919037
+   ],
+   "s": [
+    1.6374396085739136,
+    0.4440340995788574,
+    0.6139275431632996
+   ],
+   "tris": 108,
+   "color": [
+    0.3,
+    0.52,
+    0.34
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmL_Paint2_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.8204242587089539,
+    3.5458240509033203,
+    0.07584954798221588
+   ],
+   "s": [
+    0.7536560297012329,
+    0.3832361698150635,
+    1.1036497354507446
+   ],
+   "tris": 144,
+   "color": [
+    0.46,
+    0.66,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmL_Paint3_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.4448652267456055,
+    3.4416933059692383,
+    0.08432851731777191
+   ],
+   "s": [
+    0.8670949935913086,
+    0.5859277248382568,
+    1.1465611457824707
+   ],
+   "tris": 36,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmL_Paint4_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.0504275560379028,
+    3.5376462936401367,
+    0.0820055902004242
+   ],
+   "s": [
+    1.2548613548278809,
+    0.3999907970428467,
+    0.9515435099601746
+   ],
+   "tris": 288,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmR_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8816400170326233,
+    3.4238150119781494,
+    0.1372717320919037
+   ],
+   "s": [
+    1.6374396085739136,
+    0.4440340995788574,
+    0.6139275431632996
+   ],
+   "tris": 108,
+   "color": [
+    0.3,
+    0.52,
+    0.34
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmR_Paint2_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.8204242587089539,
+    3.5458240509033203,
+    0.07584954798221588
+   ],
+   "s": [
+    0.7536560297012329,
+    0.3832361698150635,
+    1.1036497354507446
+   ],
+   "tris": 144,
+   "color": [
+    0.46,
+    0.66,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmR_Paint3_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.4448652267456055,
+    3.4416933059692383,
+    0.08432851731777191
+   ],
+   "s": [
+    0.8670949935913086,
+    0.5859277248382568,
+    1.1465611457824707
+   ],
+   "tris": 36,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "ram_majesty_ArmR_Paint4_Body",
+   "item": "ram_majesty",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.0504275560379028,
+    3.5376462936401367,
+    0.0820055902004242
+   ],
+   "s": [
+    1.2548613548278809,
+    0.3999907970428467,
+    0.9515435099601746
+   ],
+   "tris": 288,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_majesty_Body",
+   "item": "case_majesty",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    1.78125,
+    0.512499988079071
+   ],
+   "s": [
+    0.43466660380363464,
+    0.5625,
+    0.4172799587249756
+   ],
+   "tris": 96,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_majesty_Paint2_Body",
+   "item": "case_majesty",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    1.879765510559082,
+    0.512499988079071
+   ],
+   "s": [
+    0.4829629063606262,
+    0.36578118801116943,
+    0.4829629361629486
+   ],
+   "tris": 204,
+   "color": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_majesty_Paint4_Body",
+   "item": "case_majesty",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    1.9500000476837158,
+    0.512499988079071
+   ],
+   "s": [
+    0.39730340242385864,
+    0.4750000238418579,
+    0.39730343222618103
+   ],
+   "tris": 208,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_majesty_Dark",
+   "item": "case_majesty",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    1.649999976158142,
+    0.5125000476837158
+   ],
+   "s": [
+    0.35800331830978394,
+    0.04375004768371582,
+    0.35800331830978394
+   ],
+   "tris": 28,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_majesty_Glow",
+   "item": "case_majesty",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.206249952316284,
+    0.5259284973144531
+   ],
+   "s": [
+    0.31087252497673035,
+    0.052187442779541016,
+    0.3044930398464203
+   ],
+   "tris": 240,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "case_majesty_Ring1",
+   "item": "case_majesty",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    0.0,
+    1.84375,
+    0.5125000476837158
+   ],
+   "s": [
+    0.8444396257400513,
+    0.8402012586593628,
+    0.018750011920928955
+   ],
+   "tris": 792,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_majesty_Body",
+   "item": "cpu_majesty",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.012041985988616943,
+    4.4349565505981445,
+    0.11797341704368591
+   ],
+   "s": [
+    1.8196660280227661,
+    1.1480011940002441,
+    1.7804276943206787
+   ],
+   "tris": 600,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_majesty_Paint2_Body",
+   "item": "cpu_majesty",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.032586872577667236,
+    4.462607383728027,
+    0.1836521029472351
+   ],
+   "s": [
+    2.184826374053955,
+    1.1252148151397705,
+    2.0714731216430664
+   ],
+   "tris": 416,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_majesty_Paint3_Body",
+   "item": "cpu_majesty",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.2811198234558105,
+    0.06154860556125641
+   ],
+   "s": [
+    0.6875,
+    0.6240148544311523,
+    0.7075597047805786
+   ],
+   "tris": 192,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_majesty_Paint4_Body",
+   "item": "cpu_majesty",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.286602973937988,
+    0.1557815670967102
+   ],
+   "s": [
+    0.4607868790626526,
+    1.0857059955596924,
+    0.6580179929733276
+   ],
+   "tris": 188,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cpu_majesty_Glow",
+   "item": "cpu_majesty",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.778535842895508,
+    0.2973270118236542
+   ],
+   "s": [
+    0.5363451838493347,
+    0.2631402015686035,
+    0.49732914566993713
+   ],
+   "tris": 240,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegL_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.40625,
+    0.875,
+    -0.0
+   ],
+   "s": [
+    0.8125,
+    1.25,
+    1.625
+   ],
+   "tris": 48,
+   "color": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegL_Paint2_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4437499940395355,
+    1.59375,
+    -0.0
+   ],
+   "s": [
+    0.887499988079071,
+    0.3125,
+    1.774999976158142
+   ],
+   "tris": 72,
+   "color": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegL_Paint3_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.41875001788139343,
+    0.71875,
+    -0.0
+   ],
+   "s": [
+    0.8375000357627869,
+    1.4375,
+    1.6750000715255737
+   ],
+   "tris": 192,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegL_Paint4_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.5062499642372131,
+    1.2556250095367432,
+    -0.0
+   ],
+   "s": [
+    0.7249999642372131,
+    0.9487498998641968,
+    1.2125991582870483
+   ],
+   "tris": 108,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegL_Dark",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.45000001788139343,
+    1.5750000476837158,
+    2.9802322387695312e-08
+   ],
+   "s": [
+    0.9000000357627869,
+    0.2749999761581421,
+    1.7273526191711426
+   ],
+   "tris": 108,
+   "color": [
+    0.1,
+    0.08,
+    0.1
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegL_Glow",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.31197917461395264,
+    0.20000000298023224,
+    -0.0
+   ],
+   "s": [
+    0.6239583492279053,
+    0.0625,
+    1.2479166984558105
+   ],
+   "tris": 72,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegR_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.40625,
+    0.875,
+    -0.0
+   ],
+   "s": [
+    0.8125,
+    1.25,
+    1.625
+   ],
+   "tris": 48,
+   "color": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegR_Paint2_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4437499940395355,
+    1.59375,
+    -0.0
+   ],
+   "s": [
+    0.887499988079071,
+    0.3125,
+    1.774999976158142
+   ],
+   "tris": 72,
+   "color": [
+    0.98,
+    0.97,
+    0.95
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegR_Paint3_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.41875001788139343,
+    0.71875,
+    -0.0
+   ],
+   "s": [
+    0.8375000357627869,
+    1.4375,
+    1.6750000715255737
+   ],
+   "tris": 192,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegR_Paint4_Body",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.5062499642372131,
+    1.2556250095367432,
+    -0.0
+   ],
+   "s": [
+    0.7249999642372131,
+    0.9487498998641968,
+    1.2125991582870483
+   ],
+   "tris": 108,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegR_Dark",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.45000001788139343,
+    1.5750000476837158,
+    2.9802322387695312e-08
+   ],
+   "s": [
+    0.9000000357627869,
+    0.2749999761581421,
+    1.7273526191711426
+   ],
+   "tris": 108,
+   "color": [
+    0.1,
+    0.08,
+    0.1
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "gpu_majesty_LegR_Glow",
+   "item": "gpu_majesty",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.31197917461395264,
+    0.20000000298023224,
+    -0.0
+   ],
+   "s": [
+    0.6239583492279053,
+    0.0625,
+    1.2479166984558105
+   ],
+   "tris": 72,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_majesty_Body",
+   "item": "psu_majesty",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.3916664123535156,
+    -0.690625011920929
+   ],
+   "s": [
+    0.7077920436859131,
+    0.966667890548706,
+    0.09374988079071045
+   ],
+   "tris": 80,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_majesty_Paint2_Body",
+   "item": "psu_majesty",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    3.608920097351074,
+    -0.765625
+   ],
+   "s": [
+    1.0046842098236084,
+    1.4071600437164307,
+    0.09374994039535522
+   ],
+   "tris": 112,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_majesty_Paint3_Body",
+   "item": "psu_majesty",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.2875001430511475,
+    -0.625
+   ],
+   "s": [
+    0.7139670848846436,
+    1.200000286102295,
+    0.25
+   ],
+   "tris": 152,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_majesty_Paint4_Body",
+   "item": "psu_majesty",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.5843749046325684,
+    -0.4687499701976776
+   ],
+   "s": [
+    1.0132346153259277,
+    1.4812498092651367,
+    0.5874999165534973
+   ],
+   "tris": 124,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_majesty_Dark",
+   "item": "psu_majesty",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.6312500238418579
+   ],
+   "s": [
+    0.22500000894069672,
+    0.3125,
+    0.037499964237213135
+   ],
+   "tris": 12,
+   "color": [
+    0.2,
+    0.13,
+    0.1
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "psu_majesty_Glow",
+   "item": "psu_majesty",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    2.875,
+    -0.48750001192092896
+   ],
+   "s": [
+    0.14999999105930328,
+    0.14999985694885254,
+    0.0625
+   ],
+   "tris": 12,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadL_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.1874403953552246,
+    3.6812500953674316,
+    0.031249992549419403
+   ],
+   "s": [
+    1.0922349691390991,
+    0.47499990463256836,
+    0.5298540592193604
+   ],
+   "tris": 48,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadL_Paint2_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.1801562309265137,
+    3.627331256866455,
+    0.03125
+   ],
+   "s": [
+    1.2009375095367432,
+    0.5828378200531006,
+    0.653124988079071
+   ],
+   "tris": 168,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadL_Paint3_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.1935625076293945,
+    3.5562186241149902,
+    0.03125
+   ],
+   "s": [
+    1.0008749961853027,
+    0.3418123722076416,
+    0.42625001072883606
+   ],
+   "tris": 144,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadL_Paint4_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.8403624296188354,
+    3.75789737701416,
+    0.0397149994969368
+   ],
+   "s": [
+    1.544748306274414,
+    1.0064194202423096,
+    0.24192999303340912
+   ],
+   "tris": 440,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadL_Glow",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.2060620784759521,
+    3.319141387939453,
+    0.050254661589860916
+   ],
+   "s": [
+    0.8870897889137268,
+    0.2980077266693115,
+    0.30632907152175903
+   ],
+   "tris": 480,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadR_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.1874403953552246,
+    3.6812500953674316,
+    0.031249992549419403
+   ],
+   "s": [
+    1.0922349691390991,
+    0.47499990463256836,
+    0.5298540592193604
+   ],
+   "tris": 48,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadR_Paint2_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.1801562309265137,
+    3.627331256866455,
+    0.03125
+   ],
+   "s": [
+    1.2009375095367432,
+    0.5828378200531006,
+    0.653124988079071
+   ],
+   "tris": 168,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadR_Paint3_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.1935625076293945,
+    3.5562186241149902,
+    0.03125
+   ],
+   "s": [
+    1.0008749961853027,
+    0.3418123722076416,
+    0.42625001072883606
+   ],
+   "tris": 144,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadR_Paint4_Body",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.8403624296188354,
+    3.75789737701416,
+    0.0397149994969368
+   ],
+   "s": [
+    1.544748306274414,
+    1.0064194202423096,
+    0.24192999303340912
+   ],
+   "tris": 440,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "storage_majesty_PadR_Glow",
+   "item": "storage_majesty",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.2060620784759521,
+    3.319141387939453,
+    0.050254661589860916
+   ],
+   "s": [
+    0.8870897889137268,
+    0.2980077266693115,
+    0.30632907152175903
+   ],
+   "tris": 480,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_majesty_Body",
+   "item": "motherboard_majesty",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.07787428796291351,
+    2.5689570903778076,
+    0.0801306962966919
+   ],
+   "s": [
+    0.8024642467498779,
+    2.2566637992858887,
+    0.8069770932197571
+   ],
+   "tris": 360,
+   "color": [
+    0.3,
+    0.52,
+    0.34
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_majesty_Paint2_Body",
+   "item": "motherboard_majesty",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.06833378970623016,
+    2.806642770767212,
+    -0.11051315069198608
+   ],
+   "s": [
+    0.7834048271179199,
+    2.067966938018799,
+    0.6990461945533752
+   ],
+   "tris": 184,
+   "color": [
+    0.46,
+    0.66,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_majesty_Paint3_Body",
+   "item": "motherboard_majesty",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.016350626945495605,
+    2.8017578125,
+    0.024174809455871582
+   ],
+   "s": [
+    1.0897613763809204,
+    1.3367185592651367,
+    1.1054099798202515
+   ],
+   "tris": 60,
+   "color": [
+    0.82,
+    0.24,
+    0.42
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_majesty_Paint4_Body",
+   "item": "motherboard_majesty",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.1906251907348633,
+    -0.0
+   ],
+   "s": [
+    0.5312306880950928,
+    1.218749761581421,
+    0.5312306880950928
+   ],
+   "tris": 124,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "motherboard_majesty_Glow",
+   "item": "motherboard_majesty",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -0.010065793991088867,
+    2.7375001907348633,
+    0.010146379470825195
+   ],
+   "s": [
+    0.5233637690544128,
+    1.9500004053115845,
+    0.5434836745262146
+   ],
+   "tris": 852,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingL_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.1555982828140259,
+    3.8150687217712402,
+    -0.9022505283355713
+   ],
+   "s": [
+    1.6482889652252197,
+    0.704387903213501,
+    0.8373898863792419
+   ],
+   "tris": 168,
+   "color": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingL_Paint2_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4072586297988892,
+    4.669865608215332,
+    -0.9577261209487915
+   ],
+   "s": [
+    0.8699324131011963,
+    0.591275691986084,
+    0.8926904797554016
+   ],
+   "tris": 984,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingL_Paint3_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3521137237548828,
+    4.584952354431152,
+    -0.9091165065765381
+   ],
+   "s": [
+    0.3343755006790161,
+    0.3169846534729004,
+    0.2976982593536377
+   ],
+   "tris": 192,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingL_Paint4_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.025305986404419,
+    3.9407052993774414,
+    -0.6916621923446655
+   ],
+   "s": [
+    1.9975932836532593,
+    1.756410837173462,
+    1.1916759014129639
+   ],
+   "tris": 416,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingL_Glow",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.9653528332710266,
+    4.213406562805176,
+    -0.8935537338256836
+   ],
+   "s": [
+    1.2432056665420532,
+    1.3643126487731934,
+    0.44960737228393555
+   ],
+   "tris": 276,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingR_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.1555982828140259,
+    3.8150687217712402,
+    -0.9022505283355713
+   ],
+   "s": [
+    1.6482889652252197,
+    0.704387903213501,
+    0.8373898863792419
+   ],
+   "tris": 168,
+   "color": [
+    0.58,
+    0.07,
+    0.18
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingR_Paint2_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4072586297988892,
+    4.669865608215332,
+    -0.9577261209487915
+   ],
+   "s": [
+    0.8699324131011963,
+    0.591275691986084,
+    0.8926904797554016
+   ],
+   "tris": 984,
+   "color": [
+    0.96,
+    0.52,
+    0.62
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingR_Paint3_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3521137237548828,
+    4.584952354431152,
+    -0.9091165065765381
+   ],
+   "s": [
+    0.3343755006790161,
+    0.3169846534729004,
+    0.2976982593536377
+   ],
+   "tris": 192,
+   "color": [
+    0.99,
+    0.92,
+    0.8
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingR_Paint4_Body",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.025305986404419,
+    3.9407052993774414,
+    -0.6916621923446655
+   ],
+   "s": [
+    1.9975932836532593,
+    1.756410837173462,
+    1.1916759014129639
+   ],
+   "tris": 416,
+   "color": [
+    1.0,
+    0.78,
+    0.22
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  },
+  {
+   "name": "cooling_majesty_WingR_Glow",
+   "item": "cooling_majesty",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.9653528332710266,
+    4.213406562805176,
+    -0.8935537338256836
+   ],
+   "s": [
+    1.2432056665420532,
+    1.3643126487731934,
+    0.44960737228393555
+   ],
+   "tris": 276,
+   "color": [
+    0.6196078431372549,
+    0.8274509803921568,
+    0.22745098039215686
+   ],
+   "rank": 9,
+   "rarity": "Overflow"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

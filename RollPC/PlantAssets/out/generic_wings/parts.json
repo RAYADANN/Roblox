@@ -1,0 +1,3560 @@
+{
+ "theme": "generic",
+ "group": "wings",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.5,
+   0.62,
+   0.44
+  ],
+  "Body2": [
+   0.72,
+   0.8,
+   0.6
+  ],
+  "Body3": [
+   0.33,
+   0.42,
+   0.29
+  ],
+  "Body4": [
+   0.94,
+   0.92,
+   0.85
+  ],
+  "Dark": [
+   0.26,
+   0.19,
+   0.14
+  ]
+ },
+ "items": {
+  "cooling_aio_rare": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "aio",
+   "style": "vines_aio",
+   "colors": {
+    "Body": [
+     0.16,
+     0.5,
+     0.82
+    ],
+    "Body2": [
+     0.44,
+     0.75,
+     1.0
+    ],
+    "Body3": [
+     0.08,
+     0.27,
+     0.56
+    ],
+    "Body4": [
+     0.32,
+     0.8,
+     1.0
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.55,
+    0.9,
+    1.0
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_aio_epic": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "aio",
+   "style": "vines_aio",
+   "colors": {
+    "Body": [
+     0.52,
+     0.28,
+     0.84
+    ],
+    "Body2": [
+     0.76,
+     0.56,
+     1.0
+    ],
+    "Body3": [
+     0.3,
+     0.13,
+     0.55
+    ],
+    "Body4": [
+     0.98,
+     0.42,
+     0.88
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_aio_legendary": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 4,
+   "rarity": "Legendary",
+   "tint": "#e0a33a",
+   "format": "aio",
+   "style": "vines_aio",
+   "colors": {
+    "Body": [
+     0.94,
+     0.68,
+     0.16
+    ],
+    "Body2": [
+     1.0,
+     0.87,
+     0.42
+    ],
+    "Body3": [
+     0.68,
+     0.4,
+     0.07
+    ],
+    "Body4": [
+     1.0,
+     0.5,
+     0.14
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    1.0,
+    0.88,
+    0.45
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_low_common": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "low",
+   "style": "vines_low",
+   "colors": {
+    "Body": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body2": [
+     0.72,
+     0.8,
+     0.6
+    ],
+    "Body3": [
+     0.33,
+     0.42,
+     0.29
+    ],
+    "Body4": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_low_uncommon": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "low",
+   "style": "vines_low",
+   "colors": {
+    "Body": [
+     0.26,
+     0.66,
+     0.27
+    ],
+    "Body2": [
+     0.58,
+     0.88,
+     0.34
+    ],
+    "Body3": [
+     0.13,
+     0.42,
+     0.17
+    ],
+    "Body4": [
+     0.8,
+     0.95,
+     0.3
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_low_rare": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "low",
+   "style": "vines_low",
+   "colors": {
+    "Body": [
+     0.16,
+     0.5,
+     0.82
+    ],
+    "Body2": [
+     0.44,
+     0.75,
+     1.0
+    ],
+    "Body3": [
+     0.08,
+     0.27,
+     0.56
+    ],
+    "Body4": [
+     0.32,
+     0.8,
+     1.0
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.55,
+    0.9,
+    1.0
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_passive_common": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "passive",
+   "style": "vines_passive",
+   "colors": {
+    "Body": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body2": [
+     0.72,
+     0.8,
+     0.6
+    ],
+    "Body3": [
+     0.33,
+     0.42,
+     0.29
+    ],
+    "Body4": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_stock_common": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "stock",
+   "style": "vines_stock",
+   "colors": {
+    "Body": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body2": [
+     0.72,
+     0.8,
+     0.6
+    ],
+    "Body3": [
+     0.33,
+     0.42,
+     0.29
+    ],
+    "Body4": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_stock_uncommon": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "stock",
+   "style": "vines_stock",
+   "colors": {
+    "Body": [
+     0.26,
+     0.66,
+     0.27
+    ],
+    "Body2": [
+     0.58,
+     0.88,
+     0.34
+    ],
+    "Body3": [
+     0.13,
+     0.42,
+     0.17
+    ],
+    "Body4": [
+     0.8,
+     0.95,
+     0.3
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_tower_common": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "tower",
+   "style": "vines_tower",
+   "colors": {
+    "Body": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body2": [
+     0.72,
+     0.8,
+     0.6
+    ],
+    "Body3": [
+     0.33,
+     0.42,
+     0.29
+    ],
+    "Body4": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_tower_uncommon": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "tower",
+   "style": "vines_tower",
+   "colors": {
+    "Body": [
+     0.26,
+     0.66,
+     0.27
+    ],
+    "Body2": [
+     0.58,
+     0.88,
+     0.34
+    ],
+    "Body3": [
+     0.13,
+     0.42,
+     0.17
+    ],
+    "Body4": [
+     0.8,
+     0.95,
+     0.3
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_tower_rare": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "tower",
+   "style": "vines_tower",
+   "colors": {
+    "Body": [
+     0.16,
+     0.5,
+     0.82
+    ],
+    "Body2": [
+     0.44,
+     0.75,
+     1.0
+    ],
+    "Body3": [
+     0.08,
+     0.27,
+     0.56
+    ],
+    "Body4": [
+     0.32,
+     0.8,
+     1.0
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.55,
+    0.9,
+    1.0
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "cooling_tower_epic": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "tower",
+   "style": "vines_tower",
+   "colors": {
+    "Body": [
+     0.52,
+     0.28,
+     0.84
+    ],
+    "Body2": [
+     0.76,
+     0.56,
+     1.0
+    ],
+    "Body3": [
+     0.3,
+     0.13,
+     0.55
+    ],
+    "Body4": [
+     0.98,
+     0.42,
+     0.88
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  }
+ },
+ "parts": [
+  {
+   "name": "cooling_aio_rare_WingL_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9626243710517883,
+    3.886195659637451,
+    -0.6214081645011902
+   ],
+   "s": [
+    1.8722299337387085,
+    0.9036262035369873,
+    1.0511678457260132
+   ],
+   "tris": 132,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingL_Paint2_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2934234142303467,
+    4.129787921905518,
+    -0.8201702833175659
+   ],
+   "s": [
+    1.2434954643249512,
+    1.0199594497680664,
+    0.6312218308448792
+   ],
+   "tris": 436,
+   "color": [
+    0.44,
+    0.75,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingL_Paint3_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3449201583862305,
+    4.129963397979736,
+    -0.8210834264755249
+   ],
+   "s": [
+    1.2387217283248901,
+    0.8899657726287842,
+    0.6141362190246582
+   ],
+   "tris": 456,
+   "color": [
+    0.08,
+    0.27,
+    0.56
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingL_Paint4_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.5971958637237549,
+    4.2572526931762695,
+    -0.6744459867477417
+   ],
+   "s": [
+    1.1775450706481934,
+    1.0691797733306885,
+    0.706987202167511
+   ],
+   "tris": 368,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingR_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9626243710517883,
+    3.886195659637451,
+    -0.6214081645011902
+   ],
+   "s": [
+    1.8722299337387085,
+    0.9036262035369873,
+    1.0511678457260132
+   ],
+   "tris": 132,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingR_Paint2_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2934234142303467,
+    4.129787921905518,
+    -0.8201702833175659
+   ],
+   "s": [
+    1.2434954643249512,
+    1.0199594497680664,
+    0.6312218308448792
+   ],
+   "tris": 436,
+   "color": [
+    0.44,
+    0.75,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingR_Paint3_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3449201583862305,
+    4.129963397979736,
+    -0.8210834264755249
+   ],
+   "s": [
+    1.2387217283248901,
+    0.8899657726287842,
+    0.6141362190246582
+   ],
+   "tris": 456,
+   "color": [
+    0.08,
+    0.27,
+    0.56
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_rare_WingR_Paint4_Body",
+   "item": "cooling_aio_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.5971958637237549,
+    4.2572526931762695,
+    -0.6744459867477417
+   ],
+   "s": [
+    1.1775450706481934,
+    1.0691797733306885,
+    0.706987202167511
+   ],
+   "tris": 368,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingL_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9626243710517883,
+    3.886195659637451,
+    -0.6214081645011902
+   ],
+   "s": [
+    1.8722299337387085,
+    0.9036262035369873,
+    1.0511678457260132
+   ],
+   "tris": 132,
+   "color": [
+    0.52,
+    0.28,
+    0.84
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingL_Paint2_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.267850637435913,
+    4.129787921905518,
+    -0.9578905701637268
+   ],
+   "s": [
+    1.1923497915267944,
+    1.0199594497680664,
+    0.3557811975479126
+   ],
+   "tris": 396,
+   "color": [
+    0.76,
+    0.56,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingL_Paint3_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3449201583862305,
+    4.129963397979736,
+    -0.8210834264755249
+   ],
+   "s": [
+    1.2387217283248901,
+    0.8899657726287842,
+    0.6141362190246582
+   ],
+   "tris": 456,
+   "color": [
+    0.3,
+    0.13,
+    0.55
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingL_Paint4_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.5971958637237549,
+    4.2572526931762695,
+    -0.6744459867477417
+   ],
+   "s": [
+    1.1775450706481934,
+    1.0691797733306885,
+    0.706987202167511
+   ],
+   "tris": 368,
+   "color": [
+    0.98,
+    0.42,
+    0.88
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingL_Glow",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.1294605731964111,
+    4.020893096923828,
+    -0.6466562747955322
+   ],
+   "s": [
+    1.5714211463928223,
+    0.979285717010498,
+    0.28419381380081177
+   ],
+   "tris": 52,
+   "color": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingR_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9626243710517883,
+    3.886195659637451,
+    -0.6214081645011902
+   ],
+   "s": [
+    1.8722299337387085,
+    0.9036262035369873,
+    1.0511678457260132
+   ],
+   "tris": 132,
+   "color": [
+    0.52,
+    0.28,
+    0.84
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingR_Paint2_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.267850637435913,
+    4.129787921905518,
+    -0.9578905701637268
+   ],
+   "s": [
+    1.1923497915267944,
+    1.0199594497680664,
+    0.3557811975479126
+   ],
+   "tris": 396,
+   "color": [
+    0.76,
+    0.56,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingR_Paint3_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3449201583862305,
+    4.129963397979736,
+    -0.8210834264755249
+   ],
+   "s": [
+    1.2387217283248901,
+    0.8899657726287842,
+    0.6141362190246582
+   ],
+   "tris": 456,
+   "color": [
+    0.3,
+    0.13,
+    0.55
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingR_Paint4_Body",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.5971958637237549,
+    4.2572526931762695,
+    -0.6744459867477417
+   ],
+   "s": [
+    1.1775450706481934,
+    1.0691797733306885,
+    0.706987202167511
+   ],
+   "tris": 368,
+   "color": [
+    0.98,
+    0.42,
+    0.88
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_epic_WingR_Glow",
+   "item": "cooling_aio_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.1294605731964111,
+    4.020893096923828,
+    -0.6466562747955322
+   ],
+   "s": [
+    1.5714211463928223,
+    0.979285717010498,
+    0.28419381380081177
+   ],
+   "tris": 52,
+   "color": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingL_Accent",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.25,
+    4.53125,
+    -0.75
+   ],
+   "s": [
+    0.4375,
+    0.20683002471923828,
+    0.4622427225112915
+   ],
+   "tris": 300,
+   "color": [
+    0.8784313725490196,
+    0.6392156862745098,
+    0.22745098039215686
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingL_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9626243710517883,
+    3.886195659637451,
+    -0.6214081645011902
+   ],
+   "s": [
+    1.8722299337387085,
+    0.9036262035369873,
+    1.0511678457260132
+   ],
+   "tris": 132,
+   "color": [
+    0.94,
+    0.68,
+    0.16
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingL_Paint2_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.267850637435913,
+    4.129787921905518,
+    -0.9578905701637268
+   ],
+   "s": [
+    1.1923497915267944,
+    1.0199594497680664,
+    0.3557811975479126
+   ],
+   "tris": 396,
+   "color": [
+    1.0,
+    0.87,
+    0.42
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingL_Paint3_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3449201583862305,
+    4.129963397979736,
+    -0.8158175945281982
+   ],
+   "s": [
+    1.2387217283248901,
+    0.8899657726287842,
+    0.6246678829193115
+   ],
+   "tris": 504,
+   "color": [
+    0.68,
+    0.4,
+    0.07
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingL_Paint4_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3867874145507812,
+    4.2572526931762695,
+    -0.6744459867477417
+   ],
+   "s": [
+    1.5983619689941406,
+    1.0691797733306885,
+    0.706987202167511
+   ],
+   "tris": 552,
+   "color": [
+    1.0,
+    0.5,
+    0.14
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingL_Glow",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.1294605731964111,
+    4.0829572677612305,
+    -0.7425498962402344
+   ],
+   "s": [
+    1.5714211463928223,
+    1.1034150123596191,
+    0.477142870426178
+   ],
+   "tris": 372,
+   "color": [
+    1.0,
+    0.88,
+    0.45
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingR_Accent",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.25,
+    4.53125,
+    -0.75
+   ],
+   "s": [
+    0.4375,
+    0.20683002471923828,
+    0.4622427225112915
+   ],
+   "tris": 300,
+   "color": [
+    0.8784313725490196,
+    0.6392156862745098,
+    0.22745098039215686
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingR_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9626243710517883,
+    3.886195659637451,
+    -0.6214081645011902
+   ],
+   "s": [
+    1.8722299337387085,
+    0.9036262035369873,
+    1.0511678457260132
+   ],
+   "tris": 132,
+   "color": [
+    0.94,
+    0.68,
+    0.16
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingR_Paint2_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.267850637435913,
+    4.129787921905518,
+    -0.9578905701637268
+   ],
+   "s": [
+    1.1923497915267944,
+    1.0199594497680664,
+    0.3557811975479126
+   ],
+   "tris": 396,
+   "color": [
+    1.0,
+    0.87,
+    0.42
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingR_Paint3_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3449201583862305,
+    4.129963397979736,
+    -0.8158175945281982
+   ],
+   "s": [
+    1.2387217283248901,
+    0.8899657726287842,
+    0.6246678829193115
+   ],
+   "tris": 504,
+   "color": [
+    0.68,
+    0.4,
+    0.07
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingR_Paint4_Body",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3867874145507812,
+    4.2572526931762695,
+    -0.6744459867477417
+   ],
+   "s": [
+    1.5983619689941406,
+    1.0691797733306885,
+    0.706987202167511
+   ],
+   "tris": 552,
+   "color": [
+    1.0,
+    0.5,
+    0.14
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_aio_legendary_WingR_Glow",
+   "item": "cooling_aio_legendary",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.1294605731964111,
+    4.0829572677612305,
+    -0.7425498962402344
+   ],
+   "s": [
+    1.5714211463928223,
+    1.1034150123596191,
+    0.477142870426178
+   ],
+   "tris": 372,
+   "color": [
+    1.0,
+    0.88,
+    0.45
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "aio",
+   "style": "vines_aio"
+  },
+  {
+   "name": "cooling_low_common_WingL_Body",
+   "item": "cooling_low_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9763158559799194,
+    3.217892646789551,
+    -0.5572870969772339
+   ],
+   "s": [
+    1.8996129035949707,
+    1.6327009201049805,
+    0.9229257106781006
+   ],
+   "tris": 552,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_common_WingL_Paint2_Body",
+   "item": "cooling_low_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4683064222335815,
+    3.1470136642456055,
+    -0.87646484375
+   ],
+   "s": [
+    1.2486231327056885,
+    1.3784441947937012,
+    0.2762693762779236
+   ],
+   "tris": 432,
+   "color": [
+    0.72,
+    0.8,
+    0.6
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_common_WingL_Paint3_Body",
+   "item": "cooling_low_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3767192363739014,
+    3.264178991317749,
+    -0.8731669783592224
+   ],
+   "s": [
+    1.0806833505630493,
+    1.4204373359680176,
+    0.30012810230255127
+   ],
+   "tris": 180,
+   "color": [
+    0.33,
+    0.42,
+    0.29
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_common_WingR_Body",
+   "item": "cooling_low_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9763158559799194,
+    3.217892646789551,
+    -0.5572870969772339
+   ],
+   "s": [
+    1.8996129035949707,
+    1.6327009201049805,
+    0.9229257106781006
+   ],
+   "tris": 552,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_common_WingR_Paint2_Body",
+   "item": "cooling_low_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4683064222335815,
+    3.1470136642456055,
+    -0.87646484375
+   ],
+   "s": [
+    1.2486231327056885,
+    1.3784441947937012,
+    0.2762693762779236
+   ],
+   "tris": 432,
+   "color": [
+    0.72,
+    0.8,
+    0.6
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_common_WingR_Paint3_Body",
+   "item": "cooling_low_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3767192363739014,
+    3.264178991317749,
+    -0.8731669783592224
+   ],
+   "s": [
+    1.0806833505630493,
+    1.4204373359680176,
+    0.30012810230255127
+   ],
+   "tris": 180,
+   "color": [
+    0.33,
+    0.42,
+    0.29
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_uncommon_WingL_Body",
+   "item": "cooling_low_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9763158559799194,
+    3.217892646789551,
+    -0.5572870969772339
+   ],
+   "s": [
+    1.8996129035949707,
+    1.6327009201049805,
+    0.9229257106781006
+   ],
+   "tris": 696,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_uncommon_WingL_Paint2_Body",
+   "item": "cooling_low_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4683064222335815,
+    3.1470136642456055,
+    -0.87646484375
+   ],
+   "s": [
+    1.2486231327056885,
+    1.3784441947937012,
+    0.2762693762779236
+   ],
+   "tris": 576,
+   "color": [
+    0.58,
+    0.88,
+    0.34
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_uncommon_WingL_Paint3_Body",
+   "item": "cooling_low_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3767192363739014,
+    3.264178991317749,
+    -0.8731669783592224
+   ],
+   "s": [
+    1.0806833505630493,
+    1.4204373359680176,
+    0.30012810230255127
+   ],
+   "tris": 216,
+   "color": [
+    0.13,
+    0.42,
+    0.17
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_uncommon_WingR_Body",
+   "item": "cooling_low_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9763158559799194,
+    3.217892646789551,
+    -0.5572870969772339
+   ],
+   "s": [
+    1.8996129035949707,
+    1.6327009201049805,
+    0.9229257106781006
+   ],
+   "tris": 696,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_uncommon_WingR_Paint2_Body",
+   "item": "cooling_low_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4683064222335815,
+    3.1470136642456055,
+    -0.87646484375
+   ],
+   "s": [
+    1.2486231327056885,
+    1.3784441947937012,
+    0.2762693762779236
+   ],
+   "tris": 576,
+   "color": [
+    0.58,
+    0.88,
+    0.34
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_uncommon_WingR_Paint3_Body",
+   "item": "cooling_low_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3767192363739014,
+    3.264178991317749,
+    -0.8731669783592224
+   ],
+   "s": [
+    1.0806833505630493,
+    1.4204373359680176,
+    0.30012810230255127
+   ],
+   "tris": 216,
+   "color": [
+    0.13,
+    0.42,
+    0.17
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingL_Accent",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.2375001907348633,
+    2.8468751907348633,
+    -0.8437501192092896
+   ],
+   "s": [
+    0.33313894271850586,
+    0.618751049041748,
+    0.15850019454956055
+   ],
+   "tris": 96,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingL_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9763158559799194,
+    3.217892646789551,
+    -0.5572870969772339
+   ],
+   "s": [
+    1.8996129035949707,
+    1.6327009201049805,
+    0.9229257106781006
+   ],
+   "tris": 696,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingL_Paint2_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.4683064222335815,
+    3.1470136642456055,
+    -0.87646484375
+   ],
+   "s": [
+    1.2486231327056885,
+    1.3784441947937012,
+    0.2762693762779236
+   ],
+   "tris": 576,
+   "color": [
+    0.44,
+    0.75,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingL_Paint3_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.3767192363739014,
+    3.264178991317749,
+    -0.8731669783592224
+   ],
+   "s": [
+    1.0806833505630493,
+    1.4204373359680176,
+    0.30012810230255127
+   ],
+   "tris": 216,
+   "color": [
+    0.08,
+    0.27,
+    0.56
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingL_Paint4_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3468750715255737,
+    2.6843748092651367,
+    -0.8593750596046448
+   ],
+   "s": [
+    1.0518887042999268,
+    0.4062497615814209,
+    0.314750075340271
+   ],
+   "tris": 96,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingR_Accent",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.2375001907348633,
+    2.8468751907348633,
+    -0.8437501192092896
+   ],
+   "s": [
+    0.33313894271850586,
+    0.618751049041748,
+    0.15850019454956055
+   ],
+   "tris": 96,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingR_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9763158559799194,
+    3.217892646789551,
+    -0.5572870969772339
+   ],
+   "s": [
+    1.8996129035949707,
+    1.6327009201049805,
+    0.9229257106781006
+   ],
+   "tris": 696,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingR_Paint2_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.4683064222335815,
+    3.1470136642456055,
+    -0.87646484375
+   ],
+   "s": [
+    1.2486231327056885,
+    1.3784441947937012,
+    0.2762693762779236
+   ],
+   "tris": 576,
+   "color": [
+    0.44,
+    0.75,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingR_Paint3_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.3767192363739014,
+    3.264178991317749,
+    -0.8731669783592224
+   ],
+   "s": [
+    1.0806833505630493,
+    1.4204373359680176,
+    0.30012810230255127
+   ],
+   "tris": 216,
+   "color": [
+    0.08,
+    0.27,
+    0.56
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_low_rare_WingR_Paint4_Body",
+   "item": "cooling_low_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3468750715255737,
+    2.6843748092651367,
+    -0.8593750596046448
+   ],
+   "s": [
+    1.0518887042999268,
+    0.4062497615814209,
+    0.314750075340271
+   ],
+   "tris": 96,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "low",
+   "style": "vines_low"
+  },
+  {
+   "name": "cooling_passive_common_WingL_Body",
+   "item": "cooling_passive_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.3162137269973755,
+    4.219535827636719,
+    -0.9218628406524658
+   ],
+   "s": [
+    1.6494786739349365,
+    0.9321322441101074,
+    0.40064936876296997
+   ],
+   "tris": 408,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "passive",
+   "style": "vines_passive"
+  },
+  {
+   "name": "cooling_passive_common_WingL_Paint2_Body",
+   "item": "cooling_passive_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.5350189208984375,
+    3.8820877075195312,
+    -0.9687378406524658
+   ],
+   "s": [
+    1.2590913772583008,
+    0.8985459804534912,
+    0.3693993091583252
+   ],
+   "tris": 408,
+   "color": [
+    0.72,
+    0.8,
+    0.6
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "passive",
+   "style": "vines_passive"
+  },
+  {
+   "name": "cooling_passive_common_WingL_Paint3_Body",
+   "item": "cooling_passive_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.060184121131897,
+    4.000169277191162,
+    -0.6318457722663879
+   ],
+   "s": [
+    2.067349672317505,
+    1.1315734386444092,
+    1.0720430612564087
+   ],
+   "tris": 576,
+   "color": [
+    0.33,
+    0.42,
+    0.29
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "passive",
+   "style": "vines_passive"
+  },
+  {
+   "name": "cooling_passive_common_WingR_Body",
+   "item": "cooling_passive_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.3162137269973755,
+    4.219535827636719,
+    -0.9218628406524658
+   ],
+   "s": [
+    1.6494786739349365,
+    0.9321322441101074,
+    0.40064936876296997
+   ],
+   "tris": 408,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "passive",
+   "style": "vines_passive"
+  },
+  {
+   "name": "cooling_passive_common_WingR_Paint2_Body",
+   "item": "cooling_passive_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.5350189208984375,
+    3.8820877075195312,
+    -0.9687378406524658
+   ],
+   "s": [
+    1.2590913772583008,
+    0.8985459804534912,
+    0.3693993091583252
+   ],
+   "tris": 408,
+   "color": [
+    0.72,
+    0.8,
+    0.6
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "passive",
+   "style": "vines_passive"
+  },
+  {
+   "name": "cooling_passive_common_WingR_Paint3_Body",
+   "item": "cooling_passive_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.060184121131897,
+    4.000169277191162,
+    -0.6318457722663879
+   ],
+   "s": [
+    2.067349672317505,
+    1.1315734386444092,
+    1.0720430612564087
+   ],
+   "tris": 576,
+   "color": [
+    0.33,
+    0.42,
+    0.29
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "passive",
+   "style": "vines_passive"
+  },
+  {
+   "name": "cooling_stock_common_WingL_Body",
+   "item": "cooling_stock_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9560666084289551,
+    3.7906665802001953,
+    -0.5576974749565125
+   ],
+   "s": [
+    1.859114408493042,
+    0.764488935470581,
+    0.9237464666366577
+   ],
+   "tris": 156,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_common_WingL_Paint2_Body",
+   "item": "cooling_stock_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.431256890296936,
+    4.0383734703063965,
+    -0.8394209146499634
+   ],
+   "s": [
+    1.3058888912200928,
+    0.6269035339355469,
+    0.5056572556495667
+   ],
+   "tris": 144,
+   "color": [
+    0.72,
+    0.8,
+    0.6
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_common_WingR_Body",
+   "item": "cooling_stock_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9560666084289551,
+    3.7906665802001953,
+    -0.5576974749565125
+   ],
+   "s": [
+    1.859114408493042,
+    0.764488935470581,
+    0.9237464666366577
+   ],
+   "tris": 156,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_common_WingR_Paint2_Body",
+   "item": "cooling_stock_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.431256890296936,
+    4.0383734703063965,
+    -0.8394209146499634
+   ],
+   "s": [
+    1.3058888912200928,
+    0.6269035339355469,
+    0.5056572556495667
+   ],
+   "tris": 144,
+   "color": [
+    0.72,
+    0.8,
+    0.6
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_uncommon_WingL_Body",
+   "item": "cooling_stock_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9560666084289551,
+    3.7906665802001953,
+    -0.589016854763031
+   ],
+   "s": [
+    1.859114408493042,
+    0.764488935470581,
+    0.9863852262496948
+   ],
+   "tris": 204,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_uncommon_WingL_Paint2_Body",
+   "item": "cooling_stock_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.431256890296936,
+    4.0383734703063965,
+    -0.8394209146499634
+   ],
+   "s": [
+    1.3058888912200928,
+    0.6269035339355469,
+    0.5056572556495667
+   ],
+   "tris": 144,
+   "color": [
+    0.58,
+    0.88,
+    0.34
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_uncommon_WingL_Paint3_Body",
+   "item": "cooling_stock_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.0828919410705566,
+    3.5327072143554688,
+    -0.8509413003921509
+   ],
+   "s": [
+    0.6144710779190063,
+    0.9316256046295166,
+    0.2410544753074646
+   ],
+   "tris": 60,
+   "color": [
+    0.13,
+    0.42,
+    0.17
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_uncommon_WingR_Body",
+   "item": "cooling_stock_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9560666084289551,
+    3.7906665802001953,
+    -0.589016854763031
+   ],
+   "s": [
+    1.859114408493042,
+    0.764488935470581,
+    0.9863852262496948
+   ],
+   "tris": 204,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_uncommon_WingR_Paint2_Body",
+   "item": "cooling_stock_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.431256890296936,
+    4.0383734703063965,
+    -0.8394209146499634
+   ],
+   "s": [
+    1.3058888912200928,
+    0.6269035339355469,
+    0.5056572556495667
+   ],
+   "tris": 144,
+   "color": [
+    0.58,
+    0.88,
+    0.34
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_stock_uncommon_WingR_Paint3_Body",
+   "item": "cooling_stock_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.0828919410705566,
+    3.5327072143554688,
+    -0.8509413003921509
+   ],
+   "s": [
+    0.6144710779190063,
+    0.9316256046295166,
+    0.2410544753074646
+   ],
+   "tris": 60,
+   "color": [
+    0.13,
+    0.42,
+    0.17
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "stock",
+   "style": "vines_stock"
+  },
+  {
+   "name": "cooling_tower_common_WingL_Body",
+   "item": "cooling_tower_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8820046782493591,
+    3.9438979625701904,
+    -0.7200361490249634
+   ],
+   "s": [
+    1.71099054813385,
+    1.4854798316955566,
+    1.2484238147735596
+   ],
+   "tris": 588,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_common_WingL_Dark",
+   "item": "cooling_tower_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.4406251907348633,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    2.8187503814697266,
+    0.125
+   ],
+   "tris": 32,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_common_WingR_Body",
+   "item": "cooling_tower_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8820046782493591,
+    3.9438979625701904,
+    -0.7200361490249634
+   ],
+   "s": [
+    1.71099054813385,
+    1.4854798316955566,
+    1.2484238147735596
+   ],
+   "tris": 588,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_common_WingR_Dark",
+   "item": "cooling_tower_common",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.4406251907348633,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    2.8187503814697266,
+    0.125
+   ],
+   "tris": 32,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_uncommon_WingL_Body",
+   "item": "cooling_tower_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8176862597465515,
+    3.944580078125,
+    -0.7289121747016907
+   ],
+   "s": [
+    1.5823537111282349,
+    1.4868440628051758,
+    1.2661758661270142
+   ],
+   "tris": 516,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_uncommon_WingL_Paint2_Body",
+   "item": "cooling_tower_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.3163442611694336,
+    4.087491035461426,
+    -0.9714645147323608
+   ],
+   "s": [
+    0.8552384376525879,
+    1.177804708480835,
+    0.7910190224647522
+   ],
+   "tris": 144,
+   "color": [
+    0.58,
+    0.88,
+    0.34
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_uncommon_WingL_Dark",
+   "item": "cooling_tower_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.4406251907348633,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    2.8187503814697266,
+    0.125
+   ],
+   "tris": 32,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_uncommon_WingR_Body",
+   "item": "cooling_tower_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8176862597465515,
+    3.944580078125,
+    -0.7289121747016907
+   ],
+   "s": [
+    1.5823537111282349,
+    1.4868440628051758,
+    1.2661758661270142
+   ],
+   "tris": 516,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_uncommon_WingR_Paint2_Body",
+   "item": "cooling_tower_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.3163442611694336,
+    4.087491035461426,
+    -0.9714645147323608
+   ],
+   "s": [
+    0.8552384376525879,
+    1.177804708480835,
+    0.7910190224647522
+   ],
+   "tris": 144,
+   "color": [
+    0.58,
+    0.88,
+    0.34
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_uncommon_WingR_Dark",
+   "item": "cooling_tower_uncommon",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.4406251907348633,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    2.8187503814697266,
+    0.125
+   ],
+   "tris": 32,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingL_Accent",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.3125,
+    2.875,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    0.5500001907348633,
+    0.125
+   ],
+   "tris": 40,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingL_Body",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8844655156135559,
+    3.9451136589050293,
+    -0.7325620055198669
+   ],
+   "s": [
+    1.7159122228622437,
+    1.4879112243652344,
+    1.2734755277633667
+   ],
+   "tris": 516,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingL_Paint2_Body",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.3785533905029297,
+    4.087491035461426,
+    -0.9526448845863342
+   ],
+   "s": [
+    0.7248326539993286,
+    1.177804708480835,
+    0.818710446357727
+   ],
+   "tris": 144,
+   "color": [
+    0.44,
+    0.75,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingL_Paint4_Body",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.3116393089294434,
+    4.262500286102295,
+    -0.8369821310043335
+   ],
+   "s": [
+    0.16556155681610107,
+    1.1750001907348633,
+    0.326035737991333
+   ],
+   "tris": 220,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingL_Dark",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.390625,
+    -0.9375
+   ],
+   "s": [
+    0.07499992847442627,
+    2.71875,
+    0.07499992847442627
+   ],
+   "tris": 12,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingR_Accent",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.3125,
+    2.875,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    0.5500001907348633,
+    0.125
+   ],
+   "tris": 40,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingR_Body",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8844655156135559,
+    3.9451136589050293,
+    -0.7325620055198669
+   ],
+   "s": [
+    1.7159122228622437,
+    1.4879112243652344,
+    1.2734755277633667
+   ],
+   "tris": 516,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingR_Paint2_Body",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.3785533905029297,
+    4.087491035461426,
+    -0.9526448845863342
+   ],
+   "s": [
+    0.7248326539993286,
+    1.177804708480835,
+    0.818710446357727
+   ],
+   "tris": 144,
+   "color": [
+    0.44,
+    0.75,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingR_Paint4_Body",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.3116393089294434,
+    4.262500286102295,
+    -0.8369821310043335
+   ],
+   "s": [
+    0.16556155681610107,
+    1.1750001907348633,
+    0.326035737991333
+   ],
+   "tris": 220,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_rare_WingR_Dark",
+   "item": "cooling_tower_rare",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.390625,
+    -0.9375
+   ],
+   "s": [
+    0.07499992847442627,
+    2.71875,
+    0.07499992847442627
+   ],
+   "tris": 12,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingL_Accent",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "L",
+   "c": [
+    1.3125,
+    2.875,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    0.5500001907348633,
+    0.125
+   ],
+   "tris": 40,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingL_Body",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8374665975570679,
+    3.9454052448272705,
+    -0.7320419549942017
+   ],
+   "s": [
+    1.6219143867492676,
+    1.4884943962097168,
+    1.2724354267120361
+   ],
+   "tris": 516,
+   "color": [
+    0.52,
+    0.28,
+    0.84
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingL_Paint2_Body",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.2984901666641235,
+    4.087491035461426,
+    -0.9427026510238647
+   ],
+   "s": [
+    0.8334994912147522,
+    1.177804708480835,
+    0.8498609066009521
+   ],
+   "tris": 144,
+   "color": [
+    0.76,
+    0.56,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingL_Paint4_Body",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.2774057388305664,
+    4.262500286102295,
+    -0.8639780282974243
+   ],
+   "s": [
+    0.1784418821334839,
+    1.1750001907348633,
+    0.27204400300979614
+   ],
+   "tris": 220,
+   "color": [
+    0.98,
+    0.42,
+    0.88
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingL_Dark",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.3125,
+    3.390625,
+    -0.9375
+   ],
+   "s": [
+    0.07499992847442627,
+    2.71875,
+    0.07499992847442627
+   ],
+   "tris": 12,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingL_Glow",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.8489096164703369,
+    4.234375,
+    -0.8271250128746033
+   ],
+   "s": [
+    1.0103192329406738,
+    1.40625,
+    0.3167499303817749
+   ],
+   "tris": 60,
+   "color": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingR_Accent",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Accent",
+   "side": "R",
+   "c": [
+    -1.3125,
+    2.875,
+    -0.9375
+   ],
+   "s": [
+    0.10825324058532715,
+    0.5500001907348633,
+    0.125
+   ],
+   "tris": 40,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingR_Body",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8374665975570679,
+    3.9454052448272705,
+    -0.7320419549942017
+   ],
+   "s": [
+    1.6219143867492676,
+    1.4884943962097168,
+    1.2724354267120361
+   ],
+   "tris": 516,
+   "color": [
+    0.52,
+    0.28,
+    0.84
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingR_Paint2_Body",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.2984901666641235,
+    4.087491035461426,
+    -0.9427026510238647
+   ],
+   "s": [
+    0.8334994912147522,
+    1.177804708480835,
+    0.8498609066009521
+   ],
+   "tris": 144,
+   "color": [
+    0.76,
+    0.56,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingR_Paint4_Body",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.2774057388305664,
+    4.262500286102295,
+    -0.8639780282974243
+   ],
+   "s": [
+    0.1784418821334839,
+    1.1750001907348633,
+    0.27204400300979614
+   ],
+   "tris": 220,
+   "color": [
+    0.98,
+    0.42,
+    0.88
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingR_Dark",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.3125,
+    3.390625,
+    -0.9375
+   ],
+   "s": [
+    0.07499992847442627,
+    2.71875,
+    0.07499992847442627
+   ],
+   "tris": 12,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  },
+  {
+   "name": "cooling_tower_epic_WingR_Glow",
+   "item": "cooling_tower_epic",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.8489096164703369,
+    4.234375,
+    -0.8271250128746033
+   ],
+   "s": [
+    1.0103192329406738,
+    1.40625,
+    0.3167499303817749
+   ],
+   "tris": 60,
+   "color": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "tower",
+   "style": "vines_tower"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

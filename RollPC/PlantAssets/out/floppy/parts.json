@@ -1,0 +1,1929 @@
+{
+ "theme": "floppy",
+ "core_concept": "seed",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.12,
+   0.42,
+   0.22
+  ],
+  "Body2": [
+   0.22,
+   0.58,
+   0.3
+  ],
+  "Body3": [
+   0.84,
+   0.95,
+   0.78
+  ],
+  "Body4": [
+   0.74,
+   0.46,
+   0.46
+  ],
+  "Dark": [
+   0.16,
+   0.11,
+   0.08
+  ],
+  "Ring1": [
+   0.22,
+   0.58,
+   0.3
+  ]
+ },
+ "slot_colors": {
+  "legs": {
+   "Body": [
+    0.14,
+    0.58,
+    0.6
+   ],
+   "Body2": [
+    0.97,
+    0.94,
+    0.8
+   ],
+   "Body3": [
+    0.08,
+    0.38,
+    0.42
+   ],
+   "Body4": [
+    0.22,
+    0.58,
+    0.3
+   ]
+  },
+  "head": {
+   "Body": [
+    0.97,
+    0.94,
+    0.8
+   ],
+   "Body2": [
+    1.0,
+    0.78,
+    0.2
+   ],
+   "Body3": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "Body4": [
+    0.84,
+    0.95,
+    0.78
+   ]
+  },
+  "shoulders": {
+   "Body": [
+    0.94,
+    0.28,
+    0.12
+   ],
+   "Body2": [
+    1.0,
+    0.55,
+    0.15
+   ],
+   "Body3": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "Body4": [
+    0.74,
+    0.46,
+    0.46
+   ]
+  },
+  "core": {
+   "Body": [
+    0.56,
+    0.38,
+    0.24
+   ],
+   "Body2": [
+    0.42,
+    0.27,
+    0.16
+   ],
+   "Body3": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "Body4": [
+    0.84,
+    0.95,
+    0.78
+   ]
+  }
+ },
+ "items": {
+  "gpu_floppy": {
+   "cat": "gpu",
+   "slot": "legs",
+   "plant": "pot",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e",
+   "pivot": {
+    "L": [
+     0.4,
+     1.8,
+     0.0
+    ],
+    "R": [
+     -0.4,
+     1.8,
+     0.0
+    ]
+   }
+  },
+  "motherboard_floppy": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "plant": "stem",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e"
+  },
+  "cpu_floppy": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e"
+  },
+  "ram_floppy": {
+   "cat": "ram",
+   "slot": "arms",
+   "plant": "leaves",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e",
+   "pivot": {
+    "L": [
+     0.125,
+     3.375,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.375,
+     0.0
+    ]
+   }
+  },
+  "storage_floppy": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "plant": "fruits",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e",
+   "pivot": {
+    "L": [
+     0.125,
+     3.719,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.719,
+     0.0
+    ]
+   }
+  },
+  "psu_floppy": {
+   "cat": "psu",
+   "slot": "reactor",
+   "plant": "frond",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e"
+  },
+  "cooling_floppy": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 11,
+   "rarity": "Zero-Day",
+   "tint": "#f4d35e",
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "case_floppy": {
+   "cat": "case",
+   "slot": "core",
+   "plant": "seed",
+   "rank": 8,
+   "rarity": "Encrypted",
+   "tint": "#c22e4a"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_floppy_ArmL_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.9727262258529663,
+    3.6472830772399902,
+    0.07255163788795471
+   ],
+   "s": [
+    1.802079439163208,
+    0.9355614185333252,
+    0.7615063190460205
+   ],
+   "tris": 168,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmL_Paint2_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.7693759202957153,
+    3.7118265628814697,
+    -0.3553470969200134
+   ],
+   "s": [
+    0.7356148362159729,
+    0.40277528762817383,
+    0.6627262830734253
+   ],
+   "tris": 144,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmL_Paint3_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.0686049461364746,
+    3.6619694232940674,
+    -0.0779716968536377
+   ],
+   "s": [
+    1.2255876064300537,
+    0.7539153099060059,
+    0.944231390953064
+   ],
+   "tris": 288,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmL_Paint4_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.3486051857471466,
+    3.5107579231262207,
+    -0.05732540786266327
+   ],
+   "s": [
+    0.6240671277046204,
+    0.4590158462524414,
+    0.3845404386520386
+   ],
+   "tris": 60,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmL_Glow",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.7863357663154602,
+    3.569828748703003,
+    0.2288995236158371
+   ],
+   "s": [
+    1.1101714372634888,
+    0.8103427886962891,
+    0.6361278295516968
+   ],
+   "tris": 84,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmR_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.9727262258529663,
+    3.6472830772399902,
+    0.07255163788795471
+   ],
+   "s": [
+    1.802079439163208,
+    0.9355614185333252,
+    0.7615063190460205
+   ],
+   "tris": 168,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmR_Paint2_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.7693759202957153,
+    3.7118265628814697,
+    -0.3553470969200134
+   ],
+   "s": [
+    0.7356148362159729,
+    0.40277528762817383,
+    0.6627262830734253
+   ],
+   "tris": 144,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmR_Paint3_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.0686049461364746,
+    3.6619694232940674,
+    -0.0779716968536377
+   ],
+   "s": [
+    1.2255876064300537,
+    0.7539153099060059,
+    0.944231390953064
+   ],
+   "tris": 288,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmR_Paint4_Body",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.3486051857471466,
+    3.5107579231262207,
+    -0.05732540786266327
+   ],
+   "s": [
+    0.6240671277046204,
+    0.4590158462524414,
+    0.3845404386520386
+   ],
+   "tris": 60,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "ram_floppy_ArmR_Glow",
+   "item": "ram_floppy",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.7863357663154602,
+    3.569828748703003,
+    0.2288995236158371
+   ],
+   "s": [
+    1.1101714372634888,
+    0.8103427886962891,
+    0.6361278295516968
+   ],
+   "tris": 84,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "case_floppy_Body",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    1.8212890625,
+    0.512499988079071
+   ],
+   "s": [
+    0.5146018862724304,
+    0.423828125,
+    0.4894154965877533
+   ],
+   "tris": 144,
+   "color": [
+    0.56,
+    0.38,
+    0.24
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_floppy_Paint2_Body",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    1.8818359375,
+    0.512499988079071
+   ],
+   "s": [
+    0.5146018862724304,
+    0.423828125,
+    0.4894154965877533
+   ],
+   "tris": 144,
+   "color": [
+    0.42,
+    0.27,
+    0.16
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_floppy_Paint3_Body",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.13148972392082214,
+    2.2079410552978516,
+    0.5793657302856445
+   ],
+   "s": [
+    0.300550639629364,
+    0.16326189041137695,
+    0.2412455976009369
+   ],
+   "tris": 132,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_floppy_Paint4_Body",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.09901277720928192,
+    2.17337703704834,
+    0.5819084048271179
+   ],
+   "s": [
+    0.2480296790599823,
+    0.2282111644744873,
+    0.19005408883094788
+   ],
+   "tris": 144,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_floppy_Dark",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    1.649999976158142,
+    0.5125000476837158
+   ],
+   "s": [
+    0.35800331830978394,
+    0.04375004768371582,
+    0.35800331830978394
+   ],
+   "tris": 28,
+   "color": [
+    0.16,
+    0.11,
+    0.08
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_floppy_Glow",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    1.84375,
+    0.776562511920929
+   ],
+   "s": [
+    0.09375,
+    0.09375,
+    0.015625
+   ],
+   "tris": 12,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "case_floppy_Ring1",
+   "item": "case_floppy",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Ring1",
+   "side": "",
+   "c": [
+    -1.4901161193847656e-08,
+    1.84375,
+    0.49714845418930054
+   ],
+   "s": [
+    0.8323754072189331,
+    0.803225040435791,
+    0.049453139305114746
+   ],
+   "tris": 840,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 8,
+   "rarity": "Encrypted"
+  },
+  {
+   "name": "cpu_floppy_Body",
+   "item": "cpu_floppy",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.662499904632568,
+    -0.06342950463294983
+   ],
+   "s": [
+    1.1388800144195557,
+    0.8874998092651367,
+    0.9018589854240417
+   ],
+   "tris": 598,
+   "color": [
+    0.97,
+    0.94,
+    0.8
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cpu_floppy_Paint2_Body",
+   "item": "cpu_floppy",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.4375,
+    0.07499998807907104
+   ],
+   "s": [
+    0.26249998807907104,
+    0.6875,
+    0.26249998807907104
+   ],
+   "tris": 112,
+   "color": [
+    1.0,
+    0.78,
+    0.2
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cpu_floppy_Paint3_Body",
+   "item": "cpu_floppy",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.361435413360596,
+    -0.07412270456552505
+   ],
+   "s": [
+    2.487499952316284,
+    1.2353708744049072,
+    0.6201387047767639
+   ],
+   "tris": 500,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cpu_floppy_Paint4_Body",
+   "item": "cpu_floppy",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.580692291259766,
+    -0.046699151396751404
+   ],
+   "s": [
+    2.258333206176758,
+    0.7238850593566895,
+    0.5058982372283936
+   ],
+   "tris": 362,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cpu_floppy_Glow",
+   "item": "cpu_floppy",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.1577167510986328,
+    4.541728973388672,
+    0.5219443440437317
+   ],
+   "s": [
+    1.5050482749938965,
+    0.6459574699401855,
+    1.041223406791687
+   ],
+   "tris": 120,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegL_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.42500001192092896,
+    0.8999999761581421,
+    -0.0
+   ],
+   "s": [
+    0.8500000238418579,
+    1.3999998569488525,
+    1.7000000476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.14,
+    0.58,
+    0.6
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegL_Paint2_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4375,
+    1.4500000476837158,
+    -0.0
+   ],
+   "s": [
+    0.875,
+    0.6000000238418579,
+    1.75
+   ],
+   "tris": 192,
+   "color": [
+    0.97,
+    0.94,
+    0.8
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegL_Paint3_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.296875,
+    0.09999999403953552,
+    -0.0
+   ],
+   "s": [
+    0.59375,
+    0.19999998807907104,
+    1.1875
+   ],
+   "tris": 48,
+   "color": [
+    0.08,
+    0.38,
+    0.42
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegL_Paint4_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.5003799200057983,
+    1.1826106309890747,
+    -0.02498851716518402
+   ],
+   "s": [
+    0.7132598757743835,
+    1.0947785377502441,
+    0.9625229835510254
+   ],
+   "tris": 168,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegL_Dark",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.3687499761581421,
+    1.5499999523162842,
+    -0.0
+   ],
+   "s": [
+    0.7374999523162842,
+    0.2250000238418579,
+    1.4749999046325684
+   ],
+   "tris": 24,
+   "color": [
+    0.16,
+    0.11,
+    0.08
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegL_Glow",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    0.4546875059604645,
+    1.071874976158142,
+    -0.0
+   ],
+   "s": [
+    0.909375011920929,
+    1.2687499523162842,
+    1.6413217782974243
+   ],
+   "tris": 156,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegR_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.42500001192092896,
+    0.8999999761581421,
+    -0.0
+   ],
+   "s": [
+    0.8500000238418579,
+    1.3999998569488525,
+    1.7000000476837158
+   ],
+   "tris": 72,
+   "color": [
+    0.14,
+    0.58,
+    0.6
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegR_Paint2_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4375,
+    1.4500000476837158,
+    -0.0
+   ],
+   "s": [
+    0.875,
+    0.6000000238418579,
+    1.75
+   ],
+   "tris": 192,
+   "color": [
+    0.97,
+    0.94,
+    0.8
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegR_Paint3_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.296875,
+    0.09999999403953552,
+    -0.0
+   ],
+   "s": [
+    0.59375,
+    0.19999998807907104,
+    1.1875
+   ],
+   "tris": 48,
+   "color": [
+    0.08,
+    0.38,
+    0.42
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegR_Paint4_Body",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.5003799200057983,
+    1.1826106309890747,
+    -0.02498851716518402
+   ],
+   "s": [
+    0.7132598757743835,
+    1.0947785377502441,
+    0.9625229835510254
+   ],
+   "tris": 168,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegR_Dark",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.3687499761581421,
+    1.5499999523162842,
+    -0.0
+   ],
+   "s": [
+    0.7374999523162842,
+    0.2250000238418579,
+    1.4749999046325684
+   ],
+   "tris": 24,
+   "color": [
+    0.16,
+    0.11,
+    0.08
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "gpu_floppy_LegR_Glow",
+   "item": "gpu_floppy",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -0.4546875059604645,
+    1.071874976158142,
+    -0.0
+   ],
+   "s": [
+    0.909375011920929,
+    1.2687499523162842,
+    1.6413217782974243
+   ],
+   "tris": 156,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "psu_floppy_Body",
+   "item": "psu_floppy",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    2.9802322387695312e-08,
+    3.598721504211426,
+    -0.7432942390441895
+   ],
+   "s": [
+    0.6220185160636902,
+    1.477557897567749,
+    0.14218759536743164
+   ],
+   "tris": 144,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "psu_floppy_Paint2_Body",
+   "item": "psu_floppy",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -1.1920928955078125e-07,
+    3.502735137939453,
+    -0.8120442628860474
+   ],
+   "s": [
+    1.0540117025375366,
+    1.2685229778289795,
+    0.17968744039535522
+   ],
+   "tris": 288,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "psu_floppy_Paint4_Body",
+   "item": "psu_floppy",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.4937500059604645
+   ],
+   "s": [
+    0.32499998807907104,
+    0.4375,
+    0.637499988079071
+   ],
+   "tris": 48,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "psu_floppy_Dark",
+   "item": "psu_floppy",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    3.0625,
+    -0.6312500238418579
+   ],
+   "s": [
+    0.22500000894069672,
+    0.3125,
+    0.037499964237213135
+   ],
+   "tris": 12,
+   "color": [
+    0.16,
+    0.11,
+    0.08
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "psu_floppy_Glow",
+   "item": "psu_floppy",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -8.940696716308594e-08,
+    3.6618640422821045,
+    -0.7787702679634094
+   ],
+   "s": [
+    0.9306178689002991,
+    0.9971051216125488,
+    0.7899693250656128
+   ],
+   "tris": 468,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadL_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.2225381135940552,
+    3.6628122329711914,
+    0.0312500074505806
+   ],
+   "s": [
+    0.9659569263458252,
+    0.8506247997283936,
+    0.3869723081588745
+   ],
+   "tris": 648,
+   "color": [
+    0.94,
+    0.28,
+    0.12
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadL_Paint2_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.1442375183105469,
+    3.6628122329711914,
+    0.0312500074505806
+   ],
+   "s": [
+    0.9853121042251587,
+    0.8506247997283936,
+    0.3869723081588745
+   ],
+   "tris": 648,
+   "color": [
+    1.0,
+    0.55,
+    0.15
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadL_Paint3_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.1697909832000732,
+    3.893749952316284,
+    -0.041534364223480225
+   ],
+   "s": [
+    0.9072917699813843,
+    0.40000009536743164,
+    0.15320083498954773
+   ],
+   "tris": 72,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadL_Paint4_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.8174074292182922,
+    3.973299980163574,
+    0.007952824234962463
+   ],
+   "s": [
+    1.5009137392044067,
+    0.659099817276001,
+    0.17840564250946045
+   ],
+   "tris": 120,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadL_Glow",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.197232961654663,
+    3.6097288131713867,
+    0.01612114906311035
+   ],
+   "s": [
+    0.8147557973861694,
+    0.33651161193847656,
+    0.6148074865341187
+   ],
+   "tris": 60,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadR_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.2225381135940552,
+    3.6628122329711914,
+    0.0312500074505806
+   ],
+   "s": [
+    0.9659569263458252,
+    0.8506247997283936,
+    0.3869723081588745
+   ],
+   "tris": 648,
+   "color": [
+    0.94,
+    0.28,
+    0.12
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadR_Paint2_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.1442375183105469,
+    3.6628122329711914,
+    0.0312500074505806
+   ],
+   "s": [
+    0.9853121042251587,
+    0.8506247997283936,
+    0.3869723081588745
+   ],
+   "tris": 648,
+   "color": [
+    1.0,
+    0.55,
+    0.15
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadR_Paint3_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.1697909832000732,
+    3.893749952316284,
+    -0.041534364223480225
+   ],
+   "s": [
+    0.9072917699813843,
+    0.40000009536743164,
+    0.15320083498954773
+   ],
+   "tris": 72,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadR_Paint4_Body",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.8174074292182922,
+    3.973299980163574,
+    0.007952824234962463
+   ],
+   "s": [
+    1.5009137392044067,
+    0.659099817276001,
+    0.17840564250946045
+   ],
+   "tris": 120,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "storage_floppy_PadR_Glow",
+   "item": "storage_floppy",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.197232961654663,
+    3.6097288131713867,
+    0.01612114906311035
+   ],
+   "s": [
+    0.8147557973861694,
+    0.33651161193847656,
+    0.6148074865341187
+   ],
+   "tris": 60,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "motherboard_floppy_Body",
+   "item": "motherboard_floppy",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    2.806642770767212,
+    -0.0
+   ],
+   "s": [
+    0.4619397521018982,
+    2.067966938018799,
+    0.4619397521018982
+   ],
+   "tris": 140,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "motherboard_floppy_Paint2_Body",
+   "item": "motherboard_floppy",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.0030399858951568604,
+    2.573190212249756,
+    0.007445871829986572
+   ],
+   "s": [
+    0.6507835984230042,
+    1.9213802814483643,
+    0.6772192120552063
+   ],
+   "tris": 180,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "motherboard_floppy_Paint3_Body",
+   "item": "motherboard_floppy",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.003215312957763672,
+    2.8271772861480713,
+    -0.0692872554063797
+   ],
+   "s": [
+    0.7022203803062439,
+    1.5519952774047852,
+    0.6222269535064697
+   ],
+   "tris": 84,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "motherboard_floppy_Paint4_Body",
+   "item": "motherboard_floppy",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.003234952688217163,
+    2.5689570903778076,
+    -0.06083260476589203
+   ],
+   "s": [
+    0.7110044360160828,
+    2.2566637992858887,
+    0.6390377283096313
+   ],
+   "tris": 468,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "motherboard_floppy_Glow",
+   "item": "motherboard_floppy",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    -0.004180029034614563,
+    2.7375001907348633,
+    0.030346401035785675
+   ],
+   "s": [
+    0.4653796851634979,
+    1.9500004053115845,
+    0.5265940427780151
+   ],
+   "tris": 864,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingL_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    1.41082763671875,
+    3.3748939037323,
+    -0.9196261763572693
+   ],
+   "s": [
+    1.1837749481201172,
+    1.4165873527526855,
+    0.3136850595474243
+   ],
+   "tris": 360,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingL_Paint2_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.1600512266159058,
+    3.0422401428222656,
+    -0.854526162147522
+   ],
+   "s": [
+    1.7330963611602783,
+    2.004243850708008,
+    0.4628850817680359
+   ],
+   "tris": 600,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingL_Paint3_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.1556172370910645,
+    3.043480396270752,
+    -0.8130506277084351
+   ],
+   "s": [
+    1.6283406019210815,
+    1.8789653778076172,
+    0.42368388175964355
+   ],
+   "tris": 864,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingL_Paint4_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.998860776424408,
+    3.0357608795166016,
+    -0.5685017704963684
+   ],
+   "s": [
+    1.9447027444839478,
+    2.0104970932006836,
+    0.9453550577163696
+   ],
+   "tris": 264,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingL_Glow",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "L",
+   "c": [
+    1.1180007457733154,
+    3.3125,
+    -0.8408180475234985
+   ],
+   "s": [
+    1.5485013723373413,
+    1.325000286102295,
+    0.42125558853149414
+   ],
+   "tris": 120,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingR_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -1.41082763671875,
+    3.3748939037323,
+    -0.9196261763572693
+   ],
+   "s": [
+    1.1837749481201172,
+    1.4165873527526855,
+    0.3136850595474243
+   ],
+   "tris": 360,
+   "color": [
+    0.12,
+    0.42,
+    0.22
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingR_Paint2_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.1600512266159058,
+    3.0422401428222656,
+    -0.854526162147522
+   ],
+   "s": [
+    1.7330963611602783,
+    2.004243850708008,
+    0.4628850817680359
+   ],
+   "tris": 600,
+   "color": [
+    0.22,
+    0.58,
+    0.3
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingR_Paint3_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.1556172370910645,
+    3.043480396270752,
+    -0.8130506277084351
+   ],
+   "s": [
+    1.6283406019210815,
+    1.8789653778076172,
+    0.42368388175964355
+   ],
+   "tris": 864,
+   "color": [
+    0.84,
+    0.95,
+    0.78
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingR_Paint4_Body",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.998860776424408,
+    3.0357608795166016,
+    -0.5685017704963684
+   ],
+   "s": [
+    1.9447027444839478,
+    2.0104970932006836,
+    0.9453550577163696
+   ],
+   "tris": 264,
+   "color": [
+    0.74,
+    0.46,
+    0.46
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  },
+  {
+   "name": "cooling_floppy_WingR_Glow",
+   "item": "cooling_floppy",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Glow",
+   "side": "R",
+   "c": [
+    -1.1180007457733154,
+    3.3125,
+    -0.8408180475234985
+   ],
+   "s": [
+    1.5485013723373413,
+    1.325000286102295,
+    0.42125558853149414
+   ],
+   "tris": 120,
+   "color": [
+    0.7607843137254902,
+    0.1803921568627451,
+    0.2901960784313726
+   ],
+   "rank": 11,
+   "rarity": "Zero-Day"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

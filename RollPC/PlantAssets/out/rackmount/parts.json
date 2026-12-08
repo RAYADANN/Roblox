@@ -1,0 +1,1694 @@
+{
+ "theme": "rackmount",
+ "core_concept": "seed",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.56,
+   0.78,
+   0.26
+  ],
+  "Body2": [
+   0.82,
+   0.88,
+   0.44
+  ],
+  "Body3": [
+   0.22,
+   0.56,
+   0.22
+  ],
+  "Body4": [
+   0.68,
+   0.45,
+   0.24
+  ],
+  "Dark": [
+   0.14,
+   0.22,
+   0.1
+  ]
+ },
+ "slot_colors": {
+  "head": {
+   "Body": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "Body2": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "Body3": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "Body4": [
+    0.42,
+    0.76,
+    0.3
+   ]
+  },
+  "arms": {
+   "Body": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "Body2": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "Body3": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "Body4": [
+    0.42,
+    0.76,
+    0.3
+   ]
+  },
+  "wings": {
+   "Body": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "Body2": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "Body3": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "Body4": [
+    0.42,
+    0.76,
+    0.3
+   ]
+  }
+ },
+ "items": {
+  "gpu_rackmount": {
+   "cat": "gpu",
+   "slot": "legs",
+   "plant": "pot",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e",
+   "pivot": {
+    "L": [
+     0.4,
+     1.8,
+     0.0
+    ],
+    "R": [
+     -0.4,
+     1.8,
+     0.0
+    ]
+   }
+  },
+  "motherboard_rackmount": {
+   "cat": "motherboard",
+   "slot": "torso",
+   "plant": "stem",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "cpu_rackmount": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "ram_rackmount": {
+   "cat": "ram",
+   "slot": "arms",
+   "plant": "leaves",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e",
+   "pivot": {
+    "L": [
+     0.125,
+     3.375,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.375,
+     0.0
+    ]
+   }
+  },
+  "storage_rackmount": {
+   "cat": "storage",
+   "slot": "shoulders",
+   "plant": "fruits",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e",
+   "pivot": {
+    "L": [
+     0.125,
+     3.719,
+     0.0
+    ],
+    "R": [
+     -0.125,
+     3.719,
+     0.0
+    ]
+   }
+  },
+  "psu_rackmount": {
+   "cat": "psu",
+   "slot": "reactor",
+   "plant": "frond",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e"
+  },
+  "cooling_rackmount": {
+   "cat": "cooling",
+   "slot": "wings",
+   "plant": "vines",
+   "rank": 5,
+   "rarity": "Supercharged",
+   "tint": "#f07c2e",
+   "pivot": {
+    "L": [
+     0.41,
+     3.59,
+     -0.6
+    ],
+    "R": [
+     -0.41,
+     3.59,
+     -0.6
+    ]
+   }
+  },
+  "case_rackmount": {
+   "cat": "case",
+   "slot": "core",
+   "plant": "seed",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6"
+  }
+ },
+ "parts": [
+  {
+   "name": "ram_rackmount_ArmL_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.703193724155426,
+    3.4602458477020264,
+    0.021290667355060577
+   ],
+   "s": [
+    1.2803267240524292,
+    0.35799169540405273,
+    0.2550813555717468
+   ],
+   "tris": 72,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmL_Paint2_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.8125000596046448,
+    3.53125,
+    0.05312499776482582
+   ],
+   "s": [
+    0.48750007152557373,
+    0.23750019073486328,
+    0.15625
+   ],
+   "tris": 24,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmL_Paint3_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.443004846572876,
+    3.448916435241699,
+    0.09077152609825134
+   ],
+   "s": [
+    0.9710303544998169,
+    0.39243006706237793,
+    0.9630516171455383
+   ],
+   "tris": 216,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmL_Paint4_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.4543204307556152,
+    3.448916435241699,
+    -0.018102943897247314
+   ],
+   "s": [
+    0.9280067682266235,
+    0.39243006706237793,
+    0.8540840148925781
+   ],
+   "tris": 216,
+   "color": [
+    0.42,
+    0.76,
+    0.3
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmR_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.703193724155426,
+    3.4602458477020264,
+    0.021290667355060577
+   ],
+   "s": [
+    1.2803267240524292,
+    0.35799169540405273,
+    0.2550813555717468
+   ],
+   "tris": 72,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmR_Paint2_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.8125000596046448,
+    3.53125,
+    0.05312499776482582
+   ],
+   "s": [
+    0.48750007152557373,
+    0.23750019073486328,
+    0.15625
+   ],
+   "tris": 24,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmR_Paint3_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.443004846572876,
+    3.448916435241699,
+    0.09077152609825134
+   ],
+   "s": [
+    0.9710303544998169,
+    0.39243006706237793,
+    0.9630516171455383
+   ],
+   "tris": 216,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "ram_rackmount_ArmR_Paint4_Body",
+   "item": "ram_rackmount",
+   "cat": "ram",
+   "slot": "arms",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.4543204307556152,
+    3.448916435241699,
+    -0.018102943897247314
+   ],
+   "s": [
+    0.9280067682266235,
+    0.39243006706237793,
+    0.8540840148925781
+   ],
+   "tris": 216,
+   "color": [
+    0.42,
+    0.76,
+    0.3
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "case_rackmount_Body",
+   "item": "case_rackmount",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.06384959816932678,
+    1.75,
+    0.5125000476837158
+   ],
+   "s": [
+    0.4857025146484375,
+    0.4375,
+    0.35800331830978394
+   ],
+   "tris": 40,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "case_rackmount_Paint2_Body",
+   "item": "case_rackmount",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    1.765625,
+    0.512499988079071
+   ],
+   "s": [
+    0.4041973054409027,
+    0.4187500476837158,
+    0.4041973054409027
+   ],
+   "tris": 56,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "case_rackmount_Paint3_Body",
+   "item": "case_rackmount",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.08292065560817719,
+    2.029902458190918,
+    0.5411450862884521
+   ],
+   "s": [
+    0.7033511400222778,
+    0.43236374855041504,
+    0.2697902321815491
+   ],
+   "tris": 248,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "case_rackmount_Paint4_Body",
+   "item": "case_rackmount",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    1.7093749046325684,
+    0.512499988079071
+   ],
+   "s": [
+    0.38110029697418213,
+    0.10000002384185791,
+    0.38110026717185974
+   ],
+   "tris": 56,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "case_rackmount_Dark",
+   "item": "case_rackmount",
+   "cat": "case",
+   "slot": "core",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    1.9718749523162842,
+    0.512499988079071
+   ],
+   "s": [
+    0.27716386318206787,
+    0.01875007152557373,
+    0.2771638333797455
+   ],
+   "tris": 28,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 3,
+   "rarity": "Epic"
+  },
+  {
+   "name": "cpu_rackmount_Body",
+   "item": "cpu_rackmount",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.340624809265137,
+    -0.0
+   ],
+   "s": [
+    0.34645482897758484,
+    1.1937501430511475,
+    0.34645482897758484
+   ],
+   "tris": 56,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_rackmount_Paint2_Body",
+   "item": "cpu_rackmount",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.410312652587891,
+    -0.0
+   ],
+   "s": [
+    0.34645482897758484,
+    1.0668749809265137,
+    0.34645482897758484
+   ],
+   "tris": 196,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_rackmount_Paint3_Body",
+   "item": "cpu_rackmount",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -2.9802322387695312e-08,
+    4.405501365661621,
+    8.940696716308594e-08
+   ],
+   "s": [
+    1.8550539016723633,
+    0.9541015625,
+    1.8550539016723633
+   ],
+   "tris": 720,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_rackmount_Paint4_Body",
+   "item": "cpu_rackmount",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    2.9802322387695312e-08,
+    4.501660346984863,
+    -0.0
+   ],
+   "s": [
+    1.8672740459442139,
+    1.1464195251464844,
+    1.8672741651535034
+   ],
+   "tris": 900,
+   "color": [
+    0.42,
+    0.76,
+    0.3
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cpu_rackmount_Dark",
+   "item": "cpu_rackmount",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.940625190734863,
+    -0.0
+   ],
+   "s": [
+    0.16167892515659332,
+    0.03749990463256836,
+    0.16167892515659332
+   ],
+   "tris": 28,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegL_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.4783124327659607,
+    0.9125000238418579,
+    2.9802322387695312e-08
+   ],
+   "s": [
+    0.7183752059936523,
+    1.8250000476837158,
+    1.6586859226226807
+   ],
+   "tris": 84,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegL_Paint2_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    0.4281249940395355,
+    1.171875,
+    2.9802322387695312e-08
+   ],
+   "s": [
+    0.856249988079071,
+    1.15625,
+    1.6982131004333496
+   ],
+   "tris": 156,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegL_Paint3_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    0.35892626643180847,
+    1.7521874904632568,
+    -0.09062501788139343
+   ],
+   "s": [
+    0.43035250902175903,
+    0.2018749713897705,
+    0.956250011920929
+   ],
+   "tris": 168,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegL_Paint4_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    0.4437499940395355,
+    0.7968750596046448,
+    -0.0
+   ],
+   "s": [
+    0.887499988079071,
+    1.0812500715255737,
+    1.774999976158142
+   ],
+   "tris": 144,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegL_Dark",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    0.3863804042339325,
+    0.921875,
+    -0.0
+   ],
+   "s": [
+    0.772760808467865,
+    1.84375,
+    1.591819405555725
+   ],
+   "tris": 96,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegR_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.4783124327659607,
+    0.9125000238418579,
+    2.9802322387695312e-08
+   ],
+   "s": [
+    0.7183752059936523,
+    1.8250000476837158,
+    1.6586859226226807
+   ],
+   "tris": 84,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegR_Paint2_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -0.4281249940395355,
+    1.171875,
+    2.9802322387695312e-08
+   ],
+   "s": [
+    0.856249988079071,
+    1.15625,
+    1.6982131004333496
+   ],
+   "tris": 156,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegR_Paint3_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -0.35892626643180847,
+    1.7521874904632568,
+    -0.09062501788139343
+   ],
+   "s": [
+    0.43035250902175903,
+    0.2018749713897705,
+    0.956250011920929
+   ],
+   "tris": 168,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegR_Paint4_Body",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -0.4437499940395355,
+    0.7968750596046448,
+    -0.0
+   ],
+   "s": [
+    0.887499988079071,
+    1.0812500715255737,
+    1.774999976158142
+   ],
+   "tris": 144,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "gpu_rackmount_LegR_Dark",
+   "item": "gpu_rackmount",
+   "cat": "gpu",
+   "slot": "legs",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -0.3863804042339325,
+    0.921875,
+    -0.0
+   ],
+   "s": [
+    0.772760808467865,
+    1.84375,
+    1.591819405555725
+   ],
+   "tris": 96,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_rackmount_Body",
+   "item": "psu_rackmount",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    3.203125,
+    -0.7645210027694702
+   ],
+   "s": [
+    1.148227334022522,
+    2.28125,
+    0.26001185178756714
+   ],
+   "tris": 392,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_rackmount_Paint2_Body",
+   "item": "psu_rackmount",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    3.206249952316284,
+    -0.75
+   ],
+   "s": [
+    1.1742115020751953,
+    2.2874999046325684,
+    0.2656153440475464
+   ],
+   "tris": 448,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_rackmount_Paint3_Body",
+   "item": "psu_rackmount",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.013531655073165894,
+    4.022629737854004,
+    -0.5999999642372131
+   ],
+   "s": [
+    1.163917064666748,
+    0.7165951728820801,
+    0.06875002384185791
+   ],
+   "tris": 240,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_rackmount_Paint4_Body",
+   "item": "psu_rackmount",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    2.8968749046325684,
+    -0.543749988079071
+   ],
+   "s": [
+    1.225000023841858,
+    0.7687499523162842,
+    0.737500011920929
+   ],
+   "tris": 36,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "psu_rackmount_Dark",
+   "item": "psu_rackmount",
+   "cat": "psu",
+   "slot": "reactor",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    3.635937452316284,
+    -0.7301278114318848
+   ],
+   "s": [
+    1.0962592363357544,
+    1.4593749046325684,
+    0.23525553941726685
+   ],
+   "tris": 152,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadL_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8766387701034546,
+    3.7718567848205566,
+    0.04453125596046448
+   ],
+   "s": [
+    1.6296663284301758,
+    0.8062140941619873,
+    0.2515625059604645
+   ],
+   "tris": 120,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadL_Paint2_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.1875,
+    3.6656250953674316,
+    0.06289063394069672
+   ],
+   "s": [
+    1.0999999046325684,
+    1.03125,
+    0.24609375
+   ],
+   "tris": 84,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadL_Paint3_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.2728369235992432,
+    4.061474800109863,
+    0.10819299519062042
+   ],
+   "s": [
+    1.1834871768951416,
+    0.1743166446685791,
+    0.5869510173797607
+   ],
+   "tris": 96,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadL_Paint4_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.1937499046325684,
+    4.018750190734863,
+    0.06289061903953552
+   ],
+   "s": [
+    0.6593750715255737,
+    0.11249971389770508,
+    0.061718739569187164
+   ],
+   "tris": 36,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadL_Dark",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "L",
+   "c": [
+    1.1937499046325684,
+    3.5562500953674316,
+    0.06289061903953552
+   ],
+   "s": [
+    0.734927773475647,
+    0.8375000953674316,
+    0.15234375
+   ],
+   "tris": 120,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadR_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8766387701034546,
+    3.7718567848205566,
+    0.04453125596046448
+   ],
+   "s": [
+    1.6296663284301758,
+    0.8062140941619873,
+    0.2515625059604645
+   ],
+   "tris": 120,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadR_Paint2_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.1875,
+    3.6656250953674316,
+    0.06289063394069672
+   ],
+   "s": [
+    1.0999999046325684,
+    1.03125,
+    0.24609375
+   ],
+   "tris": 84,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadR_Paint3_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.2728369235992432,
+    4.061474800109863,
+    0.10819299519062042
+   ],
+   "s": [
+    1.1834871768951416,
+    0.1743166446685791,
+    0.5869510173797607
+   ],
+   "tris": 96,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadR_Paint4_Body",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.1937499046325684,
+    4.018750190734863,
+    0.06289061903953552
+   ],
+   "s": [
+    0.6593750715255737,
+    0.11249971389770508,
+    0.061718739569187164
+   ],
+   "tris": 36,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "storage_rackmount_PadR_Dark",
+   "item": "storage_rackmount",
+   "cat": "storage",
+   "slot": "shoulders",
+   "kind": "Dark",
+   "side": "R",
+   "c": [
+    -1.1937499046325684,
+    3.5562500953674316,
+    0.06289061903953552
+   ],
+   "s": [
+    0.734927773475647,
+    0.8375000953674316,
+    0.15234375
+   ],
+   "tris": 120,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_rackmount_Body",
+   "item": "motherboard_rackmount",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.06990872323513031,
+    2.640625,
+    -0.0
+   ],
+   "s": [
+    0.7218614816665649,
+    2.4000000953674316,
+    0.5820440649986267
+   ],
+   "tris": 392,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_rackmount_Paint2_Body",
+   "item": "motherboard_rackmount",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.09733636677265167,
+    2.801562547683716,
+    -0.0
+   ],
+   "s": [
+    0.6912579536437988,
+    1.9968749284744263,
+    0.49658524990081787
+   ],
+   "tris": 280,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_rackmount_Paint3_Body",
+   "item": "motherboard_rackmount",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.07470870018005371,
+    2.758269786834717,
+    0.018724679946899414
+   ],
+   "s": [
+    0.8118501901626587,
+    0.5996644496917725,
+    1.0666941404342651
+   ],
+   "tris": 204,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_rackmount_Paint4_Body",
+   "item": "motherboard_rackmount",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.3952174484729767,
+    2.9560797214508057,
+    0.04563828557729721
+   ],
+   "s": [
+    0.18225973844528198,
+    0.20404434204101562,
+    0.36775296926498413
+   ],
+   "tris": 72,
+   "color": [
+    0.68,
+    0.45,
+    0.24
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "motherboard_rackmount_Dark",
+   "item": "motherboard_rackmount",
+   "cat": "motherboard",
+   "slot": "torso",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.3499999940395355,
+    3.065624952316284,
+    -0.13750000298023224
+   ],
+   "s": [
+    0.11317521333694458,
+    0.03749990463256836,
+    0.11317524313926697
+   ],
+   "tris": 28,
+   "color": [
+    0.14,
+    0.22,
+    0.1
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingL_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "L",
+   "c": [
+    0.8390641808509827,
+    3.535923480987549,
+    -0.6164906024932861
+   ],
+   "s": [
+    1.6251095533370972,
+    1.1511716842651367,
+    1.041332721710205
+   ],
+   "tris": 168,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingL_Paint2_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "L",
+   "c": [
+    1.0,
+    3.6875,
+    -0.875
+   ],
+   "s": [
+    0.5999999642372131,
+    0.8500003814697266,
+    0.22499996423721313
+   ],
+   "tris": 36,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingL_Paint3_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "L",
+   "c": [
+    1.4651185274124146,
+    3.432941198348999,
+    -0.9184753894805908
+   ],
+   "s": [
+    1.257262945175171,
+    1.3460068702697754,
+    0.9077067375183105
+   ],
+   "tris": 288,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingL_Paint4_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "L",
+   "c": [
+    1.582991600036621,
+    3.432941198348999,
+    -1.0578227043151855
+   ],
+   "s": [
+    0.8530043363571167,
+    1.3460068702697754,
+    0.5518378019332886
+   ],
+   "tris": 216,
+   "color": [
+    0.42,
+    0.76,
+    0.3
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingR_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body",
+   "side": "R",
+   "c": [
+    -0.8390641808509827,
+    3.535923480987549,
+    -0.6164906024932861
+   ],
+   "s": [
+    1.6251095533370972,
+    1.1511716842651367,
+    1.041332721710205
+   ],
+   "tris": 168,
+   "color": [
+    0.56,
+    0.78,
+    0.26
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingR_Paint2_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body2",
+   "side": "R",
+   "c": [
+    -1.0,
+    3.6875,
+    -0.875
+   ],
+   "s": [
+    0.5999999642372131,
+    0.8500003814697266,
+    0.22499996423721313
+   ],
+   "tris": 36,
+   "color": [
+    0.82,
+    0.88,
+    0.44
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingR_Paint3_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body3",
+   "side": "R",
+   "c": [
+    -1.4651185274124146,
+    3.432941198348999,
+    -0.9184753894805908
+   ],
+   "s": [
+    1.257262945175171,
+    1.3460068702697754,
+    0.9077067375183105
+   ],
+   "tris": 288,
+   "color": [
+    0.22,
+    0.56,
+    0.22
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  },
+  {
+   "name": "cooling_rackmount_WingR_Paint4_Body",
+   "item": "cooling_rackmount",
+   "cat": "cooling",
+   "slot": "wings",
+   "kind": "Body4",
+   "side": "R",
+   "c": [
+    -1.582991600036621,
+    3.432941198348999,
+    -1.0578227043151855
+   ],
+   "s": [
+    0.8530043363571167,
+    1.3460068702697754,
+    0.5518378019332886
+   ],
+   "tris": 216,
+   "color": [
+    0.42,
+    0.76,
+    0.3
+   ],
+   "rank": 5,
+   "rarity": "Supercharged"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}

@@ -1,0 +1,2396 @@
+{
+ "theme": "generic",
+ "group": "head",
+ "plant": true,
+ "colors": {
+  "Body": [
+   0.94,
+   0.92,
+   0.85
+  ],
+  "Body2": [
+   0.78,
+   0.79,
+   0.76
+  ],
+  "Body3": [
+   0.5,
+   0.62,
+   0.44
+  ],
+  "Body4": [
+   0.98,
+   0.8,
+   0.34
+  ],
+  "Dark": [
+   0.26,
+   0.19,
+   0.14
+  ]
+ },
+ "items": {
+  "cpu_common": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "std",
+   "style": "bloom_std",
+   "colors": {
+    "Body": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Body2": [
+     0.78,
+     0.79,
+     0.76
+    ],
+    "Body3": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body4": [
+     0.98,
+     0.8,
+     0.34
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_uncommon": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "std",
+   "style": "bloom_std",
+   "colors": {
+    "Body": [
+     0.8,
+     0.95,
+     0.3
+    ],
+    "Body2": [
+     0.97,
+     1.0,
+     0.72
+    ],
+    "Body3": [
+     0.26,
+     0.66,
+     0.27
+    ],
+    "Body4": [
+     1.0,
+     0.8,
+     0.22
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_rare": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "std",
+   "style": "bloom_std",
+   "colors": {
+    "Body": [
+     0.32,
+     0.8,
+     1.0
+    ],
+    "Body2": [
+     0.82,
+     0.94,
+     1.0
+    ],
+    "Body3": [
+     0.16,
+     0.5,
+     0.82
+    ],
+    "Body4": [
+     1.0,
+     0.9,
+     0.4
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.55,
+    0.9,
+    1.0
+   ]
+  },
+  "cpu_epic": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "std",
+   "style": "bloom_std",
+   "colors": {
+    "Body": [
+     0.98,
+     0.42,
+     0.88
+    ],
+    "Body2": [
+     1.0,
+     0.8,
+     0.98
+    ],
+    "Body3": [
+     0.52,
+     0.28,
+     0.84
+    ],
+    "Body4": [
+     1.0,
+     0.86,
+     0.36
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.88,
+    0.62,
+    1.0
+   ]
+  },
+  "cpu_legendary": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 4,
+   "rarity": "Legendary",
+   "tint": "#e0a33a",
+   "format": "std",
+   "style": "bloom_std",
+   "colors": {
+    "Body": [
+     1.0,
+     0.5,
+     0.14
+    ],
+    "Body2": [
+     1.0,
+     0.93,
+     0.62
+    ],
+    "Body3": [
+     0.94,
+     0.68,
+     0.16
+    ],
+    "Body4": [
+     1.0,
+     0.98,
+     0.82
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    1.0,
+    0.88,
+    0.45
+   ]
+  },
+  "cpu_apu_common": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "apu",
+   "style": "bloom_apu",
+   "colors": {
+    "Body": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Body2": [
+     0.78,
+     0.79,
+     0.76
+    ],
+    "Body3": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body4": [
+     0.98,
+     0.8,
+     0.34
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_apu_uncommon": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "apu",
+   "style": "bloom_apu",
+   "colors": {
+    "Body": [
+     0.8,
+     0.95,
+     0.3
+    ],
+    "Body2": [
+     0.97,
+     1.0,
+     0.72
+    ],
+    "Body3": [
+     0.26,
+     0.66,
+     0.27
+    ],
+    "Body4": [
+     1.0,
+     0.8,
+     0.22
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_apu_rare": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "apu",
+   "style": "bloom_apu",
+   "colors": {
+    "Body": [
+     0.32,
+     0.8,
+     1.0
+    ],
+    "Body2": [
+     0.82,
+     0.94,
+     1.0
+    ],
+    "Body3": [
+     0.16,
+     0.5,
+     0.82
+    ],
+    "Body4": [
+     1.0,
+     0.9,
+     0.4
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.55,
+    0.9,
+    1.0
+   ]
+  },
+  "cpu_apu_epic": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 3,
+   "rarity": "Epic",
+   "tint": "#8b45d6",
+   "format": "apu",
+   "style": "bloom_apu",
+   "colors": {
+    "Body": [
+     0.98,
+     0.42,
+     0.88
+    ],
+    "Body2": [
+     1.0,
+     0.8,
+     0.98
+    ],
+    "Body3": [
+     0.52,
+     0.28,
+     0.84
+    ],
+    "Body4": [
+     1.0,
+     0.86,
+     0.36
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.88,
+    0.62,
+    1.0
+   ]
+  },
+  "cpu_oem_common": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "oem",
+   "style": "bloom_oem",
+   "colors": {
+    "Body": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Body2": [
+     0.78,
+     0.79,
+     0.76
+    ],
+    "Body3": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body4": [
+     0.98,
+     0.8,
+     0.34
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_pga_common": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 0,
+   "rarity": "Common",
+   "tint": "#8a919c",
+   "format": "pga",
+   "style": "bloom_pga",
+   "colors": {
+    "Body": [
+     0.94,
+     0.92,
+     0.85
+    ],
+    "Body2": [
+     0.78,
+     0.79,
+     0.76
+    ],
+    "Body3": [
+     0.5,
+     0.62,
+     0.44
+    ],
+    "Body4": [
+     0.98,
+     0.8,
+     0.34
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_pga_uncommon": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 1,
+   "rarity": "Uncommon",
+   "tint": "#3fa34d",
+   "format": "pga",
+   "style": "bloom_pga",
+   "colors": {
+    "Body": [
+     0.8,
+     0.95,
+     0.3
+    ],
+    "Body2": [
+     0.97,
+     1.0,
+     0.72
+    ],
+    "Body3": [
+     0.26,
+     0.66,
+     0.27
+    ],
+    "Body4": [
+     1.0,
+     0.8,
+     0.22
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.75,
+    1.0,
+    0.6
+   ]
+  },
+  "cpu_pga_rare": {
+   "cat": "cpu",
+   "slot": "head",
+   "plant": "bloom",
+   "rank": 2,
+   "rarity": "Rare",
+   "tint": "#2f7fd1",
+   "format": "pga",
+   "style": "bloom_pga",
+   "colors": {
+    "Body": [
+     0.32,
+     0.8,
+     1.0
+    ],
+    "Body2": [
+     0.82,
+     0.94,
+     1.0
+    ],
+    "Body3": [
+     0.16,
+     0.5,
+     0.82
+    ],
+    "Body4": [
+     1.0,
+     0.9,
+     0.4
+    ],
+    "Dark": [
+     0.26,
+     0.19,
+     0.14
+    ]
+   },
+   "glow": [
+    0.55,
+    0.9,
+    1.0
+   ]
+  }
+ },
+ "parts": [
+  {
+   "name": "cpu_common_Body",
+   "item": "cpu_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.46176815032959,
+    0.21655607223510742
+   ],
+   "s": [
+    1.5,
+    1.2472548484802246,
+    0.8996317386627197
+   ],
+   "tris": 360,
+   "color": [
+    0.94,
+    0.92,
+    0.85
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_common_Paint3_Body",
+   "item": "cpu_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.163949966430664,
+    0.04107435792684555
+   ],
+   "s": [
+    1.1124999523162842,
+    0.8404004573822021,
+    0.42860352993011475
+   ],
+   "tris": 176,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_common_Paint4_Body",
+   "item": "cpu_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.46176815032959,
+    0.2180856466293335
+   ],
+   "s": [
+    0.4755282402038574,
+    0.48844289779663086,
+    0.41272008419036865
+   ],
+   "tris": 72,
+   "color": [
+    0.98,
+    0.8,
+    0.34
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_uncommon_Body",
+   "item": "cpu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.454598426818848,
+    0.20119699835777283
+   ],
+   "s": [
+    1.537500023841858,
+    1.2952945232391357,
+    0.933070719242096
+   ],
+   "tris": 432,
+   "color": [
+    0.8,
+    0.95,
+    0.3
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_uncommon_Paint2_Body",
+   "item": "cpu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.533465385437012,
+    0.3138304352760315
+   ],
+   "s": [
+    1.1601930856704712,
+    1.0005621910095215,
+    0.7371351718902588
+   ],
+   "tris": 288,
+   "color": [
+    0.97,
+    1.0,
+    0.72
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_uncommon_Paint3_Body",
+   "item": "cpu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.163949966430664,
+    0.04107435792684555
+   ],
+   "s": [
+    1.1124999523162842,
+    0.8404004573822021,
+    0.42860352993011475
+   ],
+   "tris": 176,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_uncommon_Paint4_Body",
+   "item": "cpu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.46176815032959,
+    0.2180856466293335
+   ],
+   "s": [
+    0.4755282402038574,
+    0.48844289779663086,
+    0.41272008419036865
+   ],
+   "tris": 72,
+   "color": [
+    1.0,
+    0.8,
+    0.22
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_rare_Accent",
+   "item": "cpu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    4.508371353149414,
+    0.27799251675605774
+   ],
+   "s": [
+    0.34793153405189514,
+    0.3172721862792969,
+    0.24564261734485626
+   ],
+   "tris": 48,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_rare_Body",
+   "item": "cpu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.454598426818848,
+    0.20119699835777283
+   ],
+   "s": [
+    1.5750000476837158,
+    1.3260130882263184,
+    0.954579770565033
+   ],
+   "tris": 432,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_rare_Paint2_Body",
+   "item": "cpu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.533465385437012,
+    0.3138304054737091
+   ],
+   "s": [
+    1.1862729787826538,
+    1.021925449371338,
+    0.7520939707756042
+   ],
+   "tris": 288,
+   "color": [
+    0.82,
+    0.94,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_rare_Paint3_Body",
+   "item": "cpu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.163949966430664,
+    0.04107435792684555
+   ],
+   "s": [
+    1.1124999523162842,
+    0.8404004573822021,
+    0.42860352993011475
+   ],
+   "tris": 176,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_rare_Paint4_Body",
+   "item": "cpu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.46176815032959,
+    0.2180856466293335
+   ],
+   "s": [
+    0.4755282402038574,
+    0.48844289779663086,
+    0.41272008419036865
+   ],
+   "tris": 72,
+   "color": [
+    1.0,
+    0.9,
+    0.4
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_rare_Dark",
+   "item": "cpu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.508371353149414,
+    0.27799251675605774
+   ],
+   "s": [
+    0.46875,
+    0.4162416458129883,
+    0.3149412274360657
+   ],
+   "tris": 48,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Accent",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    4.508371353149414,
+    0.27799251675605774
+   ],
+   "s": [
+    0.34793153405189514,
+    0.3172721862792969,
+    0.24564261734485626
+   ],
+   "tris": 48,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Body",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.46176815032959,
+    0.2114364057779312
+   ],
+   "s": [
+    1.6124999523162842,
+    1.3584599494934082,
+    0.9672586917877197
+   ],
+   "tris": 504,
+   "color": [
+    0.98,
+    0.42,
+    0.88
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Paint2_Body",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.529880523681641,
+    0.3087107241153717
+   ],
+   "s": [
+    1.2200226783752441,
+    1.0505752563476562,
+    0.7464565634727478
+   ],
+   "tris": 336,
+   "color": [
+    1.0,
+    0.8,
+    0.98
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Paint3_Body",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.163949966430664,
+    0.04107435792684555
+   ],
+   "s": [
+    1.1124999523162842,
+    0.8404004573822021,
+    0.42860352993011475
+   ],
+   "tris": 176,
+   "color": [
+    0.52,
+    0.28,
+    0.84
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Paint4_Body",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.306431770324707,
+    0.2180856466293335
+   ],
+   "s": [
+    0.9031250476837158,
+    0.7991161346435547,
+    0.41272008419036865
+   ],
+   "tris": 144,
+   "color": [
+    1.0,
+    0.86,
+    0.36
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Dark",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.508371353149414,
+    0.27799251675605774
+   ],
+   "s": [
+    0.46875,
+    0.4162416458129883,
+    0.3149412274360657
+   ],
+   "tris": 48,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_epic_Glow",
+   "item": "cpu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.551389694213867,
+    0.3394289016723633
+   ],
+   "s": [
+    0.15013042092323303,
+    0.14448833465576172,
+    0.11682948470115662
+   ],
+   "tris": 28,
+   "color": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Accent",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    4.508371353149414,
+    0.27799251675605774
+   ],
+   "s": [
+    0.34793153405189514,
+    0.3172721862792969,
+    0.24564261734485626
+   ],
+   "tris": 48,
+   "color": [
+    0.8784313725490196,
+    0.6392156862745098,
+    0.22745098039215686
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Body",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.46176815032959,
+    0.2114364057779312
+   ],
+   "s": [
+    1.6500000953674316,
+    1.3884081840515137,
+    0.9882285594940186
+   ],
+   "tris": 504,
+   "color": [
+    1.0,
+    0.5,
+    0.14
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Paint2_Body",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.529880523681641,
+    0.3087107241153717
+   ],
+   "s": [
+    1.2463457584381104,
+    1.0726923942565918,
+    0.7619431614875793
+   ],
+   "tris": 336,
+   "color": [
+    1.0,
+    0.93,
+    0.62
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Paint3_Body",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.163949966430664,
+    0.04107435792684555
+   ],
+   "s": [
+    1.1124999523162842,
+    0.8404004573822021,
+    0.42860352993011475
+   ],
+   "tris": 176,
+   "color": [
+    0.94,
+    0.68,
+    0.16
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Paint4_Body",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.371430397033691,
+    0.08241996169090271
+   ],
+   "s": [
+    1.567466378211975,
+    1.3462870121002197,
+    0.9513487219810486
+   ],
+   "tris": 480,
+   "color": [
+    1.0,
+    0.98,
+    0.82
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Dark",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.508371353149414,
+    0.27799251675605774
+   ],
+   "s": [
+    0.46875,
+    0.4162416458129883,
+    0.3149412274360657
+   ],
+   "tris": 48,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_legendary_Glow",
+   "item": "cpu_legendary",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.551389694213867,
+    0.3394289016723633
+   ],
+   "s": [
+    0.15013042092323303,
+    0.14448833465576172,
+    0.11682948470115662
+   ],
+   "tris": 28,
+   "color": [
+    1.0,
+    0.88,
+    0.45
+   ],
+   "rank": 4,
+   "rarity": "Legendary",
+   "format": "std",
+   "style": "bloom_std"
+  },
+  {
+   "name": "cpu_apu_common_Body",
+   "item": "cpu_apu_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    4.470348358154297e-08,
+    4.418749809265137,
+    -0.034085407853126526
+   ],
+   "s": [
+    0.9048264026641846,
+    0.8375000953674316,
+    0.7918606996536255
+   ],
+   "tris": 216,
+   "color": [
+    0.94,
+    0.92,
+    0.85
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_common_Paint2_Body",
+   "item": "cpu_apu_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -2.9802322387695312e-08,
+    4.444375038146973,
+    0.05647207796573639
+   ],
+   "s": [
+    0.6385999321937561,
+    0.7887496948242188,
+    0.5621734857559204
+   ],
+   "tris": 216,
+   "color": [
+    0.78,
+    0.79,
+    0.76
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_common_Paint3_Body",
+   "item": "cpu_apu_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.9097533226013184,
+    0.031018979847431183
+   ],
+   "s": [
+    1.3375000953674316,
+    0.33200669288635254,
+    0.4084928035736084
+   ],
+   "tris": 200,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_uncommon_Body",
+   "item": "cpu_apu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    4.470348358154297e-08,
+    4.4375,
+    -0.034085407853126526
+   ],
+   "s": [
+    0.9048264026641846,
+    0.875,
+    0.7918606996536255
+   ],
+   "tris": 216,
+   "color": [
+    0.8,
+    0.95,
+    0.3
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_uncommon_Paint2_Body",
+   "item": "cpu_apu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -2.9802322387695312e-08,
+    4.461999893188477,
+    0.05647207796573639
+   ],
+   "s": [
+    0.6385999321937561,
+    0.8239998817443848,
+    0.5621734857559204
+   ],
+   "tris": 216,
+   "color": [
+    0.97,
+    1.0,
+    0.72
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_uncommon_Paint3_Body",
+   "item": "cpu_apu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.9097533226013184,
+    0.031018979847431183
+   ],
+   "s": [
+    1.3375000953674316,
+    0.33200669288635254,
+    0.4084928035736084
+   ],
+   "tris": 200,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_uncommon_Paint4_Body",
+   "item": "cpu_apu_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.359375,
+    -0.030956033617258072
+   ],
+   "s": [
+    0.2534615397453308,
+    0.478818416595459,
+    0.22485971450805664
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.8,
+    0.22
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_rare_Accent",
+   "item": "cpu_apu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    4.8260416984558105,
+    0.02283601462841034
+   ],
+   "s": [
+    0.5500876307487488,
+    0.17291641235351562,
+    0.4763898551464081
+   ],
+   "tris": 36,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_rare_Body",
+   "item": "cpu_apu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    4.470348358154297e-08,
+    4.382291793823242,
+    -0.034085407853126526
+   ],
+   "s": [
+    0.9048264026641846,
+    0.7645835876464844,
+    0.7918606996536255
+   ],
+   "tris": 180,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_rare_Paint2_Body",
+   "item": "cpu_apu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -2.9802322387695312e-08,
+    4.479625225067139,
+    0.05647207796573639
+   ],
+   "s": [
+    0.6385999321937561,
+    0.8592500686645508,
+    0.5621734857559204
+   ],
+   "tris": 216,
+   "color": [
+    0.82,
+    0.94,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_rare_Paint3_Body",
+   "item": "cpu_apu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.9097533226013184,
+    0.031018979847431183
+   ],
+   "s": [
+    1.3375000953674316,
+    0.33200669288635254,
+    0.4084928035736084
+   ],
+   "tris": 200,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_rare_Paint4_Body",
+   "item": "cpu_apu_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.359375,
+    -0.030956033617258072
+   ],
+   "s": [
+    0.2534615397453308,
+    0.478818416595459,
+    0.22485971450805664
+   ],
+   "tris": 36,
+   "color": [
+    1.0,
+    0.9,
+    0.4
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_epic_Accent",
+   "item": "cpu_apu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    4.860416412353516,
+    0.02283601462841034
+   ],
+   "s": [
+    0.5500876307487488,
+    0.1791667938232422,
+    0.4763898551464081
+   ],
+   "tris": 36,
+   "color": [
+    0.5450980392156862,
+    0.27058823529411763,
+    0.8392156862745098
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_epic_Body",
+   "item": "cpu_apu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    4.470348358154297e-08,
+    4.397916793823242,
+    -0.034085407853126526
+   ],
+   "s": [
+    0.9048264026641846,
+    0.7958331108093262,
+    0.7918606996536255
+   ],
+   "tris": 180,
+   "color": [
+    0.98,
+    0.42,
+    0.88
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_epic_Paint2_Body",
+   "item": "cpu_apu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -2.9802322387695312e-08,
+    4.497250080108643,
+    0.05647207796573639
+   ],
+   "s": [
+    0.6385999321937561,
+    0.8944997787475586,
+    0.5621734857559204
+   ],
+   "tris": 216,
+   "color": [
+    1.0,
+    0.8,
+    0.98
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_epic_Paint3_Body",
+   "item": "cpu_apu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    3.9097533226013184,
+    0.031018979847431183
+   ],
+   "s": [
+    1.3375000953674316,
+    0.33200669288635254,
+    0.4084928035736084
+   ],
+   "tris": 200,
+   "color": [
+    0.52,
+    0.28,
+    0.84
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_epic_Paint4_Body",
+   "item": "cpu_apu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.236564636230469,
+    0.027899980545043945
+   ],
+   "s": [
+    1.125,
+    0.7244386672973633,
+    0.3425717353820801
+   ],
+   "tris": 132,
+   "color": [
+    1.0,
+    0.86,
+    0.36
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_apu_epic_Glow",
+   "item": "cpu_apu_epic",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Glow",
+   "side": "",
+   "c": [
+    0.0,
+    4.65625,
+    -0.0
+   ],
+   "s": [
+    0.10825317353010178,
+    0.11250019073486328,
+    0.125
+   ],
+   "tris": 20,
+   "color": [
+    0.88,
+    0.62,
+    1.0
+   ],
+   "rank": 3,
+   "rarity": "Epic",
+   "format": "apu",
+   "style": "bloom_apu"
+  },
+  {
+   "name": "cpu_oem_common_Body",
+   "item": "cpu_oem_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    -0.04680877923965454,
+    4.413560390472412,
+    0.185327410697937
+   ],
+   "s": [
+    1.0841405391693115,
+    0.8897466659545898,
+    0.6976096630096436
+   ],
+   "tris": 432,
+   "color": [
+    0.94,
+    0.92,
+    0.85
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "oem",
+   "style": "bloom_oem"
+  },
+  {
+   "name": "cpu_oem_common_Paint2_Body",
+   "item": "cpu_oem_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    -0.04726937413215637,
+    4.427905559539795,
+    0.1842881739139557
+   ],
+   "s": [
+    1.1039254665374756,
+    0.9419400691986084,
+    0.7455763220787048
+   ],
+   "tris": 468,
+   "color": [
+    0.78,
+    0.79,
+    0.76
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "oem",
+   "style": "bloom_oem"
+  },
+  {
+   "name": "cpu_oem_common_Paint3_Body",
+   "item": "cpu_oem_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    -0.02278149127960205,
+    4.359152317047119,
+    0.050806351006031036
+   ],
+   "s": [
+    0.9725871086120605,
+    1.2731637954711914,
+    0.4480675458908081
+   ],
+   "tris": 412,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "oem",
+   "style": "bloom_oem"
+  },
+  {
+   "name": "cpu_oem_common_Paint4_Body",
+   "item": "cpu_oem_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    -0.05571091175079346,
+    4.26983118057251,
+    0.20041842758655548
+   ],
+   "s": [
+    0.6891798973083496,
+    0.5609805583953857,
+    0.34059688448905945
+   ],
+   "tris": 144,
+   "color": [
+    0.98,
+    0.8,
+    0.34
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "oem",
+   "style": "bloom_oem"
+  },
+  {
+   "name": "cpu_pga_common_Body",
+   "item": "cpu_pga_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.510074615478516,
+    0.1485922485589981
+   ],
+   "s": [
+    1.4295977354049683,
+    0.7878632545471191,
+    1.2212225198745728
+   ],
+   "tris": 180,
+   "color": [
+    0.94,
+    0.92,
+    0.85
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_common_Paint2_Body",
+   "item": "cpu_pga_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.563943862915039,
+    0.3074823319911957
+   ],
+   "s": [
+    0.9662280082702637,
+    0.6026196479797363,
+    0.8618859648704529
+   ],
+   "tris": 120,
+   "color": [
+    0.78,
+    0.79,
+    0.76
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_common_Paint3_Body",
+   "item": "cpu_pga_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.068749904632568,
+    0.030625857412815094
+   ],
+   "s": [
+    1.1749999523162842,
+    0.6500003337860107,
+    0.4077065587043762
+   ],
+   "tris": 168,
+   "color": [
+    0.5,
+    0.62,
+    0.44
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_common_Paint4_Body",
+   "item": "cpu_pga_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.5089826583862305,
+    0.2432464063167572
+   ],
+   "s": [
+    0.4086177945137024,
+    0.4496636390686035,
+    0.4471978545188904
+   ],
+   "tris": 80,
+   "color": [
+    0.98,
+    0.8,
+    0.34
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_common_Dark",
+   "item": "cpu_pga_common",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.649062633514404,
+    0.3108065128326416
+   ],
+   "s": [
+    0.4610608220100403,
+    0.2804689407348633,
+    0.417036771774292
+   ],
+   "tris": 60,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 0,
+   "rarity": "Common",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_uncommon_Body",
+   "item": "cpu_pga_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.512953758239746,
+    0.1465248167514801
+   ],
+   "s": [
+    1.4771504402160645,
+    0.8071050643920898,
+    1.2603888511657715
+   ],
+   "tris": 180,
+   "color": [
+    0.8,
+    0.95,
+    0.3
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_uncommon_Paint2_Body",
+   "item": "cpu_pga_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.522622108459473,
+    0.195640429854393
+   ],
+   "s": [
+    1.1134872436523438,
+    0.6852641105651855,
+    1.0855697393417358
+   ],
+   "tris": 180,
+   "color": [
+    0.97,
+    1.0,
+    0.72
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_uncommon_Paint3_Body",
+   "item": "cpu_pga_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.068749904632568,
+    0.030625857412815094
+   ],
+   "s": [
+    1.1749999523162842,
+    0.6500003337860107,
+    0.4077065587043762
+   ],
+   "tris": 168,
+   "color": [
+    0.26,
+    0.66,
+    0.27
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_uncommon_Paint4_Body",
+   "item": "cpu_pga_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.5089826583862305,
+    0.2432464063167572
+   ],
+   "s": [
+    0.4086177945137024,
+    0.4496636390686035,
+    0.4471978545188904
+   ],
+   "tris": 80,
+   "color": [
+    1.0,
+    0.8,
+    0.22
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_uncommon_Dark",
+   "item": "cpu_pga_uncommon",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Dark",
+   "side": "",
+   "c": [
+    0.0,
+    4.649062633514404,
+    0.3108065128326416
+   ],
+   "s": [
+    0.4610608220100403,
+    0.2804689407348633,
+    0.417036771774292
+   ],
+   "tris": 60,
+   "color": [
+    0.26,
+    0.19,
+    0.14
+   ],
+   "rank": 1,
+   "rarity": "Uncommon",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_rare_Accent",
+   "item": "cpu_pga_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Accent",
+   "side": "",
+   "c": [
+    0.0,
+    4.649062633514404,
+    0.3108065128326416
+   ],
+   "s": [
+    0.4610608220100403,
+    0.2804689407348633,
+    0.417036771774292
+   ],
+   "tris": 60,
+   "color": [
+    0.1843137254901961,
+    0.4980392156862745,
+    0.8196078431372549
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_rare_Body",
+   "item": "cpu_pga_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body",
+   "side": "",
+   "c": [
+    0.0,
+    4.515832901000977,
+    0.1444573700428009
+   ],
+   "s": [
+    1.5247033834457397,
+    0.8263473510742188,
+    1.2995550632476807
+   ],
+   "tris": 180,
+   "color": [
+    0.32,
+    0.8,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_rare_Paint2_Body",
+   "item": "cpu_pga_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body2",
+   "side": "",
+   "c": [
+    0.0,
+    4.519094467163086,
+    0.1881134808063507
+   ],
+   "s": [
+    1.1465109586715698,
+    0.6923189163208008,
+    1.100623607635498
+   ],
+   "tris": 180,
+   "color": [
+    0.82,
+    0.94,
+    1.0
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_rare_Paint3_Body",
+   "item": "cpu_pga_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body3",
+   "side": "",
+   "c": [
+    0.0,
+    4.068749904632568,
+    0.030625857412815094
+   ],
+   "s": [
+    1.1749999523162842,
+    0.6500003337860107,
+    0.4077065587043762
+   ],
+   "tris": 168,
+   "color": [
+    0.16,
+    0.5,
+    0.82
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "pga",
+   "style": "bloom_pga"
+  },
+  {
+   "name": "cpu_pga_rare_Paint4_Body",
+   "item": "cpu_pga_rare",
+   "cat": "cpu",
+   "slot": "head",
+   "kind": "Body4",
+   "side": "",
+   "c": [
+    0.0,
+    4.5089826583862305,
+    0.2432464063167572
+   ],
+   "s": [
+    0.4086177945137024,
+    0.4496636390686035,
+    0.4471978545188904
+   ],
+   "tris": 80,
+   "color": [
+    1.0,
+    0.9,
+    0.4
+   ],
+   "rank": 2,
+   "rarity": "Rare",
+   "format": "pga",
+   "style": "bloom_pga"
+  }
+ ],
+ "pivots": {
+  "legs": [
+   0.4,
+   1.8,
+   0.0
+  ],
+  "arms": [
+   0.125,
+   3.375,
+   0.0
+  ],
+  "shoulders": [
+   0.125,
+   3.719,
+   0.0
+  ],
+  "wings": [
+   0.41,
+   3.59,
+   -0.6
+  ]
+ }
+}
