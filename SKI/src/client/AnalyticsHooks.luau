@@ -1,0 +1,109 @@
+--!strict
+-- AnalyticsHooks (client, coder analytics 14.11): автоподписки Client.Analytics на чужие модули (без правок в них):
+-- устройство, экран загрузки и спавн, окна (WindowStore), туториал (Tutorial + Setting_TutorialDone), первый трюк
+-- и крах заезда (Ride), призрак (Setting_HideGhost). Каждая подписка в pcall: нет модуля — аналитика молчит, игра живёт.
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+return function(Analytics: any, device: () -> string)
+	local player = Players.LocalPlayer
+	local Client = script.Parent
+
+	local function try(what: string, fn: () -> ())
+		local ok, err = pcall(fn)
+		if not ok then
+			warn("[Analytics] hook " .. what .. ": " .. tostring(err))
+		end
+	end
+
+	-- устройство: сразу и при смене способа ввода (не чаще раза в 30 с)
+	try("device", function()
+		local cur, lastSent = device(), os.clock()
+		Analytics.Send("Device", cur)
+		UserInputService.LastInputTypeChanged:Connect(function()
+			local d = device()
+			if d ~= cur and os.clock() - lastSent > 30 then
+				cur, lastSent = d, os.clock()
+				Analytics.Send("Device", d)
+			end
+		end)
+	end)
+
+	-- загрузка → спавн в лобби (онбординг 2–3)
+	task.spawn(try, "loading", function()
+		require(ReplicatedStorage:WaitForChild("Shared"):WaitForChild("LoadingGate")).Wait()
+		if player:GetAttribute("LoadingState") == "Done" then
+			Analytics.Send("Loading")
+		end
+		if not player.Character then
+			player.CharacterAdded:Wait()
+		end
+		task.wait(1)
+		Analytics.Send("Spawned")
+	end)
+
+	-- окна: открытие (id + источник из WindowStore.source()) и закрытие; замена окна = закрытие старого + открытие
+	task.spawn(try, "windows", function()
+		local WindowStore = require(Client:WaitForChild("ui"):WaitForChild("WindowStore")) :: any
+		local prev: string? = nil
+		WindowStore.changed:Connect(function(id: string?)
+			if prev and prev ~= id then
+				Analytics.Send("WindowClose")
+			end
+			if id and id ~= prev then
+				Analytics.Send("Window", id, if WindowStore.source then WindowStore.source() else "HUD")
+			end
+			prev = id
+		end)
+	end)
+
+	-- туториал: шаги 1–5 — Tutorial.Completed; 6 (READY) — флаг Setting_TutorialDone false → true
+	task.spawn(try, "tutorial", function()
+		local Tutorial = require(Client:WaitForChild("Tutorial")) :: any
+		Tutorial.Completed:Connect(function(step: number)
+			Analytics.Send("Tutorial", tostring(step))
+		end)
+		local was = player:GetAttribute("Setting_TutorialDone")
+		player:GetAttributeChangedSignal("Setting_TutorialDone"):Connect(function()
+			local v = player:GetAttribute("Setting_TutorialDone")
+			if v == true and was == false then
+				Analytics.Send("Tutorial", "6")
+			end
+			was = v
+		end)
+	end)
+
+	-- заезд: первый трюк (один раз на заезд), тип краха
+	task.spawn(try, "ride", function()
+		local Ride = require(Client:WaitForChild("Ride")) :: any
+		local RunClient = require(Client:WaitForChild("RunClient")) :: any
+		local tricked = false
+		RunClient.RunStarted:Connect(function()
+			tricked = false
+		end)
+		Ride.Trick:Connect(function(info: any)
+			if not tricked and type(info) == "table" then
+				tricked = true
+				Analytics.Send("Trick", tostring(info.kind))
+			end
+		end)
+		Ride.Crashed:Connect(function(info: any)
+			if type(info) == "table" then
+				Analytics.Send("Crash", tostring(info.crashType or info.reason or "Generic"))
+			end
+		end)
+	end)
+
+	-- призрак рекорда: Hide Ghost вкл/выкл в Settings (первое значение из профиля — не событие)
+	task.spawn(try, "ghost", function()
+		local was = player:GetAttribute("Setting_HideGhost")
+		player:GetAttributeChangedSignal("Setting_HideGhost"):Connect(function()
+			local v = player:GetAttribute("Setting_HideGhost")
+			if was ~= nil and v ~= was and type(v) == "boolean" then
+				Analytics.Setting("Ghost", if v then "Off" else "On")
+			end
+			was = v
+		end)
+	end)
+end

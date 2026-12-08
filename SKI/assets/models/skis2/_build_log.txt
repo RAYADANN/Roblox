@@ -1,0 +1,11 @@
+21:21:17 start gui
+21:21:33 {"Ski01": {"SkiL": 976, "PoleL": 754, "SkiR": 976, "PoleR": 754}, "Ski02": {"SkiL": 976, "PoleL": 754, "SkiR": 976, "PoleR": 754}, "Ski03": {"SkiL": 976, "PoleL": 654, "SkiR": 976, "PoleR": 654}, "Ski04": {"SkiL": 976, "PoleL": 774, "SkiR": 976, "PoleR": 774}, "Ski05": {"SkiL": 976, "PoleL": 634, "SkiR": 976, "PoleR": 634}, "Ski06": {"SkiL": 976, "PoleL": 774, "SkiR": 976, "PoleR": 774}, "Ski07": {"SkiL": 976, "PoleL": 754, "SkiR": 976, "PoleR": 754}, "Ski08": {"SkiL": 976, "PoleL": 774, "SkiR": 976, "PoleR": 774}, "Ski09": {"SkiL": 976, "PoleL": 774, "SkiR": 976, "PoleR": 774}, "Ski10": {"SkiL": 976, "PoleL": 754, "SkiR": 976, "PoleR": 754}, "Ski11": {"SkiL": 1324, "PoleL": 836, "SkiR": 1324, "PoleR": 836}, "Ski12": {"SkiL": 976, "PoleL": 624, "SkiR": 976, "PoleR": 624}, "Ski13": {"SkiL": 976, "PoleL": 674, "SkiR": 976, "PoleR": 674}, "Ski14": {"SkiL": 976, "PoleL": 634, "SkiR": 976, "PoleR": 634}, "Ski15": {"SkiL": 1258, "PoleL": 766, "SkiR": 1258, "PoleR": 766}, "Ski16": {"SkiL": 1114, "PoleL": 858, "SkiR": 1114, "PoleR": 858}, "Ski17": {"SkiL": 1130, "PoleL": 698, "SkiR": 1130, "PoleR": 698}, "Ski18": {"SkiL": 1362, "PoleL": 798, "SkiR": 1362, "PoleR": 798}, "Ski19": {"SkiL": 976, "PoleL": 754, "SkiR": 976, "PoleR": 754}}
+21:21:36 exported 19
+21:21:36 Traceback (most recent call last):
+  File "<string>", line 12, in <module>
+NameError: name 'bpy' is not defined
+
+21:21:45 saved; render start
+21:27:21 b2 done
+21:29:04 mann done
+21:29:05 ALL OK

@@ -1,0 +1,14 @@
+{
+    "languageMode": "nonstrict",
+    "lint": {
+        "allowGlobalNamespace": false,
+        "globalsAsReferenced": true
+    },
+    "typeCheckLevel": "nonstrict",
+    "typeRoact": "React",
+    "aliases": {
+        "shared": "src/shared",
+        "server": "src/server",
+        "client": "src/client"
+    }
+}
