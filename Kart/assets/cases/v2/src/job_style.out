@@ -1,0 +1,10 @@
+00:00.016  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:02.829  blend            | Read blend: "C:\Projects\Roblox\Kart\assets\cases\v2\cases_v2.blend"
+<string>:21: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:201: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:06.235  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\skill_A.png'
+00:07.266  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\skill_B.png'
+Warning: No mesh data to join
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

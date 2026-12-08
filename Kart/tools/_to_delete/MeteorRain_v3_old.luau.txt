@@ -1,0 +1,1138 @@
+--!nonstrict
+-- FxCards.MeteorRain (VFX v3, agent N=2). Mythic card "end of the world" for 6 s.
+-- Replaces Fx.MeteorRainStart / Fx.MeteorWarn / Fx.MeteorImpact; CardCast / CardHit only for cardId "MeteorRain"
+-- (other cards fall through to whatever implementation was there before this module loaded).
+-- Look: the sky over the arena darkens to blood-red, a burning rift opens above the arena centre, glowing rocks with
+-- white-hot Neon/Trail/Beam tails drop out of it; every landing = flash, fire dome, shock rings, debris, lava, crater.
+-- Everything is built from code (no uploaded assets): Neon/ForceField parts + Beam + Trail form the silhouette,
+-- particles are the second layer. Budget (worst case, 3 meteors/s): ~300 live particles, ≤ 2 PointLights per event.
+-- Dev: stage preview works in Edit (Heartbeat + Tweens). Portal centre = arena centre when the point is on the arena,
+-- otherwise above the caster / target (stage at X = 4600).
+
+return function(kit)
+	local TweenService = game:GetService("TweenService")
+	local RunService = game:GetService("RunService")
+	local Debris = game:GetService("Debris")
+	local Lighting = game:GetService("Lighting")
+	local Players = game:GetService("Players")
+	local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+	local rgb = kit.rgb
+	local WHITE = kit.WHITE
+	local COL = kit.CARD_COL.MeteorRain -- card hue (orange)
+	local HOT = rgb(255, 246, 215) -- white-hot core
+	local YEL = rgb(255, 205, 80)
+	local RED = rgb(225, 45, 20)
+	local EMBER = rgb(150, 25, 10)
+	local ROCK = rgb(48, 30, 28)
+	local SCORCH = rgb(34, 22, 18)
+
+	local Vfx = kit.Vfx
+	local TEX_RING = Vfx and Vfx:GetAttribute("TexRing") or "rbxassetid://1578101572"
+	local TEX_STAR = kit.TEX_STAR
+	local TEX_FIRE = "rbxasset://textures/particles/fire_main.dds"
+	local TEX_SMOKE = "rbxasset://textures/particles/smoke_main.dds"
+	local TEX_SPARK = "rbxasset://textures/particles/sparkles_main.dds"
+	local TEX_GLOW = "rbxasset://textures/particles/forcefield_glow_main.dds"
+
+	local prevCast = kit.impl.CardCast
+	local prevHit = kit.impl.CardHit
+
+	-- real damage radius (CardConfig, owner coder-combat)
+	local RADIUS = 7
+	do
+		local ok, cc = pcall(function() return require(ReplicatedStorage.Shared.CardConfig) end)
+		local r = ok and type(cc) == "table" and cc.Cards and cc.Cards.MeteorRain and cc.Cards.MeteorRain.Radius
+		if type(r) == "number" then RADIUS = r end
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- small helpers
+	---------------------------------------------------------------------------------------------------
+	local function tw(o: Instance, t: number, props, style: Enum.EasingStyle?, dir: Enum.EasingDirection?)
+		local tn = TweenService:Create(o, TweenInfo.new(t, style or Enum.EasingStyle.Quint, dir or Enum.EasingDirection.Out), props)
+		tn:Play()
+		return tn
+	end
+
+	local function part(cls: string?, size: Vector3, cf: CFrame, colour: Color3, mat: Enum.Material, tr: number, parent: Instance?): BasePart
+		local p = Instance.new(cls or "Part")
+		p.Anchored = true
+		p.CanCollide, p.CanQuery, p.CanTouch = false, false, false
+		p.CastShadow = false
+		p.Size = size
+		p.CFrame = cf
+		p.Color = colour
+		p.Material = mat
+		p.Transparency = tr
+		p.TopSurface, p.BottomSurface = Enum.SurfaceType.Smooth, Enum.SurfaceType.Smooth
+		p.Parent = parent or kit.runtimeFolder()
+		return p
+	end
+	local function ball(pos: Vector3, d: number, colour: Color3, mat: Enum.Material, tr: number, parent: Instance?): Part
+		local p = part("Part", Vector3.one * d, CFrame.new(pos), colour, mat, tr, parent) :: Part
+		p.Shape = Enum.PartType.Ball
+		return p
+	end
+	-- flat cylinder lying on the ground (axis = world Y)
+	local FLAT = CFrame.Angles(0, 0, math.rad(90))
+	local function slab(pos: Vector3, d: number, h: number, colour: Color3, mat: Enum.Material, tr: number, parent: Instance?): Part
+		local p = part("Part", Vector3.new(h, d, d), CFrame.new(pos) * FLAT, colour, mat, tr, parent) :: Part
+		p.Shape = Enum.PartType.Cylinder
+		return p
+	end
+	local function slabSize(d: number, h: number): Vector3
+		return Vector3.new(h, d, d)
+	end
+	-- flat textured ring (decal on an invisible plate). face = Top (seen from above) / Bottom (seen from below)
+	local function ringDecal(pos: Vector3, d: number, colour: Color3, tr: number, face: Enum.NormalId?, parent: Instance?): (BasePart, Decal)
+		local p = part("Part", Vector3.new(d, 0.05, d), CFrame.new(pos), WHITE, Enum.Material.SmoothPlastic, 1, parent)
+		local dc = Instance.new("Decal")
+		dc.Texture = TEX_RING
+		dc.Face = face or Enum.NormalId.Top
+		dc.Color3 = colour
+		dc.Transparency = tr
+		dc.Parent = p
+		return p, dc
+	end
+	-- crisp anime ring from Neon segments (decal rings read too soft on the bright arena)
+	local RING_SEG = 24
+	local function neonRing(colour: Color3, parent: Instance?, n: number?): { BasePart }
+		local segs = {}
+		for i = 1, n or RING_SEG do
+			segs[i] = part("Part", Vector3.one * 0.1, CFrame.new(), colour, Enum.Material.Neon, 0, parent)
+		end
+		return segs
+	end
+	local function placeRing(segs: { BasePart }, c: Vector3, r: number, thick: number, tr: number?, spin: number?)
+		local n = #segs
+		local len = 2 * math.pi * r / n * 1.06 + 0.05
+		for i, p in segs do
+			local a = (i - 0.5) / n * math.pi * 2 + (spin or 0)
+			local pos = c + Vector3.new(math.cos(a) * r, 0, math.sin(a) * r)
+			p.Size = Vector3.new(thick, 0.12, len)
+			p.CFrame = CFrame.lookAt(pos, pos + Vector3.new(-math.sin(a), 0, math.cos(a)))
+			if tr then p.Transparency = tr end
+		end
+	end
+	-- expanding ring burst: radius r0 → r1 (Quint out), thickness th0 → th1, fades out; cleans itself
+	local function ringBurst(c: Vector3, r0: number, r1: number, th0: number, th1: number, dur: number, colour: Color3, n: number?)
+		local f = Instance.new("Folder")
+		f.Name = "FxRing"
+		f.Parent = kit.runtimeFolder()
+		local segs = neonRing(colour, f, n)
+		placeRing(segs, c, r0, th0, 0)
+		local t0 = os.clock()
+		local conn
+		conn = RunService.Heartbeat:Connect(function()
+			local k = math.clamp((os.clock() - t0) / dur, 0, 1)
+			local e = 1 - (1 - k) ^ 5
+			placeRing(segs, c, r0 + (r1 - r0) * e, th0 + (th1 - th0) * e, k ^ 2)
+			if k >= 1 then
+				conn:Disconnect()
+				f:Destroy()
+			end
+		end)
+	end
+	-- straight tapered spike (Beam between two Terrain attachments), grows out then thins away
+	local function spike(from: Vector3, to: Vector3, w: number, grow: number, life: number, colour: ColorSequence, emit: number)
+		local a0 = kit.terrainAttachment(CFrame.new(from), "FxSpike")
+		local a1 = kit.terrainAttachment(CFrame.new(from), "FxSpike")
+		local b = Instance.new("Beam")
+		b.Attachment0, b.Attachment1 = a0, a1
+		b.Width0, b.Width1 = w, 0
+		b.FaceCamera = true
+		b.Color = colour
+		b.LightEmission = emit
+		b.Brightness = 2
+		b.LightInfluence = 0
+		b.Transparency = NumberSequence.new(0)
+		b.Parent = a0
+		local t0 = os.clock()
+		local conn
+		conn = RunService.Heartbeat:Connect(function()
+			local t = os.clock() - t0
+			local kg = math.clamp(t / grow, 0, 1)
+			a1.WorldPosition = from:Lerp(to, 1 - (1 - kg) ^ 4)
+			local kf = math.clamp((t - grow) / math.max(life - grow, 0.01), 0, 1)
+			b.Width0 = w * (1 - kf ^ 1.5)
+			b.Transparency = NumberSequence.new(kf ^ 2)
+			if t >= life then
+				conn:Disconnect()
+				a0:Destroy()
+				a1:Destroy()
+			end
+		end)
+	end
+	local function attachAt(parent: Instance, pos: Vector3?): Attachment
+		local a = Instance.new("Attachment")
+		a.Parent = parent
+		if pos then a.WorldPosition = pos end
+		return a
+	end
+	local function seq(...)
+		local args = { ... }
+		local kps = {}
+		for i = 1, #args, 2 do
+			table.insert(kps, NumberSequenceKeypoint.new(args[i], args[i + 1]))
+		end
+		return NumberSequence.new(kps)
+	end
+	local function cseq(...)
+		local args = { ... }
+		local kps = {}
+		for i = 1, #args, 2 do
+			table.insert(kps, ColorSequenceKeypoint.new(args[i], args[i + 1]))
+		end
+		return ColorSequence.new(kps)
+	end
+	local FIRE_SEQ = cseq(0, HOT, 0.25, YEL, 0.6, COL, 1, RED)
+	local function emitter(parent: Instance, p: { [string]: any }): ParticleEmitter
+		local e = Instance.new("ParticleEmitter")
+		e.Enabled = false
+		e.LightInfluence = 0
+		for k, v in p do e[k] = v end
+		e.Parent = parent
+		return e
+	end
+	local function oneShot(cf: CFrame, specs: { { [string]: any } }, life: number)
+		local a = kit.terrainAttachment(cf, "FxMeteor")
+		for _, s in specs do
+			local n = s.N
+			s.N = nil
+			local e = emitter(a, s)
+			e:Emit(n)
+			s.N = n
+		end
+		Debris:AddItem(a, life)
+		return a
+	end
+	local function fadeParts(list, t: number, style)
+		for _, p in list do
+			if p and p.Parent then tw(p, t, { Transparency = 1 }, style or Enum.EasingStyle.Quad, Enum.EasingDirection.In) end
+		end
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- Arena / portal centre
+	---------------------------------------------------------------------------------------------------
+	local PORTAL_H = 72 -- studs above the arena floor (low enough to sit in the chase camera's view)
+	local PORTAL_R = 44
+	local arenaBox: { C: Vector3, Half: Vector3, Floor: number }? = nil
+	local function arena()
+		if arenaBox then return arenaBox end
+		local a = workspace:FindFirstChild("Arena")
+		if a and a:IsA("Model") then
+			local cf, s = a:GetBoundingBox()
+			arenaBox = { C = cf.Position, Half = s * 0.5, Floor = cf.Position.Y - s.Y * 0.5 }
+		end
+		return arenaBox
+	end
+	local function onArena(p: Vector3): boolean
+		local b = arena()
+		return b ~= nil and math.abs(p.X - b.C.X) <= b.Half.X and math.abs(p.Z - b.C.Z) <= b.Half.Z
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- Sky: darken + redden (own ColorCorrection + Atmosphere/OutdoorAmbient tween, restored exactly)
+	---------------------------------------------------------------------------------------------------
+	local sky = { Until = 0, CC = nil :: ColorCorrectionEffect?, Saved = nil :: any, Token = 0 }
+	local function skyOn(seconds: number)
+		sky.Token += 1
+		local my = sky.Token
+		sky.Until = math.max(sky.Until, os.clock() + seconds)
+		local atm = Lighting:FindFirstChildOfClass("Atmosphere")
+		if not sky.Saved then
+			sky.Saved = {
+				OutdoorAmbient = Lighting.OutdoorAmbient,
+				Exposure = Lighting.ExposureCompensation,
+				Atm = atm and { Color = atm.Color, Decay = atm.Decay, Haze = atm.Haze, Glare = atm.Glare, Density = atm.Density } or nil,
+			}
+		end
+		if not sky.CC or not sky.CC.Parent then
+			local cc = Instance.new("ColorCorrectionEffect")
+			cc.Name = "FxMeteorSky"
+			cc.Parent = Lighting
+			sky.CC = cc
+		end
+		local s = sky.Saved
+		local IN = 0.9
+		tw(sky.CC, IN, { TintColor = rgb(255, 196, 170), Brightness = -0.05, Contrast = 0.14, Saturation = 0.12 }, Enum.EasingStyle.Quad)
+		tw(Lighting, IN, { OutdoorAmbient = rgb(150, 78, 66), ExposureCompensation = s.Exposure - 0.3 }, Enum.EasingStyle.Quad)
+		if atm and s.Atm then
+			tw(atm, IN, {
+				Color = rgb(210, 96, 72), Decay = rgb(80, 14, 22), Haze = math.max(s.Atm.Haze, 1.7),
+				Glare = math.max(s.Atm.Glare, 0.6), Density = s.Atm.Density,
+			}, Enum.EasingStyle.Quad)
+		end
+		task.delay(seconds, function()
+			if my ~= sky.Token or os.clock() < sky.Until - 0.05 then return end
+			local OUT = 1.3
+			if sky.CC then
+				tw(sky.CC, OUT, { TintColor = WHITE, Brightness = 0, Contrast = 0, Saturation = 0 }, Enum.EasingStyle.Quad, Enum.EasingDirection.InOut)
+				Debris:AddItem(sky.CC, OUT + 0.1)
+				sky.CC = nil
+			end
+			tw(Lighting, OUT, { OutdoorAmbient = s.OutdoorAmbient, ExposureCompensation = s.Exposure }, Enum.EasingStyle.Quad, Enum.EasingDirection.InOut)
+			if atm and s.Atm then tw(atm, OUT, s.Atm, Enum.EasingStyle.Quad, Enum.EasingDirection.InOut) end
+			task.delay(OUT + 0.05, function()
+				if my == sky.Token then
+					-- hard restore (tween may have been interrupted)
+					Lighting.OutdoorAmbient, Lighting.ExposureCompensation = s.OutdoorAmbient, s.Exposure
+					if atm and s.Atm then for k, v in s.Atm do atm[k] = v end end
+					sky.Saved = nil
+				end
+			end)
+		end)
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- Portal: burning rift above the arena centre
+	---------------------------------------------------------------------------------------------------
+	local portal = { Model = nil :: Model?, Center = nil :: Vector3?, Until = 0, Token = 0 }
+	local function portalCenterFor(p: Vector3): Vector3
+		if portal.Model and portal.Center then return portal.Center end
+		local b = arena()
+		if b and onArena(p) then return Vector3.new(b.C.X, b.Floor + PORTAL_H, b.C.Z) end
+		return p + Vector3.new(0, PORTAL_H * 0.8, 0)
+	end
+
+	local function openPortal(center: Vector3, seconds: number)
+		portal.Until = math.max(portal.Until, os.clock() + seconds)
+		portal.Token += 1
+		if portal.Model and portal.Model.Parent then return end -- already open: just extended
+		local m = Instance.new("Model")
+		m.Name = "FxMeteorPortal"
+		m.Parent = kit.runtimeFolder()
+		portal.Model, portal.Center = m, center
+		local R = PORTAL_R
+		-- layers seen from BELOW: the lowest one covers the ones above it
+		local layers = {}
+		local function L(p: BasePart, d: number, h: number, y: number, kind: string)
+			table.insert(layers, { P = p, D = d, H = h, Y = y, Kind = kind, Ang = math.random() * 6.28 })
+			return p
+		end
+		local void = L(slab(center, 1, 0.4, rgb(22, 4, 4), Enum.Material.SmoothPlastic, 0.02, m), R * 1.45, 0.4, 0, "slab")
+		local inner = L(slab(center, 1, 0.4, RED, Enum.Material.Neon, 0.05, m), R * 1.62, 0.4, 0.5, "slab")
+		local rim = L(slab(center, 1, 0.4, YEL, Enum.Material.Neon, 0.0, m), R * 1.78, 0.4, 1.0, "slab")
+		local halo = L(slab(center, 1, 0.4, COL, Enum.Material.ForceField, 0.0, m), R * 2.5, 0.4, 1.6, "slab")
+		local r1p, r1 = ringDecal(center, 1, HOT, 0, Enum.NormalId.Bottom, m)
+		L(r1p, R * 1.7, 0, -0.4, "ringA")
+		local r2p, r2 = ringDecal(center, 1, COL, 0.1, Enum.NormalId.Bottom, m)
+		L(r2p, R * 2.2, 0, -0.5, "ringB")
+		local r3p, r3 = ringDecal(center, 1, RED, 0.25, Enum.NormalId.Bottom, m)
+		L(r3p, R * 1.2, 0, -0.6, "ringC")
+		-- inner swirl: a few bright arcs (long thin Neon bars tangent to a circle) that rotate
+		local arcs = {}
+		for i = 1, 6 do
+			local p = part("Part", Vector3.new(0.6, 0.6, 1), CFrame.new(center), i % 2 == 0 and HOT or YEL, Enum.Material.Neon, 0.1, m)
+			table.insert(arcs, { P = p, A = i / 6 * math.pi * 2, Rr = 0.35 + (i % 3) * 0.17, Len = 10 + (i % 3) * 5 })
+		end
+		-- jagged lightning cracks around the rim (2 segments each), flickering
+		local cracks = {}
+		for i = 1, 9 do
+			local a = i / 9 * math.pi * 2 + math.random() * 0.4
+			local segs = {}
+			local r0 = 0.82 + math.random() * 0.1
+			local len1, len2 = 0.22 + math.random() * 0.18, 0.15 + math.random() * 0.15
+			local bend = (math.random() - 0.5) * 0.9
+			for s = 1, 2 do
+				local p = part("Part", Vector3.new(0.7, 0.7, 1), CFrame.new(center), s == 1 and HOT or YEL, Enum.Material.Neon, 0, m)
+				table.insert(segs, p)
+			end
+			table.insert(cracks, { Segs = segs, A = a, R0 = r0, L1 = len1, L2 = len2, Bend = bend })
+		end
+		-- embers raining down out of the rift (second layer)
+		-- emitters sit on the void slab (Box shape = whole rift area); slab local -X = world down → EmissionDirection Left
+		local embers = emitter(void, {
+			Texture = TEX_SPARK, Color = FIRE_SEQ, LightEmission = 1, Brightness = 2,
+			Size = seq(0, 1.6, 0.5, 1.1, 1, 0), Transparency = seq(0, 0, 0.7, 0.2, 1, 1),
+			Lifetime = NumberRange.new(1.6, 2.6), Rate = 26, Speed = NumberRange.new(8, 22),
+			SpreadAngle = Vector2.new(60, 60), EmissionDirection = Enum.NormalId.Left,
+			Acceleration = Vector3.new(0, -26, 0), Drag = 0.4, RotSpeed = NumberRange.new(-200, 200),
+			Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+		})
+		local flames = emitter(void, {
+			Texture = TEX_FIRE, Color = cseq(0, YEL, 0.5, COL, 1, RED), LightEmission = 0.5, Brightness = 1.5,
+			Size = seq(0, 7, 0.6, 11, 1, 4), Transparency = seq(0, 0.6, 0.3, 0.25, 1, 1),
+			Lifetime = NumberRange.new(0.6, 1.0), Rate = 14, Speed = NumberRange.new(2, 6),
+			SpreadAngle = Vector2.new(80, 80), EmissionDirection = Enum.NormalId.Left,
+			RotSpeed = NumberRange.new(-60, 60), Rotation = NumberRange.new(0, 360),
+			Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+		})
+		embers.Enabled, flames.Enabled = true, true
+
+		local t0 = os.clock()
+		local OPEN, CLOSE = 0.6, 0.45
+		local closed = false
+		local conn
+		local function setScale(s: number, t: number)
+			for _, l in layers do
+				local d = l.D * s
+				local y = center.Y + l.Y
+				if l.Kind == "slab" then
+					l.P.Size = slabSize(math.max(d, 0.05), l.H)
+					l.P.CFrame = CFrame.new(center.X, y, center.Z) * FLAT
+				else
+					local spd = l.Kind == "ringA" and 0.6 or (l.Kind == "ringB" and -0.35 or 1.1)
+					l.P.Size = Vector3.new(math.max(d, 0.05), 0.05, math.max(d, 0.05))
+					l.P.CFrame = CFrame.new(center.X, y, center.Z) * CFrame.Angles(0, l.Ang + t * spd, 0)
+				end
+			end
+			for _, a in arcs do
+				local ang = a.A + t * 1.8
+				local r = R * a.Rr * s
+				local pos = center + Vector3.new(math.cos(ang) * r, -0.8, math.sin(ang) * r)
+				local tangent = Vector3.new(-math.sin(ang), 0, math.cos(ang))
+				a.P.Size = Vector3.new(0.8 * s + 0.05, 0.8 * s + 0.05, a.Len * s + 0.05)
+				a.P.CFrame = CFrame.lookAt(pos, pos + tangent)
+			end
+			for _, c in cracks do
+				local dir = Vector3.new(math.cos(c.A), 0, math.sin(c.A))
+				local p0 = center + dir * (R * c.R0 * s) + Vector3.new(0, -0.7, 0)
+				local dir2 = Vector3.new(math.cos(c.A + c.Bend), 0, math.sin(c.A + c.Bend))
+				local p1 = p0 + dir * (R * c.L1 * s)
+				local p2 = p1 + dir2 * (R * c.L2 * s)
+				local flick = math.random() < 0.12
+				for i, seg in c.Segs do
+					local a, b = (i == 1) and p0 or p1, (i == 1) and p1 or p2
+					local len = (b - a).Magnitude
+					seg.Size = Vector3.new(0.9 * s + 0.05, 0.9 * s + 0.05, len + 0.05)
+					seg.CFrame = CFrame.lookAt((a + b) * 0.5, b)
+					seg.Transparency = flick and 0.85 or 0
+				end
+			end
+		end
+		setScale(0.02, 0)
+		conn = RunService.Heartbeat:Connect(function()
+			local now = os.clock()
+			local t = now - t0
+			if not m.Parent then conn:Disconnect() return end
+			local s
+			local left = portal.Until - now
+			if left <= CLOSE then
+				-- close: quick swell, then collapse to a point
+				local k = math.clamp(1 - left / CLOSE, 0, 1)
+				s = k < 0.25 and (1 + 0.12 * (k / 0.25)) or (1.12 * (1 - ((k - 0.25) / 0.75) ^ 2))
+				if not closed then
+					closed = true
+					embers.Enabled, flames.Enabled = false, false
+				end
+				if left <= 0 then
+					conn:Disconnect()
+					if portal.Model == m then portal.Model, portal.Center = nil, nil end
+					-- collapse flash
+					local f = ball(center, 6, HOT, Enum.Material.Neon, 0)
+					tw(f, 0.1, { Size = Vector3.one * 26 })
+					task.delay(0.1, function() tw(f, 0.35, { Transparency = 1, Size = Vector3.one * 4 }, Enum.EasingStyle.Quint, Enum.EasingDirection.In) end)
+					Debris:AddItem(f, 0.5)
+					Debris:AddItem(m, 2.8) -- let falling embers finish
+					for _, d in m:GetDescendants() do
+						if d:IsA("BasePart") then d.Transparency = 1 elseif d:IsA("Decal") then d.Transparency = 1 end
+					end
+					return
+				end
+			elseif t < OPEN then
+				local k = t / OPEN
+				-- back-out overshoot
+				local c1, c3 = 1.9, 2.9
+				s = 1 + c3 * (k - 1) ^ 3 + c1 * (k - 1) ^ 2
+			else
+				s = 1 + 0.025 * math.sin(t * 5)
+			end
+			setScale(math.max(s, 0.02), t)
+			inner.Transparency = 0.05 + 0.12 * (0.5 + 0.5 * math.sin(t * 9))
+			halo.Transparency = 0.15 + 0.2 * (0.5 + 0.5 * math.sin(t * 3.3))
+			r1.Transparency = 0.05 + 0.25 * (0.5 + 0.5 * math.sin(t * 13))
+			local _ = rim
+			local __ = r2
+			local ___ = r3
+		end)
+		-- opening burst: white flash + shock ring + thunder
+		local f = ball(center, 8, HOT, Enum.Material.Neon, 0)
+		tw(f, 0.12, { Size = Vector3.one * (R * 1.6) })
+		task.delay(0.1, function() tw(f, 0.5, { Transparency = 1 }, Enum.EasingStyle.Quint, Enum.EasingDirection.Out) end)
+		Debris:AddItem(f, 0.7)
+		local sp, sd = ringDecal(center - Vector3.new(0, 1.5, 0), R, HOT, 0, Enum.NormalId.Bottom)
+		tw(sp, 0.8, { Size = Vector3.new(R * 5, 0.05, R * 5) })
+		tw(sd, 0.8, { Transparency = 1 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+		Debris:AddItem(sp, 0.85)
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- Caster: aura + banner
+	---------------------------------------------------------------------------------------------------
+	local function banner(text: string, big: boolean)
+		local lp = Players.LocalPlayer
+		local pg = lp and lp:FindFirstChildOfClass("PlayerGui")
+		if not pg then return end
+		local g = Instance.new("ScreenGui")
+		g.Name = "FxMeteorBanner"
+		g.IgnoreGuiInset = true
+		g.ResetOnSpawn = false
+		g.DisplayOrder = 6
+		g.Parent = pg
+		local holder = Instance.new("Frame")
+		holder.BackgroundTransparency = 1
+		holder.AnchorPoint = Vector2.new(0.5, 0.5)
+		holder.Position = UDim2.fromScale(0.5, big and 0.3 or 0.2)
+		holder.Size = UDim2.fromScale(big and 0.62 or 0.4, big and 0.15 or 0.09)
+		holder.Rotation = -5
+		holder.Parent = g
+		local sc = Instance.new("UIScale")
+		sc.Scale = 2.4
+		sc.Parent = holder
+		-- slash bar behind the word
+		local bar = Instance.new("Frame")
+		bar.BorderSizePixel = 0
+		bar.AnchorPoint = Vector2.new(0.5, 0.5)
+		bar.Position = UDim2.fromScale(0.5, 0.55)
+		bar.Size = UDim2.fromScale(0, 0.62)
+		bar.BackgroundColor3 = RED
+		bar.Parent = holder
+		local bg = Instance.new("UIGradient")
+		bg.Color = cseq(0, EMBER, 0.5, RED, 1, EMBER)
+		bg.Transparency = seq(0, 1, 0.12, 0.1, 0.88, 0.1, 1, 1)
+		bg.Parent = bar
+		local core = bar:Clone()
+		core.Size = UDim2.fromScale(0, 0.1)
+		core.BackgroundColor3 = HOT
+		core:FindFirstChildOfClass("UIGradient").Color = cseq(0, HOT, 1, YEL)
+		core.Position = UDim2.fromScale(0.5, 0.88)
+		core.Parent = holder
+		local t = Instance.new("TextLabel")
+		t.BackgroundTransparency = 1
+		t.Size = UDim2.fromScale(1, 1)
+		t.Font = Enum.Font.LuckiestGuy
+		t.TextScaled = true
+		t.Text = text
+		t.TextColor3 = WHITE
+		t.Parent = holder
+		local grad = Instance.new("UIGradient")
+		grad.Color = cseq(0, HOT, 0.45, YEL, 0.75, COL, 1, RED)
+		grad.Rotation = 90
+		grad.Parent = t
+		local st = Instance.new("UIStroke")
+		st.Thickness = big and 5 or 3
+		st.Color = rgb(70, 8, 4)
+		st.Parent = t
+		tw(sc, 0.28, { Scale = 1 }, Enum.EasingStyle.Back)
+		tw(bar, 0.22, { Size = UDim2.fromScale(1.15, 0.62) }, Enum.EasingStyle.Quint)
+		tw(core, 0.3, { Size = UDim2.fromScale(1.05, 0.1) }, Enum.EasingStyle.Quint)
+		-- small impact jitter after the slam
+		task.delay(0.28, function()
+			for i = 1, 4 do
+				if not holder.Parent then return end
+				holder.Position = UDim2.fromScale(0.5 + (math.random() - 0.5) * 0.012, (big and 0.3 or 0.2) + (math.random() - 0.5) * 0.012)
+				task.wait(0.03)
+			end
+			holder.Position = UDim2.fromScale(0.5, big and 0.3 or 0.2)
+			tw(grad, 1.2, { Offset = Vector2.new(0, 0.15) }, Enum.EasingStyle.Sine)
+		end)
+		task.delay(big and 1.5 or 1.1, function()
+			tw(holder, 0.3, { Position = UDim2.fromScale(0.5, (big and 0.3 or 0.2) - 0.06) }, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+			tw(sc, 0.3, { Scale = 0.85 }, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+			tw(t, 0.3, { TextTransparency = 1 })
+			tw(st, 0.3, { Transparency = 1 })
+			tw(bar, 0.3, { BackgroundTransparency = 1 })
+			tw(core, 0.3, { BackgroundTransparency = 1 })
+		end)
+		Debris:AddItem(g, (big and 1.5 or 1.1) + 0.4)
+	end
+
+	local auras = {} -- strong keys (weak Instance keys get collected in Luau); cleared when the aura ends
+	local function casterAura(kart: Model, seconds: number)
+		local c = kit.chassisOf(kart)
+		if not c then return end
+		local sc = kit.kartScale(kart)
+		local old = auras[kart]
+		if old and old.Until then
+			old.Until = math.max(old.Until, os.clock() + seconds)
+			return
+		end
+		local st = { Until = os.clock() + seconds }
+		auras[kart] = st
+		local f = Instance.new("Folder")
+		f.Name = "FxMeteorAura"
+		f.Parent = kit.runtimeFolder()
+		local shell = ball(c.Position, 12 * sc, COL, Enum.Material.ForceField, 0, f)
+		local ringP, ringD = ringDecal(c.Position, 14 * sc, YEL, 0, Enum.NormalId.Top, f)
+		local ringP2, ringD2 = ringDecal(c.Position, 10 * sc, HOT, 0.2, Enum.NormalId.Top, f)
+		local a = Instance.new("Attachment")
+		a.Name = "FxMeteorAura"
+		a.Position = Vector3.new(0, -1.2 * sc, 0)
+		a.Parent = c
+		local fl = emitter(a, {
+			Texture = TEX_FIRE, Color = cseq(0, YEL, 0.5, COL, 1, RED), LightEmission = 0.4, Brightness = 1.4,
+			Size = seq(0, 2.8 * sc, 0.5, 2 * sc, 1, 0.2), Transparency = seq(0, 0.5, 0.25, 0.15, 1, 1),
+			Lifetime = NumberRange.new(0.4, 0.7), Rate = 22, Speed = NumberRange.new(5, 10),
+			SpreadAngle = Vector2.new(25, 25), EmissionDirection = Enum.NormalId.Top, LockedToPart = true,
+			Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+			Rotation = NumberRange.new(0, 360), RotSpeed = NumberRange.new(-90, 90),
+		})
+		local sp = emitter(a, {
+			Texture = TEX_SPARK, Color = FIRE_SEQ, LightEmission = 1, Brightness = 2,
+			Size = seq(0, 0.9 * sc, 1, 0), Lifetime = NumberRange.new(0.5, 0.9), Rate = 18,
+			Speed = NumberRange.new(6, 14), SpreadAngle = Vector2.new(40, 40), EmissionDirection = Enum.NormalId.Top,
+			Acceleration = Vector3.new(0, 6, 0), Drag = 1.5, LockedToPart = false,
+			RotSpeed = NumberRange.new(-300, 300),
+		})
+		fl.Enabled, sp.Enabled = true, true
+		local light = Instance.new("PointLight")
+		light.Color = COL
+		light.Range = 18 * sc
+		light.Brightness = 3
+		light.Shadows = false
+		light.Parent = c
+		local t0 = os.clock()
+		local conn
+		conn = RunService.Heartbeat:Connect(function()
+			local now = os.clock()
+			local t = now - t0
+			if not c.Parent or now > st.Until then
+				conn:Disconnect()
+				auras[kart] = nil
+				fl.Enabled, sp.Enabled = false, false
+				tw(light, 0.4, { Brightness = 0 })
+				fadeParts({ shell }, 0.35)
+				tw(ringD, 0.35, { Transparency = 1 })
+				tw(ringD2, 0.35, { Transparency = 1 })
+				Debris:AddItem(f, 0.4)
+				Debris:AddItem(a, 1)
+				Debris:AddItem(light, 0.45)
+				return
+			end
+			local pulse = 0.5 + 0.5 * math.sin(t * 7)
+			local gy = c.Position.Y - (1.6 * 0.5 + 1.2) * sc + 0.15
+			shell.CFrame = CFrame.new(c.Position + Vector3.new(0, 0.6 * sc, 0))
+			shell.Size = Vector3.one * (8.6 + pulse * 0.8) * sc
+			shell.Transparency = 0.45 + 0.3 * pulse
+			ringP.CFrame = CFrame.new(c.Position.X, gy, c.Position.Z) * CFrame.Angles(0, t * 2.2, 0)
+			ringP2.CFrame = CFrame.new(c.Position.X, gy + 0.02, c.Position.Z) * CFrame.Angles(0, -t * 3.1, 0)
+			ringD.Transparency = 0.15 * pulse
+			light.Brightness = 2.4 + pulse * 1.2
+		end)
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- MeteorRainStart(kart, seconds)
+	---------------------------------------------------------------------------------------------------
+	local function MeteorRainStart(kart: Model, seconds: number)
+		seconds = math.clamp(tonumber(seconds) or 6, 0.5, 15)
+		local c = kit.chassisOf(kart)
+		local ref = c and c.Position or (arena() and arena().C) or Vector3.zero
+		local center = portalCenterFor(ref)
+		skyOn(seconds)
+		openPortal(center, seconds)
+		kit.sfx("Thunder", nil, { vol = 1.1, pitch = 0.85 })
+		task.delay(0.2, function() kit.sfx("BeamBlast", nil, { vol = 0.5, pitch = 0.55, maxLen = 1.6 }) end)
+		task.delay(seconds * 0.45, function() kit.sfx("Thunder", nil, { vol = 0.7, pitch = 0.75 }) end)
+		kit.screenFlash(rgb(255, 150, 70), 0.3, 0.5)
+		kit.shake(0.25)
+		if kart and c then
+			casterAura(kart, seconds)
+			kit.popWord(c.Position + Vector3.new(0, 6 * kit.kartScale(kart), 0), "METEOR RAIN!", YEL, 5)
+		end
+		if kit.isLocal(kart) then
+			banner("METEOR RAIN!", true)
+		else
+			banner("METEOR RAIN!", false)
+		end
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- MeteorWarn(pos, seconds): pulsing red-orange zone + shrinking ring + growing shadow; a burning rock with a
+	-- white-hot tail drops from the rift and lands exactly when the ring closes.
+	---------------------------------------------------------------------------------------------------
+	local pending = {}
+	local whistles = 0
+
+	local function buildMeteor(scale: number)
+		local m = kit.localModel("Meteor")
+		local root
+		if m then
+			root = m.PrimaryPart
+			m:ScaleTo(scale)
+			-- brighter, hotter cracks + glow
+			for _, d in m:GetDescendants() do
+				if d:IsA("BasePart") and d.Material == Enum.Material.Neon then
+					d.Color = d.Name == "Glow" and COL or YEL
+					if d.Name == "Glow" then d.Transparency = 0.45 end
+				end
+			end
+		else
+			m = Instance.new("Model")
+			m.Name = "Meteor"
+			m.Parent = kit.runtimeFolder()
+			root = ball(Vector3.zero, 5 * scale, ROCK, Enum.Material.Basalt, 0, m)
+			m.PrimaryPart = root
+		end
+		return m
+	end
+
+	local function MeteorWarn(pos: Vector3, seconds: number)
+		if typeof(pos) ~= "Vector3" then return end
+		seconds = math.clamp(tonumber(seconds) or 0.7, 0.15, 3)
+		local g = kit.floorAt(pos)
+		local R = RADIUS
+		local f = Instance.new("Folder")
+		f.Name = "FxMeteorWarn"
+		f.Parent = kit.runtimeFolder()
+		-- ground warning (form: fill + rim + closing ring + shadow)
+		local fill = slab(g + Vector3.new(0, 0.07, 0), R * 2, 0.1, COL, Enum.Material.Neon, 0.6, f)
+		local shadow = slab(g + Vector3.new(0, 0.1, 0), R * 0.3, 0.1, rgb(40, 6, 4), Enum.Material.SmoothPlastic, 0.7, f)
+		-- rim = exact damage edge (red Neon), approach ring closes from 2.3R onto the rim exactly at impact
+		local gc = g + Vector3.new(0, 0.16, 0)
+		local rim = neonRing(RED, f)
+		placeRing(rim, gc, R, 0.75, 0)
+		local inner = neonRing(YEL, f, 18)
+		placeRing(inner, gc + Vector3.new(0, 0.01, 0), R * 0.55, 0.35, 0.3)
+		local approach = neonRing(HOT, f)
+		placeRing(approach, gc + Vector3.new(0, 0.02, 0), R * 2.3, 0.9, 0.2)
+		local glowP, glowD = ringDecal(g + Vector3.new(0, 0.12, 0), R * 2.4, COL, 0.2, Enum.NormalId.Top, f)
+		local _ = glowP
+		tw(shadow, seconds, { Size = slabSize(R * 1.7, 0.1), Transparency = 0.25 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+
+		-- the rock, coming out of the rift
+		local center = portalCenterFor(g)
+		local flat = Vector3.new(g.X - center.X, 0, g.Z - center.Z)
+		local off = flat.Magnitude > 1 and flat.Unit * math.min(flat.Magnitude, PORTAL_R * 0.75) or Vector3.zero
+		local start = Vector3.new(center.X, center.Y - 3, center.Z) + off
+		-- never straight down from the camera's view: add a sideways lean so the tail reads as a streak
+		local endP = g + Vector3.new(0, 1.5, 0)
+		local sc = 1.25 + math.random() * 0.45
+		local rock = buildMeteor(sc)
+		local head = part("Part", Vector3.one, CFrame.new(start), WHITE, Enum.Material.SmoothPlastic, 1, f)
+		local hot = ball(start, 3.2 * sc, HOT, Enum.Material.Neon, 0.15, f)
+		local shell = ball(start, 6.6 * sc, COL, Enum.Material.Neon, 0.55, f)
+		local ff = ball(start, 8.4 * sc, YEL, Enum.Material.ForceField, 0, f)
+		-- tails: two crossed wide trails (orange) + white-hot core trail + beam cone
+		local function trailPair(w: number, life: number, colour: ColorSequence, trans: NumberSequence, emit: number, bright: number, axis: Vector3)
+			local a0 = attachAt(head)
+			local a1 = attachAt(head)
+			a0.Position, a1.Position = axis * w * 0.5, -axis * w * 0.5
+			local tr = Instance.new("Trail")
+			tr.Attachment0, tr.Attachment1 = a0, a1
+			tr.Lifetime = life
+			tr.Color = colour
+			tr.Transparency = trans
+			tr.LightEmission = emit
+			tr.Brightness = bright
+			tr.LightInfluence = 0
+			tr.FaceCamera = true
+			tr.WidthScale = seq(0, 1, 0.4, 0.55, 1, 0.05)
+			tr.MinLength = 0.05
+			tr.Parent = head
+			return tr
+		end
+		local wide = 7 * sc
+		local trA = trailPair(wide, 0.32, cseq(0, YEL, 0.3, COL, 0.75, RED, 1, EMBER), seq(0, 0.05, 0.5, 0.3, 1, 1), 0, 1, Vector3.xAxis)
+		local trB = trailPair(wide * 0.6, 0.24, cseq(0, HOT, 0.35, YEL, 1, COL), seq(0, 0, 0.6, 0.4, 1, 1), 0.6, 1.5, Vector3.yAxis)
+		local trC = trailPair(2.4 * sc, 0.18, cseq(0, WHITE, 1, HOT), seq(0, 0, 1, 1), 1, 3, Vector3.xAxis)
+		local function beam(len: number, w0: number, colour: ColorSequence, emit: number, bright: number, trans: NumberSequence)
+			local a0 = attachAt(head)
+			local a1 = attachAt(head)
+			a1.Position = Vector3.new(0, 0, len)
+			local b = Instance.new("Beam")
+			b.Attachment0, b.Attachment1 = a0, a1
+			b.Width0, b.Width1 = w0, 0.2
+			b.FaceCamera = true
+			b.Color = colour
+			b.Transparency = trans
+			b.LightEmission = emit
+			b.Brightness = bright
+			b.LightInfluence = 0
+			b.Segments = 12
+			b.Parent = head
+			return b, a1
+		end
+		local bmO, bmOA = beam(30 * sc, 7.5 * sc, cseq(0, YEL, 0.35, COL, 1, RED), 0, 1, seq(0, 0.05, 0.6, 0.35, 1, 1))
+		local bmI, bmIA = beam(17 * sc, 3.6 * sc, cseq(0, WHITE, 0.5, HOT, 1, YEL), 1, 3, seq(0, 0, 0.7, 0.3, 1, 1))
+		-- flame tongues: tapered beams off the rock's flanks, wobbling in length (anime flame silhouette)
+		local licks = {}
+		for i = 1, 4 do
+			local a0, a1 = attachAt(head), attachAt(head)
+			local b = Instance.new("Beam")
+			b.Attachment0, b.Attachment1 = a0, a1
+			b.Width0, b.Width1 = 3.2 * sc, 0
+			b.FaceCamera = true
+			b.Color = i % 2 == 0 and cseq(0, HOT, 0.4, YEL, 1, COL) or cseq(0, YEL, 0.5, COL, 1, RED)
+			b.Transparency = seq(0, 0, 0.7, 0.2, 1, 1)
+			b.LightEmission = i % 2 == 0 and 0.6 or 0
+			b.Brightness = 1.5
+			b.LightInfluence = 0
+			b.Parent = head
+			table.insert(licks, { A0 = a0, A1 = a1, B = b, A = i / 4 * math.pi * 2 + math.random(), L = 11 + math.random() * 7 })
+		end
+		-- particles: embers + short flame puffs
+		local pa = attachAt(head)
+		local emb = emitter(pa, {
+			Texture = TEX_SPARK, Color = FIRE_SEQ, LightEmission = 1, Brightness = 2,
+			Size = seq(0, 1.1 * sc, 1, 0), Lifetime = NumberRange.new(0.25, 0.55), Rate = 45,
+			Speed = NumberRange.new(4, 12), SpreadAngle = Vector2.new(35, 35), EmissionDirection = Enum.NormalId.Back,
+			Drag = 2, RotSpeed = NumberRange.new(-300, 300),
+		})
+		local puff = emitter(pa, {
+			Texture = TEX_FIRE, Color = cseq(0, YEL, 0.5, COL, 1, RED), LightEmission = 0.5, Brightness = 1.6,
+			Size = seq(0, 4.5 * sc, 1, 1.5 * sc), Transparency = seq(0, 0.3, 1, 1), Lifetime = NumberRange.new(0.18, 0.3),
+			Rate = 28, Speed = NumberRange.new(1, 3), EmissionDirection = Enum.NormalId.Back, Rotation = NumberRange.new(0, 360),
+		})
+		emb.Enabled, puff.Enabled = true, true
+
+		local entry = { Pos = g, Folder = f, Rock = rock, Head = head, Landed = false, Trails = { trA, trB, trC },
+			Beams = { bmO, bmI }, Emitters = { emb, puff }, Hot = { hot, shell, ff }, Licks = licks }
+		local key = {}
+		pending[key] = entry
+		local spin = CFrame.Angles(math.random() * 6, math.random() * 6, 0)
+		local dir = (endP - start).Unit
+		local t0 = os.clock()
+		local conn
+		conn = RunService.Heartbeat:Connect(function()
+			local t = os.clock() - t0
+			local k = math.clamp(t / seconds, 0, 1)
+			-- warning pulse speeds up as the rock gets closer
+			local pulse = 0.5 + 0.5 * math.sin(t * (10 + 30 * k))
+			fill.Transparency = 0.7 - 0.32 * pulse * (0.4 + 0.6 * k)
+			glowD.Transparency = 0.5 * (1 - pulse)
+			local rimCol = RED:Lerp(YEL, pulse * k)
+			for _, sg in rim do sg.Color = rimCol end
+			local ka = k ^ 1.4
+			placeRing(approach, gc + Vector3.new(0, 0.02, 0), R * (2.3 - 1.3 * ka), 0.9 - 0.3 * ka, 0.2 * (1 - k), t * 0.8)
+			if k > 0.75 then for _, sg in approach do sg.Color = YEL end end
+			if entry.Landed or not f.Parent then
+				conn:Disconnect()
+				return
+			end
+			-- fall: accelerate (ease-in), hit at k = 1
+			local e = k ^ 1.6
+			local p = start:Lerp(endP, e)
+			local cf = CFrame.lookAt(p, p + dir)
+			head.CFrame = cf
+			hot.CFrame = cf * CFrame.new(0, 0, -0.6 * sc)
+			shell.CFrame = cf
+			ff.CFrame = cf
+			local fl = 0.85 + math.random() * 0.3
+			shell.Size = Vector3.one * 6.6 * sc * fl
+			if rock and rock.Parent then rock:PivotTo(CFrame.new(p) * spin * CFrame.Angles(t * 6, t * 4, 0)) end
+			for _, l in licks do
+				local len = l.L * sc * (0.75 + math.random() * 0.5)
+				local ang = l.A + t * 5
+				local side = Vector3.new(math.cos(ang), math.sin(ang), 0)
+				l.A0.Position = side * 2.2 * sc
+				l.A1.Position = side * 3.5 * sc + Vector3.new(0, 0, len)
+			end
+			bmOA.Position = Vector3.new(0, 0, 30 * sc * (0.85 + math.random() * 0.3))
+			bmIA.Position = Vector3.new(0, 0, 17 * sc * (0.85 + math.random() * 0.3))
+		end)
+		if whistles < 2 then
+			whistles += 1
+			kit.sfx("FallWhistle", head, { vol = 0.55, pitch = math.clamp(0.8 / seconds, 1, 2.6), maxLen = seconds + 0.1 })
+			task.delay(seconds, function() whistles -= 1 end)
+		end
+		-- safety: impact never arrived (round ended) → clean up
+		task.delay(seconds + 1.5, function()
+			if pending[key] then
+				pending[key] = nil
+				entry.Landed = true
+				fadeParts({ fill, shadow, shell, hot, ff }, 0.2)
+				if rock then kit.fadeModel(rock, 0.2) end
+				Debris:AddItem(f, 0.3)
+			end
+		end)
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- MeteorImpact(pos): flash → fire dome + shock rings + fire pillar → debris arcs, lava, sparks → crater cooling
+	---------------------------------------------------------------------------------------------------
+	local recentImpacts = 0
+	local function debrisRocks(g: Vector3, n: number)
+		local rocks = {}
+		for i = 1, n do
+			local s = 0.7 + math.random() * 1.3
+			local hotRock = i % 3 == 0
+			local p = part("Part", Vector3.new(s, s * 0.8, s * 1.1), CFrame.new(g + Vector3.new(0, 1, 0)) * CFrame.Angles(math.random() * 6, math.random() * 6, 0),
+				hotRock and YEL or ROCK, hotRock and Enum.Material.Neon or Enum.Material.Basalt, 0)
+			local a = (i / n) * math.pi * 2 + math.random() * 0.6
+			local out = Vector3.new(math.cos(a), 0, math.sin(a))
+			local v = out * (18 + math.random() * 22) + Vector3.new(0, 30 + math.random() * 30, 0)
+			local a0, a1 = attachAt(p), attachAt(p)
+			a0.Position, a1.Position = Vector3.new(0, s * 0.4, 0), Vector3.new(0, -s * 0.4, 0)
+			local tr = Instance.new("Trail")
+			tr.Attachment0, tr.Attachment1 = a0, a1
+			tr.Lifetime = 0.25
+			tr.Color = cseq(0, YEL, 0.5, COL, 1, RED)
+			tr.Transparency = seq(0, 0.1, 1, 1)
+			tr.WidthScale = seq(0, 1, 1, 0)
+			tr.LightInfluence = 0
+			tr.FaceCamera = true
+			tr.Parent = p
+			table.insert(rocks, { P = p, V = v, Spin = Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5) * 18, Bounced = false })
+		end
+		local t0 = os.clock()
+		local conn
+		conn = RunService.Heartbeat:Connect(function(dt)
+			dt = math.min(dt, 1 / 20)
+			local t = os.clock() - t0
+			for _, r in rocks do
+				if r.P.Parent then
+					r.V += Vector3.new(0, -120 * dt, 0)
+					local np = r.P.Position + r.V * dt
+					if np.Y < g.Y + 0.3 and r.V.Y < 0 then
+						np = Vector3.new(np.X, g.Y + 0.3, np.Z)
+						r.V = Vector3.new(r.V.X * 0.45, -r.V.Y * 0.3, r.V.Z * 0.45)
+						r.Bounced = true
+					end
+					r.P.CFrame = CFrame.new(np) * (r.P.CFrame.Rotation * CFrame.Angles(r.Spin.X * dt, r.Spin.Y * dt, r.Spin.Z * dt))
+				end
+			end
+			if t > 1.1 then
+				conn:Disconnect()
+				for _, r in rocks do
+					if r.P.Parent then
+						tw(r.P, 0.5, { Transparency = 1, Size = r.P.Size * 0.4 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+						Debris:AddItem(r.P, 0.55)
+					end
+				end
+			end
+		end)
+	end
+
+	local function crater(g: Vector3)
+		local f = Instance.new("Folder")
+		f.Name = "FxMeteorCrater"
+		f.Parent = kit.runtimeFolder()
+		local R = RADIUS
+		local scorch = slab(g + Vector3.new(0, 0.05, 0), R * 1.5, 0.1, SCORCH, Enum.Material.Slate, 0.1, f)
+		local pool = slab(g + Vector3.new(0, 0.09, 0), R * 0.55, 0.1, YEL, Enum.Material.Neon, 0, f)
+		local cracks = {}
+		local n = 7
+		for i = 1, n do
+			local a = i / n * math.pi * 2 + math.random() * 0.5
+			local len = R * (0.45 + math.random() * 0.45)
+			local d = Vector3.new(math.cos(a), 0, math.sin(a))
+			local mid = g + d * (R * 0.2 + len * 0.5) + Vector3.new(0, 0.1, 0)
+			local p = part("Part", Vector3.new(0.35 + math.random() * 0.3, 0.1, len), CFrame.lookAt(mid, mid + d), COL, Enum.Material.Neon, 0, f)
+			table.insert(cracks, p)
+		end
+		-- rim chunks
+		local chunks = {}
+		for i = 1, 6 do
+			local a = i / 6 * math.pi * 2 + math.random() * 0.6
+			local d = Vector3.new(math.cos(a), 0, math.sin(a))
+			local s = 1 + math.random() * 1.2
+			local p = part("WedgePart", Vector3.new(s * 1.4, s, s), CFrame.lookAt(g + d * R * 0.72 + Vector3.new(0, s * 0.35, 0), g + Vector3.new(0, s * 0.35, 0)) * CFrame.Angles(math.rad(-20), 0, 0),
+				ROCK, Enum.Material.Basalt, 0, f)
+			table.insert(chunks, p)
+		end
+		-- cooling: white-yellow → orange → deep red, then fade out
+		tw(pool, 0.5, { Color = COL, Size = slabSize(R * 0.7, 0.1) }, Enum.EasingStyle.Quad)
+		task.delay(0.5, function() tw(pool, 1.4, { Color = EMBER, Size = slabSize(R * 0.45, 0.1) }, Enum.EasingStyle.Quad) end)
+		for _, p in cracks do
+			tw(p, 1.8, { Color = EMBER }, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+		end
+		task.delay(1.9, function()
+			fadeParts(cracks, 0.7)
+			fadeParts({ pool }, 0.7)
+			fadeParts(chunks, 0.9)
+			fadeParts({ scorch }, 1.1)
+		end)
+		Debris:AddItem(f, 3.1)
+	end
+
+	local function MeteorImpact(pos: Vector3)
+		if typeof(pos) ~= "Vector3" then return end
+		local best, bestKey, bd = nil, nil, 8
+		for key, e in pending do
+			local d = (Vector3.new(e.Pos.X, 0, e.Pos.Z) - Vector3.new(pos.X, 0, pos.Z)).Magnitude
+			if d < bd then best, bestKey, bd = e, key, d end
+		end
+		local g = best and best.Pos or kit.floorAt(pos)
+		if best then
+			pending[bestKey] = nil
+			best.Landed = true
+			-- rock disappears into the flash; tails keep fading on their own
+			if best.Rock then best.Rock:Destroy() end
+			for _, h in best.Hot do h:Destroy() end
+			for _, l in best.Licks do l.B:Destroy() end
+			for _, e in best.Emitters do e.Enabled = false end
+			for _, b in best.Beams do b:Destroy() end
+			for _, tr in best.Trails do tr.Enabled = false end
+			for _, d in best.Folder:GetChildren() do
+				if d ~= best.Head then d:Destroy() end
+			end
+			Debris:AddItem(best.Folder, 0.5)
+		end
+		recentImpacts += 1
+		task.delay(0.6, function() recentImpacts -= 1 end)
+		local busy = recentImpacts > 3 -- several at once: trim secondary layers
+		local R = RADIUS
+		local up = g + Vector3.new(0, 0.5, 0)
+
+		-- 1) white core flash + light
+		local flash = ball(up + Vector3.new(0, 1.5, 0), 3, WHITE, Enum.Material.Neon, 0)
+		tw(flash, 0.07, { Size = Vector3.one * R * 2.4 })
+		task.delay(0.08, function() tw(flash, 0.22, { Transparency = 1, Size = Vector3.one * R * 1.6 }, Enum.EasingStyle.Quad, Enum.EasingDirection.Out) end)
+		Debris:AddItem(flash, 0.35)
+		local la = kit.terrainAttachment(CFrame.new(up + Vector3.new(0, 4, 0)), "FxMeteorLight")
+		kit.flashLight(la, rgb(255, 160, 70), 34, 9, 0.55)
+		Debris:AddItem(la, 0.7)
+
+		-- 2) fire dome (Neon) + red ForceField skin
+		local dome = ball(up, 4, YEL, Enum.Material.Neon, 0.05)
+		tw(dome, 0.32, { Size = Vector3.one * R * 2.1, Color = COL }, Enum.EasingStyle.Quint)
+		task.delay(0.12, function() tw(dome, 0.35, { Transparency = 1 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In) end)
+		Debris:AddItem(dome, 0.5)
+		local skin = ball(up, 5, RED, Enum.Material.ForceField, 0)
+		tw(skin, 0.45, { Size = Vector3.one * R * 2.8 }, Enum.EasingStyle.Quint)
+		task.delay(0.15, function() tw(skin, 0.4, { Transparency = 1 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In) end)
+		Debris:AddItem(skin, 0.6)
+
+		-- 3) shock rings on the ground + vertical shock wall
+		ringBurst(g + Vector3.new(0, 0.3, 0), 2, R * 2.3, 1.6, 0.25, 0.42, HOT)
+		ringBurst(g + Vector3.new(0, 0.25, 0), 1.5, R * 1.5, 1.0, 0.3, 0.65, COL, 18)
+		local s2, d2 = ringDecal(g + Vector3.new(0, 0.22, 0), 4, YEL, 0, Enum.NormalId.Top)
+		tw(s2, 0.5, { Size = Vector3.new(R * 4.2, 0.05, R * 4.2) }, Enum.EasingStyle.Quint)
+		tw(d2, 0.5, { Transparency = 1 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+		Debris:AddItem(s2, 0.55)
+		local wall = part("Part", Vector3.new(4, 3, 3), CFrame.new(g + Vector3.new(0, 1.5, 0)) * CFrame.Angles(0, 0, math.rad(90)), COL, Enum.Material.ForceField, 0)
+		wall.Shape = Enum.PartType.Cylinder
+		tw(wall, 0.45, { Size = Vector3.new(1.5, R * 3.2, R * 3.2) }, Enum.EasingStyle.Quint)
+		task.delay(0.1, function() tw(wall, 0.35, { Transparency = 1 }, Enum.EasingStyle.Quad, Enum.EasingDirection.In) end)
+		Debris:AddItem(wall, 0.5)
+
+		-- 4) anime burst spikes: tapered white-hot → orange rays fanning up and out
+		local nsp = busy and 6 or 10
+		local spikeCol = cseq(0, HOT, 0.35, YEL, 1, COL)
+		for i = 1, nsp do
+			local a = i / nsp * math.pi * 2 + math.random() * 0.5
+			local el = math.rad(25 + math.random() * 50)
+			local len = R * (1.4 + math.random() * 1.1) * (i % 3 == 0 and 1.35 or 1)
+			local d = Vector3.new(math.cos(a) * math.cos(el), math.sin(el), math.sin(a) * math.cos(el))
+			spike(up + Vector3.new(0, 0.8, 0), up + d * len, 2.2 + math.random() * 1.6, 0.07, 0.32 + math.random() * 0.1, spikeCol, 0.4)
+		end
+		spike(up, up + Vector3.new(0, R * 3.4, 0), 5, 0.08, 0.38, cseq(0, WHITE, 0.4, HOT, 1, YEL), 0.8)
+
+		-- 5) secondary: debris arcs, lava splashes, sparks; tertiary: dark smoke puffs + embers
+		debrisRocks(g, busy and 4 or 7)
+		oneShot(CFrame.new(up), {
+			{ N = busy and 12 or 22, Texture = TEX_GLOW, Color = cseq(0, HOT, 0.2, YEL, 0.6, COL, 1, RED), LightEmission = 0.3, Brightness = 1.5,
+				Size = seq(0, 1.6, 0.7, 1.0, 1, 0.2), Lifetime = NumberRange.new(0.6, 1.0), Speed = NumberRange.new(28, 50),
+				SpreadAngle = Vector2.new(55, 55), EmissionDirection = Enum.NormalId.Top, Acceleration = Vector3.new(0, -90, 0), Drag = 0.6 },
+			{ N = busy and 10 or 18, Texture = TEX_SPARK, Color = cseq(0, WHITE, 0.5, YEL, 1, COL), LightEmission = 1, Brightness = 3,
+				Size = seq(0, 1.2, 1, 0), Lifetime = NumberRange.new(0.25, 0.5), Speed = NumberRange.new(45, 80),
+				SpreadAngle = Vector2.new(80, 80), EmissionDirection = Enum.NormalId.Top, Drag = 5, RotSpeed = NumberRange.new(-400, 400) },
+			{ N = busy and 3 or 6, Texture = TEX_SMOKE, Color = cseq(0, rgb(70, 40, 34), 1, rgb(40, 28, 26)), LightEmission = 0,
+				Size = seq(0, 5, 1, 11), Transparency = seq(0, 0.35, 0.6, 0.6, 1, 1), Lifetime = NumberRange.new(1.1, 1.7),
+				Speed = NumberRange.new(6, 12), SpreadAngle = Vector2.new(50, 50), EmissionDirection = Enum.NormalId.Top, Drag = 2,
+				Rotation = NumberRange.new(0, 360), RotSpeed = NumberRange.new(-40, 40) },
+			{ N = busy and 6 or 12, Texture = TEX_STAR, Color = cseq(0, HOT, 1, YEL), LightEmission = 1, Brightness = 2,
+				Size = seq(0, 2.2, 0.3, 1.6, 1, 0), Lifetime = NumberRange.new(0.2, 0.35), Speed = NumberRange.new(10, 25),
+				SpreadAngle = Vector2.new(90, 90), EmissionDirection = Enum.NormalId.Top, Rotation = NumberRange.new(0, 360) },
+		}, 2)
+
+		-- 6) crater that cools down (≤ 3 s)
+		crater(g)
+
+		-- camera + screen + sound
+		kit.shake(0.55, g)
+		local lk = kit.localKart()
+		local lc = kit.chassisOf(lk)
+		if lc and (Vector3.new(lc.Position.X - g.X, 0, lc.Position.Z - g.Z)).Magnitude < R * 2.5 then
+			kit.screenFlash(rgb(255, 170, 90), 0.25, 0.3)
+		end
+		kit.sfx("Explosion", g, { vol = 0.75, pitch = 0.85 + math.random() * 0.3 })
+		kit.sfx("HammerSlam", g, { vol = 0.4, pitch = 1.2 + math.random() * 0.2 })
+		if not busy then kit.sfx("Debris", g, { vol = 0.8, pitch = 1 }) end
+	end
+
+	---------------------------------------------------------------------------------------------------
+	-- CardCast / CardHit (MeteorRain only)
+	---------------------------------------------------------------------------------------------------
+	local function CardCast(kart: Model, cardId: string)
+		if cardId ~= "MeteorRain" then
+			if prevCast then return prevCast(kart, cardId) end
+			return
+		end
+		local c = kit.chassisOf(kart)
+		if not c then return end
+		local sc = kit.kartScale(kart)
+		local gy = c.Position.Y - (1.6 * 0.5 + 1.2) * sc
+		local g = Vector3.new(c.Position.X, gy + 0.2, c.Position.Z)
+		-- summoning column: from the kart straight into the sky where the rift will open
+		local col = part("Part", Vector3.new(1, 4 * sc, 4 * sc), CFrame.new(g) * CFrame.Angles(0, 0, math.rad(90)), COL, Enum.Material.Neon, 0.05)
+		col.Shape = Enum.PartType.Cylinder
+		local core = part("Part", Vector3.new(1, 1.6 * sc, 1.6 * sc), CFrame.new(g) * CFrame.Angles(0, 0, math.rad(90)), HOT, Enum.Material.Neon, 0)
+		core.Shape = Enum.PartType.Cylinder
+		local H = 140
+		tw(col, 0.22, { Size = Vector3.new(H, 3.5 * sc, 3.5 * sc), CFrame = CFrame.new(g + Vector3.new(0, H * 0.5, 0)) * CFrame.Angles(0, 0, math.rad(90)) }, Enum.EasingStyle.Quint)
+		tw(core, 0.2, { Size = Vector3.new(H, 1.4 * sc, 1.4 * sc), CFrame = CFrame.new(g + Vector3.new(0, H * 0.5, 0)) * CFrame.Angles(0, 0, math.rad(90)) }, Enum.EasingStyle.Quint)
+		task.delay(0.3, function()
+			tw(col, 0.35, { Size = Vector3.new(H, 0.2, 0.2), Transparency = 1 }, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+			tw(core, 0.3, { Size = Vector3.new(H, 0.1, 0.1), Transparency = 1 }, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
+		end)
+		Debris:AddItem(col, 0.7)
+		Debris:AddItem(core, 0.7)
+		ringBurst(g, 2 * sc, 13 * sc, 1.2, 0.2, 0.45, HOT)
+		oneShot(CFrame.new(g), {
+			{ N = 24, Texture = TEX_SPARK, Color = FIRE_SEQ, LightEmission = 1, Brightness = 2.5, Size = seq(0, 1.3 * sc, 1, 0),
+				Lifetime = NumberRange.new(0.4, 0.8), Speed = NumberRange.new(25, 55), SpreadAngle = Vector2.new(20, 20),
+				EmissionDirection = Enum.NormalId.Top, Drag = 2.5, RotSpeed = NumberRange.new(-300, 300) },
+		}, 1)
+		kit.flashLight(c, COL, 22 * sc, 6, 0.5)
+		kit.sfx("Charge", c, { vol = 0.6, pitch = 1.4, maxLen = 0.6 })
+		kit.sfx("Whoosh", c, { vol = 0.8, pitch = 0.7 })
+		if kit.isLocal(kart) then kit.shake(0.2) end
+	end
+
+	local function CardHit(cardId: string, pos: Vector3, victimKart: Model?)
+		if cardId ~= "MeteorRain" then
+			if prevHit then return prevHit(cardId, pos, victimKart) end
+			return
+		end
+		local c = kit.chassisOf(victimKart)
+		if typeof(pos) ~= "Vector3" then
+			if not c then return end
+			pos = c.Position
+		end
+		-- the ground blast is MeteorImpact; here: the victim catches fire for a moment + hot sparks off the body
+		oneShot(CFrame.new(pos + Vector3.new(0, 1, 0)), {
+			{ N = 14, Texture = TEX_SPARK, Color = cseq(0, WHITE, 0.5, YEL, 1, COL), LightEmission = 1, Brightness = 3,
+				Size = seq(0, 1, 1, 0), Lifetime = NumberRange.new(0.25, 0.45), Speed = NumberRange.new(30, 55),
+				SpreadAngle = Vector2.new(70, 70), EmissionDirection = Enum.NormalId.Top, Drag = 4 },
+			{ N = 2, Texture = TEX_STAR, Color = cseq(0, HOT, 1, YEL), LightEmission = 1, Brightness = 2,
+				Size = seq(0, 6, 1, 0), Lifetime = NumberRange.new(0.15, 0.2), Speed = NumberRange.new(0, 0), Rotation = NumberRange.new(0, 360) },
+		}, 1)
+		if c then
+			local sc = kit.kartScale(victimKart)
+			local a = Instance.new("Attachment")
+			a.Name = "FxMeteorBurn"
+			a.Position = Vector3.new(0, 0.6 * sc, 0)
+			a.Parent = c
+			local fire = emitter(a, {
+				Texture = TEX_FIRE, Color = cseq(0, YEL, 0.5, COL, 1, RED), LightEmission = 0.4, Brightness = 1.5,
+				Size = seq(0, 3 * sc, 0.6, 2 * sc, 1, 0.3), Transparency = seq(0, 0.4, 0.3, 0.1, 1, 1),
+				Lifetime = NumberRange.new(0.35, 0.6), Rate = 26, Speed = NumberRange.new(4, 9), SpreadAngle = Vector2.new(25, 25),
+				EmissionDirection = Enum.NormalId.Top, LockedToPart = true, Rotation = NumberRange.new(0, 360),
+				Shape = Enum.ParticleEmitterShape.Box,
+			})
+			local smoke = emitter(a, {
+				Texture = TEX_SMOKE, Color = cseq(0, rgb(60, 40, 36), 1, rgb(35, 30, 30)), LightEmission = 0,
+				Size = seq(0, 2.5 * sc, 1, 6 * sc), Transparency = seq(0, 0.5, 1, 1), Lifetime = NumberRange.new(0.8, 1.2),
+				Rate = 8, Speed = NumberRange.new(5, 9), EmissionDirection = Enum.NormalId.Top,
+			})
+			fire.Enabled, smoke.Enabled = true, true
+			task.delay(1.1, function() fire.Enabled, smoke.Enabled = false, false end)
+			Debris:AddItem(a, 2.4)
+			kit.flashLight(c, COL, 16 * sc, 5, 0.4)
+		end
+		kit.sfx("KartBump", pos, { vol = 1.0, pitch = 0.7 })
+	end
+
+	return {
+		MeteorRainStart = MeteorRainStart,
+		MeteorWarn = MeteorWarn,
+		MeteorImpact = MeteorImpact,
+		CardCast = CardCast,
+		CardHit = CardHit,
+	}
+end

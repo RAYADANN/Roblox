@@ -1,0 +1,80 @@
+--!nonstrict
+-- vfx5 builder (run in Edit via execute_luau): clones pack assets from ServerStorage._VfxLib into
+-- ReplicatedStorage.Assets.Vfx.V5.{BowlingBall,SkyHammer}. Re-runnable (rebuilds both folders).
+local E = game.ServerStorage._VfxLib.Euphoric_VFX_PACK
+local AF = game.ServerStorage._VfxLib.AstricFox_Meshes_VFX["Meshes/VFX"]
+local Vfx = game.ReplicatedStorage.Assets.Vfx
+local V5 = Vfx:FindFirstChild("V5") or Instance.new("Folder")
+V5.Name = "V5"
+V5.Parent = Vfx
+
+local rgb = Color3.fromRGB
+local function NS(t) local k = {} for _, p in t do table.insert(k, NumberSequenceKeypoint.new(p[1], p[2], p[3] or 0)) end return NumberSequence.new(k) end
+local function CS(t) local k = {} for _, p in t do table.insert(k, ColorSequenceKeypoint.new(p[1], p[2])) end return ColorSequence.new(k) end
+local function find(path)
+	local cur = E
+	for seg in string.gmatch(path, "[^/]+") do cur = cur:FindFirstChild(seg) or error("missing " .. path .. " at " .. seg) end
+	return cur
+end
+local function em(path, emitter) -- path to pack Part, emitter name (first match)
+	local p = find(path)
+	for _, d in p:GetDescendants() do
+		if d:IsA("ParticleEmitter") and d.Name == emitter then return d end
+	end
+	error("no emitter " .. emitter .. " in " .. path)
+end
+local function att(parent, name, attrs)
+	local a = Instance.new("Attachment")
+	a.Name = name
+	for k, v in attrs or {} do a:SetAttribute(k, v) end
+	a.Parent = parent
+	return a
+end
+local function light(parent, colour, range, brightness, attrs)
+	local l = Instance.new("PointLight")
+	l.Color, l.Range, l.Brightness, l.Shadows = colour, range, brightness, false
+	for k, v in attrs or {} do l:SetAttribute(k, v) end
+	l.Parent = parent
+	return l
+end
+local function model(parent, name, attrs)
+	local m = Instance.new("Model")
+	m.Name = name
+	for k, v in attrs or {} do m:SetAttribute(k, v) end
+	m.Parent = parent
+	return m
+end
+-- clone an emitter into template attachment `a` with overrides
+local function add(a, src, name, attrs, props)
+	local e = src:Clone()
+	for _, c in e:GetChildren() do c:Destroy() end
+	for k in e:GetAttributes() do e:SetAttribute(k, nil) end
+	e.Name = name
+	e.Enabled = false
+	e.LockedToPart = false
+	for k, v in attrs or {} do e:SetAttribute(k, v) end
+	e:SetAttribute("Src", src:GetFullName():gsub("^ServerStorage%._VfxLib%.", ""))
+	for k, v in props or {} do e[k] = v end
+	e.Parent = a
+	return e
+end
+local function mesh(parent, src, name, attrs, props)
+	local m = src:Clone()
+	for _, c in m:GetChildren() do c:Destroy() end
+	m.Name = name
+	m.Anchored = true
+	m.CanCollide, m.CanQuery, m.CanTouch = false, false, false
+	m.CastShadow = false
+	m:SetAttribute("Src", src:GetFullName():gsub("^ServerStorage%._VfxLib%.", ""))
+	for k, v in props or {} do m[k] = v end
+	for k, v in attrs or {} do m:SetAttribute(k, v) end
+	m.Parent = parent
+	return m
+end
+local function afMesh(name)
+	for _, d in AF:GetDescendants() do
+		if d:IsA("MeshPart") and d.Name == name then return d end
+	end
+	error("no AF mesh " .. name)
+end
+

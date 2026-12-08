@@ -1,0 +1,14 @@
+00:00.016  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:02.703  blend            | Read blend: "C:\Projects\Roblox\Kart\assets\cases\v2\cases_v2.blend"
+<string>:21: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:201: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:05.672  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\SkillCase_A.png'
+00:06.625  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\SkillCase_open.png'
+00:07.719  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\EffectCase_A.png'
+00:08.828  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\CarCase_A.png'
+00:10.000  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\DemonicCase_A.png'
+00:10.969  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\DemonicCase_open.png'
+00:11.922  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\wip\SkillCase_B.png'
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

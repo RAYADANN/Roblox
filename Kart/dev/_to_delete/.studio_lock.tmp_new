@@ -1,0 +1,5 @@
+builder-maps 20:02 до 22:30
+vfx-case 20:15 до 23:30 (CaseOpening; Play держу только коротко)
+coder-shop 20:16 до 20:27 ГОТОВО, Play остановлен (заливка Server.ShopService/Monetization/PlayerData, Client.ShopClient/ui.CaseOpening; Play ≤60с 1–2 раза)
+ui-hp 20:18 до 20:50 (edit-only, ScreenGui HpPreview в StarterGui, Play не трогаю)
+builder-lobby2 20:19 до 22:30 (только ServerStorage.LobbyVariants/PodiumVariants, edit-only, Play не трогаю)

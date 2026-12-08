@@ -1,0 +1,7 @@
+-- vfx-mythicC: замер зон-эмиттеров по НАСТОЯЩЕЙ геометрии ножа (Edit, execute_luau). Ножи — клоны Assets.KnifeSkins ×3 на витрине.
+-- EditableMesh → 2000 точек по площади граней (body-space) → k-means → эллипсоиды {x,y,z, sx,sy,sz}. Результат — таблица Z в MythicCFx.luau.
+-- Код функций samples/kmeans один в один как tools/vfx/frost_boo/measure_zones.luau; спецификация частей:
+--   SlotT1 (Fang.SweetTeddy): Body=14, Glow=10, Head=3, Heart=1, Gem=3
+--   SlotX1 (Dragon.Toxic):     Body=14, Glow=12, Badge=1, Iris=1, Bubbles=2
+--   SlotS1 (Dragon.Sakura):    Body=14, Glow=10, Flower=3, Petals=4, Gem=1
+--   SlotJ1 (Dragon.JingleBells): Body=14, Glow=12, BellUp=1, BellDown=1, Pommel=1, Gem=1

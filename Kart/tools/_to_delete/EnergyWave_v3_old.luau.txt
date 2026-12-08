@@ -1,0 +1,870 @@
+--!nonstrict
+-- FxCards.EnergyWave — vfx v3 (agent N=1). Replaces Fx.EnergyWaveCharge / Fx.EnergyWaveBeam and the EnergyWave branch of
+-- Fx.CardCast / Fx.CardHit (every other card is passed through to the implementation that was there before).
+-- Mood: "kame-wave". Palette: white core → card cyan (CARD_COL.EnergyWave) → deep blue / navy edge.
+--   CHARGE  white core + cyan shell grow at the bumper, ForceField skin, 2 neon rings converge and spin, streaks pulled in,
+--           lightning arcs, floor glow, light + hum ramp, the beam path is telegraphed on the floor (dodge window);
+--           at 85 % the shell compresses (anticipation squash).
+--   FIRE    white flash + muzzle shock rings, 4-layer beam (navy edge / deep scroll / cyan scroll / white) + white neon rod +
+--           ForceField sheen + twin spiral + pulse rings racing to the end; floor cracks race along the line and glow;
+--           rock chips and dust kick up; wall impact = flash, pressure disc, cyan fire splash, sparks, flying shards.
+--           Shooter: white flash, FOV kick, heavy shake, backward dust blast + ground ring (recoil).
+--   TAIL    beam collapses to a thread; cracks cool cyan → deep blue and fade in 1 s, embers rise, smoke at the wall.
+-- Budget: ≤ ~190 live particles at peak, 2 PointLights (muzzle, wall). Everything is local, anchored, Debris-cleaned.
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local Debris = game:GetService("Debris")
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+return function(kit)
+	local rgb, WHITE = kit.rgb, kit.WHITE
+	local COL = kit.CARD_COL and kit.CARD_COL.EnergyWave or rgb(70, 205, 255)
+	local CORE = rgb(230, 252, 255)
+	local DEEP = rgb(25, 80, 210)
+	local NAVY = rgb(8, 22, 75)
+	local CHAR = rgb(18, 22, 34)
+	local TEX = {
+		SPARK = "rbxasset://textures/particles/sparkles_main.dds",
+		SMOKE = "rbxasset://textures/particles/smoke_main.dds",
+		FIRE = "rbxasset://textures/particles/fire_main.dds",
+		GLOW = "rbxasset://textures/particles/forcefield_glow_main.dds",
+		SQUARE = "rbxassetid://241685484",
+	}
+	local RANGE, WIDTH = 400, 6
+	pcall(function()
+		local cfg = require(ReplicatedStorage.Shared.CardConfig).Cards.EnergyWave
+		RANGE = cfg.Range or RANGE
+		WIDTH = cfg.Width or WIDTH
+	end)
+	local prevCast, prevHit = kit.impl.CardCast, kit.impl.CardHit
+	-- RenderStepped in game; Heartbeat in Edit preview (RenderStepped is throttled there)
+	local STEP = RunService:IsRunning() and RunService.RenderStepped or RunService.Heartbeat
+	local EaseQuint, EaseBack, EaseSine = Enum.EasingStyle.Quint, Enum.EasingStyle.Back, Enum.EasingStyle.Sine
+	local OUT, IN = Enum.EasingDirection.Out, Enum.EasingDirection.In
+
+	---------------------------------------------------------------------------------------------------------------
+	-- helpers
+	---------------------------------------------------------------------------------------------------------------
+	local function tw(inst, t, props, style, dir, delay)
+		local tween = TweenService:Create(inst, TweenInfo.new(t, style or EaseQuint, dir or OUT, 0, false, delay or 0), props)
+		tween:Play()
+		return tween
+	end
+	local function part(shape, size, cf, col, mat, tr, parent)
+		local p = Instance.new("Part")
+		p.Name = "FxEW"
+		p.Shape = shape or Enum.PartType.Block
+		p.Size = size
+		p.CFrame = cf
+		p.Color = col
+		p.Material = mat or Enum.Material.Neon
+		p.Transparency = tr or 0
+		p.Anchored = true
+		p.CanCollide, p.CanQuery, p.CanTouch = false, false, false
+		p.CastShadow = false
+		p.Parent = parent or kit.runtimeFolder()
+		return p
+	end
+	local function NS(...)
+		local a, k = { ... }, {}
+		for i = 1, #a, 2 do table.insert(k, NumberSequenceKeypoint.new(a[i], a[i + 1])) end
+		return NumberSequence.new(k)
+	end
+	local function CS(a, b, c)
+		if not c then return ColorSequence.new(a, b or a) end
+		return ColorSequence.new({ ColorSequenceKeypoint.new(0, a), ColorSequenceKeypoint.new(0.35, b), ColorSequenceKeypoint.new(1, c) })
+	end
+	local function emitter(parent, props)
+		local e = Instance.new("ParticleEmitter")
+		e.Enabled = false
+		e.LightInfluence = 0
+		e.LightEmission = 1
+		e.Rate = 0
+		for k, v in props do
+			pcall(function() e[k] = v end)
+		end
+		e.Parent = parent
+		return e
+	end
+	local function attach(cf, name)
+		return kit.terrainAttachment(cf, name or "FxEW")
+	end
+	-- attachment frame whose +Y (particle "Top") points along `up`
+	local function frameUp(pos, up)
+		up = up.Magnitude > 1e-4 and up.Unit or Vector3.yAxis
+		local ref = math.abs(up.Y) > 0.95 and Vector3.xAxis or Vector3.yAxis
+		local right = ref:Cross(up).Unit
+		return CFrame.fromMatrix(pos, right, up)
+	end
+	local function flat(v)
+		local f = Vector3.new(v.X, 0, v.Z)
+		return f.Magnitude > 1e-3 and f.Unit or Vector3.zAxis
+	end
+
+	local rp = RaycastParams.new()
+	rp.FilterType = Enum.RaycastFilterType.Exclude
+	local function cast(origin, vec, extra)
+		local ignore = { kit.runtimeFolder() }
+		for _, n in { "Karts", "Projectiles", "ItemBoxes" } do
+			local f = workspace:FindFirstChild(n)
+			if f then table.insert(ignore, f) end
+		end
+		if extra then table.insert(ignore, extra) end
+		rp.FilterDescendantsInstances = ignore
+		return workspace:Raycast(origin, vec, rp)
+	end
+	local function floorUnder(p, maxDrop)
+		local hit = cast(p + Vector3.new(0, 1.5, 0), Vector3.new(0, -(maxDrop or 10), 0))
+		return hit and hit.Position or nil
+	end
+
+	-- neon ring drawn with 4 bezier Beams (quarter arcs). Plane = host XY, normal = host Z.
+	local K = 0.5523
+	local function ring(col, width, emission)
+		local host = part(Enum.PartType.Block, Vector3.one * 0.2, CFrame.new(0, -500, 0), WHITE, Enum.Material.SmoothPlastic, 1)
+		host.Name = "FxEWRing"
+		local r = { Host = host, A = {}, B = {} }
+		for i = 1, 4 do
+			local a0, a1 = Instance.new("Attachment"), Instance.new("Attachment")
+			a0.Parent, a1.Parent = host, host
+			local b = Instance.new("Beam")
+			b.Attachment0, b.Attachment1 = a0, a1
+			b.Color = ColorSequence.new(col)
+			b.LightEmission = emission or 1
+			b.LightInfluence = 0
+			b.Width0, b.Width1 = width, width
+			b.Segments = 10
+			b.FaceCamera = true
+			b.Parent = host
+			r.A[i] = { a0, a1 }
+			r.B[i] = b
+		end
+		function r.set(radius, w, tr)
+			for i = 1, 4 do
+				local t0 = (i - 1) * math.pi / 2
+				local t1 = t0 + math.pi / 2
+				local p0 = Vector3.new(math.cos(t0), math.sin(t0), 0) * radius
+				local p1 = Vector3.new(math.cos(t1), math.sin(t1), 0) * radius
+				r.A[i][1].CFrame = CFrame.fromMatrix(p0, Vector3.new(-math.sin(t0), math.cos(t0), 0), Vector3.zAxis)
+				r.A[i][2].CFrame = CFrame.fromMatrix(p1, Vector3.new(-math.sin(t1), math.cos(t1), 0), Vector3.zAxis)
+				local b = r.B[i]
+				b.CurveSize0 = radius * K
+				b.CurveSize1 = -radius * K
+				if w then b.Width0, b.Width1 = w, w end
+				if tr then b.Transparency = NumberSequence.new(math.clamp(tr, 0, 1)) end
+			end
+		end
+		r.set(1, width, 0)
+		return r
+	end
+	-- one-shot expanding ring: cf (normal = look), radius r0 → r1, width w0 → 0, fades out
+	local function shockRing(cf, r0, r1, w0, dur, col, delay)
+		local r = ring(col or CORE, w0)
+		r.Host.CFrame = cf
+		r.set(r0, w0, delay and 1 or 0)
+		local t0 = os.clock() + (delay or 0)
+		local conn
+		conn = STEP:Connect(function()
+			local t = (os.clock() - t0) / dur
+			if t < 0 then return end
+			if t >= 1 or not r.Host.Parent then
+				conn:Disconnect()
+				r.Host:Destroy()
+				return
+			end
+			local e = 1 - (1 - t) ^ 4
+			r.set(r0 + (r1 - r0) * e, w0 * (1 - t) ^ 1.5 + 0.05, t ^ 1.6)
+		end)
+		Debris:AddItem(r.Host, dur + (delay or 0) + 0.5)
+	end
+	-- white → cyan sphere pop
+	local function flashBall(pos, d0, d1, dur, col)
+		local p = part(Enum.PartType.Ball, Vector3.one * d0, CFrame.new(pos), col or CORE, Enum.Material.Neon, 0)
+		tw(p, 0.07, { Size = Vector3.one * d1 }, EaseQuint, OUT)
+		tw(p, dur, { Transparency = 1, Size = Vector3.one * d1 * 1.25 }, EaseQuint, OUT, 0.07)
+		Debris:AddItem(p, dur + 0.15)
+		return p
+	end
+
+	-- camera kick (local shooter only): KartCamera.Kick if the module is loaded
+	local camMod = nil
+	local function camKick(n)
+		if camMod == nil then
+			camMod = false
+			local lp = Players.LocalPlayer
+			local ps = lp and lp:FindFirstChild("PlayerScripts")
+			local m = ps and ps:FindFirstChild("KartCamera", true)
+			if m and m:IsA("ModuleScript") then
+				local ok, mod = pcall(require, m)
+				if ok and type(mod) == "table" then camMod = mod end
+			end
+		end
+		if camMod and type(camMod.Kick) == "function" then pcall(camMod.Kick, n) end
+	end
+
+	local function nearestKart(pos, maxDist)
+		local best, bd = nil, maxDist
+		local f = workspace:FindFirstChild("Karts")
+		if not f then return nil end
+		for _, k in f:GetChildren() do
+			local c = kit.chassisOf(k)
+			if c then
+				local d = (c.Position - pos).Magnitude
+				if d < bd then best, bd = k, d end
+			end
+		end
+		return best
+	end
+
+	---------------------------------------------------------------------------------------------------------------
+	-- CHARGE
+	---------------------------------------------------------------------------------------------------------------
+	local charging = setmetatable({}, { __mode = "k" })
+	local function EnergyWaveCharge(kart, seconds)
+		local c = kit.chassisOf(kart)
+		if not c then return end
+		seconds = math.clamp(tonumber(seconds) or 0.6, 0.1, 3)
+		if charging[kart] then charging[kart]() end
+		local s = kit.kartScale(kart)
+		local front = CFrame.new((kit.chassisFront(c, 3.4) + Vector3.new(0, 1.7, 0)) * s)
+		local folder = Instance.new("Folder")
+		folder.Name = "FxEWCharge"
+		folder.Parent = kit.runtimeFolder()
+		local base = c.CFrame * front
+		local core = part(Enum.PartType.Ball, Vector3.one * 0.3, base, CORE, Enum.Material.Neon, 0, folder)
+		local shell = part(Enum.PartType.Ball, Vector3.one * 0.8, base, COL, Enum.Material.Neon, 0.45, folder)
+		local skin = part(Enum.PartType.Ball, Vector3.one * 1, base, COL, Enum.Material.ForceField, 0, folder)
+		local glow = part(Enum.PartType.Cylinder, Vector3.new(0.1, 4, 4), base, COL, Enum.Material.Neon, 0.9, folder)
+		-- intake: invisible sphere the streaks are pulled in from
+		local intake = part(Enum.PartType.Ball, Vector3.one * 15 * s, base, WHITE, Enum.Material.SmoothPlastic, 1, folder)
+		local streaks = emitter(intake, {
+			Texture = TEX.GLOW, Shape = Enum.ParticleEmitterShape.Sphere, ShapeStyle = Enum.ParticleEmitterShapeStyle.Surface,
+			ShapeInOut = Enum.ParticleEmitterShapeInOut.Inward, Speed = NumberRange.new(24 * s, 30 * s),
+			Lifetime = NumberRange.new(0.24, 0.3), Rate = 70, Size = NS(0, 0.3 * s, 0.6, 0.8 * s, 1, 0.1),
+			Transparency = NS(0, 1, 0.3, 0, 1, 0.2), Color = CS(COL, CORE), Orientation = Enum.ParticleOrientation.VelocityParallel,
+			Squash = NS(0, 2.5, 1, 2.5), ZOffset = 0.5,
+		})
+		local motes = emitter(intake, {
+			Texture = TEX.GLOW, Shape = Enum.ParticleEmitterShape.Sphere, ShapeStyle = Enum.ParticleEmitterShapeStyle.Surface,
+			ShapeInOut = Enum.ParticleEmitterShapeInOut.Inward, Speed = NumberRange.new(16 * s, 20 * s),
+			Lifetime = NumberRange.new(0.3, 0.4), Rate = 22, Size = NS(0, 1.4 * s, 1, 0.3 * s),
+			Transparency = NS(0, 1, 0.3, 0.2, 1, 0.6), Color = CS(COL, WHITE),
+		})
+		streaks.Enabled, motes.Enabled = true, true
+		local rings = { ring(COL, 0.4 * s), ring(CORE, 0.28 * s) }
+		for _, r in rings do r.Host.Parent = folder end
+		-- lightning arcs: 3 bolts x 4 segments, re-rolled every 45 ms
+		local bolts = {}
+		for i = 1, 3 do
+			bolts[i] = {}
+			for j = 1, 4 do
+				bolts[i][j] = part(Enum.PartType.Block, Vector3.new(0.2, 0.2, 1), base, i == 2 and CORE or COL, Enum.Material.Neon, 1, folder)
+			end
+		end
+		-- floor telegraph: thin core line + 2 edges + a faint lane, follows the kart's aim until release
+		local lane = part(Enum.PartType.Block, Vector3.new(WIDTH, 0.05, 1), base, COL, Enum.Material.Neon, 1, folder)
+		local cline = part(Enum.PartType.Block, Vector3.new(0.35, 0.07, 1), base, CORE, Enum.Material.Neon, 1, folder)
+		local edgeL = part(Enum.PartType.Block, Vector3.new(0.22, 0.07, 1), base, COL, Enum.Material.Neon, 1, folder)
+		local edgeR = part(Enum.PartType.Block, Vector3.new(0.22, 0.07, 1), base, COL, Enum.Material.Neon, 1, folder)
+		local light = Instance.new("PointLight")
+		light.Color = COL
+		light.Range = 10
+		light.Brightness = 0
+		light.Shadows = false
+		light.Parent = core
+		local hum = kit.sfx("Charge", c, { vol = 1.1, maxLen = seconds + 0.2, noJitter = true })
+		if hum then tw(hum, seconds, { PlaybackSpeed = hum.PlaybackSpeed * 1.45 }, Enum.EasingStyle.Quad, IN) end
+		local mine = kit.isLocal(kart)
+		local t0 = os.clock()
+		local lastBolt, lastFloor, floorY = 0, -1, nil
+		local done = false
+		local conn
+		local function stop(burst)
+			if done then return end
+			done = true
+			if conn then conn:Disconnect() end
+			if charging[kart] == stop then charging[kart] = nil end
+			streaks.Enabled, motes.Enabled = false, false
+			for _, b in bolts do for _, p in b do p.Transparency = 1 end end
+			for _, p in { lane, cline, edgeL, edgeR, glow } do tw(p, 0.12, { Transparency = 1 }) end
+			for _, r in rings do r.set(0.5, 0.05, 1) end
+			if burst then
+				tw(shell, 0.1, { Size = shell.Size * 2.2, Transparency = 1 })
+				tw(skin, 0.1, { Size = skin.Size * 2.4, Transparency = 1 })
+				tw(core, 0.1, { Size = core.Size * 1.8, Transparency = 1 })
+			else
+				for _, p in { shell, skin, core } do tw(p, 0.15, { Transparency = 1, Size = p.Size * 0.3 }) end
+			end
+			tw(light, 0.12, { Brightness = 0 })
+			if hum and not burst then hum:Stop() end
+			Debris:AddItem(folder, 0.45)
+		end
+		charging[kart] = stop
+		conn = STEP:Connect(function()
+			if not c.Parent then stop(false) return end
+			local t = os.clock() - t0
+			local k = math.clamp(t / seconds, 0, 1)
+			local e3 = k * k * k
+			local e2 = 1 - (1 - k) ^ 2
+			base = c.CFrame * front
+			local pos = base.Position
+			local pulse = 1 + 0.07 * math.sin(t * 46) + 0.03 * math.sin(t * 19)
+			local squash = k > 0.85 and (1 - 0.35 * (k - 0.85) / 0.15) or 1
+			core.Size = Vector3.one * (0.4 + 3.0 * e3) * pulse * s
+			shell.Size = Vector3.one * (1 + 5.2 * e2) * pulse * squash * s
+			skin.Size = shell.Size * 1.18
+			shell.Transparency = 0.6 - 0.25 * k
+			skin.Transparency = 0.5 - 0.4 * k
+			core.CFrame, shell.CFrame = base, base
+			skin.CFrame = base * CFrame.Angles(t * 3, t * 5, 0)
+			intake.CFrame = base
+			streaks.Rate = 40 + 70 * k
+			light.Brightness = 8 * e2
+			light.Range = (10 + 14 * e2) * s
+			-- converging rings
+			local rr = (8 - 4.6 * e2) * s * (k > 0.85 and squash or 1)
+			rings[1].Host.CFrame = base * CFrame.Angles(t * 7, 0.7, 0)
+			rings[2].Host.CFrame = base * CFrame.Angles(-0.9, -t * 9, 0.4)
+			rings[1].set(rr, (0.25 + 0.4 * k) * s, 0.75 * (1 - k))
+			rings[2].set(rr * 0.8, (0.18 + 0.3 * k) * s, 0.85 * (1 - k))
+			-- lightning arcs
+			if t - lastBolt > 0.045 then
+				lastBolt = t
+				for i, b in bolts do
+					local show = math.random() < 0.35 + 0.6 * k
+					local a = (core.Size.X * 0.5) * Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5).Unit
+					local tip = Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5).Unit * (3 + 3.5 * k) * s
+					local prev = pos + a
+					for j, seg in b do
+						local q = pos + a:Lerp(tip, j / 4) + (j < 4 and Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5) * 0.9 * s or Vector3.zero)
+						local d = (q - prev).Magnitude
+						seg.Size = Vector3.new(0.2 * s, 0.2 * s, math.max(d, 0.05))
+						seg.CFrame = CFrame.lookAt((prev + q) * 0.5, q)
+						seg.Transparency = show and (i == 2 and 0 or 0.15) or 1
+						prev = q
+					end
+				end
+			end
+			-- floor glow + path telegraph
+			if t - lastFloor > 0.1 then
+				lastFloor = t
+				local f = floorUnder(pos, 12)
+				floorY = f and f.Y or nil
+			end
+			local dir = flat(c.CFrame.LookVector)
+			local from = c.Position + dir * (3 * s) + Vector3.new(0, 0.5, 0)
+			local hit = cast(from, dir * RANGE, kart)
+			local L = hit and (hit.Position - from).Magnitude or RANGE
+			if floorY then
+				glow.Size = Vector3.new(0.1, (5 + 6 * e2) * s, (5 + 6 * e2) * s)
+				glow.CFrame = CFrame.new(pos.X, floorY + 0.06, pos.Z) * CFrame.Angles(0, 0, math.rad(90))
+				glow.Transparency = 0.93 - 0.25 * k
+				local y = floorY + 0.05
+				local cf = CFrame.lookAt(Vector3.new(from.X, y, from.Z), Vector3.new(from.X, y, from.Z) + dir) * CFrame.new(0, 0, -L / 2)
+				local flick = (math.sin(t * 60) > 0) and 0 or 0.12
+				lane.Size = Vector3.new(WIDTH, 0.05, L)
+				lane.CFrame = cf
+				lane.Transparency = 0.93 - 0.13 * k
+				cline.Size = Vector3.new(0.35, 0.07, L)
+				cline.CFrame = cf * CFrame.new(0, 0.01, 0)
+				cline.Transparency = math.clamp(0.8 - 0.65 * k + flick, 0, 1)
+				for i, ed in { edgeL, edgeR } do
+					ed.Size = Vector3.new(0.22, 0.07, L)
+					ed.CFrame = cf * CFrame.new((i == 1 and -1 or 1) * WIDTH * 0.5, 0.01, 0)
+					ed.Transparency = math.clamp(0.7 - 0.55 * k + flick, 0, 1)
+				end
+			end
+			if mine and t > 0 then
+				-- rising trauma during the charge (small, does not hide the aim)
+				kit.shake(0.02 + 0.08 * e3)
+			end
+			if t >= seconds + 0.15 then stop(true) end
+		end)
+		-- the beam call arrives at ~seconds; if it never does (kart died), stop quietly
+		task.delay(seconds + 0.6, function() stop(false) end)
+	end
+
+	---------------------------------------------------------------------------------------------------------------
+	-- BEAM
+	---------------------------------------------------------------------------------------------------------------
+	local lastBeam = nil -- { from, dir, L, t }
+	local function EnergyWaveBeam(from, to, width, seconds)
+		if typeof(from) ~= "Vector3" or typeof(to) ~= "Vector3" then return end
+		width = tonumber(width) or WIDTH
+		seconds = math.clamp(tonumber(seconds) or 0.8, 0.1, 4)
+		local d = to - from
+		local L = d.Magnitude
+		if L < 1 then return end
+		local dir = d / L
+		lastBeam = { From = from, Dir = dir, L = L, T = os.clock() }
+		local look = CFrame.lookAt(from, to)
+		local mid = look * CFrame.new(0, 0, -L / 2)
+		local hitWall = L < RANGE - 1
+		local shooter = nil
+		for k in charging do
+			local kc = kit.chassisOf(k)
+			if kc and (kc.Position - from).Magnitude < 12 * kit.kartScale(k) then shooter = k end
+		end
+		shooter = shooter or nearestKart(from - dir * 3, 10)
+		if shooter and charging[shooter] then charging[shooter](true) end
+		local mine = kit.isLocal(shooter)
+		local folder = Instance.new("Folder")
+		folder.Name = "FxEWBeam"
+		folder.Parent = kit.runtimeFolder()
+
+		-- 1. flash + muzzle orb + shock rings
+		flashBall(from, width * 0.5, width * 2.3, 0.28, CORE)
+		local orb = part(Enum.PartType.Ball, Vector3.one * width, CFrame.new(from), CORE, Enum.Material.Neon, 0, folder)
+		local orbShell = part(Enum.PartType.Ball, Vector3.one * width * 1.5, CFrame.new(from), COL, Enum.Material.Neon, 0.35, folder)
+		local orbSkin = part(Enum.PartType.Ball, Vector3.one * width * 1.8, CFrame.new(from), COL, Enum.Material.ForceField, 0, folder)
+		local mLight = Instance.new("PointLight")
+		mLight.Color = COL
+		mLight.Range = 32
+		mLight.Brightness = 10
+		mLight.Shadows = false
+		mLight.Parent = orb
+		shockRing(look, width * 0.5, width * 2.8, 1.4, 0.35, CORE)
+		shockRing(look * CFrame.new(0, 0, -2), width * 0.7, width * 4.2, 0.9, 0.45, COL, 0.06)
+		-- muzzle blast sparks (forward cone)
+		local mA = attach(frameUp(from, dir), "FxEWMuzzle")
+		local mSparks = emitter(mA, {
+			Texture = TEX.SPARK, Speed = NumberRange.new(40, 75), SpreadAngle = Vector2.new(28, 28), Lifetime = NumberRange.new(0.18, 0.32),
+			Size = NS(0, 0.7, 1, 0), Color = CS(CORE, COL), Drag = 6, Orientation = Enum.ParticleOrientation.VelocityParallel,
+			Squash = NS(0, 2, 1, 2),
+		})
+		mSparks:Emit(18)
+		Debris:AddItem(mA, 0.6)
+
+		-- 2. main beam: Beam layers on a host at `from`, a1 slides out to `to` in 70 ms
+		local host = part(Enum.PartType.Block, Vector3.one * 0.2, look, WHITE, Enum.Material.SmoothPlastic, 1, folder)
+		local a0, a1 = Instance.new("Attachment"), Instance.new("Attachment")
+		a0.Parent, a1.Parent = host, host
+		local function layer(col, w, tr, emission, tex, speed, len, z)
+			local b = Instance.new("Beam")
+			b.Attachment0, b.Attachment1 = a0, a1
+			b.Color = typeof(col) == "ColorSequence" and col or ColorSequence.new(col)
+			b.Transparency = typeof(tr) == "NumberSequence" and tr or NumberSequence.new(tr)
+			b.LightEmission = emission
+			b.LightInfluence = 0
+			b.FaceCamera = true
+			b.Segments = 1
+			b.Width0, b.Width1 = w, w
+			b.ZOffset = z
+			if tex then
+				b.Texture = tex
+				b.TextureMode = Enum.TextureMode.Wrap
+				b.TextureLength = len
+				b.TextureSpeed = speed
+			end
+			b.Parent = host
+			return { B = b, W = w }
+		end
+		local layers = {
+			layer(NAVY, width * 1.5, 0.35, 0, nil, 0, 1, -0.6),
+			layer(DEEP, width * 1.2, 0.1, 1, TEX.SMOKE, 2.5, 9, -0.3),
+			layer(COL, width * 0.95, 0, 1, TEX.SMOKE, 5, 5, 0),
+			layer(CS(CORE, WHITE), width * 0.5, 0, 1, nil, 0, 1, 0.4),
+		}
+		local rod = part(Enum.PartType.Cylinder, Vector3.new(1, width * 0.3, width * 0.3), mid, CORE, Enum.Material.Neon, 0, folder)
+		local sheen = part(Enum.PartType.Cylinder, Vector3.new(1, width, width), mid, COL, Enum.Material.ForceField, 0, folder)
+		-- twin spiral
+		local N = math.clamp(math.floor(L / 5), 8, 64)
+		local strands = {}
+		for sIdx = 1, 2 do
+			local pts, beams = {}, {}
+			for i = 1, N do
+				local a = Instance.new("Attachment")
+				a.Parent = host
+				pts[i] = a
+				if i > 1 then
+					local b = Instance.new("Beam")
+					b.Attachment0, b.Attachment1 = pts[i - 1], a
+					b.Color = ColorSequence.new(sIdx == 1 and CORE or COL)
+					b.LightEmission = 1
+					b.LightInfluence = 0
+					b.FaceCamera = true
+					b.Segments = 2
+					b.Transparency = NumberSequence.new(0.05)
+					b.ZOffset = 0.8
+					b.Parent = host
+					beams[i - 1] = b
+				end
+			end
+			strands[sIdx] = { P = pts, B = beams }
+		end
+		-- pulse rings racing along the beam
+		local pulses = {}
+		for i = 1, 3 do
+			local r = ring(i == 2 and CORE or COL, 0.6)
+			r.Host.Parent = folder
+			pulses[i] = { R = r, Off = (i - 1) / 3 }
+		end
+		-- sparks over the beam volume, flying forward
+		local vol = part(Enum.PartType.Block, Vector3.new(width * 0.8, width * 0.8, L), mid, WHITE, Enum.Material.SmoothPlastic, 1, folder)
+		local vSparks = emitter(vol, {
+			Texture = TEX.SPARK, Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+			EmissionDirection = Enum.NormalId.Front, Speed = NumberRange.new(14, 30), SpreadAngle = Vector2.new(25, 25),
+			Lifetime = NumberRange.new(0.2, 0.35), Rate = math.min(L * 0.32, 125), Size = NS(0, 0.55, 1, 0),
+			Color = CS(CORE, COL), Orientation = Enum.ParticleOrientation.VelocityParallel, Squash = NS(0, 2, 1, 2), ZOffset = 1,
+		})
+		vSparks.Enabled = true
+
+		-- 3. ground: cracks, furrow, chips, dust, embers
+		local floorPts = {}
+		local SEG = 9
+		local nS = math.max(math.floor(L / SEG), 1)
+		for i = 0, nS do
+			local p = from + dir * math.min(i * SEG, L)
+			local f = floorUnder(p, 8)
+			floorPts[i] = f
+		end
+		local right = dir:Cross(Vector3.yAxis)
+		right = right.Magnitude > 1e-3 and right.Unit or Vector3.xAxis
+		local cracks, furrow = {}, {}
+		local function seg(a, b, w, col, mat, tr, delay)
+			local len = (b - a).Magnitude
+			if len < 0.05 then return nil end
+			local p = part(Enum.PartType.Block, Vector3.new(w, 0.06, len), CFrame.lookAt((a + b) * 0.5, b), col, mat, 1, folder)
+			tw(p, 0.06, { Transparency = tr }, EaseQuint, OUT, delay)
+			return p
+		end
+		for _, sgn in { -1, 1 } do
+			local prev = nil
+			for i = 0, nS do
+				local f = floorPts[i]
+				if f then
+					local q = f + Vector3.new(0, 0.07, 0) + right * (sgn * width * 0.2 + (math.random() - 0.5) * width * 0.22)
+					local delay = (i / math.max(nS, 1)) * 0.12
+					if prev then
+						local c1 = seg(prev, q, 0.3, CORE, Enum.Material.Neon, 0, delay)
+						if c1 then table.insert(cracks, c1) end
+						if i % 3 == 1 then
+							local tip = q + right * sgn * (1 + math.random() * 1.6) - dir * (1 + math.random() * 1.5)
+							local c2 = seg(q, tip, 0.18, COL, Enum.Material.Neon, 0.1, delay)
+							if c2 then table.insert(cracks, c2) end
+						end
+					end
+					prev = q
+				else
+					prev = nil
+				end
+			end
+		end
+		for i = 0, nS - 1, 2 do
+			local fa, fb = floorPts[i], floorPts[math.min(i + 2, nS)]
+			if fa and fb and math.abs(fa.Y - fb.Y) < 0.5 then
+				local delay = (i / math.max(nS, 1)) * 0.12
+				local ch = seg(fa + Vector3.new(0, 0.03, 0), fb + Vector3.new(0, 0.03, 0), width * 0.7, CHAR, Enum.Material.SmoothPlastic, 0.3, delay)
+				local gl = seg(fa + Vector3.new(0, 0.05, 0), fb + Vector3.new(0, 0.05, 0), width * 0.28, COL, Enum.Material.Neon, 0.25, delay)
+				if ch then table.insert(furrow, ch) end
+				if gl then table.insert(cracks, gl) end
+			end
+		end
+		local f0 = floorPts[0] or floorUnder(from, 8)
+		local groundY = f0 and f0.Y or (from.Y - 2.5)
+		local strip = part(Enum.PartType.Block, Vector3.new(width * 0.9, 0.3, L), CFrame.lookAt(Vector3.new(from.X, groundY + 0.2, from.Z), Vector3.new(to.X, groundY + 0.2, to.Z)) * CFrame.new(0, 0, -L / 2), WHITE, Enum.Material.SmoothPlastic, 1, folder)
+		local chips = emitter(strip, {
+			Texture = TEX.SQUARE, Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+			EmissionDirection = Enum.NormalId.Top, Speed = NumberRange.new(12, 24), SpreadAngle = Vector2.new(30, 30),
+			Lifetime = NumberRange.new(0.5, 0.8), Size = NS(0, 0.35, 1, 0.2), Color = CS(rgb(70, 80, 100), rgb(40, 45, 60)),
+			Acceleration = Vector3.new(0, -70, 0), RotSpeed = NumberRange.new(-300, 300), Rotation = NumberRange.new(0, 360),
+			LightEmission = 0, LightInfluence = 0.6,
+		})
+		local dust = emitter(strip, {
+			Texture = TEX.SMOKE, Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+			EmissionDirection = Enum.NormalId.Top, Speed = NumberRange.new(3, 7), Lifetime = NumberRange.new(0.7, 1.1),
+			Size = NS(0, 2, 1, 5), Transparency = NS(0, 0.45, 1, 1), Color = CS(rgb(150, 170, 200)), Drag = 3,
+			LightEmission = 0, LightInfluence = 0.7, Rotation = NumberRange.new(0, 360), RotSpeed = NumberRange.new(-40, 40),
+		})
+		local embers = emitter(strip, {
+			Texture = TEX.SPARK, Shape = Enum.ParticleEmitterShape.Box, ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume,
+			EmissionDirection = Enum.NormalId.Top, Speed = NumberRange.new(2, 6), Lifetime = NumberRange.new(0.7, 1.1),
+			Size = NS(0, 0.35, 1, 0), Color = CS(CORE, COL, DEEP), Acceleration = Vector3.new(0, 3, 0), Drag = 1,
+		})
+		chips:Emit(math.clamp(math.floor(L * 0.08), 8, 30))
+		dust:Emit(math.clamp(math.floor(L * 0.05), 6, 18))
+
+		-- 4. far end: wall impact (shards + cyan fire splash) or a fading head flare in the open
+		local endA = attach(frameUp(to, -dir), "FxEWEnd")
+		local eLight
+		local disc
+		local fire, eSparks, smoke
+		local shards = {}
+		local function spawnShards(n)
+			for _ = 1, n do
+				local glowing = math.random() < 0.5
+				local sz = 0.4 + math.random() * 0.8
+				local p = part(Enum.PartType.Block, Vector3.new(sz, sz * 0.6, sz * 1.3), CFrame.new(to) * CFrame.Angles(math.random() * 6, math.random() * 6, 0),
+					glowing and COL or rgb(80, 88, 105), glowing and Enum.Material.Neon or Enum.Material.Slate, 0, folder)
+				local v = -dir * (20 + math.random() * 25) + right * (math.random() - 0.5) * 40 + Vector3.new(0, 14 + math.random() * 18, 0)
+				table.insert(shards, { P = p, V = v, W = Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5) * 18, Age = 0 })
+			end
+		end
+		if hitWall then
+			flashBall(to, width * 0.6, width * 2.6, 0.32, CORE)
+			shockRing(CFrame.lookAt(to - dir * 0.3, to - dir * 2), width * 0.6, width * 3.4, 1.2, 0.4, CORE)
+			disc = part(Enum.PartType.Cylinder, Vector3.new(0.25, width * 2, width * 2), CFrame.lookAt(to - dir * 0.15, to - dir) * CFrame.Angles(0, math.rad(90), 0), COL, Enum.Material.Neon, 0.15, folder)
+			fire = emitter(endA, {
+				Texture = TEX.FIRE, Speed = NumberRange.new(12, 26), SpreadAngle = Vector2.new(65, 65), Lifetime = NumberRange.new(0.25, 0.45),
+				Size = NS(0, 2.2, 0.5, 4, 1, 1), Transparency = NS(0, 0.1, 0.7, 0.4, 1, 1), Color = CS(CORE, COL, DEEP), Drag = 4,
+				Rotation = NumberRange.new(0, 360), RotSpeed = NumberRange.new(-180, 180), Rate = 45,
+			})
+			eSparks = emitter(endA, {
+				Texture = TEX.SPARK, Speed = NumberRange.new(30, 55), SpreadAngle = Vector2.new(80, 80), Lifetime = NumberRange.new(0.35, 0.6),
+				Size = NS(0, 0.6, 1, 0), Color = CS(CORE, COL), Acceleration = Vector3.new(0, -60, 0), Drag = 1.5,
+				Orientation = Enum.ParticleOrientation.VelocityParallel, Squash = NS(0, 2, 1, 2), Rate = 32,
+			})
+			smoke = emitter(endA, {
+				Texture = TEX.SMOKE, Speed = NumberRange.new(4, 9), SpreadAngle = Vector2.new(50, 50), Lifetime = NumberRange.new(0.9, 1.3),
+				Size = NS(0, 3, 1, 7), Transparency = NS(0, 0.5, 1, 1), Color = CS(rgb(90, 105, 135)), LightEmission = 0, LightInfluence = 0.6,
+				Drag = 2, Rotation = NumberRange.new(0, 360), RotSpeed = NumberRange.new(-30, 30), Acceleration = Vector3.new(0, 4, 0),
+			})
+			fire:Emit(14)
+			eSparks:Emit(22)
+			fire.Enabled, eSparks.Enabled = true, true
+			spawnShards(7)
+			eLight = Instance.new("PointLight")
+			eLight.Color = COL
+			eLight.Range = 28
+			eLight.Brightness = 7
+			eLight.Shadows = false
+			eLight.Parent = endA
+			kit.sfx("HammerSlam", to, { vol = 0.55, pitch = 1.35 })
+			kit.sfx("Debris", to, { vol = 1.2, pitch = 1.1 })
+		else
+			flashBall(to, width * 0.4, width * 1.4, 0.3, COL)
+		end
+
+		-- 5. recoil at the shooter: backward dust blast + ground ring + camera
+		local sc = kit.chassisOf(shooter)
+		if sc then
+			local gy = groundY
+			local back = sc.Position - dir * 4 * kit.kartScale(shooter)
+			local bA = attach(frameUp(Vector3.new(back.X, gy + 0.6, back.Z), (-dir + Vector3.new(0, 0.35, 0))), "FxEWRecoil")
+			local rDust = emitter(bA, {
+				Texture = TEX.SMOKE, Speed = NumberRange.new(16, 28), SpreadAngle = Vector2.new(35, 20), Lifetime = NumberRange.new(0.5, 0.8),
+				Size = NS(0, 2, 1, 5.5), Transparency = NS(0, 0.35, 1, 1), Color = CS(rgb(170, 190, 215)), Drag = 5,
+				LightEmission = 0, LightInfluence = 0.7, Rotation = NumberRange.new(0, 360),
+			})
+			rDust:Emit(12)
+			Debris:AddItem(bA, 1)
+			shockRing(CFrame.new(sc.Position.X, gy + 0.15, sc.Position.Z) * CFrame.Angles(math.rad(90), 0, 0), 2, 11, 0.9, 0.4, COL)
+		end
+		kit.sfx("BeamBlast", from, { vol = 1.2 })
+		local earA = attach(CFrame.new(from), "FxEWEar")
+		local rumble = kit.sfx("BeamRumble", earA, { vol = 1.1, pitch = 0.9, looped = true })
+		if mine then
+			kit.screenFlash(WHITE, 0.4, 0.18)
+			camKick(10)
+			kit.shake(0.6)
+		else
+			kit.shake(0.4, from)
+			local lc = kit.chassisOf(kit.localKart())
+			if lc then
+				local rel = lc.Position - from
+				local along = math.clamp(rel:Dot(dir), 0, L)
+				if (rel - dir * along).Magnitude < width * 3 then
+					kit.screenFlash(rgb(210, 245, 255), 0.35, 0.25)
+					kit.shake(0.45)
+					kit.sfx("Whoosh", nil, { vol = 0.8, pitch = 0.75 })
+				end
+			end
+		end
+
+		-- 6. per-frame: open (overshoot) → hold (pulse) → collapse to a thread
+		local t0 = os.clock()
+		local nextShard = 0.2
+		local ended = false
+		local conn
+		local function finish()
+			if ended then return end
+			ended = true
+			vSparks.Enabled = false
+			embers.Enabled = false
+			if fire then fire.Enabled = false end
+			if eSparks then eSparks.Enabled = false end
+			if smoke then smoke:Emit(8) end
+			if rumble then tw(rumble, 0.25, { Volume = 0 }) Debris:AddItem(rumble, 0.3) end
+			Debris:AddItem(earA, 0.4)
+			Debris:AddItem(endA, 1.5)
+			-- cracks cool down cyan → deep blue and fade over 1 s; the char lasts a little longer
+			for _, p in cracks do
+				tw(p, 1, { Color = DEEP, Transparency = 1 }, EaseSine, IN)
+			end
+			for _, p in furrow do
+				tw(p, 1.2, { Transparency = 1 }, EaseSine, IN)
+			end
+			Debris:AddItem(folder, 1.6)
+		end
+		conn = STEP:Connect(function(dt)
+			local t = os.clock() - t0
+			if not folder.Parent then conn:Disconnect() return end
+			local grow = math.clamp(t / 0.07, 0, 1)
+			grow = 1 - (1 - grow) ^ 3
+			local k
+			if t < 0.06 then
+				k = 0.3 + 1.05 * (t / 0.06)
+			elseif t < 0.15 then
+				k = 1.35 - 0.35 * ((t - 0.06) / 0.09)
+			elseif t < seconds then
+				k = 1 + 0.07 * math.sin(t * 50) + 0.04 * math.sin(t * 13)
+			else
+				local u = math.clamp((t - seconds) / 0.2, 0, 1)
+				k = (1 - u) ^ 2 * 0.9
+			end
+			local len = L * grow
+			a1.Position = Vector3.new(0, 0, -len)
+			for i, ly in layers do
+				local w = math.max(ly.W * k * (i == 4 and (t > seconds and 1.6 or 1) or 1), 0.02)
+				ly.B.Width0, ly.B.Width1 = w, w * 0.92
+			end
+			local cMid = look * CFrame.new(0, 0, -len / 2) * CFrame.Angles(0, math.rad(90), 0)
+			rod.Size = Vector3.new(math.max(len, 0.1), math.max(width * 0.3 * k, 0.05), math.max(width * 0.3 * k, 0.05))
+			rod.CFrame = cMid
+			sheen.Size = Vector3.new(math.max(len, 0.1), math.max(width * 1.05 * k, 0.05), math.max(width * 1.05 * k, 0.05))
+			sheen.CFrame = cMid * CFrame.Angles(t * 8, 0, 0)
+			-- spiral
+			local sr = width * 0.62 * k
+			for sIdx, st in strands do
+				for i, a in st.P do
+					local f = (i - 1) / (N - 1)
+					local ang = -t * 24 + f * N * 0.9 + (sIdx - 1) * math.pi
+					a.Position = Vector3.new(math.cos(ang) * sr, math.sin(ang) * sr, -len * f)
+				end
+				for _, b in st.B do
+					b.Width0, b.Width1 = 0.5 * k, 0.5 * k
+				end
+			end
+			-- pulse rings
+			for _, pr in pulses do
+				local f = ((t * 2.4) + pr.Off) % 1
+				pr.R.Host.CFrame = look * CFrame.new(0, 0, -len * f)
+				pr.R.set(width * (0.75 + 0.25 * f) * k, 0.55 * k, t > seconds and 1 or (0.15 + 0.6 * f))
+			end
+			-- muzzle orb
+			local op = 1 + 0.08 * math.sin(t * 55)
+			orb.Size = Vector3.one * math.max(width * 0.95 * k * op, 0.05)
+			orbShell.Size = Vector3.one * math.max(width * 1.45 * k * op, 0.05)
+			orbSkin.Size = Vector3.one * math.max(width * 1.75 * k, 0.05)
+			orbSkin.CFrame = CFrame.new(from) * CFrame.Angles(t * 4, t * 6, 0)
+			mLight.Brightness = 10 * math.min(k, 1)
+			if eLight then eLight.Brightness = 7 * math.min(k, 1) + math.random() * 1.5 * k end
+			if disc then
+				local dd = width * (1.8 + 0.35 * math.sin(t * 40)) * math.min(k, 1.2)
+				disc.Size = Vector3.new(0.25, math.max(dd, 0.05), math.max(dd, 0.05))
+				disc.Transparency = t > seconds and 1 or 0.15
+			end
+			-- ear: the loop sits on the beam point nearest the camera
+			local cam = workspace.CurrentCamera
+			if cam and earA.Parent then
+				local rel = cam.CFrame.Position - from
+				earA.WorldPosition = from + dir * math.clamp(rel:Dot(dir), 0, L)
+			end
+			-- shards (simple ballistic, bounce on the floor)
+			if hitWall and t > nextShard and t < seconds then
+				nextShard += 0.2
+				spawnShards(2)
+			end
+			for i = #shards, 1, -1 do
+				local sh = shards[i]
+				sh.Age += dt
+				sh.V += Vector3.new(0, -80 * dt, 0)
+				local p = sh.P.Position + sh.V * dt
+				if p.Y < groundY + 0.3 and sh.V.Y < 0 then
+					p = Vector3.new(p.X, groundY + 0.3, p.Z)
+					sh.V = Vector3.new(sh.V.X * 0.5, -sh.V.Y * 0.35, sh.V.Z * 0.5)
+				end
+				sh.P.CFrame = CFrame.new(p) * (sh.P.CFrame - sh.P.Position) * CFrame.Angles(sh.W.X * dt, sh.W.Y * dt, sh.W.Z * dt)
+				if sh.Age > 0.55 then sh.P.Transparency = math.min((sh.Age - 0.55) / 0.3, 1) end
+				if sh.Age > 0.9 then
+					sh.P:Destroy()
+					table.remove(shards, i)
+				end
+			end
+			if t >= seconds and not ended then
+				finish()
+				embers.Enabled = false
+				embers:Emit(math.clamp(math.floor(L * 0.07), 8, 26))
+			end
+			if t >= seconds + 0.22 then
+				for _, p in { orb, orbShell, orbSkin, rod, sheen } do p.Transparency = 1 end
+				host:Destroy()
+				for _, pr in pulses do pr.R.Host:Destroy() end
+				if #shards == 0 or t > seconds + 1.2 then conn:Disconnect() end
+			end
+		end)
+		task.delay(seconds + 2.5, function()
+			if conn.Connected then conn:Disconnect() end
+			if folder.Parent then folder:Destroy() end
+		end)
+	end
+
+	---------------------------------------------------------------------------------------------------------------
+	-- CARD CAST / HIT (EnergyWave only, others pass through)
+	---------------------------------------------------------------------------------------------------------------
+	local function CardCast(kart, cardId)
+		if cardId ~= "EnergyWave" then
+			if prevCast then return prevCast(kart, cardId) end
+			return
+		end
+		local c = kit.chassisOf(kart)
+		if not c then return end
+		local s = kit.kartScale(kart)
+		local f = floorUnder(c.Position, 12)
+		local gy = f and f.Y or c.Position.Y - 2
+		shockRing(CFrame.new(c.Position.X, gy + 0.15, c.Position.Z) * CFrame.Angles(math.rad(90), 0, 0), 1.5 * s, 8 * s, 0.6, 0.35, COL)
+		kit.popWord(c.Position + Vector3.new(0, 6.5 * s, 0), "ENERGY WAVE!", COL, 3)
+		kit.sfx("Whoosh", c, { vol = 0.6, pitch = 1.3 })
+	end
+
+	local function CardHit(cardId, pos, victimKart)
+		if cardId ~= "EnergyWave" then
+			if prevHit then return prevHit(cardId, pos, victimKart) end
+			return
+		end
+		local vc = kit.chassisOf(victimKart)
+		if typeof(pos) ~= "Vector3" then
+			if not vc then return end
+			pos = vc.Position
+		end
+		local dir = (lastBeam and os.clock() - lastBeam.T < 2) and lastBeam.Dir or Vector3.zAxis
+		flashBall(pos, 1.5, 7, 0.25, CORE)
+		shockRing(CFrame.lookAt(pos, pos + dir), 2, 8, 0.9, 0.3, COL)
+		local a = attach(frameUp(pos, dir), "FxEWHit")
+		local sp = emitter(a, {
+			Texture = TEX.SPARK, Speed = NumberRange.new(28, 50), SpreadAngle = Vector2.new(40, 40), Lifetime = NumberRange.new(0.2, 0.4),
+			Size = NS(0, 0.7, 1, 0), Color = CS(CORE, COL), Drag = 3, Orientation = Enum.ParticleOrientation.VelocityParallel,
+			Squash = NS(0, 2, 1, 2),
+		})
+		sp:Emit(22)
+		Debris:AddItem(a, 0.6)
+		if vc then
+			-- electrified skin on the victim for 0.4 s
+			local sz = vc.Size.Magnitude * 0.9
+			local sk = part(Enum.PartType.Ball, Vector3.one * sz, vc.CFrame, COL, Enum.Material.ForceField, 0)
+			local conn
+			local t0 = os.clock()
+			conn = STEP:Connect(function()
+				local t = os.clock() - t0
+				if t > 0.45 or not vc.Parent or not sk.Parent then
+					conn:Disconnect()
+					sk:Destroy()
+					return
+				end
+				sk.CFrame = vc.CFrame * CFrame.Angles(t * 9, t * 13, 0)
+				sk.Transparency = (math.floor(t * 30) % 2 == 0) and 0 or 0.6
+			end)
+			Debris:AddItem(sk, 0.6)
+		end
+		kit.sfx("BeamBlast", pos, { vol = 0.5, pitch = 1.6, maxLen = 0.6 })
+		kit.sfx("DartHit", pos, { vol = 0.9, pitch = 0.8 })
+	end
+
+	return {
+		EnergyWaveCharge = EnergyWaveCharge,
+		EnergyWaveBeam = EnergyWaveBeam,
+		CardCast = CardCast,
+		CardHit = CardHit,
+	}
+end

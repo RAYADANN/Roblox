@@ -1,0 +1,5 @@
+newmtl M_SM_MuzzleCone
+Kd 1 1 1
+Ke 1 1 1
+d 1
+map_Kd ../textures/T_MuzzleCone.png

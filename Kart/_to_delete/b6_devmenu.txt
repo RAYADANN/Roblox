@@ -1,0 +1,143 @@
+		-- vfx batch 6 (visual only; mechanics = coder-combat). Local stand-in carriers, nearest bots (else points ahead)
+		{ "Shotgun", function()
+			local me = own()
+			local p0, look = frame()
+			local dirs = {}
+			for i = 1, 9 do
+				local yaw = math.rad((i - 5) * 3 + (math.random() - 0.5) * 2)
+				table.insert(dirs, (CFrame.lookAt(Vector3.zero, look) * CFrame.Angles(math.rad((math.random() - 0.5) * 3), yaw, 0)).LookVector)
+			end
+			call("ShotgunFire", me, dirs, 30)
+			local f = workspace:FindFirstChild("Karts")
+			for _, k in (f and f:GetChildren() or {}) do
+				local kc = chassis(k)
+				if kc and k ~= me then
+					local rel = kc.Position - p0
+					if rel.Magnitude < 30 and rel.Unit:Dot(look) > math.cos(math.rad(16)) then
+						for j = 1, 4 do
+							local off = Vector3.new((math.random() - 0.5) * 3, 0.6 + math.random(), (math.random() - 0.5) * 3)
+							task.delay(rel.Magnitude / 300 + j * 0.006, function() call("ShotgunHit", kc.Position + off) end)
+						end
+					end
+				end
+			end
+		end },
+		{ "Rocket", function()
+			-- stand-in: 90 st/s straight ahead, blows up on the first wall / bot (raycast) or after 90 studs
+			local me = own()
+			local p0, look = frame()
+			local part = Instance.new("Part")
+			part.Name = "DevRocket"
+			part.Size = Vector3.new(1.4, 1.4, 5)
+			part.Transparency = 1
+			part.Anchored, part.CanCollide, part.CanQuery, part.CanTouch = true, false, false, false
+			local start = p0 + look * 6 + Vector3.new(0, 1.4, 0)
+			part.CFrame = CFrame.lookAt(start, start + look)
+			part.Parent = workspace
+			call("RocketFire", me, part)
+			local ex = {}
+			for _, n in { "Projectiles", "FxRuntime" } do
+				local fo = workspace:FindFirstChild(n)
+				if fo then table.insert(ex, fo) end
+			end
+			if me then table.insert(ex, me) end
+			table.insert(ex, part)
+			local rpl = RaycastParams.new()
+			rpl.FilterType = Enum.RaycastFilterType.Exclude
+			rpl.FilterDescendantsInstances = ex
+			local travelled = 0
+			local conn
+			conn = RunServiceL.Heartbeat:Connect(function(dt)
+				local pos = part.Position
+				local r = workspace:Raycast(pos, look * (90 * dt + 2), rpl)
+				travelled += 90 * dt
+				if r or travelled > 90 then
+					conn:Disconnect()
+					local at = r and r.Position or pos
+					part:Destroy()
+					call("RocketBoom", at, 6)
+					return
+				end
+				part.CFrame = CFrame.lookAt(pos + look * 90 * dt, pos + look * 90 * dt + look)
+			end)
+		end },
+		{ "Seeker Missile", function()
+			-- stand-in: up and forward, then homes on the nearest bot (turn 2.6 rad/s, 55 st/s), boom within 4 studs / 4 s
+			local me = own()
+			local p0, look = frame()
+			local tgt = victim()
+			if tgt == me then tgt = nil end
+			local tc = tgt and chassis(tgt)
+			local goalPt = ahead(45) + Vector3.new(0, 1.5, 0)
+			local part = Instance.new("Part")
+			part.Name = "DevSeeker"
+			part.Size = Vector3.new(1.4, 1.4, 6)
+			part.Transparency = 1
+			part.Anchored, part.CanCollide, part.CanQuery, part.CanTouch = true, false, false, false
+			local start = p0 + look * 5 + Vector3.new(0, 2.5, 0)
+			part.CFrame = CFrame.lookAt(start, start + look)
+			part.Parent = workspace
+			call("SeekerLaunch", me, part, tgt or goalPt)
+			local right = look:Cross(Vector3.yAxis)
+			local dir = (look + Vector3.new(0, 0.35, 0) + right * (math.random() < 0.5 and 0.6 or -0.6)).Unit
+			local t0 = os.clock()
+			local conn
+			conn = RunServiceL.Heartbeat:Connect(function(dt)
+				local t = os.clock() - t0
+				local pos = part.Position
+				local goal = (tc and tc.Parent) and (tc.Position + Vector3.new(0, 0.6, 0)) or goalPt
+				local to = goal - pos
+				if to.Magnitude < 4 or t > 4 then
+					conn:Disconnect()
+					part:Destroy()
+					call("SeekerBoom", pos)
+					return
+				end
+				if t > 0.3 then
+					local want = to.Unit
+					local ang = math.acos(math.clamp(dir:Dot(want), -1, 1))
+					local k = ang > 1e-3 and math.min(1, 2.6 * dt / ang) or 1
+					dir = dir:Lerp(want, k).Unit
+				end
+				local np = pos + dir * 55 * dt
+				part.CFrame = CFrame.lookAt(np, np + dir)
+			end)
+		end },
+		{ "Tesla Coil", function()
+			-- stand-in: coil 9 studs ahead, zaps the nearest bot within 30 studs (else a point around) every 0.7 s, ends after 4.5 s
+			local me = own()
+			local p0, look = frame()
+			local at = floor(p0 + look * 9)
+			local part = Instance.new("Part")
+			part.Name = "DevTesla"
+			part.Size = Vector3.new(4, 10, 4)
+			part.Transparency = 1
+			part.Anchored, part.CanCollide, part.CanQuery, part.CanTouch = true, false, false, false
+			part.CFrame = CFrame.lookAt(at + Vector3.new(0, 5, 0), at + Vector3.new(0, 5, 0) + look)
+			part.Parent = workspace
+			call("TeslaSpawn", part)
+			for i = 1, 5 do
+				task.delay(0.7 + i * 0.7, function()
+					if not part.Parent then return end
+					local best, bd = nil, 30
+					local f = workspace:FindFirstChild("Karts")
+					for _, k in (f and f:GetChildren() or {}) do
+						local kc = chassis(k)
+						if kc and k ~= me and k:GetAttribute("Dead") ~= true then
+							local d = (kc.Position - at).Magnitude
+							if d < bd then best, bd = k, d end
+						end
+					end
+					if best then
+						call("TeslaZap", part, best)
+					else
+						local a = math.random() * math.pi * 2
+						call("TeslaZap", part, floor(at + Vector3.new(math.cos(a), 0, math.sin(a)) * 11) + Vector3.new(0, 1, 0))
+					end
+				end)
+			end
+			task.delay(4.6, function()
+				call("TeslaEnd", part)
+				task.delay(1, function() part:Destroy() end)
+			end)
+		end },

@@ -1,0 +1,2 @@
+-- замер measure_zones (EditableMesh, 1500 точек на меш, k-means), body-space, натуральный масштаб скина (Body.Size.Z = REFZ)
+-- (вывод вставлен в MythicBFx.luau, таблица Z)

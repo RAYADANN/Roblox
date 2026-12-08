@@ -1,0 +1,11 @@
+vfx-roulette 21:05–21:42 (мск) ГОТОВО: Play отпущен, _CRShot/_COtest удалены, ShowDevelopmentGui=false
+3d-cases2 20:47–21:15 (мск) ГОТОВО: ServerStorage.CaseModels v2 из Part, v1 → _to_delete, превью удалено, Edit; place не сохранял
+builder-lobby 21:17–21:35 мск ГОТОВО: workspace.LobbyIsland + PodiumStage финал, Play отпущен, place не сохранял
+3d-upload 21:21–21:25 (мск) ОТМЕНА: загрузка заблокирована (папка не одобрена в MCP Permissions), Studio не трогал
+builder-yard 21:31–21:37 мск ГОТОВО: Maps.Yard v3 палитра 3+1, _YardView удалён, Lighting в Edit восстановлен; place не сохранял
+builder-lobby 21:30–22:20 мск ГОТОВО: перекраска LobbyIsland/PodiumStage v3, Edit, place не сохранял
+builder-yard 21:32–21:39 мск ГОТОВО: Maps.Yard v4 (открытая раскладка, цвета KA), _YardView удалён, Lighting в Edit восстановлен; place не сохранял
+builder-yard5 21:50–21:58 мск ГОТОВО: Maps.Yard v5 (×1.5, 16 лутбоксов), _YardView удалён, Lighting в Edit восстановлен; place не сохранял
+coder-join 22:04 до 22:44 мск ГОТОВО: Play отпущен, атрибуты Combat* сняты, place не сохранял
+ui-roulette 22:10 до 22:50 мск ГОТОВО: Play отпущен, _CRShot удалён, ShowDevelopmentGui=false, place не сохранял
+ui-roulette2 22:36 до 22:58 мск ГОТОВО: Play отпущен, _CRShot/_COtest удалены, ShowDevelopmentGui=false, CaseOpening.Source записан напрямую (Rojo не синкал), place не сохранял

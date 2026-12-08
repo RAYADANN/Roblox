@@ -1,0 +1,67 @@
+--!strict
+-- useFx (ui-react 07.11): idle loops on the shared FxClock (one Heartbeat for the whole UI).
+--   useFx.dots(ref, tile, speed, animate)  crawl only when animate is true (window / panel backgrounds)
+--   useFx.spin(ref, degPerSec)     turns a ViewportFrame camera around its Center attribute (one model per screen!)
+--   useFx.rotate(ref, degPerSec)   UIGradient.Rotation loop (Mythic rainbow)
+--   useFx.pulse(lo, hi, period)    → binding oscillating lo..hi (equipped glow)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local React = require(ReplicatedStorage:WaitForChild("Packages").React)
+local UiTheme = require(ReplicatedStorage:WaitForChild("Shared"):WaitForChild("UiTheme"))
+local FxClock = require(script.Parent.Parent.util.FxClock)
+local ItemModels = require(script.Parent.Parent.util.ItemModels)
+
+local useFx = {}
+
+function useFx.dots(ref: { current: ImageLabel? }, tile: number, speed: number?, animate: boolean?)
+	React.useEffect(function()
+		if not animate then
+			return nil
+		end
+		local sp = speed or UiTheme.DotsCfg.Speed
+		local ang = math.rad(UiTheme.DotsCfg.Angle)
+		local dir = Vector2.new(math.cos(ang), math.sin(ang))
+		local t = 0
+		return FxClock.add(function(_, dt)
+			local img = ref.current
+			if not img then
+				return
+			end
+			t = (t + dt * sp) % tile
+			img.Position = UDim2.fromOffset(-tile + dir.X * t, -tile + dir.Y * t)
+		end)
+	end, { tile, speed, animate } :: { any })
+end
+
+function useFx.spin(ref: { current: ViewportFrame? }, degPerSec: number)
+	React.useEffect(function()
+		return FxClock.add(function(_, dt)
+			local vf = ref.current
+			if vf and vf.Visible then
+				ItemModels.orbit(vf, degPerSec * dt)
+			end
+		end)
+	end, { degPerSec })
+end
+
+function useFx.rotate(ref: { current: UIGradient? }, degPerSec: number)
+	React.useEffect(function()
+		return FxClock.add(function(_, dt)
+			local g = ref.current
+			if g then
+				g.Rotation = (g.Rotation + degPerSec * dt) % 360
+			end
+		end)
+	end, { degPerSec })
+end
+
+function useFx.pulse(lo: number, hi: number, period: number)
+	local b, set = React.useBinding(lo)
+	React.useEffect(function()
+		return FxClock.add(function(now)
+			set(lo + (hi - lo) * (0.5 + 0.5 * math.sin(now * 2 * math.pi / period)))
+		end)
+	end, { lo, hi, period })
+	return b
+end
+
+return useFx

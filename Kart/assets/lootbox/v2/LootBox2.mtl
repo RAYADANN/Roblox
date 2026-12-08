@@ -1,0 +1,22 @@
+# Blender 5.1.2 MTL File: 'lootbox2.blend'
+# www.blender.org
+
+newmtl LootAtlas2Mat
+Ns 384.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.450000 0.450000 0.450000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd LootBox2_atlas.png
+
+newmtl LootPanelsMat
+Ns 384.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.450000 0.450000 0.450000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd LootBox2_atlas.png

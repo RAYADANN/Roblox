@@ -1,0 +1,72 @@
+--!nonstrict
+-- Coins (server). Daniil 04.11 15:58: the only coin mechanic in a match is a fixed reward per knockout.
+-- No coins on board, no piles, no drops/steals/magnet/richest. Killer gets Config.Coins.PerKO into the kart
+-- attribute MatchCoins (bots too); at the end of the match players' MatchCoins go to leaderstats.Coins
+-- (no saving in the prototype).
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Config = require(ReplicatedStorage:WaitForChild("Shared").ItemConfig)
+
+local Coins = {}
+Coins.Round = nil
+Coins.Attr = "MatchCoins"
+
+function Coins.Get(kart: Model): number
+	return kart:GetAttribute(Coins.Attr) or 0
+end
+
+function Coins.Reset(kart: Model)
+	kart:SetAttribute(Coins.Attr, 0)
+end
+
+function Coins.Add(kart: Model, n: number)
+	n = math.floor(n)
+	if n <= 0 then
+		return
+	end
+	kart:SetAttribute(Coins.Attr, Coins.Get(kart) + n)
+end
+
+-- knockout reward; returns the amount (HUD shows it via LastKOReward)
+function Coins.RewardKO(killer: Model): number
+	local n = Config.Coins.PerKO
+	Coins.Add(killer, n)
+	return n
+end
+
+-- end of match: MatchCoins → leaderstats.Coins (players only). Returns { [kart] = earned }
+function Coins.Payout(): { [Model]: number }
+	local paid = {}
+	for kart, e in Coins.Round.Participants do
+		local n = kart.Parent and Coins.Get(kart) or 0
+		paid[kart] = n
+		local p = e.Player
+		if p and p.Parent and n > 0 then
+			local ls = p:FindFirstChild("leaderstats")
+			local v = ls and ls:FindFirstChild("Coins")
+			if v then
+				v.Value += n
+			end
+		end
+	end
+	return paid
+end
+
+function Coins.EnsureLeaderstats(p: Player)
+	local ls = p:FindFirstChild("leaderstats") or Instance.new("Folder")
+	ls.Name = "leaderstats"
+	ls.Parent = p
+	if not ls:FindFirstChild("Coins") then
+		local v = Instance.new("IntValue")
+		v.Name = "Coins"
+		v.Parent = ls
+	end
+end
+
+Players.PlayerAdded:Connect(Coins.EnsureLeaderstats)
+for _, p in Players:GetPlayers() do
+	Coins.EnsureLeaderstats(p)
+end
+
+return Coins

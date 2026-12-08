@@ -1,0 +1,22 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.500  blend            | Read blend: "C:\Projects\Roblox\Kart\assets\cases\v2\cases_v2.blend"
+<string>:21: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:46: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:208: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:40.609  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\renders\DemonicCase.png'
+00:42.078  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\renders\DemonicCase_open.png'
+00:43.359  render           | Saved: 'C:\Projects\Roblox\Kart\assets\cases\v2\renders\DemonicCase_back.png'
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\Kart\\assets\\cases\\v2\\DemonicCase.fbx'
+export finished in 0.0403 sec.
+Info: File exported successfully
+Info: Saved copy as "DemonicCase.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+Writing to C:\Projects\Roblox\Kart\assets\cases\v2\DemonicCase.obj
+OBJ export of 'DemonicCase.obj' took 14.04 ms
+
+Blender quit
