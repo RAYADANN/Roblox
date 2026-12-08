@@ -1,0 +1,993 @@
+{
+ "Helmet_Rookie": {
+  "meta": {
+   "Id": "Helmet_Rookie",
+   "Name": "Rookie Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Common",
+   "Set": "Rookie"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Rookie": {
+    "tris": 432,
+    "center_rbx": [
+     -0.0,
+     -0.355,
+     0.053
+    ],
+    "size_rbx": [
+     1.3787,
+     1.038,
+     1.454
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Pine": {
+  "meta": {
+   "Id": "Helmet_Pine",
+   "Name": "Pine Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Common",
+   "Set": "Pine"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Pine": {
+    "tris": 468,
+    "center_rbx": [
+     -0.0,
+     -0.355,
+     -0.0502
+    ],
+    "size_rbx": [
+     1.3787,
+     1.038,
+     1.6605
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Glacier": {
+  "meta": {
+   "Id": "Helmet_Glacier",
+   "Name": "Glacier Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Uncommon",
+   "Set": "Glacier"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Glacier": {
+    "tris": 160,
+    "center_rbx": [
+     -0.0,
+     -0.3524,
+     0.053
+    ],
+    "size_rbx": [
+     1.3315,
+     1.0328,
+     1.454
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Thunder": {
+  "meta": {
+   "Id": "Helmet_Thunder",
+   "Name": "Thunder Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Rare",
+   "Set": "Thunder"
+  },
+  "neon": "#FFE14A",
+  "parts": {
+   "Helmet_Thunder": {
+    "tris": 480,
+    "center_rbx": [
+     -0.0,
+     -0.3206,
+     0.0418
+    ],
+    "size_rbx": [
+     1.4,
+     1.1115,
+     1.5129
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Thunder_Neon": {
+    "tris": 88,
+    "center_rbx": [
+     -0.0,
+     -0.2208,
+     0.0187
+    ],
+    "size_rbx": [
+     1.439,
+     0.2644,
+     0.7266
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Phoenix": {
+  "meta": {
+   "Id": "Helmet_Phoenix",
+   "Name": "Phoenix Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Epic",
+   "Set": "Phoenix"
+  },
+  "neon": "#FF9A1F",
+  "parts": {
+   "Helmet_Phoenix": {
+    "tris": 532,
+    "center_rbx": [
+     -0.0,
+     -0.1975,
+     0.063
+    ],
+    "size_rbx": [
+     1.3787,
+     1.3529,
+     1.474
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Phoenix_Neon": {
+    "tris": 120,
+    "center_rbx": [
+     -0.0,
+     -0.2903,
+     -0.0545
+    ],
+    "size_rbx": [
+     1.4418,
+     0.5613,
+     0.8295
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Comet": {
+  "meta": {
+   "Id": "Helmet_Comet",
+   "Name": "Comet Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Legendary",
+   "Set": "Comet"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Helmet_Comet": {
+    "tris": 448,
+    "center_rbx": [
+     -0.0,
+     -0.355,
+     0.053
+    ],
+    "size_rbx": [
+     1.3938,
+     1.038,
+     1.454
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Comet_Neon": {
+    "tris": 268,
+    "center_rbx": [
+     -0.0,
+     -0.2836,
+     0.0586
+    ],
+    "size_rbx": [
+     1.4378,
+     0.9528,
+     1.5027
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Goggles_Rookie": {
+  "meta": {
+   "Id": "Goggles_Rookie",
+   "Name": "Rookie Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Common",
+   "Set": "Rookie"
+  },
+  "neon": null,
+  "parts": {
+   "Goggles_Rookie": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.0742,
+     0.5041
+    ],
+    "size_rbx": [
+     1.3077,
+     0.3896,
+     1.4663
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Pine": {
+  "meta": {
+   "Id": "Goggles_Pine",
+   "Name": "Pine Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Common",
+   "Set": "Pine"
+  },
+  "neon": null,
+  "parts": {
+   "Goggles_Pine": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.0742,
+     0.5041
+    ],
+    "size_rbx": [
+     1.3077,
+     0.3896,
+     1.4663
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Sunset": {
+  "meta": {
+   "Id": "Goggles_Sunset",
+   "Name": "Sunset Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Uncommon",
+   "Set": "Sunset"
+  },
+  "neon": null,
+  "parts": {
+   "Goggles_Sunset": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.0733,
+     0.5141
+    ],
+    "size_rbx": [
+     1.3104,
+     0.3715,
+     1.4463
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Aurora": {
+  "meta": {
+   "Id": "Goggles_Aurora",
+   "Name": "Aurora Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Rare",
+   "Set": "Aurora"
+  },
+  "neon": "#5CFFC8",
+  "parts": {
+   "Goggles_Aurora": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.0738,
+     0.4791
+    ],
+    "size_rbx": [
+     1.3096,
+     0.4305,
+     1.5163
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Goggles_Aurora_Neon": {
+    "tris": 68,
+    "center_rbx": [
+     -0.0,
+     0.289,
+     -0.17
+    ],
+    "size_rbx": [
+     0.8043,
+     0.02,
+     0.137
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Phoenix": {
+  "meta": {
+   "Id": "Goggles_Phoenix",
+   "Name": "Phoenix Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Epic",
+   "Set": "Phoenix"
+  },
+  "neon": "#FF9A1F",
+  "parts": {
+   "Goggles_Phoenix": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.0729,
+     0.4781
+    ],
+    "size_rbx": [
+     1.3116,
+     0.4421,
+     1.5182
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Goggles_Phoenix_Neon": {
+    "tris": 40,
+    "center_rbx": [
+     -0.0,
+     0.1421,
+     -0.0389
+    ],
+    "size_rbx": [
+     1.2213,
+     0.2463,
+     0.1135
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Comet": {
+  "meta": {
+   "Id": "Goggles_Comet",
+   "Name": "Comet Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Legendary",
+   "Set": "Comet"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Goggles_Comet": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.0726,
+     0.4631
+    ],
+    "size_rbx": [
+     1.3124,
+     0.5028,
+     1.5483
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Goggles_Comet_Neon": {
+    "tris": 336,
+    "center_rbx": [
+     -0.0,
+     0.0725,
+     -0.1044
+    ],
+    "size_rbx": [
+     1.2971,
+     0.563,
+     0.3197
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Backpack_Rookie": {
+  "meta": {
+   "Id": "Backpack_Rookie",
+   "Name": "Rookie Pack",
+   "Cat": "Backpacks",
+   "Rarity": "Common",
+   "Set": "Rookie"
+  },
+  "neon": null,
+  "parts": {
+   "Backpack_Rookie": {
+    "tris": 512,
+    "center_rbx": [
+     -0.0,
+     0.182,
+     -0.2545
+    ],
+    "size_rbx": [
+     1.4694,
+     2.06,
+     1.745
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Backpack_Glacier": {
+  "meta": {
+   "Id": "Backpack_Glacier",
+   "Name": "Glacier Pack",
+   "Cat": "Backpacks",
+   "Rarity": "Uncommon",
+   "Set": "Glacier"
+  },
+  "neon": null,
+  "parts": {
+   "Backpack_Glacier": {
+    "tris": 512,
+    "center_rbx": [
+     -0.0,
+     0.182,
+     -0.2545
+    ],
+    "size_rbx": [
+     1.4694,
+     2.06,
+     1.745
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Backpack_Thunder": {
+  "meta": {
+   "Id": "Backpack_Thunder",
+   "Name": "Thunder Pack",
+   "Cat": "Backpacks",
+   "Rarity": "Rare",
+   "Set": "Thunder"
+  },
+  "neon": "#FFE14A",
+  "parts": {
+   "Backpack_Thunder": {
+    "tris": 512,
+    "center_rbx": [
+     -0.0,
+     0.182,
+     -0.2545
+    ],
+    "size_rbx": [
+     1.4694,
+     2.06,
+     1.745
+    ],
+    "att": "BodyBackAttachment"
+   },
+   "Backpack_Thunder_Neon": {
+    "tris": 24,
+    "center_rbx": [
+     -0.0,
+     -0.198,
+     0.658
+    ],
+    "size_rbx": [
+     0.32,
+     0.58,
+     0.02
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Backpack_Phoenix": {
+  "meta": {
+   "Id": "Backpack_Phoenix",
+   "Name": "Phoenix Wings",
+   "Cat": "Backpacks",
+   "Rarity": "Epic",
+   "Set": "Phoenix"
+  },
+  "neon": "#FF9A1F",
+  "parts": {
+   "Backpack_Phoenix": {
+    "tris": 584,
+    "center_rbx": [
+     -0.0,
+     0.182,
+     -0.2532
+    ],
+    "size_rbx": [
+     3.1,
+     2.06,
+     1.7475
+    ],
+    "att": "BodyBackAttachment"
+   },
+   "Backpack_Phoenix_Neon": {
+    "tris": 40,
+    "center_rbx": [
+     -0.0,
+     0.9041,
+     0.4883
+    ],
+    "size_rbx": [
+     2.9224,
+     0.7005,
+     0.3106
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Mitts_Rookie": {
+  "meta": {
+   "Id": "Mitts_Rookie",
+   "Name": "Rookie Mitts",
+   "Cat": "Gloves",
+   "Rarity": "Common",
+   "Set": "Rookie"
+  },
+  "neon": null,
+  "parts": {
+   "Mitts_Rookie_L": {
+    "tris": 336,
+    "center_rbx": [
+     0.18,
+     0.148,
+     0.0
+    ],
+    "size_rbx": [
+     1.74,
+     0.88,
+     1.46
+    ],
+    "att": "LeftGripAttachment"
+   },
+   "Mitts_Rookie_R": {
+    "tris": 336,
+    "center_rbx": [
+     -0.18,
+     0.148,
+     0.0
+    ],
+    "size_rbx": [
+     1.74,
+     0.88,
+     1.46
+    ],
+    "att": "RightGripAttachment"
+   }
+  }
+ },
+ "Mitts_Sunset": {
+  "meta": {
+   "Id": "Mitts_Sunset",
+   "Name": "Sunset Mitts",
+   "Cat": "Gloves",
+   "Rarity": "Uncommon",
+   "Set": "Sunset"
+  },
+  "neon": null,
+  "parts": {
+   "Mitts_Sunset_L": {
+    "tris": 336,
+    "center_rbx": [
+     0.18,
+     0.148,
+     0.0
+    ],
+    "size_rbx": [
+     1.74,
+     0.88,
+     1.46
+    ],
+    "att": "LeftGripAttachment"
+   },
+   "Mitts_Sunset_R": {
+    "tris": 336,
+    "center_rbx": [
+     -0.18,
+     0.148,
+     0.0
+    ],
+    "size_rbx": [
+     1.74,
+     0.88,
+     1.46
+    ],
+    "att": "RightGripAttachment"
+   }
+  }
+ },
+ "Mitts_Comet": {
+  "meta": {
+   "Id": "Mitts_Comet",
+   "Name": "Comet Mitts",
+   "Cat": "Gloves",
+   "Rarity": "Legendary",
+   "Set": "Comet"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Mitts_Comet_L": {
+    "tris": 336,
+    "center_rbx": [
+     0.18,
+     0.148,
+     0.0
+    ],
+    "size_rbx": [
+     1.74,
+     0.88,
+     1.46
+    ],
+    "att": "LeftGripAttachment"
+   },
+   "Mitts_Comet_L_Neon": {
+    "tris": 128,
+    "center_rbx": [
+     -0.0,
+     0.438,
+     0.0
+    ],
+    "size_rbx": [
+     1.44,
+     0.06,
+     1.52
+    ],
+    "att": "LeftGripAttachment"
+   },
+   "Mitts_Comet_R": {
+    "tris": 336,
+    "center_rbx": [
+     -0.18,
+     0.148,
+     0.0
+    ],
+    "size_rbx": [
+     1.74,
+     0.88,
+     1.46
+    ],
+    "att": "RightGripAttachment"
+   },
+   "Mitts_Comet_R_Neon": {
+    "tris": 128,
+    "center_rbx": [
+     -0.0,
+     0.438,
+     0.0
+    ],
+    "size_rbx": [
+     1.44,
+     0.06,
+     1.52
+    ],
+    "att": "RightGripAttachment"
+   }
+  }
+ },
+ "Buff_Pine": {
+  "meta": {
+   "Id": "Buff_Pine",
+   "Name": "Pine Buff",
+   "Cat": "Neck",
+   "Rarity": "Common",
+   "Set": "Pine"
+  },
+  "neon": null,
+  "parts": {
+   "Buff_Pine": {
+    "tris": 360,
+    "center_rbx": [
+     -0.0,
+     0.261,
+     0.0
+    ],
+    "size_rbx": [
+     1.4222,
+     0.58,
+     1.4169
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Buff_Glacier": {
+  "meta": {
+   "Id": "Buff_Glacier",
+   "Name": "Glacier Buff",
+   "Cat": "Neck",
+   "Rarity": "Uncommon",
+   "Set": "Glacier"
+  },
+  "neon": null,
+  "parts": {
+   "Buff_Glacier": {
+    "tris": 360,
+    "center_rbx": [
+     -0.0,
+     0.261,
+     0.0
+    ],
+    "size_rbx": [
+     1.4222,
+     0.58,
+     1.4169
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Scarf_Aurora": {
+  "meta": {
+   "Id": "Scarf_Aurora",
+   "Name": "Aurora Scarf",
+   "Cat": "Neck",
+   "Rarity": "Rare",
+   "Set": "Aurora"
+  },
+  "neon": "#5CFFC8",
+  "parts": {
+   "Scarf_Aurora": {
+    "tris": 424,
+    "center_rbx": [
+     -0.0222,
+     -0.3306,
+     0.2358
+    ],
+    "size_rbx": [
+     1.4665,
+     1.7632,
+     1.8885
+    ],
+    "att": "NeckAttachment"
+   },
+   "Scarf_Aurora_Neon": {
+    "tris": 144,
+    "center_rbx": [
+     -0.0,
+     0.1035,
+     0.0
+    ],
+    "size_rbx": [
+     1.4181,
+     0.075,
+     1.44
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "BoardParts": {
+  "Deck_Rookie_Stripes": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1777,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3485,
+    5.4
+   ]
+  },
+  "Deck_Rookie_Camo": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1777,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3485,
+    5.4
+   ]
+  },
+  "Deck_Rookie_Flames": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1777,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3485,
+    5.4
+   ]
+  },
+  "Deck_Rookie_Checker": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1777,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3485,
+    5.4
+   ]
+  },
+  "Deck_Rookie_Galaxy": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1777,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3485,
+    5.4
+   ]
+  },
+  "Deck_Rookie_Retro": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1777,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3485,
+    5.4
+   ]
+  },
+  "Deck_Pine_Stripes": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.2075,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4091,
+    5.4
+   ]
+  },
+  "Deck_Pine_Camo": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.2075,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4091,
+    5.4
+   ]
+  },
+  "Deck_Pine_Flames": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.2075,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4091,
+    5.4
+   ]
+  },
+  "Deck_Pine_Checker": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.2075,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4091,
+    5.4
+   ]
+  },
+  "Deck_Pine_Galaxy": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.2075,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4091,
+    5.4
+   ]
+  },
+  "Deck_Pine_Retro": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.2075,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4091,
+    5.4
+   ]
+  },
+  "Binding_Classic": {
+   "tris": 620,
+   "center_rbx": [
+    0.025,
+    0.3383,
+    0.0323
+   ],
+   "size_rbx": [
+    1.1516,
+    0.4781,
+    2.4984
+   ]
+  },
+  "Binding_Pro": {
+   "tris": 620,
+   "center_rbx": [
+    0.0286,
+    0.3582,
+    0.0323
+   ],
+   "size_rbx": [
+    1.1587,
+    0.5179,
+    2.4984
+   ]
+  },
+  "Binding_Carbon": {
+   "tris": 760,
+   "center_rbx": [
+    0.0286,
+    0.3926,
+    0.0323
+   ],
+   "size_rbx": [
+    1.1587,
+    0.5866,
+    2.4984
+   ]
+  },
+  "Binding_Neon": {
+   "tris": 688,
+   "center_rbx": [
+    0.0286,
+    0.3926,
+    0.0323
+   ],
+   "size_rbx": [
+    1.1587,
+    0.5866,
+    2.4984
+   ]
+  },
+  "Binding_Neon_Neon": {
+   "tris": 152,
+   "center_rbx": [
+    0.0703,
+    0.3228,
+    0.0269
+   ],
+   "size_rbx": [
+    0.997,
+    0.307,
+    2.4489
+   ]
+  }
+ }
+}

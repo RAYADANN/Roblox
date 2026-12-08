@@ -1,0 +1,1110 @@
+{
+ "Helmet_Rookie": {
+  "meta": {
+   "Id": "Helmet_Rookie",
+   "Name": "Rookie Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Common",
+   "Set": "Rookie"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Rookie": {
+    "tris": 432,
+    "center_rbx": [
+     -0.0,
+     -0.402,
+     0.0055
+    ],
+    "size_rbx": [
+     1.362,
+     1.0564,
+     1.4133
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Pine": {
+  "meta": {
+   "Id": "Helmet_Pine",
+   "Name": "Pine Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Common",
+   "Set": "Pine"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Pine": {
+    "tris": 468,
+    "center_rbx": [
+     -0.0,
+     -0.402,
+     -0.1049
+    ],
+    "size_rbx": [
+     1.362,
+     1.0564,
+     1.6341
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Glacier": {
+  "meta": {
+   "Id": "Helmet_Glacier",
+   "Name": "Glacier Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Uncommon",
+   "Set": "Glacier"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Glacier": {
+    "tris": 160,
+    "center_rbx": [
+     -0.0,
+     -0.3994,
+     0.0055
+    ],
+    "size_rbx": [
+     1.3153,
+     1.0511,
+     1.4133
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Thunder": {
+  "meta": {
+   "Id": "Helmet_Thunder",
+   "Name": "Thunder Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Rare",
+   "Set": "Thunder"
+  },
+  "neon": "#FFE14A",
+  "parts": {
+   "Helmet_Thunder": {
+    "tris": 480,
+    "center_rbx": [
+     -0.0,
+     -0.3662,
+     -0.0002
+    ],
+    "size_rbx": [
+     1.383,
+     1.1328,
+     1.468
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Thunder_Neon": {
+    "tris": 88,
+    "center_rbx": [
+     -0.0,
+     -0.1628,
+     -0.0075
+    ],
+    "size_rbx": [
+     1.4326,
+     0.2416,
+     0.7039
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Phoenix": {
+  "meta": {
+   "Id": "Helmet_Phoenix",
+   "Name": "Phoenix Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Epic",
+   "Set": "Phoenix"
+  },
+  "neon": "#FF9A1F",
+  "parts": {
+   "Helmet_Phoenix": {
+    "tris": 532,
+    "center_rbx": [
+     -0.0,
+     -0.2344,
+     0.0623
+    ],
+    "size_rbx": [
+     1.362,
+     1.3914,
+     1.5268
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Phoenix_Neon": {
+    "tris": 120,
+    "center_rbx": [
+     -0.0,
+     -0.3011,
+     -0.0791
+    ],
+    "size_rbx": [
+     1.4277,
+     0.6366,
+     0.7982
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Comet": {
+  "meta": {
+   "Id": "Helmet_Comet",
+   "Name": "Comet Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Legendary",
+   "Set": "Comet"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Helmet_Comet": {
+    "tris": 448,
+    "center_rbx": [
+     -0.0,
+     -0.402,
+     0.0055
+    ],
+    "size_rbx": [
+     1.4245,
+     1.0564,
+     1.4133
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Comet_Neon": {
+    "tris": 268,
+    "center_rbx": [
+     -0.0054,
+     -0.3291,
+     0.012
+    ],
+    "size_rbx": [
+     1.4338,
+     0.9701,
+     1.4623
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Goggles_Rookie": {
+  "meta": {
+   "Id": "Goggles_Rookie",
+   "Name": "Rookie Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Common",
+   "Set": "Rookie"
+  },
+  "neon": null,
+  "parts": {
+   "Goggles_Rookie": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.2445,
+     0.5616
+    ],
+    "size_rbx": [
+     1.3541,
+     0.3965,
+     1.4307
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Pine": {
+  "meta": {
+   "Id": "Goggles_Pine",
+   "Name": "Pine Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Common",
+   "Set": "Pine"
+  },
+  "neon": null,
+  "parts": {
+   "Goggles_Pine": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.2445,
+     0.5616
+    ],
+    "size_rbx": [
+     1.3541,
+     0.3965,
+     1.4307
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Sunset": {
+  "meta": {
+   "Id": "Goggles_Sunset",
+   "Name": "Sunset Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Uncommon",
+   "Set": "Sunset"
+  },
+  "neon": null,
+  "parts": {
+   "Goggles_Sunset": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.2435,
+     0.5719
+    ],
+    "size_rbx": [
+     1.3546,
+     0.3781,
+     1.4101
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Aurora": {
+  "meta": {
+   "Id": "Goggles_Aurora",
+   "Name": "Aurora Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Rare",
+   "Set": "Aurora"
+  },
+  "neon": "#5CFFC8",
+  "parts": {
+   "Goggles_Aurora": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.244,
+     0.5358
+    ],
+    "size_rbx": [
+     1.3546,
+     0.4381,
+     1.4824
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Goggles_Aurora_Neon": {
+    "tris": 68,
+    "center_rbx": [
+     -0.0,
+     0.4631,
+     -0.0856
+    ],
+    "size_rbx": [
+     0.8351,
+     0.0204,
+     0.156
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Phoenix": {
+  "meta": {
+   "Id": "Goggles_Phoenix",
+   "Name": "Phoenix Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Epic",
+   "Set": "Phoenix"
+  },
+  "neon": "#FF9A1F",
+  "parts": {
+   "Goggles_Phoenix": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.2432,
+     0.5348
+    ],
+    "size_rbx": [
+     1.3542,
+     0.45,
+     1.4844
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Goggles_Phoenix_Neon": {
+    "tris": 40,
+    "center_rbx": [
+     -0.0,
+     0.3136,
+     0.0722
+    ],
+    "size_rbx": [
+     1.2468,
+     0.2507,
+     0.1277
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Goggles_Comet": {
+  "meta": {
+   "Id": "Goggles_Comet",
+   "Name": "Comet Goggles",
+   "Cat": "Goggles",
+   "Rarity": "Legendary",
+   "Set": "Comet"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Goggles_Comet": {
+    "tris": 620,
+    "center_rbx": [
+     -0.0,
+     0.2428,
+     0.5193
+    ],
+    "size_rbx": [
+     1.3524,
+     0.5117,
+     1.5154
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Goggles_Comet_Neon": {
+    "tris": 336,
+    "center_rbx": [
+     -0.0,
+     0.2427,
+     -0.0055
+    ],
+    "size_rbx": [
+     1.318,
+     0.573,
+     0.3692
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Buff_Pine": {
+  "meta": {
+   "Id": "Buff_Pine",
+   "Name": "Pine Buff",
+   "Cat": "Neck",
+   "Rarity": "Common",
+   "Set": "Pine"
+  },
+  "neon": null,
+  "parts": {
+   "Buff_Pine": {
+    "tris": 360,
+    "center_rbx": [
+     -0.0,
+     0.18,
+     0.0
+    ],
+    "size_rbx": [
+     1.4638,
+     0.4146,
+     1.4112
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Buff_Glacier": {
+  "meta": {
+   "Id": "Buff_Glacier",
+   "Name": "Glacier Buff",
+   "Cat": "Neck",
+   "Rarity": "Uncommon",
+   "Set": "Glacier"
+  },
+  "neon": null,
+  "parts": {
+   "Buff_Glacier": {
+    "tris": 360,
+    "center_rbx": [
+     -0.0,
+     0.18,
+     0.0
+    ],
+    "size_rbx": [
+     1.4638,
+     0.4146,
+     1.4112
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Scarf_Aurora": {
+  "meta": {
+   "Id": "Scarf_Aurora",
+   "Name": "Aurora Scarf",
+   "Cat": "Neck",
+   "Rarity": "Rare",
+   "Set": "Aurora"
+  },
+  "neon": "#5CFFC8",
+  "parts": {
+   "Scarf_Aurora": {
+    "tris": 424,
+    "center_rbx": [
+     -0.0228,
+     -0.3775,
+     0.2349
+    ],
+    "size_rbx": [
+     1.5094,
+     1.5295,
+     1.881
+    ],
+    "att": "NeckAttachment"
+   },
+   "Scarf_Aurora_Neon": {
+    "tris": 144,
+    "center_rbx": [
+     -0.0,
+     0.0669,
+     0.0
+    ],
+    "size_rbx": [
+     1.4596,
+     0.066,
+     1.4343
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Helmet_Horns": {
+  "meta": {
+   "Id": "Helmet_Horns",
+   "Name": "Demon Horns",
+   "Cat": "Helmets",
+   "Rarity": "Epic"
+  },
+  "neon": "#FF3B5C",
+  "parts": {
+   "Helmet_Horns": {
+    "tris": 556,
+    "center_rbx": [
+     -0.0,
+     -0.1501,
+     0.0055
+    ],
+    "size_rbx": [
+     1.8157,
+     1.5601,
+     1.4133
+    ],
+    "att": "HatAttachment"
+   },
+   "Helmet_Horns_Neon": {
+    "tris": 240,
+    "center_rbx": [
+     -0.0,
+     0.0498,
+     -0.1974
+    ],
+    "size_rbx": [
+     1.4858,
+     0.0529,
+     0.3534
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Crown_Frost": {
+  "meta": {
+   "Id": "Crown_Frost",
+   "Name": "Frost Crown",
+   "Cat": "Helmets",
+   "Rarity": "Legendary"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Crown_Frost": {
+    "tris": 496,
+    "center_rbx": [
+     -0.0,
+     0.1211,
+     -0.0002
+    ],
+    "size_rbx": [
+     1.4804,
+     0.6412,
+     1.4807
+    ],
+    "att": "HatAttachment"
+   },
+   "Crown_Frost_Neon": {
+    "tris": 56,
+    "center_rbx": [
+     -0.0,
+     -0.1079,
+     0.0
+    ],
+    "size_rbx": [
+     1.5378,
+     0.1018,
+     1.5378
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Beanie_Cat": {
+  "meta": {
+   "Id": "Beanie_Cat",
+   "Name": "Kitty Beanie",
+   "Cat": "Helmets",
+   "Rarity": "Uncommon"
+  },
+  "neon": null,
+  "parts": {
+   "Beanie_Cat": {
+    "tris": 592,
+    "center_rbx": [
+     -0.0,
+     -0.0349,
+     0.0
+    ],
+    "size_rbx": [
+     1.3727,
+     0.6956,
+     1.3727
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Beanie_Bunny": {
+  "meta": {
+   "Id": "Beanie_Bunny",
+   "Name": "Bunny Beanie",
+   "Cat": "Helmets",
+   "Rarity": "Common"
+  },
+  "neon": null,
+  "parts": {
+   "Beanie_Bunny": {
+    "tris": 776,
+    "center_rbx": [
+     -0.0,
+     0.2381,
+     0.0
+    ],
+    "size_rbx": [
+     1.3727,
+     1.2416,
+     1.3727
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Helmet_Shark": {
+  "meta": {
+   "Id": "Helmet_Shark",
+   "Name": "Shark Helmet",
+   "Cat": "Helmets",
+   "Rarity": "Rare"
+  },
+  "neon": null,
+  "parts": {
+   "Helmet_Shark": {
+    "tris": 616,
+    "center_rbx": [
+     -0.0,
+     -0.1679,
+     -0.0019
+    ],
+    "size_rbx": [
+     1.362,
+     1.5245,
+     1.4281
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Halo_Gold": {
+  "meta": {
+   "Id": "Halo_Gold",
+   "Name": "Golden Halo",
+   "Cat": "Helmets",
+   "Rarity": "Legendary"
+  },
+  "neon": "#FFE14A",
+  "parts": {
+   "Halo_Gold": {
+    "tris": 384,
+    "center_rbx": [
+     -0.0,
+     0.4519,
+     0.0
+    ],
+    "size_rbx": [
+     0.9805,
+     0.0712,
+     0.9805
+    ],
+    "att": "HatAttachment"
+   },
+   "Halo_Gold_Neon": {
+    "tris": 192,
+    "center_rbx": [
+     -0.0,
+     0.4519,
+     0.0
+    ],
+    "size_rbx": [
+     1.0115,
+     0.0509,
+     1.0115
+    ],
+    "att": "HatAttachment"
+   }
+  }
+ },
+ "Visor_Cyber": {
+  "meta": {
+   "Id": "Visor_Cyber",
+   "Name": "Cyber Visor",
+   "Cat": "Goggles",
+   "Rarity": "Epic"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Visor_Cyber": {
+    "tris": 312,
+    "center_rbx": [
+     -0.0,
+     0.2544,
+     0.5842
+    ],
+    "size_rbx": [
+     1.4872,
+     0.2951,
+     1.4243
+    ],
+    "att": "FaceFrontAttachment"
+   },
+   "Visor_Cyber_Neon": {
+    "tris": 196,
+    "center_rbx": [
+     -0.0,
+     0.29,
+     0.2529
+    ],
+    "size_rbx": [
+     1.4973,
+     0.1975,
+     0.8081
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Mask_Fox": {
+  "meta": {
+   "Id": "Mask_Fox",
+   "Name": "Kitsune Mask",
+   "Cat": "Goggles",
+   "Rarity": "Rare"
+  },
+  "neon": null,
+  "parts": {
+   "Mask_Fox": {
+    "tris": 346,
+    "center_rbx": [
+     -0.0,
+     0.3409,
+     0.4732
+    ],
+    "size_rbx": [
+     1.3682,
+     1.262,
+     1.6256
+    ],
+    "att": "FaceFrontAttachment"
+   }
+  }
+ },
+ "Wings_Ice": {
+  "meta": {
+   "Id": "Wings_Ice",
+   "Name": "Ice Wings",
+   "Cat": "Backpacks",
+   "Rarity": "Epic"
+  },
+  "neon": "#5CF2FF",
+  "parts": {
+   "Wings_Ice": {
+    "tris": 274,
+    "center_rbx": [
+     -0.0,
+     1.0787,
+     -0.2041
+    ],
+    "size_rbx": [
+     3.8849,
+     2.3231,
+     1.8368
+    ],
+    "att": "BodyBackAttachment"
+   },
+   "Wings_Ice_Neon": {
+    "tris": 80,
+    "center_rbx": [
+     -0.0,
+     1.4321,
+     0.4825
+    ],
+    "size_rbx": [
+     3.8973,
+     1.6346,
+     0.4722
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Jetpack": {
+  "meta": {
+   "Id": "Jetpack",
+   "Name": "Jetpack",
+   "Cat": "Backpacks",
+   "Rarity": "Legendary"
+  },
+  "neon": "#FF8A1F",
+  "parts": {
+   "Jetpack": {
+    "tris": 532,
+    "center_rbx": [
+     -0.0,
+     0.1998,
+     -0.2634
+    ],
+    "size_rbx": [
+     1.1116,
+     1.8845,
+     1.7181
+    ],
+    "att": "BodyBackAttachment"
+   },
+   "Jetpack_Neon": {
+    "tris": 72,
+    "center_rbx": [
+     -0.0,
+     -0.6671,
+     0.3566
+    ],
+    "size_rbx": [
+     0.872,
+     0.0377,
+     0.259
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Backpack_Rocket": {
+  "meta": {
+   "Id": "Backpack_Rocket",
+   "Name": "Mini Rocket",
+   "Cat": "Backpacks",
+   "Rarity": "Rare"
+  },
+  "neon": "#FFB23D",
+  "parts": {
+   "Backpack_Rocket": {
+    "tris": 448,
+    "center_rbx": [
+     -0.0,
+     0.2186,
+     -0.0543
+    ],
+    "size_rbx": [
+     1.0953,
+     1.8468,
+     2.1365
+    ],
+    "att": "BodyBackAttachment"
+   },
+   "Backpack_Rocket_Neon": {
+    "tris": 36,
+    "center_rbx": [
+     -0.0,
+     -0.6624,
+     0.4163
+    ],
+    "size_rbx": [
+     0.3132,
+     0.0283,
+     0.3187
+    ],
+    "att": "BodyBackAttachment"
+   }
+  }
+ },
+ "Scarf_Hero": {
+  "meta": {
+   "Id": "Scarf_Hero",
+   "Name": "Hero Scarf",
+   "Cat": "Neck",
+   "Rarity": "Uncommon"
+  },
+  "neon": null,
+  "parts": {
+   "Scarf_Hero": {
+    "tris": 508,
+    "center_rbx": [
+     -0.0226,
+     -0.0297,
+     1.0608
+    ],
+    "size_rbx": [
+     1.5089,
+     0.5324,
+     3.5328
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Scarf_Candy": {
+  "meta": {
+   "Id": "Scarf_Candy",
+   "Name": "Candy Scarf",
+   "Cat": "Neck",
+   "Rarity": "Common"
+  },
+  "neon": null,
+  "parts": {
+   "Scarf_Candy": {
+    "tris": 508,
+    "center_rbx": [
+     -0.0226,
+     -0.0297,
+     1.0608
+    ],
+    "size_rbx": [
+     1.5089,
+     0.5324,
+     3.5328
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "Cape_Royal": {
+  "meta": {
+   "Id": "Cape_Royal",
+   "Name": "Royal Cape",
+   "Cat": "Neck",
+   "Rarity": "Epic"
+  },
+  "neon": "#FFC23D",
+  "parts": {
+   "Cape_Royal": {
+    "tris": 928,
+    "center_rbx": [
+     0.0036,
+     -1.0753,
+     0.2589
+    ],
+    "size_rbx": [
+     2.4773,
+     2.2195,
+     1.6134
+    ],
+    "att": "NeckAttachment"
+   },
+   "Cape_Royal_Neon": {
+    "tris": 172,
+    "center_rbx": [
+     0.0024,
+     -2.072,
+     0.996
+    ],
+    "size_rbx": [
+     2.4749,
+     0.0377,
+     0.1391
+    ],
+    "att": "NeckAttachment"
+   }
+  }
+ },
+ "BoardParts3": {
+  "Deck_Glacier_Tiger": {
+   "tris": 428,
+   "center_rbx": [
+    -0.0,
+    0.1877,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3685,
+    5.4
+   ]
+  },
+  "Deck_Glacier_Pixel": {
+   "tris": 428,
+   "center_rbx": [
+    -0.0,
+    0.1877,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3685,
+    5.4
+   ]
+  },
+  "Deck_Sunset_Synthwave": {
+   "tris": 604,
+   "center_rbx": [
+    -0.0,
+    0.2077,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4086,
+    5.4
+   ]
+  },
+  "Deck_Sunset_Splash": {
+   "tris": 604,
+   "center_rbx": [
+    -0.0,
+    0.2077,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4086,
+    5.4
+   ]
+  },
+  "Deck_Thunder_Tiger": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1878,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3685,
+    5.4
+   ]
+  },
+  "Deck_Thunder_Synthwave": {
+   "tris": 572,
+   "center_rbx": [
+    -0.0,
+    0.1878,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.3685,
+    5.4
+   ]
+  },
+  "Deck_Aurora_Splash": {
+   "tris": 604,
+   "center_rbx": [
+    -0.0,
+    0.2176,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4288,
+    5.4
+   ]
+  },
+  "Deck_Aurora_Pixel": {
+   "tris": 604,
+   "center_rbx": [
+    -0.0,
+    0.2176,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4288,
+    5.4
+   ]
+  },
+  "Deck_Phoenix_Tiger": {
+   "tris": 604,
+   "center_rbx": [
+    -0.0,
+    0.2276,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4489,
+    5.4
+   ]
+  },
+  "Deck_Phoenix_Splash": {
+   "tris": 604,
+   "center_rbx": [
+    -0.0,
+    0.2276,
+    0.0
+   ],
+   "size_rbx": [
+    1.3,
+    0.4489,
+    5.4
+   ]
+  },
+  "Deck_Comet_Synthwave": {
+   "tris": 668,
+   "center_rbx": [
+    -0.0,
+    0.2363,
+    0.0
+   ],
+   "size_rbx": [
+    1.72,
+    0.4714,
+    5.4
+   ]
+  },
+  "Deck_Comet_Pixel": {
+   "tris": 668,
+   "center_rbx": [
+    -0.0,
+    0.2363,
+    0.0
+   ],
+   "size_rbx": [
+    1.72,
+    0.4714,
+    5.4
+   ]
+  }
+ }
+}

@@ -1,0 +1,296 @@
+builder-v2 ОСТАНОВЛЕН lead 13:15 (мск): переход на Terrain по решению Daniil; возможны частичные правки визуала, снимок ServerStorage._Snapshots/builder-v2_before
+audio-debug 13:27–13:45 (мск) В РАБОТЕ (Play ≤30 с x2, звук)
+audio-debug 13:27–13:36 (мск) ГОТОВО
+3d-import 13:40–13:50 (мск) В РАБОТЕ (Play ≤30 с, доски)
+3d-import 13:40–13:44 (мск) ГОТОВО
+coder-tricks-v5 13:45–14:03 (мск) ГОТОВО
+terrain-c 14:02–15:30 (мск) В РАБОТЕ (снимок, Terrain WriteVoxels, Parts, 1 Play ≤30 с)
+terrain-c2 14:19–15:49 (мск) В РАБОТЕ: дописать Terrain C (агент terrain-c остановлен)
+terrain-c2 14:19–15:30 (мск) ГОТОВО: Terrain C + Parts, трамплины выше, стенки R≥24; Place не сохранён
+3d-gear 14:56–15:00 (мск) В РАБОТЕ (чтение R15 манекена, без Play)
+3d-gear 14:56–14:58 (мск) ГОТОВО (чтение R15, временный риг удалён)
+coder-ride-v6 15:01–15:20 (мск) В РАБОТЕ (Edit-проверка модулей, 1–2 Play ≤30 с)
+coder-ride-v6 15:01–15:12 (мск) ГОТОВО (1 Play, RideDevAutoStart вернул в nil, временные объекты удалены)
+coder-replay 15:07–15:20 (мск) В РАБОТЕ (1 Play ≤30 с, Replay)
+coder-replay 15:07–15:24 (мск) ГОТОВО (2 Play, RideDevAutoStart вернул в nil)
+coder-systems-v3 15:10–15:25 (мск) В РАБОТЕ (1–2 Play ≤30 с, итоги/уровни/кастом)
+3d-gear 15:11–15:50 (мск) В РАБОТЕ (вставка экипировки в ReplicatedStorage.Assets.Gear/BoardParts, временный R15 для проверки, без Play)
+3d-gear 15:12 (мск) ЖДУ: Studio в Play у Daniil — вставку начну после Stop
+coder-systems-v3 15:10–15:22 (мск) ГОТОВО (3 Play, RideDevAutoStart вернул в nil)
+3d-gear 15:22–15:50 (мск) В РАБОТЕ (вставка Gear/BoardParts в ReplicatedStorage.Assets, временный R15, без Play)
+builder-lobby-c 15:15–16:00 (мск) В РАБОТЕ (workspace.Lobby: пьедесталы/хижины/арка, снимок ServerStorage._Snapshots/lobby_c_before, 1 Play ≤30 с после 3d-gear)
+3d-gear 15:22–15:31 (мск) ГОТОВО: Assets.Gear (22 вещи) + Assets.BoardParts (16), временный риг удалён; Place не сохранён
+builder-lobby-c 15:29 (мск) Play ≤30 с (спавн, пьедесталы)
+ui-v4 15:40–16:00 (мск) В РАБОТЕ (Edit: временный ScreenGui в StarterGui для кадров сторис, удаляю; 1 Play ≤30 с)
+ui-v4 15:40–15:58 (мск) ГОТОВО (1 Play ~10 с; временные объекты сторис удалены; RideDevAutoStart=true был до меня — не трогал)
+builder-lobby-c 15:15–15:42 (мск) ГОТОВО: лобби C (пьедесталы Podium x3, табло, хижины, арка DROP IN), 1 Play, RideDevAutoStart → nil, снимок lobby_c_before без тегов; Place не сохранён
+ui-v4 ~16:05 (мск) Play ≤30 с (таблички пьедесталов)
+ui-v4 ~16:07 (мск) ГОТОВО (Play ~40 с, тестовая статуя в Server удалена с концом Play)
+tester-integration 15:43–16:08 (мск) В РАБОТЕ (2 Play ≤45 с)
+tester-integration 15:49 (мск) ГОТОВО (2 Play, RideDevAutoStart в nil)
+asset-fix 12:49 (мск?) В РАБОТЕ (поиск ассетов Gear/BoardParts, 1 Play ≤30 с)
+vfx-cosmetics 15:54–17:00 (мск) В РАБОТЕ (Edit: Assets.Vfx.Cosmetic + ряд VfxShowcase, ServerStorage._VfxLib; 1–2 Play ≤30 с)
+asset-fix 13:02 ГОТОВО (2 Play, Place не сохранён, правок в place нет)
+vfx-cosmetics 17:27 (мск) ПАУЗА: код готов, Studio в Play у Daniil с ~16:20 (простой ~20 мин) — Edit-сборку выставки не делал, Play не трогал, Place не сохранял
+coder-ride-v7 17:10–17:35 (мск) В РАБОТЕ (Edit: временный R15 для кадров поз, удаляю; 1–2 Play ≤30 с)
+coder-systems-v4 17:11 (мск) ЖДУ Play после coder-ride-v7; пока только Edit: временная статуя workspace.__SysV4Pose (удалю), Play не запускаю
+3d-v3 17:12–17:37 (мск) В РАБОТЕ (Edit: временные R15-риги для посадки головы, вставка Assets.Boards v3; без Play)
+coder-ride-v7 17:10–17:17 (мск) ГОТОВО (2 Play ≤30 с, RideDevAutoStart → nil, временные риги кадров удалены; Place не сохранён)
+coder-systems-v4 17:19 (мск) ЖДУ: Play после 3d-v3 (вставка Assets.Boards v3); Edit-статуя удалена
+3d-v3 17:28 (мск) ГОТОВО: Assets.Boards +10, Assets.Gear (Helmets/Goggles/Neck пересобраны + 14 новых), BoardParts +12; снимок ServerStorage._Snapshots.gear_v1_head_before_3dv3; временные риги удалены; без Play; Place не сохранён
+coder-systems-v4 17:30–17:50 (мск) В РАБОТЕ (1–2 Play ≤45 с: косметика, доска ×1.3, статуя; RideDevAutoStart ставлю на время Play и верну в nil)
+coder-systems-v4 17:30–17:41 (мск) Play 1 ГОТОВО (≈60 с); RideDevAutoStart в Edit = nil; дальше работа в коде (каталог 3d v3), возможен 2-й Play ≤30 с
+coder-systems-v4 17:35 (мск) Play 2 ≤30 с (новый каталог 3d v3, Mythic, Gear)
+coder-systems-v4 17:30–17:36 (мск) ГОТОВО (2 Play, RideDevAutoStart = nil, временные статуи удалены; Place не сохранён)
+vfx-showcase2 17:43–18:23 (мск) В РАБОТЕ: ряд COSMETICS на выставке
+vfx-showcase2 14:45 (мск?) Play 1 ГОТОВО (~20 с), Stop; дальше кадры в Edit
+vfx-showcase2 14:45 ГОТОВО (1 Play ~20 с, кадры и раздел «Для Daniil» готовы; Place не сохранён; Driver запущен в Edit)
+vfx-v2 18:20–19:40 (мск) В РАБОТЕ (Edit: Assets.Vfx.Cosmetic + ряд COSMETICS Landing/Uber/Finisher на выставке, временный манекен; 1 Play ≤30 с)
+vfx-v2 18:45 (мск) ЖДУ: Studio в Play у Daniil — Edit-сборку выставки начну после Stop; код в src готов
+coder-crashcam 18:25–18:45 (мск) В РАБОТЕ (Play ≤30 с ×2, камера краха; RideDevAutoStart на время Play → nil)
+coder-crashcam 18:25–18:35 (мск) ГОТОВО (1 Play ~25 с, 2 краха; RideDevAutoStart → nil; workspace.CrashCamStyle = 2; временный риг кадров удалён; Place не сохранён)
+level-v4 18:42–20:30 (мск) В РАБОТЕ (Edit: замеры лучами; пересборка Terrain C частями; карта 2 по X+8000; Play ≤30 с позже, отпускаю между этапами)
+crash-fix 18:50–19:10 (мск) В РАБОТЕ (1 Play ≤30 с, крах; RideDevAutoStart на время Play → nil)
+coder-ride-v8 19:01–19:15 (мск) В РАБОТЕ (Play ≤30 с ×2: Uber→трюки, зум, камера; RideDevAutoStart на время Play → nil)
+crash-fix 18:50–19:10 (мск) ГОТОВО (2 Play ≤30 с, RideDevAutoStart не менялся; Place не сохранён)
+coder-ride-v8 19:09–19:12 (мск) ГОТОВО (1 Play ~90 с: 2 автозаезда, 0 ошибок Ride; RideDevAutoStart → nil; Place не сохранён)
+level-v4 19:19 (мск) ЭТАП 1 ГОТОВ: Terrain C сглажен и пересобран целиком, порог пещеры срезан, Parts C не трогал (DropIn 5/LobbyReturn/Finish/TrackNode 256 на месте); дальше Edit-стройка карты 2 по X 6464..9536 (Terrain:Clear не вызываю), Play пока не беру
+level-v4 19:22–19:42 (мск) В РАБОТЕ: Play ≤30 с ×2 (карта C автостарт; карта 2 — вход в DropIn Zone=2), RideDevAutoStart на время Play → nil
+vfx-v2 19:25 (мск) Play ≤30 с (проверка 12 эффектов на персонаже в лобби, атрибуты Fx_* на LocalPlayer только на время Play)
+vfx-v2 19:27 (мск) Play ГОТОВО (~30 с, 12 эффектов без ошибок; атрибуты Fx_* не сохранялись — персонаж Play); дальше Edit: кадры выставки
+vfx-v2 19:45 (мск) ГОТОВО (1 Play ~30 с; выставка: ряды Landing/Uber/Finisher пересобраны, Driver в Edit запущен; кадров нет — screen_capture недоступен; Place не сохранён)
+level-v4 19:33 (мск) ГОТОВО: 2 Play (~25 с C, ~30 с карта 2), RideDevAutoStart → nil; Terrain C сглажен, карта 2 (Zone2) построена X 6464..9536, Lobby.Zone2Pad; Place не сохранён. screen_capture висит (3× таймаут, Studio на минуту отваливался от MCP)
+tester-zone2 16:37 (мск?) В РАБОТЕ (Edit PreloadAsync, 1 Play ≤30 с, RideDevAutoStart=2 → nil)
+tester-zone2 ГОТОВО (1 Play ~25 с, RideDevAutoStart → nil; Place не сохранён)
+camera-jitter 20:00–20:40 (мск) В РАБОТЕ (Play ≤30 с ×4: замер тряски камеры на C; RideDevAutoStart на время Play → nil)
+level-v5 20:05–22:30 (мск) В РАБОТЕ (Edit: снос карты 2 в снимок, Terrain X 6464..9536 и 14464..17536 частями; Play ≤30 с ×2 позже; замок отпускаю между этапами)
+level-v5 20:06 (мск) ЭТАП 1 ГОТОВ: карта 2 CANYONS снята (ServerStorage._Snapshots.map2_canyons_rejected), Terrain X 6464..9536 очищен, пад Zone2Pad оставлен; замок свободен до стройки v5
+level-v5 20:10 (мск) ЖДУ: Studio в Play у Daniil — стройку v5 (Terrain Zone2/Zone3) начну после Stop
+coder-ride-v9 20:20– (мск) В РАБОТЕ (Play ≤30 с ×2–4: замер тряски камеры на C, отрыв на перегибах; RideDevAutoStart на время Play → nil; отпускаю между прогонами)
+coder-ride-v9 20:32 (мск) замок свободен между прогонами (дальше Edit-симуляция отрыва, без Play)
+coder-ride-v9 20:34 (мск) Play ≤30 с ×2 (итоговый замер)
+coder-ride-v9 20:36 (мск) ГОТОВО (6 Play ≤30 с + Edit-симуляция; RideDevAutoStart → nil, RideCamDebug → nil; Place не сохранён)
+level-v5b 23:01 (мск) В РАБОТЕ (Edit: туннель C — FillBlock Air у порталов; потом Zone2/Zone3 Terrain частями; Play ≤30 с ×3; RideDevAutoStart → nil)
+vfx-v3b 23:21– (мск) В РАБОТЕ (Edit: поиск/вставка VFX-ассетов в ServerStorage._VfxLib, ряды Landing/Uber/Finisher выставки; 1 Play ≤30 с позже)
+vfx-v3b 23:25 (мск) ЖДУ: Studio в Play (не мой) — пишу код FxPro, Edit-проверку сделаю после Stop
+level-v5b 23:27 (мск) ЖДУ: Studio в Play у Daniil — откат Zone2/Zone3 (отменены lead) после Stop
+level-v5b 23:39 (мск) ГОТОВО: туннель C открыт (fix_cave_portal_c.luau), Zone 2 = V6 SUNSET PINES, Zone 3 снята; RideDevAutoStart → nil; Place не сохранён
+lead-demo 23:39 (мск) В РАБОТЕ: Play для Daniil, RideDevAutoStart=2 (сбросить в nil после Stop)
+lead-demo ГОТОВО 23:57 (мск): RideDevAutoStart → nil
+vfx-v3b 23:58 (мск) В РАБОТЕ: Edit-кадры выставки (FxPro), затем 1 Play ≤30 с
+vfx-v3b 00:07 (мск) Play ≤30 с запущен; Studio отвалился от MCP — жду
+vfx-v3b 00:10 (мск) ГОТОВО: FxPro (12 эффектов), выставка играет v3 (Driver в Edit), 1 Play ~25 с без ошибок; RideDevAutoStart nil; Place не сохранён
+visual-fix 12:08 (мск) В РАБОТЕ (Edit: Driver выставки, кадры; ZoneLighting; Play ≤30 с x1–2, RideDevAutoStart=2 → nil)
+lobby-interact 09:11 (мск?) В РАБОТЕ: Play ≤30 с (проверка зон лобби)
+lobby-interact 09:14 ГОТОВО (1 Play, Stop; RideDevAutoStart не менялся; Place не сохранён)
+play-menu 12:15–12:30 (мск) В РАБОТЕ (Play ≤30 с x2: PLAY → C/Center, PLAY → Zone2/Left; атрибут игрока DevPlayStart только в Play)
+play-menu 12:20 (мск) ГОТОВО (3 Play ≤30 с: C/Center, Zone2/Left ×2; Edit-кадры сторис во временном StarterGui.__PlayMenuShot — удалён; RideDevAutoStart nil; Place не сохранён)
+visual-fix 12:23 (мск) Play ≤30 с (RideDevAutoStart=2 → nil): свет SUNSET
+progression 12:27–12:52 (мск) В РАБОТЕ (Edit: 2 табло Lobby.TopSpenders/MostPlayed из Assets.Props.LeaderBoardFrame; 1–2 Play ≤30 с, RideDevAutoStart на время Play → nil)
+visual-fix 12:29 (мск) ВНИМАНИЕ: RideDevAutoStart=2 остался после моего Play 12:23 (моя ошибка) — сброшу в nil в Edit после Stop progression
+visual-fix 12:32 (мск) RideDevAutoStart → nil (было 2). Дальше Edit-кадры выставки, без Play
+bugfix-autorun 12:40 (мск) В РАБОТЕ (Play ≤30 с ×2: стоять в лобби; возврат после заезда; RideDevAutoStart не трогаю)
+progression 12:44 (мск) ГОТОВО (Play не запускал — проверка в чужом Play, только чтение; Edit: табло Lobby.TopSpenders/MostPlayed поставлены, временные __ProgShot/__clone удалены; RideDevAutoStart nil; Place не сохранён)
+visual-fix 12:52 (мск) Play ≤30 с (RideDevAutoStart=2 → nil сразу после Stop)
+bugfix-autorun 12:55 (мск) ГОТОВО (2 Play ≤30 с; RideDevAutoStart и RideDevAutoStartArmed = nil; новый замок автостарта — нужны ОБА атрибута; Place не сохранён)
+visual-fix 12:54 (мск) ГОТОВО (2 Play ≤35 с, RideDevAutoStart → nil; Edit-драйвер выставки запущен; в place: Driver.Source-заглушка, текстура снежинки в Assets.Vfx/выставке, ServerStorage._SunsetSky_11681668931; Place не сохранён)
+monetization-v5 12:56 (мск) В РАБОТЕ (Play ≤30 с x1–2: тест-выдача товаров через DevAction в Server; RideDevAutoStart не трогаю)
+monetization-v5 12:58 (мск) ГОТОВО (1 Play ~2 мин из-за чтения логов; RideDevAutoStart не трогал; Place не сохранён)
+3d-v4 12:59–13:15 (мск) В РАБОТЕ (Edit: вставка 8 досок v4 в ReplicatedStorage.Assets.Boards, временный ряд workspace.__BoardsV4Shot для кадра; без Play)
+3d-v4 13:03 (мск) ГОТОВО: Assets.Boards +8 (v4), без Play, временных объектов нет; Place не сохранён
+builder-robux-showcase 13:01– (мск) В РАБОТЕ (Edit: Lobby.RobuxShowcase у спавна; 1 Play ≤30 с; RideDevAutoStart не трогаю)
+vfx-v4 13:01 (мск) В РАБОТЕ (Edit: 3 следа + 2 финишера, ServerStorage._VfxLib_v4, ряды Trail/Finisher выставки; 1 Play ≤30 с; RideDevAutoStart/Armed → nil)
+ui-shop-v7 10:02 В РАБОТЕ (код; позже Edit: require/mount сторис, Play ≤30 с)
+boards-wire 13:02 (мск) В РАБОТЕ (1 Play ≤30 с: проверка BoardAnim на Celestial/Seraph, временные клоны в workspace; RideDevAutoStart/Armed → nil)
+builder-robux-showcase 13:02 (мск) ЖДУ: Studio в Play у Daniil — Edit-стройку начну после Stop
+boards-wire 13:03 (мск) ГОТОВО (1 Play ~15 с; временные клоны жили только в Play; RideDevAutoStart/Armed не трогал = nil; Place не сохранён)
+builder-robux-showcase 13:10 (мск) Play ≤30 с (витрина PREMIUM BOARDS)
+vfx-v4 13:11 (мск) ЖДУ: Studio в Play (не мой) — кадры финишеров после Stop
+builder-robux-showcase 13:14 (мск) ГОТОВО (1 Play ~60 с, Stop; Lobby.RobuxShowcase + Zone_Shop, старая витрина BOARDS перенесена; RideDevAutoStart nil; Place не сохранён)
+vfx-v4 13:15 (мск) Play ≤30 с (5 новых эффектов на персонаже в лобби)
+3d-weekly 13:18 (мск) ЖДУ: Studio в Play — вставку Assets.Boards.Weekly* (Edit, без Play) начну после Stop
+vfx-v4 13:18 (мск) ГОТОВО (1 Play ~25 с; RideDevAutoStart/Armed = nil; Edit-драйвер выставки перезапущен; ServerStorage._VfxLib_v4 + временный _VfxV4Build (не архивируется); Place не сохранён)
+3d-weekly 13:20–13:35 (мск) В РАБОТЕ (Edit: вставка Assets.Boards.WeeklyAurora/Candy/Tiger, без Play)
+3d-weekly 13:24 (мск) ГОТОВО: Assets.Boards +3 (WeeklyAurora/Candy/Tiger), без Play, временных объектов нет; Place не сохранён
+ui-shop-v7 13:22 (мск) Play ≤30 с (SHOP: вкладки + тест-покупка)
+ui-shop-v7 13:26 (мск) ГОТОВО (2 Play ~25 с, временные GUI/клоны удалены, Shared на месте; RideDevAutoStart nil; Place не сохранён)
+ui-shop-fix 13:30 (мск) В РАБОТЕ (Edit: монтирую сторис Shop_Featured_Phone / Shop_Cases_Phone, кадры; без Play)
+ui-shop-fix 13:31 (мск) ЖДУ: Studio в Play (не мой) — Edit-монтаж сторис после Stop
+ui-shop-fix 13:38 (мск) В РАБОТЕ (Edit: временный StarterGui.__ShopFixShot + клон сторис, удалю; без Play)
+ui-shop-fix 13:41 (мск) ГОТОВО (Edit: 2 сторис смонтированы, 2 кадра; временные __ShopFixShot/__FixStories/клон Shared удалены; без Play; Place не сохранён)
+builder-lobby-v2 13:42 (мск) В РАБОТЕ (Edit: пересборка workspace.Lobby компактно, снимок ServerStorage._Snapshots.lobby_v2_before; витрина PREMIUM; Toolbox; 1 Play ≤30 с; RideDevAutoStart/Armed не трогаю, проверю nil)
+ui-inv-stats 13:43 (мск) В РАБОТЕ (Edit: временный StarterGui.__InvStatsShot, монтаж 2 сторис, кадры; без Play)
+vfx-auras 13:42– (мск) В РАБОТЕ (Edit: ряд Board Auras в VfxShowcase, чтение Assets.Boards; 1 Play ≤30 с; RideDevAutoStart/Armed → nil)
+ui-inv-stats 13:58 (мск) ГОТОВО (Edit: 2 сторис смонтированы и проверены по дереву, кадров нет — screen_capture таймаут; временные __InvStatsShot/__InvStories/клон Shared удалены; без Play; Place не сохранён)
+vfx-auras 13:53 (мск) ЖДУ: Studio в Play (не мой) — пересборка ряда Board Auras и кадры после Stop
+builder-lobby-v2 14:25 (мск) ЖДУ: Studio в Play (не мой, ~33 мин, персонаж стоит в лобби) — Edit-стройку начну после Stop
+vfx-auras 14:30 (мск) ПАУЗА: код готов; Studio ~45 мин в чужом Play (простой) — пересборку ряда, свой Play и кадры не делал; Play не трогал, Place не сохранял
+builder-lobby-v2 14:47 (мск) В РАБОТЕ: Edit-стройка лобби v2 (Play после неё ≤30 с)
+lead 14:40 (мск) правка файлов (без Studio): Approved=true у всех эффектов (CosmeticConfig, BoardAura) — одобрено Daniil 14:37
+vfx-fix 11.11 14:37 (мск) В РАБОТЕ (Edit: FxPro Star4/ShockBurst, ряд Board Auras VfxShowcase, кадры; 1 Play ≤30 с; RideDevAutoStart/Armed → nil)
+builder-lobby-v2 14:43 (мск) Play ≤30 с (спавн, витрина)
+ui-shops-v8 14:44 (мск) ЖДУ: Studio занят (builder-lobby-v2 Play, vfx-fix) — код готов; дальше Edit: монтаж сторис на клоне Shared + временный StarterGui.__ShopV8Shot для кадров, без Play
+vfx-fix 14:44 (мск) ЖДУ: Studio в Play (не мой) — кадры fxfix после Stop; FxPro-фикс в src, ряд Board Auras пересобран, Edit-драйвер запущен
+ui-shops-v8 14:44 (мск) В РАБОТЕ (Edit: compile UI, монтаж сторис на клоне Shared, временный StarterGui.__ShopV8Shot; без Play; workspace не трогаю)
+ui-shops-v8 14:58 (мск) ГОТОВО (Edit без Play: 30 сторис смонтированы, 8 кадров; временные __ShopV8Shot / клоны сторис и Shared удалены, Shared оригинал на месте; RideDevAutoStart nil; Place не сохранён)
+builder-lobby-v2 15:00 (мск) ГОТОВО (Lobby v2: снесены Lift2/Lift3/Zone2Pad/EdgeFlags/EdgeFence/Campfire/Dressing/старые витрины; PremiumBoards + Showcase + лавки; 1 Play ~15 с; RideDevAutoStart/Armed nil; снимок lobby_v2_before; Place не сохранён)
+vfx-fix 15:01 (мск) ГОТОВО (без Play; FxPro: Star4→Sparkle, ShockBurst→RingSpiky; ряд Board Auras пересобран + Edit-драйвер; кадры aura_*/fxfix_*; RideDevAutoStart/Armed = nil; Place не сохранён)
+ui-shops-fix2 15:01 (мск) В РАБОТЕ (Edit: монтаж сторис Shop/CashShop на клоне Shared, временный StarterGui.__ShopFix2Shot, удалю; без Play)
+ui-shops-fix2 15:13 (мск) ГОТОВО (Edit без Play: сторис на клоне Shared, 3 кадра; временные __ShopFix2Shot/__Fix2Stories/клон Shared удалены, Shared оригинал на месте; RideDevAutoStart nil; Place не сохранён)
+builder-lobby-v21 15:13 (мск) В РАБОТЕ (Edit: workspace.Lobby — доски витрин, лавки, зоны, табло; снимок ServerStorage._Snapshots.lobby_v21_before; 1 Play ≤30 с; RideDevAutoStart/Armed проверю nil)
+coder-lobby-zones 15:16–15:22 (мск) ГОТОВО (без Play — Studio занят builder-lobby-v21; Edit только чтение; RideDevAutoStart/Armed = nil; Place не сохранён). Нужен 1 Play ≤30 с позже
+builder-lobby-v21 15:22 (мск) Play ≤30 с (зоны Locker/Shop/Daily, кадры)
+builder-lobby-v21 15:36 (мск) ГОТОВО (2 Play ~3 мин, RideDevAutoStart/Armed nil; лавки/зоны Zone_Locker/Zone_Shop/Zone_Daily, доски ×2.4, табло; снимок lobby_v21_before; Place не сохранён; Studio в конце отключился от MCP)
+3d-tex-fix 15:38 (мск) В РАБОТЕ (Edit: TextureID 4 досок Assets.Boards/витрины, статус загрузки; Play ≤30 с при необходимости; RideDevAutoStart/Armed nil)
+3d-tex-fix 15:42 (мск) Play ≤30 с (статус текстур досок на клиенте)
+3d-tex-fix 15:48 (мск) ГОТОВО (1 Play ~25 с; 4 текстуры перезалиты, 22 TextureID заменены; загрузчик картинок Studio завис — проверка после перезапуска; RideDevAutoStart/Armed nil; Place не сохранён)
+sound-v3 13:33 (мск?) В РАБОТЕ (Edit: GetProductInfo/PreloadAsync всех audio id, поиск треков; Play ≤60 с суммарно; RideDevAutoStart/Armed → nil)
+ui-v9-direct-buy 16:36 (мск) В РАБОТЕ (1 Play ≤30 с: лобби, промпт покупки у Comet; Edit: монтаж сторис на клоне Shared, временный StarterGui.__ShopV9Shot, удалю; RideDevAutoStart/Armed не трогаю; после sound-v3 если он в Play)
+coder-helmet-fix 16:38 (мск) ЖДУ очереди после sound-v3, ui-v9-direct-buy (план: Play ≤60 с суммарно, надеть/снять шлемы на Daniil и R15; RideDevAutoStart/Armed → nil; без сохранения)
+ui-v9-direct-buy 16:47 (мск) Play ГОТОВО (2 Play ≤30 с; RideDevAutoStart/Armed nil); дальше Edit: сторис на клоне Shared, временный StarterGui.__ShopV9Shot
+ui-v9-direct-buy 16:52 (мск) ГОТОВО (2 Play ≤30 с; Edit: сторис ROBUX SHOP телефон на клоне Shared, кадр fix3_robux_order; временные __ShopV9Shot/клоны удалены, Shared на месте; RideDevAutoStart/Armed nil; Place не сохранён)
+coder-helmet-fix 16:59 (мск) В РАБОТЕ (Play ≤60 с суммарно, короткими заходами: шлемы на Daniil + тест-шляпа; RideDevAutoStart/Armed → nil; Place не сохраняю)
+coder-secret-pity 16:55 (мск) ЖДУ очереди после coder-helmet-fix (план: Edit — теги/BoardId досок витрин, текст «10 OPENS = SECRET»; Play ≤60 с суммарно: ауры витрины, Secret Case → магазин CASES; Server-сим гарантии; RideDevAutoStart/Armed → nil; без сохранения)
+coder-helmet-fix 17:25 (мск) ГОТОВО (2 Play ~60 с суммарно; временные __HelmetShots/__HelmetDummy удалены; RideDevAutoStart/Armed nil; Place не сохранён)
+coder-secret-pity 17:26 (мск) В РАБОТЕ (Play ≤60 с суммарно: ауры витрины + Secret Case → CASES; RideDevAutoStart/Armed nil; без сохранения)
+sound-v3 14:02 (мск?) ЖДУ: Studio в Play (coder-secret-pity) — мне нужен 1 Play ≤30 с (проверка плеера и Output); Edit-часть сделана
+sound-v3 14:05 (мск?) Play ≤30 с (плеер + Output)
+coder-secret-pity 17:36 (мск) ГОТОВО (1 Play ~4 мин из-за зависшего screen_capture; Edit: теги/BoardId/Atomic у 9 досок витрин, «10 OPENS = SECRET», Label OPEN CASES; RideDevAutoStart/Armed nil; Place не сохранён)
+sound-v3 14:06 (мск?) ГОТОВО (1 Play ~30 с, RideDevAutoStart/Armed nil; удалены 262 Sound из ServerStorage._VfxLib_v3; Place не сохранён)
+ui-music-v10 17:11 (мск) В РАБОТЕ (код; позже Edit: сторис MusicPlayer на клоне Shared, временный StarterGui.__MusicShot, удалю; 1 Play ≤30 с; RideDevAutoStart/Armed не трогаю)
+ui-music-v10 17:27 (мск) Play ≤30 с (плеер: Next/Toggle с кнопок; RideDevAutoStart/Armed = nil)
+ui-music-v10 17:31 (мск) ГОТОВО (2 Play ≤30 с; Edit: 6 сторис на клоне Shared, временные __MusicShot/клоны удалены, Shared на месте; RideDevAutoStart/Armed nil; кадров нет — screen_capture таймаут; Place не сохранён)
+sound-v4 15:21 (мск?) В РАБОТЕ (Edit: поиск писка/клика/треков; Play ≤60 с суммарно; RideDevAutoStart/Armed = nil)
+sound-v4 15:26 ГОТОВО (3 Play ~50 с суммарно, RideDevAutoStart/Armed nil; правки только в src, в place ничего не менял, Place не сохранён)
+coder-play-unlocks 18:30 (мск) В РАБОТЕ (Edit: проверка модулей, сторис Play на клоне Shared + временный StarterGui.__PlayUnlockShot, удалю; 1 Play ≤30 с: покупка старта; RideDevAutoStart/Armed → nil; без сохранения)
+loading-screen 18:31 (мск) ЖДУ очереди после coder-play-unlocks (план: Edit — чтение/проверка ReplicatedFirst.Loading; 1–2 Play ≤40 с: экран загрузки → лобби; RideDevAutoStart/Armed nil; без сохранения)
+coder-play-unlocks 18:41 (мск) Play ≤30 с (покупка старта PEAK Left → заезд; RideDevAutoStart/Armed nil)
+coder-play-unlocks 18:45 (мск) ГОТОВО (1 Play ~25 с; Edit: 5 сторис Play на клоне Shared, временные __PlayUnlockShot/клоны удалены, Shared на месте; RideDevAutoStart/Armed nil; кадров нет — screen_capture недоступен; Place не сохранён)
+loading-screen 18:46 (мск) В РАБОТЕ (Edit: ReplicatedFirst.Loading — клон из ReplicatedStorage.UI.__LoadingTmp до перезапуска Rojo; 1–2 Play ≤40 с; RideDevAutoStart/Armed nil; без сохранения)
+loading-screen 18:46 (мск) ГОТОВО (3 Play ≤40 с; Edit: ReplicatedFirst.Loading — копия исходников до перезапуска rojo serve; LoadingAutoPlay/SkipLoading/RideDevAutoStart/Armed = nil; кадров нет — окно Studio не рисует; Place не сохранён)
+tutorial 18:53– (мск) В РАБОТЕ (Edit: сверка синка, сторис на клоне Shared + временный StarterGui.__TutorialShot, удалю; 1–2 Play ≤40 с: SkipLoading/RideDevAutoStart/Armed/TutorialDevStep на время → nil; без сохранения)
+tutorial 19:04 (мск) ГОТОВО (1 Play ~4 мин — экран загрузки не пропустился, ждал UI; Edit: 11 сторис на клоне Shared, временные __TutorialShot/клоны удалены, Shared на месте; SkipLoading/RideDevAutoStart/Armed/TutorialDevStep = nil; кадров нет — screen_capture недоступен; Place не сохранён)
+loading-v2 19:43 (мск) В РАБОТЕ (Edit: проверка ReplicatedFirst; 2 Play ≤30 с: экран → лобби, SkipLoading=true на время → nil; RideDevAutoStart/Armed nil; без сохранения)
+coder-ride-v10 19:46 (мск) ЖДУ очереди после loading-v2 (план: 1–2 Play ≤40 с, автозаезд RideDevAutoStart=2+Armed, SkipLoading, RideAirDebug — всё → nil; без сохранения)
+3d-community 19:52 (мск) В РАБОТЕ (Edit: вставка Assets.Boards.Community, временный LoadAsset-клон удалю; без Play)
+loading-v2 19:55 (мск) ГОТОВО (3 Play ≤30 с: экран→лобби ×2, SkipLoading ×1; SkipLoading/RideDevAutoStart/Armed/LoadingAutoPlay = nil; Place не сохранён)
+3d-community 19:58 (мск) ГОТОВО: Assets.Boards +Community, без Play, временных объектов нет; Place не сохранён
+coder-ride-v10 19:57 (мск) В РАБОТЕ (1–2 Play ≤40 с: автозаезд RideDevAutoStart=2+Armed, SkipLoading, RideAirDebug → nil; без сохранения)
+builder-free-kiosk 19:58 (мск) ЖДУ очереди после coder-ride-v10 (план: Edit — Lobby.FreeKiosk у SHOP, снимок ServerStorage._Snapshots.lobby_free_before; Play не планирую; без сохранения)
+offers-onboarding 19:58 (мск) ЖДУ очереди после coder-ride-v10 / builder-free-kiosk (план: Edit: сторис Offer/FEATURED/VIP на свежем клоне Shared + временный StarterGui.__OfferShot, удалю; 1 Play ≤30 с: UiBoot, новый профиль — DAILY не открылся, оффер тикает; SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения)
+offers-onboarding 20:13 (мск) В РАБОТЕ: Studio в Edit (coder-ride-v10 без Play уже ~10 мин) — Edit-монтаж сторис в CoreGui (не попадёт в Play) на клоне Shared, ≤3 мин; Play — после coder-ride-v10/builder-free-kiosk
+offers-onboarding 20:20 (мск) ВНИМАНИЕ: чужой Play стартовал посреди моего Edit-монтажа — в Play-копии есть ReplicatedStorage.Shared__offerOrig и UI.__OfferStories (Shared = полный свежий клон, игра работает). После Stop проверю Edit и верну Shared/удалю клоны; жду
+coder-ride-v10 20:22 (мск) ГОТОВО (4 Play ≤40 с; SkipLoading/RideDevAutoStart/Armed/RideAirDebug = nil; в Edit RideConfig.Source вручную = файл с диска (Rojo не синкал Shared); Place не сохранён)
+builder-free-kiosk 20:23 (мск) В РАБОТЕ (Edit: workspace.Lobby.FreeKiosk у торца ряда лавок, снимок ServerStorage._Snapshots.lobby_free_before; без Play; ReplicatedStorage не трогаю — offers-onboarding может чистить свои клоны параллельно)
+coder-group-reward 20:25 (мск) ЖДУ очереди после builder-free-kiosk / offers-onboarding (план: Edit — сверка синка, временная Part workspace.__FreeKioskTest с тегом FreeRewardKiosk (удалю), сторис FreeReward на свежем клоне Shared + временный StarterGui.__FreeRewardShot (удалю); 1 Play ≤30 с: промпт → окно → CLAIM (Studio-ветка) → CLAIMED; SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения)
+builder-free-kiosk 20:33 (мск) ГОТОВО (Edit без Play: Lobby.FreeKiosk, тег FreeRewardKiosk на Structure.KioskStand, доска Board_Community BoardId/Atomic; Drift_B сдвинут; снимок lobby_free_before; кадра нет — screen_capture таймаут ×2; SkipLoading/RideDevAutoStart/Armed не трогал; Place не сохранён)
+offers-onboarding 20:33 (мск) В РАБОТЕ: 1 Play ≤30 с (SkipLoading=true → nil; RideDevAutoStart/Armed nil); в Edit Shared вручную вписаны МОИ правки EconomyConfig/ProductConfig/BoardConfig/BoardAura = диск (Rojo не синкает Shared)
+coder-group-reward 20:34 (мск) Edit-монтаж сторис FreeReward сделан (клоны удалены). ВНИМАНИЕ offers-onboarding: пока я монтировал, вы вернули Shared; при моей уборке ReplicatedStorage.Shared стал вашим полным клоном (содержимое то же: 30 модулей + GroupConfig, BoardConfig с Community; Shared__offerOrig больше нет). Жду Play после offers-onboarding
+offers-onboarding 20:36 (мск) ГОТОВО (1 Play ~25 с; SkipLoading/RideDevAutoStart/Armed = nil; временные __OfferShot/__OfferStories/клоны Shared/5× UI.__StoryUI удалены, Shared оригинал на месте; в Edit Shared вписаны мои правки 4 файлов = диск; Place не сохранён)
+coder-group-reward 20:40 (мск) В РАБОТЕ: 1 Play ≤30 с (стойка FREE → окно → CLAIM Studio-ветка → CLAIMED; SkipLoading=true → nil; RideDevAutoStart/Armed nil). Также в Edit Shared восстановил правки offers-onboarding (EconomyConfig/ProductConfig/BoardConfig = диск: побились при моей уборке клонов)
+coder-group-reward 20:41 (мск) Play ГОТОВО (1 Play ~40 с; SkipLoading/RideDevAutoStart/Armed = nil). Дальше Edit ≤3 мин: 1 попытка кадра сторис (свежий клон Shared + StarterGui.__FreeRewardShot, удалю)
+coder-group-reward 20:43 (мск) ГОТОВО (1 Play ~40 с; Edit: 6 сторис FreeReward смонтированы, кадров нет — screen_capture недоступен; временные __FreeRewardShot/__FRStories/клоны Shared удалены, Shared на месте (= диск: Economy/Product/Board/GroupConfig); SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён)
+podium-billboard 12:29 (мск) В РАБОТЕ (1 Play ≤30 с: билборды пьедестала, мок-статуи в Server только в Play; SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения)
+podium-billboard 12:32 (мск) ГОТОВО (1 Play ~30 с, мок-статуи только в Play; Edit-превью __PodiumBBShot удалено; SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён)
+ui-clean 13:0x (мск) В РАБОТЕ (Edit: удаление билбордов лобби, снимок billboards_before; Play не нужен)
+ui-clean (мск) ГОТОВО (Edit без Play: 5 BillboardGui удалены в Lobby.Showcase, снимок billboards_before; Place не сохранён)
+3d-tex-fix2 12:56 (мск) В РАБОТЕ (Edit: статус загрузки всех текстур Assets/Lobby, перезаливка Failure, замена id; Play ≤60 с суммарно без SkipLoading; RideDevAutoStart/Armed/SkipLoading → nil; без сохранения)
+ui-v11-sort 13:2x (мск) В РАБОТЕ (Edit: сторис LOCKER/CASH SHOP/Offer на свежем клоне Shared + временный StarterGui.__SortShot, удалю; 1 Play ≤30 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения; параллельно 3d-tex-fix2)
+ui-v11-sort 13:5x (мск) ГОТОВО без Studio: Studio всё время в чужом Play — Edit/Play не делал, Place не сохранён; нужна Studio-проверка позже
+3d-tex-fix2 13:30 (мск) ГОТОВО частично: Studio всё время в чужом Play — в place ничего не менял, своего Play не было; 6 досок перезалиты (новые меши), замена ждёт Edit: tools/studio/fix2_swap_board_meshes.luau; Place не сохранён
+fx-icons 13:50 (мск) В РАБОТЕ (Open Cloud загрузка 15 иконок FX/кейсов; код UI; потом сторис LOCKER/Cases/CONTENTS на свежем клоне Shared, Play ≤30 с SkipLoading=true → nil; без сохранения)
+fx-icons 13:54 (мск) ГОТОВО частично: загрузка отклонена (папка fx_final не одобрена в MCP Permissions); код готов, Icon=nil; Studio только чтение, Play не было, Place не сохранён
+fx-icons-mesh 13:57 (мск) В РАБОТЕ (Edit: fix2_swap_board_meshes.luau — замена мешей 6 досок; 1 Play ≤40 с без SkipLoading; RideDevAutoStart/Armed/SkipLoading → nil; без сохранения)
+fx-icons-mesh 13:59 (мск) ГОТОВО (Edit: меши 6 досок заменены — 18 MeshPart; 1 Play ~40 с без SkipLoading; RideDevAutoStart/Armed/SkipLoading = nil; Rojo НЕ синкает Shared — руками не правил; Place не сохранён)
+fx-icons-up 12.11 (мск) В РАБОТЕ (Edit: сверка синка Shared; если синкается — 1 Play ≤30 с SkipLoading=true → nil, статус 17 иконок; RideDevAutoStart/Armed nil; без сохранения)
+fx-icons-up (мск) ГОТОВО (1 Play ~20 с; SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён)
+builder-billboards-v2 14:55 (мск) В РАБОТЕ (Edit: билборды досок лобби, вывеска INVENTORY; снимок lobby_billboards_v2_before; без Play; Shared не трогаю; без сохранения)
+ui-v12 15:2x (мск) В РАБОТЕ (Edit: сверка синка, только чтение; 1 Play ≤30 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения; параллельно builder-billboards-v2 Edit)
+3d-dailylegend 15:01 (мск) В РАБОТЕ (Edit: вставка Assets.Boards.DailyLegend, временный LoadAsset-клон удалю; без Play)
+3d-dailylegend 15:01 (мск) ЖДУ: Studio в Play (не мой) — вставку начну после Stop
+builder-billboards-v2 15:11 (мск) ГОТОВО (Edit без Play: билборды BOARDS ×4 + Snow Crew, заголовки PREMIUM BOARDS/BOARDS, верх FreeKiosk +5, LOCKER→INVENTORY; снимок lobby_billboards_v2_before; кадра нет — screen_capture недоступен; SkipLoading/RideDevAutoStart/Armed не трогал; Place не сохранён)
+ui-v12 15:3x (мск) ГОТОВО (1 Play ~2 мин из-за зависшего screen_capture; SkipLoading/RideDevAutoStart/Armed = nil; кадров нет; в place ничего не менял; Place не сохранён)
+3d-dailylegend 15:14 (мск) В РАБОТЕ (Edit: вставка Assets.Boards.DailyLegend, без Play)
+ui-v12-stop 15:4x (мск) В РАБОТЕ (1 Play ≤30 с: DropIn-заморозка/отступ/ниже края; SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения)
+3d-dailylegend 15:15 (мск) ГОТОВО: Assets.Boards +DailyLegend, без Play, временных объектов нет; Shared не трогал (Rojo синкнул BoardConfig/BoardAura); Place не сохранён
+ui-v12-stop 15:5x (мск) ГОТОВО (1 Play ~25 с; SkipLoading/RideDevAutoStart/Armed = nil; в place ничего не менял; Place не сохранён)
+builder-boards-hut 15:52 (мск) В РАБОТЕ (Edit: Hut_DAILY→BOARDS, снос витрины BOARDS у PREMIUM; снимок lobby_boardshut_before; 1 Play ≤20 с SkipLoading=true → nil; Shared не трогаю; без сохранения)
+builder-boards-hut 15:56 (мск) ГОТОВО (1 Play ~20 с; Hut_BOARDS + Zone_Boards Opens=Boards, Lobby.Showcase снесён, Decor.ShowcaseFill; снимок lobby_boardshut_before; SkipLoading/RideDevAutoStart/Armed nil; Place не сохранён)
+coder-tutorial-v2 16:01 (мск) В РАБОТЕ (Edit: сверка синка; Play ≤60 с суммарно, SkipLoading/RideDevAutoStart/Armed/TutorialDevStep на время → nil; без сохранения)
+coder-tutorial-v2 16:07 (мск) ГОТОВО (2 Play ~30+40 с; Edit: сторис на клоне UI.__TutV2Stories в CoreGui, удалён, Shared не трогал; SkipLoading/RideDevAutoStart/Armed/TutorialDevStep/TutorialDevAuto = nil; кадров нет — screen_capture таймаут; Place не сохранён)
+ui-phone-audit 17:43 (мск) В РАБОТЕ (Play с эмулятором телефона: аудит UI, окна через UiDevWindow; SkipLoading=true → nil; RideDevAutoStart/Armed → nil; Shared не трогаю; без сохранения)
+ui-loading-v3 17:52 (мск) ЖДУ очереди после ui-phone-audit (план: Edit — превью 3 вариантов экрана загрузки во временном StarterGui.__LoadV3Shot (удалю), кадры; 1 Play ≤40 с с экраном загрузки; SkipLoading/RideDevAutoStart/Armed → nil; Shared не трогаю; без сохранения)
+ui-phone-audit 18:33 (мск) ГОТОВО (5 Play с эмулятором телефона; RideDevAutoStart/Armed/SkipLoading = nil; правки только в src/client/ui; Shared не трогал; Place не сохранён)
+ui-loading-v3 18:34 (мск) В РАБОТЕ (Edit: превью 3 вариантов во временном StarterGui.__LoadV3Shot, удалю; затем 1 Play ≤40 с; SkipLoading/RideDevAutoStart/Armed → nil; без сохранения)
+3d-neonviper 18:36 (мск) ЖДУ очереди после ui-loading-v3 (план: Play ≤40 с проверка статуса мешей досок; Edit: замена MeshId; SkipLoading/RideDevAutoStart/Armed → nil; Shared не трогаю; без сохранения)
+ui-loading-v3 18:39 (мск) Play ≤40 с (экран загрузки v3 → лобби; SkipLoading не ставлю)
+ui-loading-v3 18:41 (мск) ГОТОВО (1 Play ~25 с; Edit-превью, временные __LoadV3Shot/__LV3Clone удалены; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+3d-neonviper 18:43 (мск) В РАБОТЕ (Play ≤40 с: статус мешей досок; SkipLoading не ставлю)
+3d-neonviper 18:50 (мск) ГОТОВО (1 Play ~20 с, только чтение; SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён)
+ui-touch-v2 18:50 (мск) В РАБОТЕ (1 Play ≤40 с с эмулятором телефона: автозаезд RideDevAutoStart=2+Armed, SkipLoading=true → nil; Shared не трогаю; без сохранения)
+ui-phone-v2 18:55 (мск) ЖДУ очереди после ui-touch-v2 (план: 1–2 Play ≤40 с с эмулятором: окна через UiDevWindow, лобби HUD, квесты; SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+ui-touch-v2 19:05 (мск) ГОТОВО (1 Play ~6 мин с эмулятором телефона 749×381; RideDevAutoStart/Armed/SkipLoading = nil; Shared не трогал; Place не сохранён)
+ui-phone-v2 19:06 (мск) В РАБОТЕ (1–2 Play ≤40 с с эмулятором: окна UiDevWindow, лобби HUD, квесты; SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+ui-phone-v2 19:20 (мск) ГОТОВО (3 Play с эмулятором 749×381 ≤1 мин каждый; временный PlayerGui.__ResV2 только в Play, удалён; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+ui-phone-v3 19:10 (мск) ЖДУ: Studio в Play у Daniil — код пишу; потом 1–2 Play ≤40 с с эмулятором (окна UiDevWindow, крах для Bones; SkipLoading/RideDevAutoStart/Armed → nil); Shared не трогаю; без сохранения
+ui-phone-v3 19:50 (мск) ГОТОВО (Studio всё время в Play Daniil — свой Play не запускал; временный предпросмотр __ui_v3/__V3Shot в его Play удалён; атрибуты не трогал; Shared не трогал; кадров нет — screen_capture таймаут ×3; Place не сохранён)
+coder-products 14.11 (мск) В РАБОТЕ (Open Cloud: создание passes/products; правки цен/Id в src/shared; 1 Play ≤20 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения)
+coder-products 14.11 (мск) ГОТОВО частично (цены −20 % в src/shared + Edit Shared вручную = диск; 1 Play ~15 с; создание товаров не сделано — нет scopes game-pass:write/developer-product:write; SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён)
+coder-analytics 15:44–16:10 (мск) В РАБОТЕ (1–2 Play ≤40 с: [Analytics] в Output; SkipLoading/RideDevAutoStart/Armed/TutorialDev* → nil; Shared не трогаю; без сохранения)
+coder-analytics 15:44–15:46 (мск) ГОТОВО (1 Play ~70 с; SkipLoading/RideDevAutoStart/Armed/TutorialDevStep/TutorialDevAuto = nil; Shared не трогал; Place не сохранён)
+coder-products-v2 14.11 23:1x (мск) В РАБОТЕ (Open Cloud: создание 3 passes + 31 products; аудит ProcessReceipt; Play ≤60 с суммарно для тестов выдачи (тест-хук только Studio); SkipLoading/RideDevAutoStart/Armed → nil; без сохранения)
+confetti-port 14.11 (мск) ЖДУ очереди после coder-products-v2 (план: Edit — только чтение синка; 1 Play ≤30 с: тест-покупка Cash.1 через Studio DevAction → конфетти; SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+confetti-port 14.11 23:25 (мск) В РАБОТЕ: Studio в Edit ~15 мин без Play — беру 1 Play ≤30 с (SkipLoading=true → nil; RideDevAutoStart/Armed nil; без сохранения)
+confetti-port 14.11 23:31 (мск) ГОТОВО (1 Play ~2 мин из-за зависшего screen_capture; SkipLoading/RideDevAutoStart/Armed = nil; в place ничего не менял; Shared не трогал; Place не сохранён). ВНИМАНИЕ coder-products-v2: в Studio нет Services.MonetizationTest (Rojo не синкнул) → MonetizationService.Start висит на WaitForChild, Boot не запускает RunManager/PlayService/PodiumService/FxRelayService/DevService
+coder-products-v2 14.11 23:3x (мск) В РАБОТЕ: Edit-сверка синка, затем Play ≤60 с суммарно (тест-хук покупок); исправил зависание Boot без MonetizationTest
+coder-products-v2 14.11 23:4x (мск) ГОТОВО (2 Play ~2 мин суммарно, MOCK-профиль восстановлен; SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён). ВНИМАНИЕ всем: Id всех товаров ≠ 0 → DevAction Buy.<ключ> больше не выдаёт бесплатно; тест-покупки в Studio — ServerStorage.__MonetizationTest:Invoke("receipt", {PlayerId, ProductId, PurchaseId, CurrencySpent})
+3d-tex-fix3 16.11 11:22 (мск) В РАБОТЕ (Edit: сбор id текстур/мешей, Open Cloud метаданные/права; Play ≤60 с суммарно; SkipLoading/RideDevAutoStart/Armed → nil; Shared не трогаю; без сохранения)
+3d-tex-fix3 16.11 11:45 (мск) ГОТОВО (2 Play ~2.5 мин суммарно; 12 картинок перезалиты от группы, 20 TextureID + 4 атрибута заменены; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+coder-playtime-session 16.11 (мск) ГОТОВО (2 Play ≤30 с: p1 забран, после Stop/Play снова забран; DevPlaytimeFast/SkipLoading/RideDevAutoStart/Armed = nil; Place не сохранён)
+ui-loading-v4 17.11 21:55 (мск) В РАБОТЕ (Edit-превью вариантов D/E/F во временном StarterGui.__LoadV4Shot; 1 Play ≤40 с; SkipLoading/RideDevAutoStart/Armed → nil; Shared не трогаю; без сохранения)
+ui-loading-v4 17.11 21:58 (мск) ПАУЗА — Studio свободен (пишу код; вернусь за превью/Play)
+ui-v13 17.11 21:53 (мск) В РАБОТЕ (Edit: поиск Cloud-кандидатов, кадры; 1 Play ≤40 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+builder-premium-small 17.11 21:59 (мск) В РАБОТЕ (Edit: Lobby.PremiumBoards/FreeKiosk — доски меньше, билборды ниже; снимок ServerStorage._Snapshots.premium_small_before; 1 Play ≤20 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+ui-v13 17.11 22:01 (мск) ГОТОВО (1 Play ~35 с; SkipLoading/RideDevAutoStart/Armed = nil; временный __CloudShot удалён; Shared не трогал; профиль не менял; Place не сохранён)
+ui-onboarding-v3 17.11 22:12 (мск) ЖДУ очереди после builder-premium-small (план: 1–2 Play ≤60 с: OnboardingDev/OnboardingDevAuto/TutorialDevStep=0/SkipLoading на время → nil; профиль Daniil не меняю, Stop до итогов заезда; Shared не трогаю; без сохранения)
+builder-premium-small 17.11 22:14 (мск) ГОТОВО (1 Play ~20 с; снимок premium_small_before; доски PREMIUM ×1.6/Secret ×1.9, Snow Crew ×1.6, билборды 10.5×5.25 ниже, заголовок ниже; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+ui-loading-v4 17.11 22:19 (мск) ЖДУ очереди после builder-premium-small (был в очереди с 21:55, пауза на код): Edit-превью D/E/F во временном StarterGui.__LoadV4Shot + 1 Play ≤40 с, ≤15 мин; SkipLoading/RideDevAutoStart/Armed → nil; Shared не трогаю; без сохранения
+ui-loading-v4 17.11 22:22 (мск) В РАБОТЕ (Edit-превью D/E/F, затем 1 Play ≤40 с; до 22:37; ui-onboarding-v3 — после меня)
+builder-premium-lowsigns 17.11 22:23 (мск) ЖДУ очереди после ui-loading-v4 (план: Edit — таблички досок PREMIUM/FreeKiosk вниз перед дисками, Celestial-доска; снимок ServerStorage._Snapshots.premium_lowsigns_before; 1 Play ≤20 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения). Пока только чтение Edit
+builder-premium-lowsigns 17.11 22:27 (мск) В РАБОТЕ Edit параллельно ui-loading-v4 (только workspace.Lobby.PremiumBoards/FreeKiosk + ServerStorage._Snapshots; StarterGui/ReplicatedStorage не трогаю); мой Play — после ui-loading-v4 и ui-onboarding-v3
+ui-loading-v4 17.11 22:40 (мск) ГОТОВО (Edit-превью; 1 Play ~35 с; временные __LoadV4Shot/__LV4Clone удалены; SkipLoading/RideDevAutoStart/Armed = nil; VARIANT=A; Shared не трогал; Place не сохранён)
+ui-onboarding-v3 17.11 22:42 (мск) В РАБОТЕ (1–2 Play ≤60 с: OnboardingDev/OnboardingDevAuto/SkipLoading на время → nil; профиль Daniil не меняю; Shared не трогаю; без сохранения)
+ui-onboarding-v3 17.11 22:58 (мск) ГОТОВО (2 Play ≤60 с; SkipLoading/RideDevAutoStart/Armed/TutorialDevStep/TutorialDevAuto/OnboardingDev/OnboardingDevAuto = nil; профиль Daniil: TutorialDone/Cash не менял; Shared не трогал; Place не сохранён)
+builder-premium-lowsigns 17.11 22:59 (мск) Play ≤20 с (SkipLoading=true → nil; RideDevAutoStart/Armed nil)
+builder-premium-lowsigns 17.11 23:05 (мск) ГОТОВО (1 Play ~25 с; таблички PREMIUM/FREE на низких стойках, доски ниже; снимок premium_lowsigns_before; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+builder-premium-above 17.11 23:10 (мск) В РАБОТЕ (Edit: откат стоек табличек PREMIUM/FREE, билборды над досками; 1 Play ≤20 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+builder-premium-above 17.11 23:16 (мск) ГОТОВО (1 Play ~15 с; стойки удалены, билборды над досками 10.5×5.25 MaxD 80, заголовок 4907.3; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+builder-premium-noheader 17.11 23:20 (мск) В РАБОТЕ (Edit: удаление Lobby.PremiumBoards.Header_PREMIUM_BOARDS, кадр; без Play; Shared не трогаю; без сохранения)
+builder-premium-noheader 17.11 23:22 (мск) ГОТОВО (Edit: Header_PREMIUM_BOARDS удалён; без Play; атрибуты nil; Shared не трогал; Place не сохранён)
+ui-onboarding-arrow 18.11 (мск) В РАБОТЕ (1 Play ≤20 с: OnboardingDev/OnboardingDevAuto/SkipLoading на время → nil; профиль не меняю; Shared не трогаю; без сохранения)
+ui-onboarding-arrow 18.11 (мск) ГОТОВО (3 Play ≤25 с; OnboardingDev/Auto/SkipLoading = nil; Shared не трогал; Place не сохранён)
+ui-tutorial-tuck 18.11 (мск) В РАБОТЕ (1 Play ≤25 с: TutorialDevStep/TutorialDevAuto/SkipLoading на время → nil; профиль не меняю; Shared не трогаю; без сохранения)
+ui-tutorial-tuck 18.11 (мск) ГОТОВО (1 Play ~20 с; SkipLoading/RideDevAutoStart/Armed/TutorialDevStep/TutorialDevAuto = nil; Shared не трогал; Place не сохранён)
+ui-play-clean 18.11 (мск) В РАБОТЕ (Play ≤20 с ×2: кадры PLAY до/после, UiDevWindow/SkipLoading на время → nil; профиль не меняю; Shared не трогаю; без сохранения)
+ui-play-clean 18.11 (мск) ГОТОВО (4 Play ~10–15 с; SkipLoading/RideDevAutoStart/Armed = nil; UiDevWindow только в Play; профиль не менял; Shared не трогал; Place не сохранён)
+loading-cutscene 18.11 (мск) В РАБОТЕ (Edit: Lobby.CutscenePoints — 2 невидимые Part; 1–2 Play ≤45 с БЕЗ SkipLoading, кадры; RideDevAutoStart/Armed/SkipLoading nil; Shared не трогаю; профиль не меняю; без сохранения)
+loading-cutscene 18.11 (мск) ГОТОВО (3 Play без SkipLoading ≤45 с; Edit: Lobby.CutscenePoints Center/Orbit — невидимые Part, остаются; SkipLoading/RideDevAutoStart/Armed/LoadingAutoPlay = nil; Shared не трогал; профиль не менял; Place не сохранён)
+analytics-v2 19.11 (мск) В РАБОТЕ (Edit: сверка синка; 1–2 Play ≤40 с без SkipLoading: OnboardingDev/OnboardingDevAuto/TutorialDevStep=0/TutorialDevAuto на время → nil; профиль не меняю; Shared не трогаю; без сохранения)
+sfx-rewards 19.11 (мск) ЖДУ: Studio в Play (не мой) — код готов (SfxConfig/Sfx/CaseOpening); мне нужен 1 Play ≤25 с (звуки наград/рулетки, Output); SkipLoading/RideDevAutoStart/Armed не трогаю; Shared не трогаю; без сохранения
+sfx-rewards 19.11 (мск) В РАБОТЕ: 1 Play ≤25 с (SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+analytics-v2 19.11 (мск) ГОТОВО (2 Play: ~70 с с экраном загрузки и ~100 с SkipLoading; OnboardingDev/OnboardingDevAuto/TutorialDevStep/TutorialDevAuto/SkipLoading = nil; профиль не сбрасывал; Shared не трогал; Place не сохранён)
+sfx-rewards 19.11 (мск) ГОТОВО (1 Play ~40 с; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+leaderboards 19.11 17:18 (мск) В РАБОТЕ (Edit: снимок ServerStorage._Snapshots.leaderboards_before, подставки StatChampion у TopSpenders/MostPlayed; 1 Play ≤30 с, LeaderboardDevMock только в Play Server → nil; SkipLoading на время → nil; Shared не трогаю; без сохранения)
+leaderboards 19.11 17:22 (мск) ГОТОВО (1 Play ~2 мин; LeaderboardDevMock только в Play; SkipLoading/RideDevAutoStart/Armed/LeaderboardDevMock = nil; Edit: Lobby.TopSpenders/MostPlayed.ChampionStand, снимок leaderboards_before; Shared не трогал (Rojo синкнул); Place не сохранён)
+fix-1119 19.11 (мск) В РАБОТЕ (Edit: снимок ServerStorage._Snapshots.fix_1119_before, витринные доски/вывеска CASH SHOP; 1–2 Play ≤30 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; без сохранения)
+fix-1119 19.11 (мск) ГОТОВО (2 Play ~2 мин; Edit: ShowcaseSpin ×4 + SpinOffset у 7 моделей, вывеска CASH SHOP; снимок fix_1119_before; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; Place не сохранён)
+errors-1119 19.11 (мск) В РАБОТЕ (Edit: сверка синка; 1 Play ≤30 с SkipLoading=true → nil; RideDevAutoStart/Armed nil; Shared не трогаю; профиль не меняю; без сохранения)
+errors-1119 19.11 (мск) ГОТОВО (1 Play ~30 с без SkipLoading; серверный Attach доски на персонаже только в Play; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал (Rojo синкнул); профиль не менял; Place не сохранён)
+ui-agent 15:29 В РАБОТЕ (Play ≤30 с, HUD краха)
+ui-agent 15:31 ГОТОВО
+run-start-speed 19.11 18:34 (мск) В РАБОТЕ (код; 2–3 Play ≤40 с: замер PLAY/крах/AGAIN до/после; SkipLoading/RideDevAutoStart/Armed на время → nil; профиль не меняю; Shared не трогаю; без сохранения)
+run-start-speed 19.11 18:44 (мск) ГОТОВО (3 Play ~40–90 с; SkipLoading/RideDevAutoStart/Armed = nil; профиль: обычные заезды начислили Cash/уровень; Shared не трогал; Place не сохранён)
+loading-dataready 19.11 (мск) В РАБОТЕ (Edit: сверка синка; 1 Play ≤50 с без SkipLoading, DevDataDelay=25 на время → nil; RideDevAutoStart/Armed nil; Shared не трогаю; профиль не меняю; без сохранения)
+loading-dataready 19.11 (мск) ГОТОВО (1 Play ~45 с без SkipLoading, DevDataDelay=25 → nil; SkipLoading/RideDevAutoStart/Armed = nil; Shared не трогал; профиль не менял; Place не сохранён)
+streaming-fix 19.11 (мск) В РАБОТЕ (Edit: Workspace StreamingIntegrityMode/MinRadius; 1 Play ≤40 с автозаезд RideDevAutoStart=2+Armed, SkipLoading — всё → nil; Shared не трогаю; профиль не меняю; без сохранения)
+streaming-fix 19.11 (мск) ГОТОВО (2 Play ~50+35 с, IncomingReplicationLag 0.25 → 0; Workspace: IntegrityMode Disabled, MinRadius 256 — в Place; RideDevAutoStart/Armed/SkipLoading = nil; Shared не трогал; профиль руками не менял; Place не сохранён)
