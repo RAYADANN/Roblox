@@ -1,0 +1,153 @@
+{
+ "Sign_Face": {
+  "size_xyz": [
+   16.044,
+   0.6,
+   4.908
+  ],
+  "center": [
+   0.581,
+   0.3,
+   0.967
+  ],
+  "tris": 520
+ },
+ "Sign_Blue": {
+  "size_xyz": [
+   16.958,
+   0.7,
+   5.787
+  ],
+  "center": [
+   0.59,
+   0.65,
+   0.976
+  ],
+  "tris": 624
+ },
+ "Sign_Red": {
+  "size_xyz": [
+   17.747,
+   0.8,
+   6.604
+  ],
+  "center": [
+   0.591,
+   1.1,
+   0.965
+  ],
+  "tris": 572
+ },
+ "PortalFrame": {
+  "size_xyz": [
+   22.0,
+   2.4,
+   18.0
+  ],
+  "tris": 1408
+ },
+ "ScreenFrame": {
+  "size_xyz": [
+   17.0,
+   1.0,
+   11.0
+  ],
+  "tris": 1408
+ },
+ "PodiumBase": {
+  "size_xyz": [
+   23.0,
+   23.0,
+   0.9
+  ],
+  "tris": 1020
+ },
+ "PodiumMid": {
+  "size_xyz": [
+   18.4,
+   18.4,
+   0.9
+  ],
+  "tris": 1020
+ },
+ "PodiumRing": {
+  "size_xyz": [
+   19.16,
+   19.16,
+   0.56
+  ],
+  "tris": 2304
+ },
+ "Pad": {
+  "size_xyz": [
+   8.4,
+   8.4,
+   0.7
+  ],
+  "tris": 1020
+ },
+ "PadPillar": {
+  "size_xyz": [
+   6.479,
+   6.479,
+   1.6
+  ],
+  "tris": 1020
+ },
+ "GiftBody": {
+  "size_xyz": [
+   5.0,
+   5.0,
+   4.2
+  ],
+  "tris": 188
+ },
+ "GiftLid": {
+  "size_xyz": [
+   5.6,
+   5.6,
+   1.3
+  ],
+  "tris": 188
+ },
+ "GiftRibbon": {
+  "size_xyz": [
+   5.75,
+   5.75,
+   5.6
+  ],
+  "tris": 376
+ },
+ "GiftBow": {
+  "size_xyz": [
+   4.562,
+   1.989,
+   2.96
+  ],
+  "tris": 2240
+ },
+ "WallPanel": {
+  "size_xyz": [
+   12.0,
+   1.4,
+   16.0
+  ],
+  "tris": 316
+ },
+ "Pillar": {
+  "size_xyz": [
+   2.6,
+   2.2,
+   18.0
+  ],
+  "tris": 188
+ },
+ "TrimBeam": {
+  "size_xyz": [
+   12.2,
+   2.4,
+   1.4
+  ],
+  "tris": 188
+ }
+}

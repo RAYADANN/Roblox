@@ -1,0 +1,195 @@
+{
+ "Hunter_Vampire_Anim_Bats": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 120,
+  "Note": "2 bats circle the blade about local Y (knife axis) 120 deg/s; x2.5 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.132,
+   0.0
+  ],
+  "children": [
+   "Hunter_Vampire_Anim_Bats_Outline"
+  ]
+ },
+ "Hunter_Vampire_Anim_Cape": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 5,
+  "Freq": 0.9,
+  "Note": "cape-collar wings flutter: sway about the knife axis (local Y) +-5 deg, 0.9 Hz; on equip a quick flare to +12 deg",
+  "pivot_rel_body": [
+   0.0,
+   0.056,
+   0.0
+  ],
+  "children": [
+   "Hunter_Vampire_Anim_Cape_Outline"
+  ]
+ },
+ "Hunter_Vampire_Anim_Heart": {
+  "Anim": "Pulse",
+  "Amp": 0.12,
+  "Freq": 1.3,
+  "Note": "ruby heart beats: double pulse (lub-dub) scale 1 -> 1.12, 1.3 Hz; brighter Neon on the peak",
+  "pivot_rel_body": [
+   -0.0008,
+   0.0645,
+   0.0
+  ],
+  "children": []
+ },
+ "Hunter_Globe_Anim_Key": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "music-box wind-up key turns about local Y (knife axis) 90 deg/s, 2 short winds when equipped",
+  "pivot_rel_body": [
+   0.0,
+   -0.06,
+   0.0
+  ],
+  "children": [
+   "Hunter_Globe_Anim_Key_Outline"
+  ]
+ },
+ "Hunter_Globe_Anim_Snow": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 40,
+  "Note": "snow inside the globe swirls: spin about local Z (globe-face normal) 40 deg/s; shake on equip -> x6 for 0.6 s",
+  "pivot_rel_body": [
+   0.0,
+   0.098,
+   0.0
+  ],
+  "children": []
+ },
+ "Hunter_Globe_Anim_Star": {
+  "Anim": "Pulse",
+  "Amp": 0.18,
+  "Freq": 1.6,
+  "Note": "the tree-top star twinkles: scale 1 -> 1.18, 1.6 Hz",
+  "pivot_rel_body": [
+   -0.0162,
+   0.10988,
+   0.0
+  ],
+  "children": []
+ },
+ "Hunter_Champion_Anim_Confetti": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 100,
+  "Note": "confetti circles the blade root about local Y 100 deg/s (each piece also flutters in VFX); burst on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.13,
+   0.0
+  ],
+  "children": [
+   "Hunter_Champion_Anim_Confetti_Outline"
+  ]
+ },
+ "Hunter_Champion_Anim_Star": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 60,
+  "Note": "the champion star spins about local Z (badge normal) 60 deg/s; on kill: 1 fast turn + flash",
+  "pivot_rel_body": [
+   0.0,
+   0.071,
+   0.0
+  ],
+  "children": []
+ },
+ "Hunter_Eye_Anim_Iris": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0024,
+  "Freq": 0.45,
+  "Note": "the big eye looks around: iris group floats +-2.4 mm along local X (up/down), 0.45 Hz; game may aim it at the nearest enemy",
+  "pivot_rel_body": [
+   0.0,
+   0.079,
+   0.0
+  ],
+  "children": [
+   "Hunter_Eye_Anim_Iris_Glow"
+  ]
+ },
+ "Hunter_Eye_Anim_StalksDown": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 1.25,
+  "Note": "eye-stalks below the eye wave about local Z (blade-face normal) +-9 deg; the two pairs in counter-phase",
+  "pivot_rel_body": [
+   0.0,
+   0.079,
+   0.0
+  ],
+  "children": [
+   "Hunter_Eye_Anim_StalksDown_Gem",
+   "Hunter_Eye_Anim_StalksDown_Outline"
+  ]
+ },
+ "Hunter_Eye_Anim_StalksUp": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 1.1,
+  "Note": "eye-stalks above the eye wave about local Z (blade-face normal) +-9 deg; the two pairs in counter-phase",
+  "pivot_rel_body": [
+   0.0,
+   0.079,
+   0.0
+  ],
+  "children": [
+   "Hunter_Eye_Anim_StalksUp_Gem",
+   "Hunter_Eye_Anim_StalksUp_Outline"
+  ]
+ },
+ "Hunter_UFO_Anim_Beacon": {
+  "Anim": "Pulse",
+  "Amp": 0.25,
+  "Freq": 1.5,
+  "Note": "antenna beacon blinks: scale 1 -> 1.25 + Neon brightness, 1.5 Hz",
+  "pivot_rel_body": [
+   0.0,
+   -0.079,
+   0.0
+  ],
+  "children": []
+ },
+ "Hunter_UFO_Anim_Rings": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.006,
+  "Freq": 0.8,
+  "Note": "tractor-beam rings slide along local Y +-6 mm, 0.8 Hz (VFX: rings spawn at the saucer and run to the tip)",
+  "pivot_rel_body": [
+   0.0,
+   0.16,
+   0.0
+  ],
+  "children": []
+ },
+ "Hunter_UFO_Anim_Saucer": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 70,
+  "Note": "the saucer spins about local Y (knife axis) 70 deg/s -> running lights chase; x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.056,
+   0.0
+  ],
+  "children": [
+   "Hunter_UFO_Anim_Saucer_Gem",
+   "Hunter_UFO_Anim_Saucer_Glow",
+   "Hunter_UFO_Anim_Saucer_Outline"
+  ]
+ }
+}

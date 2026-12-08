@@ -1,0 +1,109 @@
+{
+ "Fang_Jade_Anim_Tassel": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 14,
+  "Freq": 1.0,
+  "Note": "crimson silk tassel hangs from the ruyi pommel and sways about local Z: sine +-14 deg, 1.0 Hz; optional whip +25 deg on throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.081,
+   0.0
+  ],
+  "children": [
+   "Fang_Jade_Anim_Tassel_Glow",
+   "Fang_Jade_Anim_Tassel_Outline"
+  ]
+ },
+ "Fang_Stinger_Anim_ClawA": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 1.4,
+  "Note": "pincer (spine side) swings about local Z at the shoulder: sine, amp +7 deg, 1.4 Hz (ClawA/ClawB mirrored -> both close towards the blade together); optional fast snap -> +12 deg in 0.08 s on throw",
+  "pivot_rel_body": [
+   -0.011,
+   0.044,
+   0.0
+  ],
+  "children": [
+   "Fang_Stinger_Anim_ClawA_Outline"
+  ]
+ },
+ "Fang_Stinger_Anim_ClawB": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -7,
+  "Freq": 1.4,
+  "Note": "pincer (edge side) swings about local Z at the shoulder: sine, amp -7 deg, 1.4 Hz (ClawA/ClawB mirrored -> both close towards the blade together); optional fast snap -> +12 deg in 0.08 s on throw",
+  "pivot_rel_body": [
+   0.011,
+   0.044,
+   0.0
+  ],
+  "children": [
+   "Fang_Stinger_Anim_ClawB_Outline"
+  ]
+ },
+ "Fang_Legion_Anim_Cape": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 0.9,
+  "Note": "crimson cape pinned under the shield sways about local Z: sine +-7 deg, 0.9 Hz; optional: flare +15 deg on throw",
+  "pivot_rel_body": [
+   0.012,
+   0.036,
+   0.0
+  ],
+  "children": [
+   "Fang_Legion_Anim_Cape_Outline"
+  ]
+ },
+ "Fang_Rift_Anim_Ring": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 60,
+  "Note": "portal ring spins about local Z (blade-face normal) through the portal centre: 60 deg/s; 3 violet nodes show the rotation; optional 360 deg whip on equip",
+  "pivot_rel_body": [
+   -0.002,
+   0.053,
+   0.0
+  ],
+  "children": [
+   "Fang_Rift_Anim_Ring_Gem",
+   "Fang_Rift_Anim_Ring_Glow",
+   "Fang_Rift_Anim_Ring_Outline"
+  ]
+ },
+ "Fang_Rift_Anim_Shard": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0012,
+  "Freq": 0.9,
+  "Note": "broken spine shard hovers above the blade step: sine +-1.2 mm along local X (away from / towards the spine), 0.9 Hz; Neon seam under it pulses",
+  "pivot_rel_body": [
+   -0.0108,
+   0.17912,
+   0.0
+  ],
+  "children": [
+   "Fang_Rift_Anim_Shard_Outline"
+  ]
+ },
+ "Fang_Sovereign_Anim_Orb": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "sovereign's orb + cross spin about local Y (knife axis) 90 deg/s; ruby on the cross catches the light each turn; optional fast spin on equip",
+  "pivot_rel_body": [
+   0.0,
+   -0.066,
+   0.0
+  ],
+  "children": [
+   "Fang_Sovereign_Anim_Orb_Gem",
+   "Fang_Sovereign_Anim_Orb_Outline"
+  ]
+ }
+}

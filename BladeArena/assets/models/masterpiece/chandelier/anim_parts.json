@@ -1,0 +1,43 @@
+{
+ "Chandelier_Anim_Crown": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 40,
+  "Note": "crystal crown-tier turns slowly around the blade axis 40 deg/s (x4 while flying); rides on the gold collar, no clipping",
+  "pivot_rel_body": [
+   0.0,
+   0.086,
+   0.0
+  ],
+  "children": [
+   "Chandelier_Anim_Crown_Outline"
+  ]
+ },
+ "Chandelier_Anim_Flames": {
+  "Anim": "Pulse",
+  "Amp": 0.08,
+  "Freq": 5.0,
+  "Note": "4 candle flames flicker: scale +-8% 5 Hz with random phase per flame + Neon brightness / PointLight 2-3 (warm #FFA02A)",
+  "pivot_rel_body": [
+   0.0,
+   0.09,
+   0.0
+  ],
+  "children": []
+ },
+ "Chandelier_Anim_Prisms": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 6,
+  "Freq": 1.2,
+  "Note": "crystal pendants swing +-6 deg 1.2 Hz about the medallion; on throw +-14 deg + chime/glint",
+  "pivot_rel_body": [
+   0.0,
+   0.06,
+   0.0
+  ],
+  "children": [
+   "Chandelier_Anim_Prisms_Outline"
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "PodiumStone": {
+  "size_xyz": [
+   17.654,
+   17.654,
+   1.1
+  ],
+  "tris": 480
+ },
+ "Pedestal": {
+  "size_xyz": [
+   5.913,
+   5.913,
+   2.05
+  ],
+  "tris": 400
+ },
+ "WallPanel": {
+  "size_xyz": [
+   10.0,
+   1.2,
+   14.0
+  ],
+  "tris": 220
+ },
+ "ScreenFrame": {
+  "size_xyz": [
+   16.0,
+   1.0,
+   10.0
+  ],
+  "tris": 220
+ },
+ "TargetRim": {
+  "size_xyz": [
+   30.0,
+   2.6,
+   30.0
+  ],
+  "tris": 576
+ },
+ "TargetRed": {
+  "size_xyz": [
+   25.5,
+   1.9,
+   25.5
+  ],
+  "tris": 1152
+ },
+ "TargetWhite": {
+  "size_xyz": [
+   20.7,
+   1.6,
+   20.7
+  ],
+  "tris": 576
+ },
+ "TargetInner": {
+  "size_xyz": [
+   11.1,
+   2.2,
+   11.1
+  ],
+  "tris": 576
+ },
+ "KasagiTop": {
+  "size_xyz": [
+   40.0,
+   3.0,
+   3.416
+  ],
+  "tris": 412
+ },
+ "KasagiRed": {
+  "size_xyz": [
+   37.0,
+   2.2,
+   3.467
+  ],
+  "tris": 412
+ },
+ "ToriiPillar": {
+  "size_xyz": [
+   2.9,
+   2.9,
+   22.0
+  ],
+  "tris": 384
+ },
+ "LanternPaper": {
+  "size_xyz": [
+   3.045,
+   3.045,
+   3.2
+  ],
+  "tris": 384
+ },
+ "LanternCap": {
+  "size_xyz": [
+   1.5,
+   1.5,
+   0.45
+  ],
+  "tris": 216
+ },
+ "SakuraTrunk": {
+  "size_xyz": [
+   7.585,
+   4.495,
+   11.131
+  ],
+  "tris": 1100
+ },
+ "SakuraCanopy": {
+  "size_xyz": [
+   10.754,
+   8.587,
+   5.831
+  ],
+  "tris": 640
+ }
+}

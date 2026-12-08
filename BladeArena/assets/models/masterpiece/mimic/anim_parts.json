@@ -1,0 +1,48 @@
+{
+ "Mimic_Anim_Jaw": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 10.0,
+  "Freq": 1.4,
+  "Note": "chest lid = upper jaw chomps: rest open 28 deg, swings +-10 deg about the back hinge (local Z) 1.4 Hz; snap shut + reopen on throw / kill (0.12 s)",
+  "pivot_rel_body": [
+   0.002,
+   0.061,
+   0.0
+  ],
+  "children": [
+   "Mimic_Anim_Jaw_Glow",
+   "Mimic_Anim_Jaw_Outline"
+  ]
+ },
+ "Mimic_Anim_Lock": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 1.0,
+  "Note": "gold padlock swings on its shackle +-8 deg 1.0 Hz (local Z), x2 swing after a throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.06,
+   0.0
+  ],
+  "children": [
+   "Mimic_Anim_Lock_Gem",
+   "Mimic_Anim_Lock_Outline"
+  ]
+ },
+ "Mimic_Anim_Loot": {
+  "Anim": "Pulse",
+  "Amp": 0.1,
+  "Freq": 1.3,
+  "Note": "treasure inside the mouth breathes: scale +-10% 1.3 Hz + Neon brightness; on kill: burst of gold coin particles from FX_Mouth",
+  "pivot_rel_body": [
+   -0.001,
+   0.091,
+   0.0
+  ],
+  "children": [
+   "Mimic_Anim_Loot_Glow"
+  ]
+ }
+}

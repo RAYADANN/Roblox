@@ -1,0 +1,134 @@
+{
+ "Fang_Magma_Anim_Bombs": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "whole object spins about local Y (blade axis) 90 deg/s -> 3 glowing lava bombs circle the blade; Neon cracks may flicker 0.6-1.0",
+  "pivot_rel_body": [
+   0.0,
+   0.1668,
+   0.0
+  ],
+  "children": [
+   "Fang_Magma_Anim_Bombs_Glow",
+   "Fang_Magma_Anim_Bombs_Outline"
+  ]
+ },
+ "Fang_Magma_Anim_Drip": {
+  "Anim": "Pulse",
+  "Amp": 0.14,
+  "Freq": 0.8,
+  "Note": "molten drip: uniform scale 1.00 -> 1.14 -> 1.00 (sine 0.8 Hz) about its root; optional: on throw scale to 0 and back",
+  "pivot_rel_body": [
+   0.0098,
+   -0.063,
+   0.0
+  ],
+  "children": [
+   "Fang_Magma_Anim_Drip_Glow",
+   "Fang_Magma_Anim_Drip_Outline"
+  ]
+ },
+ "Fang_SweetTooth_Anim_Lollipop": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 120,
+  "Note": "swirl lollipop spins about local Z (blade-face normal) 120 deg/s; show-off: 360 deg whip in 0.3 s on equip",
+  "pivot_rel_body": [
+   0.0,
+   -0.0785,
+   0.0
+  ],
+  "children": [
+   "Fang_SweetTooth_Anim_Lollipop_Glow",
+   "Fang_SweetTooth_Anim_Lollipop_Outline"
+  ]
+ },
+ "Fang_Catalyst_Anim_Bubbles": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.0035,
+  "Freq": 0.55,
+  "Note": "4 bubbles in the serum: sine +-3.5 mm along local Y, 0.55 Hz; optional: each bubble scale 1->1.2 out of phase",
+  "pivot_rel_body": [
+   0.0,
+   0.008,
+   0.0
+  ],
+  "children": []
+ },
+ "Fang_Catalyst_Anim_Plunger": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.003,
+  "Freq": 0.8,
+  "Note": "plunger slides along local Y: sine +-3 mm, 0.8 Hz (pumping the serum); on throw: push +4 mm in 0.1 s",
+  "pivot_rel_body": [
+   0.0,
+   -0.062,
+   0.0
+  ],
+  "children": [
+   "Fang_Catalyst_Anim_Plunger_Glow",
+   "Fang_Catalyst_Anim_Plunger_Outline"
+  ]
+ },
+ "Fang_Rocket_Anim_Flame": {
+  "Anim": "Pulse",
+  "Amp": 0.15,
+  "Freq": 4.0,
+  "Note": "engine flame (Neon only): scale 1.00 <-> 1.15 about the nozzle, 4 Hz flicker (add noise); on throw stretch Y x1.6",
+  "pivot_rel_body": [
+   0.0,
+   -0.068,
+   0.0
+  ],
+  "children": []
+ },
+ "Fang_Rocket_Anim_Satellite": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 70,
+  "Note": "whole object spins about local Y (blade axis) 70 deg/s -> satellite circles the nose cone; Neon beacon may blink 1 Hz",
+  "pivot_rel_body": [
+   0.0,
+   0.1668,
+   0.0
+  ],
+  "children": [
+   "Fang_Rocket_Anim_Satellite_Glow",
+   "Fang_Rocket_Anim_Satellite_Outline"
+  ]
+ },
+ "Fang_Shredder_Anim_Notes": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.003,
+  "Freq": 0.7,
+  "Note": "two Neon music notes bob along local Y: sine +-3 mm, 0.7 Hz; optional: notes alternate (phase 180 deg) and pop scale 1->1.2 on hit",
+  "pivot_rel_body": [
+   -0.024,
+   -0.004,
+   0.0
+  ],
+  "children": [
+   "Fang_Shredder_Anim_Notes_Glow",
+   "Fang_Shredder_Anim_Notes_Outline"
+  ]
+ },
+ "Fang_Shredder_Anim_Pick": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 18,
+  "Freq": 1.1,
+  "Note": "guitar pick on a short cord: sine +-18 deg about local Z, 1.1 Hz; optional strum kick +30 deg on throw",
+  "pivot_rel_body": [
+   0.003,
+   -0.078,
+   0.0
+  ],
+  "children": [
+   "Fang_Shredder_Anim_Pick_Outline"
+  ]
+ }
+}

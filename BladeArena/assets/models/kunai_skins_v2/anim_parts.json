@@ -1,0 +1,117 @@
+{
+ "Kunai_Pixel_Anim_Coin": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 180,
+  "Note": "pixel coin flips around the knife axis (local Y) 180 deg/s, like a game pickup coin",
+  "pivot_rel_body": [
+   0.0,
+   -0.124,
+   0.0
+  ],
+  "children": [
+   "Kunai_Pixel_Anim_Coin_Outline"
+  ]
+ },
+ "Kunai_Geode_Anim_ShardBot": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0025,
+  "Freq": 0.75,
+  "Note": "floating amethyst shard bobbing +-2.5 mm (local X) next to the blade; phases differ",
+  "pivot_rel_body": [
+   0.04,
+   0.149,
+   0.0
+  ],
+  "children": [
+   "Kunai_Geode_Anim_ShardBot_Outline"
+  ]
+ },
+ "Kunai_Geode_Anim_ShardTop": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0025,
+  "Freq": 0.6,
+  "Note": "floating amethyst shard bobbing +-2.5 mm (local X) next to the blade; phases differ",
+  "pivot_rel_body": [
+   -0.04,
+   0.137,
+   0.0
+  ],
+  "children": [
+   "Kunai_Geode_Anim_ShardTop_Outline"
+  ]
+ },
+ "Kunai_Raptor_Anim_Jaw": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 10,
+  "Freq": 0.8,
+  "Note": "lower jaw snaps open/shut: rotate about local Z (face normal) +-10 deg at the hinge, 0.8 Hz",
+  "pivot_rel_body": [
+   0.004,
+   0.047,
+   0.0
+  ],
+  "children": [
+   "Kunai_Raptor_Anim_Jaw_Outline"
+  ]
+ },
+ "Kunai_Stag_Anim_ElytraBot": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 0.7,
+  "Note": "wing-case opens outward and closes: rotate about local Z +-7 deg at the front hinge; the two cases mirror each other",
+  "pivot_rel_body": [
+   0.003,
+   0.047,
+   0.0
+  ],
+  "children": [
+   "Kunai_Stag_Anim_ElytraBot_Outline"
+  ]
+ },
+ "Kunai_Stag_Anim_ElytraTop": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 0.7,
+  "Note": "wing-case opens outward and closes: rotate about local Z +-7 deg at the front hinge; the two cases mirror each other",
+  "pivot_rel_body": [
+   -0.003,
+   0.047,
+   0.0
+  ],
+  "children": [
+   "Kunai_Stag_Anim_ElytraTop_Outline"
+  ]
+ },
+ "Kunai_Galaxy_Anim_Core": {
+  "Anim": "Pulse",
+  "Amp": 0.18,
+  "Freq": 0.9,
+  "Note": "glowing star in the blade window pulses: scale 1.00<->1.18, 0.9 Hz",
+  "pivot_rel_body": [
+   0.0,
+   0.109,
+   0.0
+  ],
+  "children": []
+ },
+ "Kunai_Galaxy_Anim_Moon": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 100,
+  "Note": "moon orbits the planet pommel around the knife axis (local Y) 100 deg/s; radius 30 mm keeps it clear of the ring",
+  "pivot_rel_body": [
+   0.0,
+   -0.087,
+   0.0
+  ],
+  "children": [
+   "Kunai_Galaxy_Anim_Moon_Outline"
+  ]
+ }
+}

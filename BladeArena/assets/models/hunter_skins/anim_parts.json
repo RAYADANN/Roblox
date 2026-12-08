@@ -1,0 +1,105 @@
+{
+ "Hunter_Outlaw_Anim_Cylinder": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 180,
+  "Note": "revolver cylinder spins about local Y (handle axis) 180 deg/s; show-off: 60 deg click-steps every 0.25 s",
+  "pivot_rel_body": [
+   0.0,
+   -0.068,
+   0.0
+  ],
+  "children": [
+   "Hunter_Outlaw_Anim_Cylinder_Glow",
+   "Hunter_Outlaw_Anim_Cylinder_Outline"
+  ]
+ },
+ "Hunter_Corsair_Anim_Doubloons": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 14,
+  "Freq": 1.3,
+  "Note": "chain of 3 gold doubloons: sine +-14 deg about local Z, 1.3 Hz; optional jingle kick +25 deg on throw",
+  "pivot_rel_body": [
+   0.03092,
+   0.03284,
+   0.0
+  ],
+  "children": [
+   "Hunter_Corsair_Anim_Doubloons_Outline"
+  ]
+ },
+ "Hunter_Corsair_Anim_Needle": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 120,
+  "Note": "compass needle spins about local Z (blade-face normal) 120 deg/s; or wobble +-30 deg and 'find north' when the knife is thrown",
+  "pivot_rel_body": [
+   0.0,
+   0.055,
+   0.0
+  ],
+  "children": [
+   "Hunter_Corsair_Anim_Needle_Glow"
+  ]
+ },
+ "Hunter_Mammoth_Anim_Charm": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 16,
+  "Freq": 1.2,
+  "Note": "leather thong with 2 bone beads + ochre-painted stone disc: sine +-16 deg about local Z, 1.2 Hz; optional kick +25 deg on throw",
+  "pivot_rel_body": [
+   0.015,
+   -0.071,
+   0.0
+  ],
+  "children": [
+   "Hunter_Mammoth_Anim_Charm_Outline"
+  ]
+ },
+ "Hunter_Antler_Anim_Fireflies": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 75,
+  "Note": "whole object spins about local Y (blade axis) 75 deg/s -> 3 fireflies circle the blade; Neon abdomens may blink 0.4-1.0 out of phase",
+  "pivot_rel_body": [
+   0.0,
+   0.133,
+   0.0
+  ],
+  "children": [
+   "Hunter_Antler_Anim_Fireflies_Glow",
+   "Hunter_Antler_Anim_Fireflies_Outline"
+  ]
+ },
+ "Hunter_Honeyhunter_Anim_Bees": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 110,
+  "Note": "whole object spins about local Y (handle axis) 110 deg/s -> 3 bees circle the hive; optional wing buzz = scale X 1->0.7 at 12 Hz",
+  "pivot_rel_body": [
+   0.0,
+   -0.061,
+   0.0
+  ],
+  "children": [
+   "Hunter_Honeyhunter_Anim_Bees_Outline"
+  ]
+ },
+ "Hunter_Honeyhunter_Anim_Drop": {
+  "Anim": "Pulse",
+  "Amp": 0.12,
+  "Freq": 0.7,
+  "Note": "honey drop: uniform scale 1.00 -> 1.12 -> 1.00 (sine 0.7 Hz) about its top; optional: on throw scale to 0 and back",
+  "pivot_rel_body": [
+   0.0282,
+   0.07082,
+   0.0
+  ],
+  "children": [
+   "Hunter_Honeyhunter_Anim_Drop_Glow",
+   "Hunter_Honeyhunter_Anim_Drop_Outline"
+  ]
+ }
+}

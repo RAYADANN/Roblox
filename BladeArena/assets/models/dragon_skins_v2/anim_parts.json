@@ -1,0 +1,137 @@
+{
+ "Dragon_Candy_Anim_Lolly": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 45,
+  "Note": "the swirl lollipop turns 45 deg/s about local Z (blade-face normal) -> hypnotic swirl; x4 on throw, sparkle VFX at the rim",
+  "pivot_rel_body": [
+   0.0,
+   0.07,
+   0.0
+  ],
+  "children": [
+   "Dragon_Candy_Anim_Lolly_Gem",
+   "Dragon_Candy_Anim_Lolly_Glow",
+   "Dragon_Candy_Anim_Lolly_Outline"
+  ]
+ },
+ "Dragon_Gift_Anim_Lid": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.003,
+  "Freq": 0.9,
+  "Note": "gift lid with its bow hovers up the blade and back: translate along local Y (knife axis), sine 0..+0.003 m at 0.9 Hz -> the box keeps 'opening'; pop it up x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.101,
+   0.0
+  ],
+  "children": [
+   "Dragon_Gift_Anim_Lid_Outline"
+  ]
+ },
+ "Dragon_Toxic_Anim_Badge": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 50,
+  "Note": "radiation badge turns 50 deg/s about local Z; x4 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": [
+   "Dragon_Toxic_Anim_Badge_Glow",
+   "Dragon_Toxic_Anim_Badge_Outline"
+  ]
+ },
+ "Dragon_Toxic_Anim_Bubbles": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": -0.003,
+  "Freq": 1.4,
+  "Note": "bubbles in the toxic canister rise: translate along local -X (screen up) 0..3 mm and snap back, 1.4 Hz (saw-tooth looks best)",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": []
+ },
+ "Dragon_Toxic_Anim_Iris": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.0022,
+  "Freq": 0.5,
+  "Note": "the eyeball's iris looks around: translate along local Y +-2.2 mm, 0.5 Hz, add random holds; snaps toward the target on throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.078,
+   0.0
+  ],
+  "children": [
+   "Dragon_Toxic_Anim_Iris_Glow"
+  ]
+ },
+ "Dragon_Frost_Anim_Eye": {
+  "Anim": "Pulse",
+  "Axis": "Z",
+  "Amp": 0.1,
+  "Freq": 0.7,
+  "Note": "demon eye glows and 'breathes': uniform scale 1.0 -> 1.10, 0.7 Hz, Neon brightness in sync; blink (scale Y to 0.1) every ~4 s; flares on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.06,
+   0.0
+  ],
+  "children": [
+   "Dragon_Frost_Anim_Eye_Gem"
+  ]
+ },
+ "Dragon_Frost_Anim_Shards": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.0018,
+  "Freq": 0.8,
+  "Note": "two ice shards hover beside the blade inside the horns: translate along local Y +-1.8 mm, 0.8 Hz; spin out on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.124,
+   0.0
+  ],
+  "children": [
+   "Dragon_Frost_Anim_Shards_Glow",
+   "Dragon_Frost_Anim_Shards_Outline"
+  ]
+ },
+ "Dragon_Ghost_Anim_ArmL": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 1.1,
+  "Note": "left (grip side) ghost arm waves 'Boo!': rotate about local Z +-12 deg around the shoulder, 1.1 Hz, arms in opposite phase; big wave on throw",
+  "pivot_rel_body": [
+   0.018,
+   0.038,
+   0.0
+  ],
+  "children": [
+   "Dragon_Ghost_Anim_ArmL_Outline"
+  ]
+ },
+ "Dragon_Ghost_Anim_ArmR": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 1.1,
+  "Note": "right (blade side) ghost arm waves 'Boo!': rotate about local Z +-12 deg around the shoulder, 1.1 Hz, arms in opposite phase; big wave on throw",
+  "pivot_rel_body": [
+   0.018,
+   0.078,
+   0.0
+  ],
+  "children": [
+   "Dragon_Ghost_Anim_ArmR_Outline"
+  ]
+ }
+}

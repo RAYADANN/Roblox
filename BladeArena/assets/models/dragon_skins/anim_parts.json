@@ -1,0 +1,154 @@
+{
+ "Dragon_Heart_Anim_Heart": {
+  "Anim": "Pulse",
+  "Axis": "Y",
+  "Amp": 0.08,
+  "Freq": 1.2,
+  "Note": "ruby dragon heart beats: uniform scale 1.0 -> 1.08 -> 1.0 as a double beat (lub-dub) at 1.2 Hz; Neon brightness/aura pulse in sync; x2 speed on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.062,
+   0.0
+  ],
+  "children": []
+ },
+ "Dragon_Egg_Anim_ShardsTop": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": -0.0012,
+  "Freq": 1.1,
+  "Note": "loose shell shards hover: translate along local X, sine 0..-0.0012 m, 1.1 Hz (half a period behind the shells)",
+  "pivot_rel_body": [
+   -0.036,
+   0.066,
+   0.0
+  ],
+  "children": [
+   "Dragon_Egg_Anim_ShardsTop_Glow",
+   "Dragon_Egg_Anim_ShardsTop_Outline"
+  ]
+ },
+ "Dragon_Egg_Anim_ShellBot": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0018,
+  "Freq": 0.8,
+  "Note": "lower egg-shell half hovers away from the crack and back: translate along local X, sine 0..+0.0018 m at 0.8 Hz (both halves in phase -> the egg 'breathes' open); burst open x2 on throw",
+  "pivot_rel_body": [
+   0.01238,
+   0.066,
+   0.0
+  ],
+  "children": [
+   "Dragon_Egg_Anim_ShellBot_Outline"
+  ]
+ },
+ "Dragon_Egg_Anim_ShellTop": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": -0.0018,
+  "Freq": 0.8,
+  "Note": "upper egg-shell half hovers away from the crack and back: translate along local X, sine 0..-0.0018 m at 0.8 Hz (both halves in phase -> the egg 'breathes' open); burst open x2 on throw",
+  "pivot_rel_body": [
+   -0.01254,
+   0.066,
+   0.0
+  ],
+  "children": [
+   "Dragon_Egg_Anim_ShellTop_Outline"
+  ]
+ },
+ "Dragon_Fire_Anim_RingA": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 70,
+  "Note": "outer gold gyro ring in the blade plane turns 70 deg/s about local Z (4 fire nodes show the turn); x4 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.062,
+   0.0
+  ],
+  "children": [
+   "Dragon_Fire_Anim_RingA_Gem",
+   "Dragon_Fire_Anim_RingA_Outline"
+  ]
+ },
+ "Dragon_Fire_Anim_RingB": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 110,
+  "Note": "cross gyro ring (perpendicular to the blade) turns 110 deg/s about local Y (the knife axis); x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.062,
+   0.0
+  ],
+  "children": [
+   "Dragon_Fire_Anim_RingB_Gem",
+   "Dragon_Fire_Anim_RingB_Outline"
+  ]
+ },
+ "Dragon_Pearl_Anim_Flames": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 40,
+  "Note": "wheel of 8 vermilion-gold flame tongues around the pearl turns 40 deg/s about local Z (counter-clockwise in the side view); x4 on throw, flames flicker via Neon",
+  "pivot_rel_body": [
+   0.0,
+   0.062,
+   0.0
+  ],
+  "children": [
+   "Dragon_Pearl_Anim_Flames_Glow",
+   "Dragon_Pearl_Anim_Flames_Outline"
+  ]
+ },
+ "Dragon_Rune_Anim_Seg1": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0009,
+  "Freq": 1.3,
+  "Note": "rune shard hovers across the beam: translate along local X, sine 0..+0.0009 m, 1.3 Hz (Seg1 and Seg2 in opposite phase -> rippling blade; tip shard is fixed)",
+  "pivot_rel_body": [
+   0.0,
+   0.11,
+   0.0
+  ],
+  "children": [
+   "Dragon_Rune_Anim_Seg1_Glow",
+   "Dragon_Rune_Anim_Seg1_Outline"
+  ]
+ },
+ "Dragon_Rune_Anim_Seg2": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": -0.0009,
+  "Freq": 1.3,
+  "Note": "rune shard hovers across the beam: translate along local X, sine 0..-0.0009 m, 1.3 Hz (Seg1 and Seg2 in opposite phase -> rippling blade; tip shard is fixed)",
+  "pivot_rel_body": [
+   0.0,
+   0.156,
+   0.0
+  ],
+  "children": [
+   "Dragon_Rune_Anim_Seg2_Glow",
+   "Dragon_Rune_Anim_Seg2_Outline"
+  ]
+ },
+ "Dragon_Rune_Anim_Stone": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 60,
+  "Note": "hexagonal runestone turns 60 deg/s about local Y (the knife axis), showing its rune face front/back; x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.06,
+   0.0
+  ],
+  "children": [
+   "Dragon_Rune_Anim_Stone_Gem",
+   "Dragon_Rune_Anim_Stone_Glow",
+   "Dragon_Rune_Anim_Stone_Outline"
+  ]
+ }
+}

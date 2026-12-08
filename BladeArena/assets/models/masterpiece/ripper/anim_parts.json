@@ -1,0 +1,84 @@
+{
+ "Ripper_Anim_Chain": {
+  "Anim": "Scroll",
+  "Axis": "Y",
+  "Speed": 0.06,
+  "Amp": 0.008,
+  "Note": "spine-side chain run: sawtooth slide +Y by one link pitch then snap back (seamless, ends hidden under housing/spear cap). x3 on throw",
+  "pivot_rel_body": [
+   -0.0122,
+   0.147,
+   0.0
+  ],
+  "children": [
+   "Ripper_Anim_Chain_Glow"
+  ],
+  "ThrowMul": 3,
+  "Params": {
+   "Speed": "m/s along Axis in model scale (sign = direction)",
+   "Amp": "period = one link pitch, m (pattern repeats every Amp, so the snap back is invisible)",
+   "Formula": "offset = Amp * frac(|Speed| * t / Amp + Phase) * sign(Speed); cf = rootCF * CFrame.new(axis * offset * k) * rel",
+   "Limit": "keep |Speed|*ThrowMul/60 < Amp/2 (<=0.24 m/s), otherwise the chain strobes backwards"
+  }
+ },
+ "Ripper_Anim_ChainB": {
+  "Anim": "Scroll",
+  "Axis": "Y",
+  "Speed": -0.06,
+  "Amp": 0.008,
+  "Note": "edge-side chain run: same as Chain but -Y (return run of the loop)",
+  "pivot_rel_body": [
+   0.0122,
+   0.147,
+   0.0
+  ],
+  "children": [
+   "Ripper_Anim_ChainB_Glow"
+  ],
+  "ThrowMul": 3,
+  "Params": {
+   "Speed": "m/s along Axis in model scale (sign = direction)",
+   "Amp": "period = one link pitch, m (pattern repeats every Amp, so the snap back is invisible)",
+   "Formula": "offset = Amp * frac(|Speed| * t / Amp + Phase) * sign(Speed); cf = rootCF * CFrame.new(axis * offset * k) * rel",
+   "Limit": "keep |Speed|*ThrowMul/60 < Amp/2 (<=0.24 m/s), otherwise the chain strobes backwards"
+  }
+ },
+ "Ripper_Anim_Drive": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": -172,
+  "Note": "drive sprocket in the engine guard spins with the chain (clockwise seen from the front face), x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.054,
+   0.0
+  ],
+  "children": [
+   "Ripper_Anim_Drive_Gem",
+   "Ripper_Anim_Drive_Glow"
+  ],
+  "ThrowMul": 3,
+  "Params": {
+   "Speed": "deg/s, negative = clockwise seen from the front (+Z) face; synced: Speed = -deg(0.06 / radius)"
+  }
+ },
+ "Ripper_Anim_Nose": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": -409,
+  "Note": "nose sprocket spins with the chain (clockwise seen from the front face), x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.227,
+   0.0
+  ],
+  "children": [
+   "Ripper_Anim_Nose_Gem"
+  ],
+  "ThrowMul": 3,
+  "Params": {
+   "Speed": "deg/s, negative = clockwise seen from the front (+Z) face; synced: Speed = -deg(0.06 / radius)"
+  }
+ },
+ "_note": "New anim type Scroll (KnifeSkinAnim: Defaults.Scroll = {speed=0.06, amp=0.008}). Pivots in model metres relative to Ripper_Body (grip at 0,0,0). Spin parts are synced with the chain speed."
+}
