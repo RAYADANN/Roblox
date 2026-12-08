@@ -1,0 +1,298 @@
+--!nonstrict
+-- Lobby (Snowboard ui 09.11): lobby HUD laid out like Kart's (ui/hud/Lobby — the approved Kart Arena layout, 1920×1010
+-- reference «tall» canvas):
+--   left          — 2×2 tiles BOARDS / SHOP / DAILY / ZONES (Kart tile look: gradient + dots + icon + label, red badge)
+--   bottom-left   — Cash plate (opens SHOP on the Cash section) + small SETTINGS gear tile next to it
+--   bottom-centre — v2 (GDD §3-bis): NO PLAY button — the run starts at the DropIn edge. First runs only: the hint
+--                   «Walk to the edge to drop in» + a world «DROP IN» marker over the edge (hud/DropInHint).
+-- Icons: Daniil's AnimeTycoon set already used in Kart (Theme.Img); ZONES uses the Kart level star.
+-- v4 (10.11): tile LOCKER (customization window, backpack icon) replaces BOARDS (the board shop opens from LOCKER → BOARD);
+-- level bar above Cash (= Kart lobby Level: star with the level + xp / xpNext bar, Store.Data level / xp / xpNext).
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local React = require(ReplicatedStorage:WaitForChild("Packages").React)
+local ui = script.Parent.Parent
+local Theme = require(ui.Theme)
+local Style = require(ui.util.Style)
+local Bridge = require(ui.Bridge)
+local WindowStore = require(ui.WindowStore)
+local FxClock = require(ui.util.FxClock)
+local useAppear = require(ui.hooks.useAppear)
+local useTween = require(ui.hooks.useTween)
+local useStore = require(ui.hooks.useStore)
+local useClock = require(ui.hooks.useClock)
+local StrokeText = require(ui.components.StrokeText)
+local Plate = require(ui.components.Plate)
+local DropInHint = require(script.Parent.DropInHint)
+local PlayButton = require(script.Parent.PlayButton) -- play-menu: PLAY! (bottom-centre; QUICK PLAY убрана — bugfix-autorun)
+
+local e = React.createElement
+local H = Theme.Hud
+local rgb = Color3.fromRGB
+
+local TILE = Vector2.new(121, 120)
+local COL_GAP = 36
+local TILES = {
+	-- v4: LOCKER (customization; its BOARD tab opens the board shop) takes the BOARDS place — the backpack is Kart's inventory icon
+	{ id = "Locker", label = "Locker", pos = Vector2.new(0, 16), icon = Theme.Img.Boards },
+	{ id = "Shop", label = "Shop", pos = Vector2.new(TILE.X + COL_GAP, 16), icon = Theme.Img.Shop },
+	{ id = "Daily", label = "Daily", pos = Vector2.new(0, 151), icon = Theme.Img.Daily },
+	{ id = "Zones", label = "Zones", pos = Vector2.new(TILE.X + COL_GAP, 151), icon = Theme.Img.Star },
+}
+
+local function usePop(index: number)
+	local a = useAppear(index, { stagger = 0.05, base = 0.05 })
+	return a:map(function(v)
+		return math.max(0.01, v)
+	end)
+end
+
+local function Badge(props)
+	return e(Plate, {
+		size = UDim2.fromOffset(40, 39),
+		position = props.position,
+		fill = H.Badge.fill,
+		edge = H.Badge.edge,
+		thickness = 3,
+		corner = 20,
+		dots = false,
+		zIndex = 8,
+	}, {
+		T = e(StrokeText, { text = props.text, textSize = 24, thickness = 2, stroke = H.Badge.edge, zIndex = 3 }),
+	})
+end
+
+local function Tile(props)
+	local t = props.tile
+	local look = H.Tile[t.id]
+	local pop = usePop(props.index)
+	return e(Plate, {
+		scale = pop,
+		name = t.id,
+		size = UDim2.fromOffset(props.w or TILE.X, props.h or TILE.Y),
+		position = props.position or UDim2.fromOffset(t.pos.X + TILE.X / 2, t.pos.Y + TILE.Y / 2),
+		anchor = Vector2.new(0.5, 0.5),
+		fill = look.fill,
+		edge = look.edge,
+		thickness = 4,
+		corner = 16,
+		dots = 120,
+		onActivated = props.onActivated,
+	}, {
+		Icon = e("ImageLabel", {
+			Image = t.icon,
+			BackgroundTransparency = 1,
+			Size = props.small and UDim2.fromOffset(60, 60) or UDim2.fromOffset(96, 96),
+			Position = props.small and UDim2.fromScale(0.5, 0.5) or UDim2.new(0.5, 0, 0, -6),
+			AnchorPoint = props.small and Vector2.new(0.5, 0.5) or Vector2.new(0.5, 0),
+			ScaleType = Enum.ScaleType.Fit,
+			ZIndex = 4,
+		}),
+		Label = not props.small and e(StrokeText, {
+			text = t.label,
+			textSize = 28,
+			scaled = true,
+			thickness = 3,
+			stroke = look.edge:Lerp(Color3.new(), 0.4),
+			size = UDim2.fromOffset(117, 31),
+			position = UDim2.fromOffset(2, 83),
+			zIndex = 5,
+		}) or nil,
+		Badge = props.badge and e(Badge, { text = props.badge, position = UDim2.fromOffset((props.w or TILE.X) - 24, -16) }) or nil,
+	})
+end
+
+-- Cash: counts toward the new value, pulses when it grows (money flies in)
+local function CashPlate(props)
+	local shown, setShown = React.useBinding(props.cash)
+	local pulse, animPulse = useTween(1)
+	local target = React.useRef(props.cash)
+	target.current = props.cash
+	React.useEffect(function()
+		local cur = props.cash
+		return FxClock.add(function(_, dt)
+			local t = target.current
+			if math.abs(t - cur) < 0.5 then
+				if cur ~= t then
+					cur = t
+					setShown(cur)
+				end
+				return
+			end
+			cur = cur + (t - cur) * math.min(1, dt * 6)
+			setShown(cur)
+		end)
+	end, {})
+	local prev = React.useRef(props.cash)
+	React.useEffect(function()
+		if props.cash > prev.current then
+			animPulse(1, 0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out, 1.15)
+		end
+		prev.current = props.cash
+	end, { props.cash })
+	local pop = usePop(5)
+	return e(Plate, {
+		name = "Cash",
+		size = UDim2.fromOffset(270, 56),
+		position = props.position,
+		fill = H.Dark.fill,
+		bgT = 0.1,
+		edge = Theme.Color.Ink,
+		thickness = 3,
+		corner = 14,
+		dots = 90,
+		hover = 1.03,
+		scale = React.joinBindings({ a = pop, b = pulse }):map(function(v)
+			return v.a * v.b
+		end),
+		onActivated = props.onActivated,
+	}, {
+		Icon = e("ImageLabel", {
+			Image = Theme.Img.Cash,
+			BackgroundTransparency = 1,
+			Size = UDim2.fromOffset(76, 78),
+			Position = UDim2.fromOffset(-14, -14),
+			ZIndex = 4,
+		}),
+		Amount = e(StrokeText, {
+			text = shown:map(function(n)
+				return Style.Commas(n)
+			end),
+			textSize = 42,
+			scaled = true,
+			thickness = 3,
+			gradient = Theme.Seq(H.Money.grad),
+			stroke = H.Money.stroke,
+			xAlign = Enum.TextXAlignment.Left,
+			size = UDim2.fromOffset(186, 48),
+			position = UDim2.fromOffset(72, 4),
+			zIndex = 4,
+		}),
+	})
+end
+
+-- v4: account level (= Kart lobby Level bar): star with the number + bar xp / xpNext; MAX at the cap (xpNext = 0)
+local function LevelBar(props)
+	local lv, xp, need = props.level or 1, props.xp or 0, props.need or 0
+	local frac = need > 0 and math.clamp(xp / need, 0, 1) or 1
+	local fill, animFill = useTween(frac)
+	React.useEffect(function()
+		animFill(frac, 0.6, Enum.EasingStyle.Quint, Enum.EasingDirection.Out)
+	end, { frac })
+	local pop = usePop(7)
+	return e("Frame", {
+		Name = "Level",
+		Size = UDim2.fromOffset(346, 48),
+		Position = props.position,
+		BackgroundTransparency = 1,
+	}, {
+		Scale = e("UIScale", { Scale = pop }),
+		Bar = e(Plate, {
+			size = UDim2.fromOffset(318, 42),
+			position = UDim2.fromOffset(28, 3),
+			fill = H.Dark.fill,
+			edge = Theme.Color.Ink,
+			thickness = 3,
+			corner = 14,
+			dots = false,
+			clip = false,
+		}, {
+			Fill = e("Frame", {
+				Size = fill:map(function(f)
+					return UDim2.new(f, -6, 1, -6)
+				end),
+				Position = UDim2.fromOffset(3, 3),
+				BackgroundColor3 = Color3.new(1, 1, 1),
+				Visible = frac > 0,
+				ZIndex = 2,
+			}, {
+				Corner = e("UICorner", { CornerRadius = UDim.new(1, 0) }),
+				Grad = e("UIGradient", { Rotation = 90, Color = Theme.Seq(Theme.LevelBar.fill) }),
+			}),
+			Text = e(StrokeText, {
+				text = if need > 0 then ("%s / %s XP"):format(Style.Commas(xp), Style.Commas(need)) else "MAX LEVEL",
+				textSize = 20,
+				thickness = 2,
+				size = UDim2.new(1, -24, 1, 0),
+				position = UDim2.fromOffset(24, 0),
+				zIndex = 4,
+			}),
+		}),
+		Star = e("Frame", { Name = "LevelStar", Size = UDim2.fromOffset(56, 48), BackgroundTransparency = 1, ZIndex = 3 }, {
+			Icon = e("ImageLabel", {
+				Image = Theme.Img.Star,
+				BackgroundTransparency = 1,
+				Size = UDim2.fromOffset(70, 72),
+				Position = UDim2.fromScale(0.5, 0.5),
+				AnchorPoint = Vector2.new(0.5, 0.5),
+				ScaleType = Enum.ScaleType.Fit,
+				ZIndex = 3,
+			}),
+			N = e(StrokeText, { text = tostring(lv), textSize = if lv >= 100 then 28 else 36, thickness = 2.5, stroke = Theme.LevelBar.edge, zIndex = 4 }),
+		}),
+	})
+end
+
+local function Lobby(props)
+	local data = useStore()
+	local now = useClock.use()
+	local daily = Bridge.Daily(now)
+	local firstRuns = data ~= nil and (data.totalRuns or 0) < DropInHint.FIRST_RUNS
+	local badges = { Daily = daily.ready and data and "!" or nil }
+	-- a new zone can be bought → badge on ZONES
+	local nextZone = Bridge.Cfg.Economy.Zones[(data and data.unlockedZones or 1) + 1]
+	if data and nextZone and data.cash >= nextZone.Price then
+		badges.Zones = "!"
+	end
+	local tiles = {}
+	for i, t in TILES do
+		tiles[t.id] = e(Tile, {
+			tile = t,
+			index = i,
+			badge = badges[t.id],
+			onActivated = function()
+				WindowStore.open(t.id)
+			end,
+		})
+	end
+	return e("Frame", { Name = "Lobby", Size = UDim2.fromScale(1, 1), BackgroundTransparency = 1 }, {
+		Menu = e("Frame", {
+			Size = UDim2.fromOffset(TILE.X * 2 + COL_GAP + 20, 290),
+			Position = UDim2.new(0, 16, 0, 361),
+			BackgroundTransparency = 1,
+		}, tiles),
+		Cash = e(CashPlate, {
+			cash = data and data.cash or 0,
+			position = UDim2.new(0, 22, 1, -84),
+			onActivated = function()
+				WindowStore.open("Shop", { section = "Cash" })
+			end,
+		}),
+		Level = data and data.level and e(LevelBar, {
+			level = data and data.level or 1,
+			xp = data and data.xp or 0,
+			need = data and data.xpNext or 0,
+			position = UDim2.new(0, 18, 1, -144),
+		}) or nil,
+		Settings = e(Tile, {
+			tile = { id = "Settings", label = "", icon = Theme.Img.Settings },
+			index = 6,
+			small = true,
+			w = 64,
+			h = 60,
+			position = UDim2.new(0, 22 + 270 + 18 + 32, 1, -84 + 28),
+			onActivated = function()
+				WindowStore.open("Settings")
+			end,
+		}),
+		Play = e(PlayButton, { phase = props.phase }),
+		-- play-menu: the walk-to-the-edge hint now sits above PLAY (drop-in on foot still works)
+		Hint = firstRuns and props.phase == "Lobby" and e("Frame", {
+			Size = UDim2.fromScale(1, 1),
+			Position = UDim2.fromOffset(0, -170),
+			BackgroundTransparency = 1,
+		}, { H = e(DropInHint.Hud) }) or nil,
+		World = firstRuns and props.phase == "Lobby" and e(DropInHint.World) or nil,
+	})
+end
+
+return Lobby

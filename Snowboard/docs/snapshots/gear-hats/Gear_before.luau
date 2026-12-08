@@ -1,0 +1,1 @@
+-- before-copy not saved (no git in project); old behaviour: Gear.hideAvatar/watch removed Hat+Hair accessories while Head gear equipped

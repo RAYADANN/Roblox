@@ -1,0 +1,252 @@
+--!strict
+-- Music (sound v2, GDD §0-bis «музыка реагирует на игру как в SSX»): лобби/заезд с кроссфейдом и динамика заезда.
+--   воздух  — после AirDelay музыка плавно уходит «за стекло»: EQ режет верх (AirEQ на группе Music), чуть тише;
+--             на большой высоте режет сильнее;
+--   CLEAN   — мгновенный возврат + удар (MusicHit) и короткий «панч» громкости; SLOPPY — возврат за SloppyOut;
+--   Boost   — фильтр снят, громче, пока держишь; Uber — всплеск громкости (+ тарелка в Sfx);
+--   крах    — скретч, лента замедляется за CrashSlowTime и обрывается → тишина под хруст костей;
+--   итоги   — через ResultsDelay лобби-музыка (рок спокойнее); рекорд — стингер.
+-- Все числа — MusicConfig.Mix. Вызовы приходят из Audio/Hooks (сигналы Ride / RunClient).
+local RunService = game:GetService("RunService")
+local SoundService = game:GetService("SoundService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+
+local Shared = ReplicatedStorage:WaitForChild("Shared")
+local Cfg = require(Shared:WaitForChild("MusicConfig"))
+local Groups = require(script.Parent.Groups)
+
+type Track = typeof(Cfg.Ride[1])
+type Voice = { Sound: Sound, Base: number, Fade: number, Target: number, Rate: number }
+export type Mode = "None" | "Lobby" | "Ride"
+
+local Music = {}
+local M = Cfg.Mix
+
+local mode: Mode = "None"
+local voices: { Voice } = {}
+local current: Voice? = nil
+local index: { [string]: number } = { Lobby = 0, Ride = 0 }
+local folder: Folder = Instance.new("Folder")
+
+-- динамика
+local air = 0 -- 0..1 сглаженная «воздушность»
+local airTarget = 0
+local airRate = 1 / M.AirIn
+local airSince: number? = nil -- os.clock() взлёта
+local height = 0
+local boost = 0
+local boostOn = false
+local punch = 1 -- множитель громкости после CLEAN / Uber, затухает к 1
+local crashToken = 0
+local duck, duckHold = 1, 0 -- сайдчейн под толпу: множитель громкости и время удержания
+
+local function lerp(a: number, b: number, t: number): number
+	return a + (b - a) * t
+end
+
+local function newVoice(t: Track, looped: boolean): Voice
+	local s = Instance.new("Sound")
+	s.Name = t.Name
+	s.SoundId = "rbxassetid://" .. t.Id
+	s.Looped = looped
+	s.Volume = 0
+	s.SoundGroup = Groups.Music
+	s.Parent = folder
+	s:Play()
+	local v: Voice = { Sound = s, Base = t.Volume, Fade = 0, Target = 1, Rate = 1 / M.FadeIn }
+	table.insert(voices, v)
+	return v
+end
+
+local function fadeOutAll(time: number)
+	for _, v in voices do
+		v.Target = 0
+		v.Rate = 1 / math.max(time, 0.01)
+	end
+	current = nil
+end
+
+local playNext: (m: Mode) -> ()
+
+function playNext(m: Mode)
+	local list: { Track } = if m == "Ride" then Cfg.Ride else Cfg.Lobby
+	if #list == 0 then
+		return
+	end
+	local key = if m == "Ride" then "Ride" else "Lobby"
+	index[key] = index[key] % #list + 1
+	local t = list[index[key]]
+	fadeOutAll(M.FadeOut)
+	local v = newVoice(t, false)
+	current = v
+	v.Sound.Ended:Connect(function()
+		if current == v and mode == m then
+			playNext(m) -- следующий трек того же режима
+		end
+	end)
+end
+
+-- ── режимы ──────────────────────────────────────────────────────────────────────────────────────────────
+function Music.Lobby()
+	crashToken += 1
+	if mode == "Lobby" and current then
+		return
+	end
+	mode = "Lobby"
+	air, airTarget, airSince, boostOn, punch = 0, 0, nil, false, 1
+	playNext("Lobby")
+end
+
+function Music.Ride()
+	crashToken += 1
+	mode = "Ride"
+	air, airTarget, airSince, boostOn, punch = 0, 0, nil, false, 1
+	playNext("Ride")
+end
+
+function Music.Silence(fade: number?)
+	mode = "None"
+	fadeOutAll(fade or M.FadeOut)
+end
+
+function Music.Mode(): Mode
+	return mode
+end
+
+-- ── динамика заезда ────────────────────────────────────────────────────────────────────────────────────
+function Music.SetAir(on: boolean)
+	if on then
+		airSince = airSince or os.clock()
+	else
+		airSince = nil
+		airTarget = 0
+		airRate = 1 / M.SloppyOut
+	end
+end
+
+function Music.SetHeight(h: number)
+	height = h
+end
+
+-- quality "Clean" | "Sloppy"
+function Music.Landed(quality: string)
+	airSince = nil
+	airTarget = 0
+	if quality == "Clean" then
+		air = 0 -- мгновенно, «дроп»
+		punch = math.max(punch, M.CleanPunch)
+	else
+		airRate = 1 / M.SloppyOut
+	end
+end
+
+function Music.SetBoost(on: boolean)
+	boostOn = on
+end
+
+function Music.Uber()
+	punch = math.max(punch, M.UberVolume)
+end
+
+-- v6 crowd: приглушить музыку под толпу на ~0.5 с (быстро вниз, удержание, плавно назад). depth 0..1 = множитель.
+function Music.Duck(depth: number, hold: number?)
+	duck = math.min(duck, depth)
+	duckHold = math.max(duckHold, hold or 0.2)
+end
+
+function Music.Crash()
+	if mode ~= "Ride" or not current then
+		return
+	end
+	crashToken += 1
+	local my = crashToken
+	local v = current :: Voice
+	mode = "None"
+	current = nil
+	air, airTarget, airSince, boostOn = 0, 0, nil, false
+	TweenService:Create(v.Sound, TweenInfo.new(M.CrashSlowTime, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+		PlaybackSpeed = M.CrashSlowSpeed,
+	}):Play()
+	v.Target = 0
+	v.Rate = 1 / M.CrashSlowTime
+	-- остальные голоса (кроссфейд) — сразу в ноль
+	for _, o in voices do
+		if o ~= v then
+			o.Target, o.Rate = 0, 20
+		end
+	end
+	task.delay(M.CrashSlowTime + 0.05, function()
+		if my == crashToken then
+			v.Sound:Stop()
+		end
+	end)
+end
+
+-- Короткий музыкальный удар/стингер (идёт в группу Music, поверх трека). key = MusicConfig.Stingers[key]
+function Music.Stinger(key: string)
+	local t = Cfg.Stingers[key]
+	if not t then
+		return
+	end
+	local s = Instance.new("Sound")
+	s.SoundId = "rbxassetid://" .. t.Id
+	s.Volume = t.Volume
+	s.SoundGroup = Groups.Music
+	s.Parent = folder
+	s:Play()
+	s.Ended:Once(function()
+		s:Destroy()
+	end)
+	task.delay(t.Len + 1, function()
+		if s.Parent then
+			s:Destroy()
+		end
+	end)
+end
+
+-- ── кадр ───────────────────────────────────────────────────────────────────────────────────────────────
+local function step(dt: number)
+	-- воздух включается только после AirDelay (мелкие прыжки не трогают музыку)
+	if airSince and os.clock() - airSince >= M.AirDelay then
+		airTarget = 1
+		airRate = 1 / M.AirIn
+	end
+	if boostOn then
+		airTarget = 0
+		air = 0
+	end
+	air += math.clamp(airTarget - air, -airRate * dt, airRate * dt)
+	boost += math.clamp((boostOn and 1 or 0) - boost, -4 * dt, 6 * dt)
+	punch = 1 + (punch - 1) * math.exp(-dt / math.max(M.PunchDecay * 0.35, 0.01))
+	if duckHold > 0 then
+		duckHold -= dt
+	else
+		duck = math.min(1, duck + dt / 0.3) -- возврат за ~0.3 с (вместе с удержанием ≈ 0.5 с)
+	end
+
+	local big = math.clamp(height / M.BigAirHeight, 0, 1)
+	local eq = Groups.AirEQ
+	eq.HighGain = air * (M.AirHighGain + M.BigAirExtra * big)
+	eq.MidGain = air * M.AirMidGain
+	eq.LowGain = air * M.AirLowGain
+
+	local mix = lerp(1, M.AirVolume, air) * lerp(1, M.BoostVolume, boost) * punch * duck
+	for i = #voices, 1, -1 do
+		local v = voices[i]
+		v.Fade += math.clamp(v.Target - v.Fade, -v.Rate * dt, v.Rate * dt)
+		v.Sound.Volume = v.Base * v.Fade * (if v == current then mix else 1)
+		if v.Target == 0 and v.Fade <= 0.001 then
+			v.Sound:Destroy()
+			table.remove(voices, i)
+		end
+	end
+end
+
+function Music.Start()
+	folder.Name = "Music"
+	folder.Parent = SoundService
+	RunService.Heartbeat:Connect(step)
+end
+
+return Music

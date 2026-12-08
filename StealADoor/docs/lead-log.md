@@ -1,0 +1,34 @@
+# Lead-log — Steal a Door
+- 17.11 lead: GDD v1, contracts, style-guide записаны. Ждём ответов Daniil перед запуском этапов 0–1.
+- 17.11 13:53 Daniil: [Утверждено] без серых прототипов — полный цикл финального качества на одной зоне (лобби + Forest + хранитель), по результату решаем. GDD §13.
+- 17.11 lead: каркас готов (конфиги и пакеты из Snowboard, default.project.json, net.zap + сгенерированный NetServer/NetClient, Boot-скрипты). Daniil подключает Rojo.
+- 17.11 14:05 lead: Rojo подключён Daniil. Запущены refs (референсы геймплея 2026, браузер) и coder-systems v1 (net.zap полная схема + серверные системы + конфиги). Дальше: coder-core (после net.zap), затем 3d/builder/vfx/ui — после «да» Daniil на референсы.
+- 17.11 lead: coder-systems v1 сдан (net.zap полная, 11 сервисов, конфиги, клиент Systems; luau-lsp 0 ошибок). Решения: BaseFull в BuyDoor, цены/скорости дверей. Запуск coder-core v1.
+- 17.11 14:25 Daniil: скорость по системе Steal An Egg (большие числа, дорожка с уровнями, Trails, Speed Shop); продажа питомцев да; бита по любому; защита без перезарядки; x2 Speed = x2 прирост дорожки. GDD §15. Правки отправлены coder-systems и coder-core.
+- 17.11 lead: coder-systems v1.1 сдан (скорость как Steal An Egg: 25 уровней дорожки, 10 Trails, Speed Shop, награда группы). [Решение lead] дорожки только у баз. recSpeed f64 передан coder-core.
+- 17.11 lead: coder-core v1 сдан (полный цикл двери/мира/хранителя на заглушках, luau-lsp 0). refs v1 сдан (69 кадров). Страница референсов для Daniil опубликована. Ждём «да» Daniil → запуск 3d/builder/vfx/ui.
+- 17.11 14:53 Daniil: референсы одобрены, лутбокс как Mystery Box Subway Surfers. Запуск 3d-A (Blender), builder-lobby (Studio), ui v1 (файлы), sound v1 (дешёвая).
+- 17.11 lead: sound v1 сдан (24 категории × 3 кандидата, не прослушаны; слабые: защита, апгрейд, перерождение, ошибка, дорожка). Прослушка — когда Studio свободен, показ Daniil вместе с первым проходом.
+- 17.11 lead: ui v1 сдан (HUD, 6 окон, попап распаковки, таблички в мире, 45 stories; свой Boot). [Решение lead, как в топ-играх] защита — только на плите LockButton; Index — «когда-либо получал» (задача coder-systems позже); продажа — двойное нажатие ок; размер текста на телефоне — проверить по скриншотам. Иконки: 20 шт. от Daniil (список в ui_v1.md).
+- 17.11 lead: builder v1 сдан (лобби 1206 деталей, 8 баз, конвейер 3 узла; Forest ~1418 деталей, тропа 185; Play 10 с без ошибок). Скриншоты не сняты: screen_capture таймаутит — нужно развернуть окно Studio. Правки: coder-systems v1.2 (Floor2, OwnerSign, Index-история), coder-core v1.1 (свет миров).
+- 17.11 lead: coder-core v1.1 сдан (свет миров, сверка имён builder ок). Для 3d: PrimaryPart пьедестала — верхняя плита.
+- 17.11 lead: coder-systems v1.2 сдан (Floor2/Gate, Index-история v3 профиля, CashMult; OwnerSign — сервер пишет имя).
+- 17.11 lead: 3d-A сдан (лутбокс A/B/C + редкости, двери 5 редкостей + варианты Common/Mythic, пьедестал; FBX, не загружено). Критика lead: знак «?» на верхней грани местами искажён (B, Legendary/Mythic) — исправить. Превью отправлены Daniil на выбор.
+- 17.11 15:36 Daniil: двери/лутбоксы «лоуполи» — нужен воксельный стиль; Studs на всех гранях; лобби — светлое, шире, раскладка как Steal a Brainrot. Запуск builder v2 и 3d-A v2 (свежие агенты).
+- 17.11 lead: builder v2 сдан (поле 252×380 по схеме SaB, день, Studs на 6 гранях: лобби 2087, Forest 1418; Play 12 с ок). Скриншоты снова не сняты. coder-systems v1.3: промпты магазинов/витрины/VIP + лидерборды.
+- 17.11 lead: coder-systems v1.3 сдан (промпты магазинов/витрины/VIP, LeaderboardService). Pedestal3 без товара — нужен 3-й эксклюзив от Daniil. ui v1.1 — подписка ShopRequested + стиль лидербордов.
+- 17.11 lead: ui v1.1 сдан (ShopRequested → вкладки, стиль лидербордов). Ждём 3d-A v2 и реакцию Daniil на лобби v2.
+- 17.11 lead: 3d-A v2 сдан (воксели, Studs на 6 гранях, 20 FBX). Критика lead: верх лутбокса читается хуже боков; «уши» Mythic-лутбокса спорные. Отправлено Daniil на выбор.
+- 17.11 16:12 Daniil: пьедестал ок; двери/лутбоксы — больше вау, без табличек; витрина — 3 маленьких пьедестала без надписей; VIP-двери нет; лобби нравится, но базы одного цвета, сдержанная палитра. Запуск 3d v3, builder v3, coder-systems v1.4.
+- 17.11 lead: coder-systems v1.4 сдан (VIP-дверь убрана, 3 эксклюзива: CrystalUnicorn, NeonUnicorn, CrownDragon). [Решение lead] поле vip в ConveyorDoor оставить (безвредно), почистить при следующем проходе coder-core.
+- 17.11 lead: builder v3 сдан (единая палитра баз, 3 пьедестала с PetPoint, VipDoor удалён; скрины сняты). Warn 203785492 — запрос самой Studio (см. Snowboard), игнор. Долг ui: сиреневые рамки OwnerSign → под палитру.
+- 17.11 lead: 3d-A v3 сдан (7 дверей-врат со своими силуэтами, двустворчатые, без табличек; лутбокс v3 с крышкой Lid; части для анимации). Отправлено Daniil.
+- 17.11 16:48 Daniil: Common A, Mythic A, лутбокс A; «выглядит как ИИ, не Roblox» — загрузить и посмотреть в игре. Запуск 3d-import.
+- 17.11 lead: 3d-import v3 сдан (11 ассетов загружены, двери на конвейере с неоном, пьедестал в Forest, витрина _Preview). Долги coder-core: лутбокс по редкости двери (LootboxVariants), поднять текст/промпт двери (14.5–16 studs). Epic-неон выглядит малиновым.
+- 17.11 17:24 Daniil: нужны VFX, анимации, звук; полный цикл зоны 1; конвейер справа налево + поворот дверей 90°; модель босса. Запуск: coder-core v1.2, 3d-B (босс+питомцы), vfx v1, sound v2.
+- 17.11 lead: coder-core v1.2 сдан (конвейер Reverse+Yaw90 в DoorConfig, LootboxSource, SignAnchor/PromptPoint, DoorAnim створок, риг хранителя по именам). Передано: coder-systems v1.5 (LootboxSource в BaseVisuals), ui v1.2 (SignAnchor, палитра OwnerSign), vfx (DoorClose).
+- 17.11 lead: sound v2 сдан (SfxConfig + Audio: музыка Lobby/Forest/Chase, SFX на Run/Systems, 3D хранителя, UI-клик). Открыто: нарастание распаковки (нужен хук «начало»), эмбиент Forest, ползунки громкости в ui, audio_credits.
+- 17.11 lead: coder-systems v1.5 (LootboxSource на базе, Lid свободна), ui v1.2 (SignAnchor, OwnerSign под палитру) сданы.
+- 17.11 lead: vfx v1 сдан (все 10 пунктов, 85 эмиттеров данными, выставка _VfxShowcase с AUTO). Для 3d-B: у хранителя часть Head. Ждём 3d-B → animator → полный прогон.
+- 17.11 lead: 3d-B сдан (медведь 17 studs Humanoid-риг, 9 питомцев AnimationController, загружены). Запущены animator v1 и coder-systems v1.6 (якорь только HRP, idle питомцев). _Preview.ForestTmp/GuardianPreview удалить до сохранения.
+- 2026-11-17: Daniil сыграл Forest — «интересно». Задачи: бесшовный портал без prompt/кат-сцены; зоны Ice+Desert; дорожки; питомцы. GDD §21.

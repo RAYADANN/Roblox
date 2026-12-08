@@ -1,0 +1,161 @@
+--!strict
+-- EconomyService (coder-systems): магазин за Cash — покупка/экипировка доски, покупка участка (подъёмника),
+-- ежедневная награда. Все проверки здесь, клиент шлёт только намерение (Zap), ответ — ShopReply + PlayerDataSync.
+-- Доска на персонаже появляется при старте заезда (RunManager → BoardService) по EquippedBoard; атрибут Player.Board
+-- обновляется сразу (DataService), витрина/UI читают его.
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Shared = ReplicatedStorage:WaitForChild("Shared")
+local Net = require(script.Parent.Parent:WaitForChild("net"):WaitForChild("NetServer"))
+local BoardConfig = require(Shared:WaitForChild("BoardConfig"))
+local EconomyConfig = require(Shared:WaitForChild("EconomyConfig"))
+local RunConfig = require(Shared:WaitForChild("RunConfig"))
+local DataService = require(script.Parent:WaitForChild("DataService"))
+
+local EconomyService = {}
+
+export type Action = "BuyBoard" | "EquipBoard" | "UnlockZone" | "ClaimDaily" | "Robux" | "Run" | "BuyItem" | "EquipItem" | "Customize" | "Revive"
+export type Err = "NotLoaded" | "NoCash" | "Owned" | "NotOwned" | "Locked" | "BadId" | "NotReady" | "RobuxOnly" | "Busy" | "NoTrack"
+	| "LevelLow" | "NotForSale" | "Expired" | "Limit"
+
+local busy: { [Player]: number } = {}
+local COOLDOWN = 0.25 -- с между действиями магазина (двойной клик)
+
+function EconomyService.Reply(player: Player, action: Action, ok: boolean, err: Err?, id: string?, amount: number?)
+	Net.ShopReply.Fire(player, {
+		action = action,
+		ok = ok,
+		error = err,
+		id = id,
+		amount = if amount then math.clamp(math.floor(amount), 0, 4294967295) else nil,
+	})
+end
+
+function EconomyService.Gate(player: Player): boolean
+	local now = os.clock()
+	if busy[player] and now - busy[player] < COOLDOWN then
+		return false
+	end
+	busy[player] = now
+	return true
+end
+
+local function buyBoard(player: Player, v: { id: string })
+	if not EconomyService.Gate(player) then
+		return
+	end
+	local d = DataService.Get(player)
+	local b = BoardConfig.ById[v.id]
+	if not d then
+		return EconomyService.Reply(player, "BuyBoard", false, "NotLoaded", v.id)
+	elseif not b then
+		return EconomyService.Reply(player, "BuyBoard", false, "BadId", v.id)
+	elseif DataService.OwnsBoard(d, b.Id) then
+		return EconomyService.Reply(player, "BuyBoard", false, "Owned", b.Id)
+	elseif b.RobuxOnly then
+		return EconomyService.Reply(player, "BuyBoard", false, "RobuxOnly", b.Id)
+	elseif d.Cash < b.Price then
+		return EconomyService.Reply(player, "BuyBoard", false, "NoCash", b.Id, b.Price - d.Cash)
+	end
+	DataService.Mutate(player, function(data)
+		data.Cash -= b.Price
+		data.OwnedBoards[b.Id] = true
+		data.EquippedBoard = b.Id -- купил — сразу надел (как в топ-играх: мгновенная радость)
+	end)
+	print(("[Economy] %s bought %s for %d"):format(player.Name, b.Id, b.Price))
+	EconomyService.Reply(player, "BuyBoard", true, nil, b.Id, b.Price)
+end
+
+local function equipBoard(player: Player, v: { id: string })
+	if not EconomyService.Gate(player) then
+		return
+	end
+	local d = DataService.Get(player)
+	if not d then
+		return EconomyService.Reply(player, "EquipBoard", false, "NotLoaded", v.id)
+	elseif not DataService.OwnsBoard(d, v.id) then
+		return EconomyService.Reply(player, "EquipBoard", false, "NotOwned", v.id)
+	end
+	DataService.Mutate(player, function(data)
+		data.EquippedBoard = if v.id == BoardConfig.Default then "" else v.id
+	end)
+	EconomyService.Reply(player, "EquipBoard", true, nil, v.id)
+end
+
+local function unlockZone(player: Player, v: { zone: number })
+	if not EconomyService.Gate(player) then
+		return
+	end
+	local d = DataService.Get(player)
+	local z = EconomyConfig.Zones[v.zone]
+	local id = tostring(v.zone)
+	if not d then
+		return EconomyService.Reply(player, "UnlockZone", false, "NotLoaded", id)
+	elseif not z or v.zone > RunConfig.ZoneCount then
+		return EconomyService.Reply(player, "UnlockZone", false, "BadId", id)
+	elseif v.zone <= d.UnlockedZones then
+		return EconomyService.Reply(player, "UnlockZone", false, "Owned", id)
+	elseif v.zone ~= d.UnlockedZones + 1 then
+		return EconomyService.Reply(player, "UnlockZone", false, "Locked", id) -- строго по порядку
+	elseif d.Cash < z.Price then
+		return EconomyService.Reply(player, "UnlockZone", false, "NoCash", id, z.Price - d.Cash)
+	end
+	DataService.Mutate(player, function(data)
+		data.Cash -= z.Price
+		data.UnlockedZones = v.zone
+	end)
+	print(("[Economy] %s unlocked zone %d for %d"):format(player.Name, v.zone, z.Price))
+	EconomyService.Reply(player, "UnlockZone", true, nil, id, z.Price)
+end
+
+-- Ежедневная награда: серия 1..7 (после 7 → снова 1); перерыв > BreakHours — серия сначала.
+function EconomyService.DailyState(d: DataService.Data, now: number): (boolean, number, number)
+	local cfg = EconomyConfig.Daily
+	local last = d.Daily.LastClaim
+	local ready = last <= 0 or now >= last + cfg.CooldownHours * 3600
+	local streak = d.Daily.Streak
+	if last > 0 and now - last > cfg.BreakHours * 3600 then
+		streak = 0
+	end
+	local nextDay = streak % #cfg.Rewards + 1
+	return ready, nextDay, cfg.Rewards[nextDay]
+end
+
+local function claimDaily(player: Player)
+	if not EconomyService.Gate(player) then
+		return
+	end
+	local d = DataService.Get(player)
+	if not d then
+		return EconomyService.Reply(player, "ClaimDaily", false, "NotLoaded")
+	end
+	local now = os.time()
+	local ready, day, reward = EconomyService.DailyState(d, now)
+	if not ready then
+		return EconomyService.Reply(player, "ClaimDaily", false, "NotReady", nil, DataService.DailyNextAt(d) - now)
+	end
+	DataService.Mutate(player, function(data)
+		data.Daily.Streak = day
+		data.Daily.LastClaim = now
+		data.Cash += reward
+	end)
+	print(("[Economy] %s daily day %d +%d"):format(player.Name, day, reward))
+	EconomyService.Reply(player, "ClaimDaily", true, nil, tostring(day), reward)
+end
+
+function EconomyService.DevResetDaily(player: Player)
+	DataService.Mutate(player, function(d)
+		d.Daily.LastClaim = math.max(0, d.Daily.LastClaim - EconomyConfig.Daily.CooldownHours * 3600)
+	end)
+end
+
+function EconomyService.Start()
+	Net.BuyBoard.On(buyBoard)
+	Net.EquipBoard.On(equipBoard)
+	Net.UnlockZone.On(unlockZone)
+	Net.ClaimDaily.On(claimDaily)
+	game:GetService("Players").PlayerRemoving:Connect(function(p)
+		busy[p] = nil
+	end)
+end
+
+return EconomyService

@@ -1,0 +1,1603 @@
+{
+ "file": "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards3\\boards3.blend",
+ "objs": {
+  "Cam": {
+   "type": "CAMERA",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -12.0,
+    21.0
+   ],
+   "rot": [
+    0.53,
+    -0.0,
+    0.0
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Cloud": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Cloud"
+   ],
+   "parent": null
+  },
+  "Cloud_Board": {
+   "type": "MESH",
+   "dim": [
+    1.6,
+    5.696,
+    0.576
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Cloud"
+   ],
+   "parent": "Cloud",
+   "mats": [
+    "M_Cloud"
+   ],
+   "polys": 1266,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Crystal": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Crystal"
+   ],
+   "parent": null
+  },
+  "Crystal_Board": {
+   "type": "MESH",
+   "dim": [
+    1.44,
+    5.97,
+    0.586
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Crystal"
+   ],
+   "parent": "Crystal",
+   "mats": [
+    "M_Crystal"
+   ],
+   "polys": 644,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Crystal_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.835,
+    5.412,
+    0.192
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Crystal"
+   ],
+   "parent": "Crystal",
+   "mats": [
+    "M_Crystal_Neon"
+   ],
+   "polys": 436,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Dragon": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Dragon"
+   ],
+   "parent": null
+  },
+  "Dragon_Board": {
+   "type": "MESH",
+   "dim": [
+    1.68,
+    5.94,
+    0.622
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Dragon"
+   ],
+   "parent": "Dragon",
+   "mats": [
+    "M_Dragon"
+   ],
+   "polys": 1223,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Dragon_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.635,
+    4.854,
+    0.123
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Dragon"
+   ],
+   "parent": "Dragon",
+   "mats": [
+    "M_Dragon_Neon"
+   ],
+   "polys": 144,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Fill": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.047,
+    0.0,
+    -0.698
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "FootBack_Cloud": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Cloud"
+   ],
+   "parent": "Cloud"
+  },
+  "FootBack_Crystal": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Crystal"
+   ],
+   "parent": "Crystal"
+  },
+  "FootBack_Dragon": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Dragon"
+   ],
+   "parent": "Dragon"
+  },
+  "FootBack_Guitar": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Guitar"
+   ],
+   "parent": "Guitar"
+  },
+  "FootBack_Hover": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Hover"
+   ],
+   "parent": "Hover"
+  },
+  "FootBack_IceBlade": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_IceBlade"
+   ],
+   "parent": "IceBlade"
+  },
+  "FootBack_Katana": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Katana"
+   ],
+   "parent": "Katana"
+  },
+  "FootBack_LavaWing": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_LavaWing"
+   ],
+   "parent": "LavaWing"
+  },
+  "FootBack_Rocket": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rocket"
+   ],
+   "parent": "Rocket"
+  },
+  "FootBack_Shark": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Shark"
+   ],
+   "parent": "Shark"
+  },
+  "FootFront_Cloud": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Cloud"
+   ],
+   "parent": "Cloud"
+  },
+  "FootFront_Crystal": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Crystal"
+   ],
+   "parent": "Crystal"
+  },
+  "FootFront_Dragon": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Dragon"
+   ],
+   "parent": "Dragon"
+  },
+  "FootFront_Guitar": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Guitar"
+   ],
+   "parent": "Guitar"
+  },
+  "FootFront_Hover": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Hover"
+   ],
+   "parent": "Hover"
+  },
+  "FootFront_IceBlade": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_IceBlade"
+   ],
+   "parent": "IceBlade"
+  },
+  "FootFront_Katana": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Katana"
+   ],
+   "parent": "Katana"
+  },
+  "FootFront_LavaWing": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_LavaWing"
+   ],
+   "parent": "LavaWing"
+  },
+  "FootFront_Rocket": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rocket"
+   ],
+   "parent": "Rocket"
+  },
+  "FootFront_Shark": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Shark"
+   ],
+   "parent": "Shark"
+  },
+  "Guitar": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Guitar"
+   ],
+   "parent": null
+  },
+  "Guitar_Board": {
+   "type": "MESH",
+   "dim": [
+    1.78,
+    5.571,
+    0.576
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Guitar"
+   ],
+   "parent": "Guitar",
+   "mats": [
+    "M_Guitar"
+   ],
+   "polys": 1188,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Hover": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Hover"
+   ],
+   "parent": null
+  },
+  "Hover_Board": {
+   "type": "MESH",
+   "dim": [
+    1.616,
+    5.73,
+    0.649
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Hover"
+   ],
+   "parent": "Hover",
+   "mats": [
+    "M_Hover"
+   ],
+   "polys": 1142,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Hover_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.515,
+    5.62,
+    0.172
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Hover"
+   ],
+   "parent": "Hover",
+   "mats": [
+    "M_Hover_Neon"
+   ],
+   "polys": 246,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Hover_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.97,
+    5.0,
+    0.251
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Hover"
+   ],
+   "parent": "Hover",
+   "mats": [
+    "M_Hover_Neon2"
+   ],
+   "polys": 60,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "IceBlade": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_IceBlade"
+   ],
+   "parent": null
+  },
+  "IceBlade_Board": {
+   "type": "MESH",
+   "dim": [
+    1.67,
+    6.05,
+    0.624
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_IceBlade"
+   ],
+   "parent": "IceBlade",
+   "mats": [
+    "M_IceBlade"
+   ],
+   "polys": 632,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "IceBlade_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.821,
+    5.15,
+    0.152
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_IceBlade"
+   ],
+   "parent": "IceBlade",
+   "mats": [
+    "M_IceBlade_Neon"
+   ],
+   "polys": 283,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Katana": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Katana"
+   ],
+   "parent": null
+  },
+  "Katana_Board": {
+   "type": "MESH",
+   "dim": [
+    1.76,
+    5.84,
+    0.617
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Katana"
+   ],
+   "parent": "Katana",
+   "mats": [
+    "M_Katana"
+   ],
+   "polys": 1170,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Katana_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.393,
+    3.934,
+    0.156
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Katana"
+   ],
+   "parent": "Katana",
+   "mats": [
+    "M_Katana_Neon"
+   ],
+   "polys": 170,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Key": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.698,
+    0.0,
+    2.443
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "LavaWing": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_LavaWing"
+   ],
+   "parent": null
+  },
+  "LavaWing_Board": {
+   "type": "MESH",
+   "dim": [
+    2.825,
+    5.73,
+    0.633
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_LavaWing"
+   ],
+   "parent": "LavaWing",
+   "mats": [
+    "M_LavaWing"
+   ],
+   "polys": 1362,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "LavaWing_Neon": {
+   "type": "MESH",
+   "dim": [
+    2.452,
+    4.608,
+    0.109
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_LavaWing"
+   ],
+   "parent": "LavaWing",
+   "mats": [
+    "M_LavaWing_Neon"
+   ],
+   "polys": 431,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Rocket": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rocket"
+   ],
+   "parent": null
+  },
+  "Rocket_Board": {
+   "type": "MESH",
+   "dim": [
+    2.04,
+    5.83,
+    0.659
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rocket"
+   ],
+   "parent": "Rocket",
+   "mats": [
+    "M_Rocket"
+   ],
+   "polys": 1238,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Rocket_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.32,
+    0.04,
+    0.32
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rocket"
+   ],
+   "parent": "Rocket",
+   "mats": [
+    "M_Rocket_Neon"
+   ],
+   "polys": 14,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Rocket_Neon2": {
+   "type": "MESH",
+   "dim": [
+    1.74,
+    0.1,
+    0.03
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rocket"
+   ],
+   "parent": "Rocket",
+   "mats": [
+    "M_Rocket_Neon2"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Shark": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Shark"
+   ],
+   "parent": null
+  },
+  "Shark_Board": {
+   "type": "MESH",
+   "dim": [
+    2.12,
+    5.78,
+    0.686
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Shark"
+   ],
+   "parent": "Shark",
+   "mats": [
+    "M_Shark"
+   ],
+   "polys": 1200,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Under": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    2.531,
+    0.0,
+    0.524
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  }
+ },
+ "mats": {
+  "M_Cloud": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Cloud_color.png"
+   ]
+  ],
+  "M_Crystal": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Crystal_color.png"
+   ]
+  ],
+  "M_Crystal_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Dragon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Dragon_color.png"
+   ]
+  ],
+  "M_Dragon_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Guitar": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Guitar_color.png"
+   ]
+  ],
+  "M_Hover": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Hover_color.png"
+   ]
+  ],
+  "M_Hover_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Hover_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_IceBlade": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//IceBlade_color.png"
+   ]
+  ],
+  "M_IceBlade_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Katana": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Katana_color.png"
+   ]
+  ],
+  "M_Katana_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_LavaWing": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//LavaWing_color.png"
+   ]
+  ],
+  "M_LavaWing_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Rocket": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Rocket_color.png"
+   ]
+  ],
+  "M_Rocket_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Rocket_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Shark": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "//Shark_color.png"
+   ]
+  ]
+ }
+}

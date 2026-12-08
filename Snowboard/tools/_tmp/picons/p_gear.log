@@ -1,0 +1,12 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:05.922  blend            | Read blend: "C:\Projects\Roblox\Snowboard\assets\models\gear\gear.blend"
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+00:19.203  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\Helmet_Rookie.png'
+00:24.375  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\Helmet_Thunder.png'
+DONE Helmet_Rookie
+DONE Helmet_Thunder
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

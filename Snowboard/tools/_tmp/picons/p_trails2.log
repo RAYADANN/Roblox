@@ -1,0 +1,14 @@
+00:00.032  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+PROPS2 ['T2Neon', 'T2NeonCore', 'T2Void', 'T2VoidPink', 'T2VS_0', 'T2VS_1', 'T2VS_10', 'T2VS_11', 'T2VS_12', 'T2VS_13', 'T2VS_14', 'T2VS_15', 'T2VS_16', 'T2VS_17', 'T2VS_2', 'T2VS_3', 'T2VS_4', 'T2VS_5', 'T2VS_6', 'T2VS_7', 'T2VS_8', 'T2VS_9']
+00:07.235  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\T2Neon.png'
+00:08.141  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\T2Void.png'
+DONE T2Neon
+DONE T2Void
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\build_trails2.py:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name); m.use_nodes=True
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True

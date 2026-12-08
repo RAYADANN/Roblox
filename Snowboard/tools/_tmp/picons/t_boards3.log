@@ -1,0 +1,12 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:05.671  blend            | Read blend: "C:\Projects\Roblox\Snowboard\assets\models\boards3\boards3.blend"
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+01:48.390  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\IceBlade_A.png'
+01:49.062  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\IceBlade_B.png'
+DONE IceBlade_A
+DONE IceBlade_B
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

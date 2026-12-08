@@ -1,0 +1,28 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.140  blend            | Read blend: "C:\Projects\Roblox\Snowboard\assets\models\gear\gear.blend"
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+00:05.828  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Helmet_Glacier_F.png'
+00:06.437  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Helmet_Glacier_R.png'
+00:07.031  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Backpack_Glacier_F.png'
+00:07.640  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Backpack_Glacier_R.png'
+00:08.015  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Goggles_Phoenix_F.png'
+00:08.609  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Goggles_Phoenix_R.png'
+00:09.203  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Helmet_Comet_F.png'
+00:10.406  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Helmet_Comet_R.png'
+00:10.937  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Goggles_Comet_F.png'
+00:11.422  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Goggles_Comet_R.png'
+DONE Helmet_Glacier_F
+DONE Helmet_Glacier_R
+DONE Backpack_Glacier_F
+DONE Backpack_Glacier_R
+DONE Goggles_Phoenix_F
+DONE Goggles_Phoenix_R
+DONE Helmet_Comet_F
+DONE Helmet_Comet_R
+DONE Goggles_Comet_F
+DONE Goggles_Comet_R
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

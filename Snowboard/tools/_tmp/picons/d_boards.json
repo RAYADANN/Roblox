@@ -1,0 +1,1343 @@
+{
+ "file": "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\boards.blend",
+ "objs": {
+  "Aurora": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    3.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Aurora"
+   ],
+   "parent": null
+  },
+  "Aurora_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.615
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Aurora"
+   ],
+   "parent": "Aurora",
+   "mats": [
+    "M_Aurora"
+   ],
+   "polys": 646,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Aurora_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.65,
+    4.513,
+    0.111
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Aurora"
+   ],
+   "parent": "Aurora",
+   "mats": [
+    "M_Aurora_Neon"
+   ],
+   "polys": 152,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Cam": {
+   "type": "CAMERA",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    2.6,
+    -3.0,
+    8.4
+   ],
+   "rot": [
+    0.435,
+    0.0,
+    0.714
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Comet": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    7.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Comet"
+   ],
+   "parent": null
+  },
+  "Comet_Board": {
+   "type": "MESH",
+   "dim": [
+    1.72,
+    5.4,
+    0.617
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Comet"
+   ],
+   "parent": "Comet",
+   "mats": [
+    "M_Comet"
+   ],
+   "polys": 686,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Comet_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.727,
+    5.403,
+    0.45
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Comet"
+   ],
+   "parent": "Comet",
+   "mats": [
+    "M_Comet_Neon"
+   ],
+   "polys": 176,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Fill": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.047,
+    0.0,
+    -0.698
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "FootBack": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.17
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Comet"
+   ],
+   "parent": "Comet"
+  },
+  "FootBack_x": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rookie"
+   ],
+   "parent": "Rookie"
+  },
+  "FootBack_x.001": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.171
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Pine"
+   ],
+   "parent": "Pine"
+  },
+  "FootBack_x.002": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.17
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Glacier"
+   ],
+   "parent": "Glacier"
+  },
+  "FootBack_x.003": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.17
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Sunset"
+   ],
+   "parent": "Sunset"
+  },
+  "FootBack_x.004": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.17
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Thunder"
+   ],
+   "parent": "Thunder"
+  },
+  "FootBack_x.005": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.17
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Aurora"
+   ],
+   "parent": "Aurora"
+  },
+  "FootBack_x.006": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.95,
+    0.17
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phoenix"
+   ],
+   "parent": "Phoenix"
+  },
+  "FootFront": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.165
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Comet"
+   ],
+   "parent": "Comet"
+  },
+  "FootFront_x": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rookie"
+   ],
+   "parent": "Rookie"
+  },
+  "FootFront_x.001": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.166
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Pine"
+   ],
+   "parent": "Pine"
+  },
+  "FootFront_x.002": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Glacier"
+   ],
+   "parent": "Glacier"
+  },
+  "FootFront_x.003": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.168
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Sunset"
+   ],
+   "parent": "Sunset"
+  },
+  "FootFront_x.004": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.169
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Thunder"
+   ],
+   "parent": "Thunder"
+  },
+  "FootFront_x.005": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.167
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Aurora"
+   ],
+   "parent": "Aurora"
+  },
+  "FootFront_x.006": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.95,
+    0.167
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phoenix"
+   ],
+   "parent": "Phoenix"
+  },
+  "Glacier": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    -3.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Glacier"
+   ],
+   "parent": null
+  },
+  "Glacier_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.574
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Glacier"
+   ],
+   "parent": "Glacier",
+   "mats": [
+    "M_Glacier"
+   ],
+   "polys": 536,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Key": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.698,
+    0.0,
+    2.443
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Phoenix": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    5.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phoenix"
+   ],
+   "parent": null
+  },
+  "Phoenix_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.614
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phoenix"
+   ],
+   "parent": "Phoenix",
+   "mats": [
+    "M_Phoenix"
+   ],
+   "polys": 646,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Phoenix_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.794,
+    4.723,
+    0.228
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phoenix"
+   ],
+   "parent": "Phoenix",
+   "mats": [
+    "M_Phoenix_Neon"
+   ],
+   "polys": 202,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Pine": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    -5.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Pine"
+   ],
+   "parent": null
+  },
+  "Pine_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.577
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Pine"
+   ],
+   "parent": "Pine",
+   "mats": [
+    "M_Pine"
+   ],
+   "polys": 626,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Rookie": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    -7.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rookie"
+   ],
+   "parent": null
+  },
+  "Rookie_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.574
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rookie"
+   ],
+   "parent": "Rookie",
+   "mats": [
+    "M_Rookie"
+   ],
+   "polys": 626,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Sunset": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Sunset"
+   ],
+   "parent": null
+  },
+  "Sunset_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.575
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Sunset"
+   ],
+   "parent": "Sunset",
+   "mats": [
+    "M_Sunset"
+   ],
+   "polys": 646,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Thunder": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Thunder"
+   ],
+   "parent": null
+  },
+  "Thunder_Board": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.614
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Thunder"
+   ],
+   "parent": "Thunder",
+   "mats": [
+    "M_Thunder"
+   ],
+   "polys": 626,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Thunder_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.489,
+    4.618,
+    0.047
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Thunder"
+   ],
+   "parent": "Thunder",
+   "mats": [
+    "M_Thunder_Neon"
+   ],
+   "polys": 185,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "TrailPoint": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.237
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Comet"
+   ],
+   "parent": "Comet"
+  },
+  "TrailPoint_x": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.248
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Rookie"
+   ],
+   "parent": "Rookie"
+  },
+  "TrailPoint_x.001": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.152
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Pine"
+   ],
+   "parent": "Pine"
+  },
+  "TrailPoint_x.002": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.228
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Glacier"
+   ],
+   "parent": "Glacier"
+  },
+  "TrailPoint_x.003": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.211
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Sunset"
+   ],
+   "parent": "Sunset"
+  },
+  "TrailPoint_x.004": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.24
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Thunder"
+   ],
+   "parent": "Thunder"
+  },
+  "TrailPoint_x.005": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.214
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Aurora"
+   ],
+   "parent": "Aurora"
+  },
+  "TrailPoint_x.006": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -2.64,
+    0.237
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phoenix"
+   ],
+   "parent": "Phoenix"
+  },
+  "Under": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    2.531,
+    0.0,
+    0.524
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  }
+ },
+ "mats": {
+  "M_Aurora": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Aurora_color.png"
+   ]
+  ],
+  "M_Aurora_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Comet": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Comet_color.png"
+   ]
+  ],
+  "M_Comet_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Glacier": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Glacier_color.png"
+   ]
+  ],
+  "M_Phoenix": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Phoenix_color.png"
+   ]
+  ],
+  "M_Phoenix_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Pine": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Pine_color.png"
+   ]
+  ],
+  "M_Rookie": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Rookie_color.png"
+   ]
+  ],
+  "M_Sunset": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Sunset_color.png"
+   ]
+  ],
+  "M_Thunder": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards\\Thunder_color.png"
+   ]
+  ],
+  "M_Thunder_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ]
+ }
+}

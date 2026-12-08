@@ -1,0 +1,1 @@
+{"out": "C:\\Projects\\Roblox\\Snowboard\\tools\\_tmp\\picons\\test", "res": 512, "world": 1.0, "jobs": [{"name": "IceBlade_A", "objs": ["IceBlade"], "ops": [["X", 90], ["Z", 35], ["Y", 45]], "key": 2000, "rimE": 2500, "fillE": 500}, {"name": "IceBlade_B", "objs": ["IceBlade"], "ops": [["Y", 180], ["X", 90], ["Z", 35], ["Y", 45]], "key": 2000, "rimE": 2500, "fillE": 500}]}

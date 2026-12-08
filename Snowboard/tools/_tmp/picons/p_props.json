@@ -1,0 +1,7 @@
+{"out": "C:\\Projects\\Roblox\\Snowboard\\tools\\_tmp\\picons\\renders", "res": 1024, "world": 1.0, "jobs": [
+ {"name": "Crown", "objs": ["Crown","CrownRingB","CrownRingT","CrownVelvet","CrownBall0","CrownBall1","CrownBall2","CrownBall3","CrownBall4","CrownGem0","CrownGem1","CrownGem2","CrownGem3","CrownGem4","CrownGemS0","CrownGemS1","CrownGemS2","CrownGemS3","CrownGemS4","CrownOrb","CrownTopGem"], "ops": [["Z", -18], ["X", 18], ["Y", -10]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600},
+ {"name": "Heart", "objs": ["Heart"], "ops": [["Z", -22], ["X", 8], ["Y", -8]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600},
+ {"name": "ArrowRing", "objs": ["ArrowRing","ArrowHead"], "ops": [["X", 12]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600},
+ {"name": "TrailNeon", "objs": ["TrailNeon","TrailNeonCore"], "ops": [["X", -12]], "fill": 0.96, "key": 1200, "rimE": 1500, "fillE": 300},
+ {"name": "TrailVoid", "objs": ["TrailVoid","TrailVoidPink","TVS_0","TVS_1","TVS_2","TVS_3","TVS_4","TVS_5","TVS_6","TVS_7","TVS_8","TVS_9","TVS_10","TVS_11","TVS_12","TVS_13","TVS_14","TVS_15","TVP_0","TVP_1","TVP_2","TVP_3","TVP_4","TVP_5","TVP_6"], "ops": [["X", -12]], "fill": 0.96, "key": 2600, "rimE": 3000, "fillE": 600}
+]}

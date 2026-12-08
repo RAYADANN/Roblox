@@ -1,0 +1,678 @@
+{
+ "file": "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boardsW\\boardsW.blend",
+ "objs": {
+  "Cam": {
+   "type": "CAMERA",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.001,
+    13.0
+   ],
+   "rot": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Fill": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.047,
+    0.0,
+    -0.698
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Key": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.698,
+    0.0,
+    2.443
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Rim": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.222,
+    0.0,
+    -2.618
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Under": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    2.531,
+    0.0,
+    0.524
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "WeeklyAurora": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyAurora"
+   ],
+   "parent": null
+  },
+  "WeeklyAurora_Anim1": {
+   "type": "MESH",
+   "dim": [
+    0.529,
+    0.6,
+    0.06
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyAurora"
+   ],
+   "parent": "WeeklyAurora",
+   "mats": [
+    "M_WeeklyAurora_Anim1"
+   ],
+   "polys": 227,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyAurora_Board": {
+   "type": "MESH",
+   "dim": [
+    1.843,
+    6.1,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyAurora"
+   ],
+   "parent": "WeeklyAurora",
+   "mats": [
+    "M_WeeklyAurora"
+   ],
+   "polys": 1324,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyAurora_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.155,
+    4.013,
+    0.38
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyAurora"
+   ],
+   "parent": "WeeklyAurora",
+   "mats": [
+    "M_WeeklyAurora_Neon"
+   ],
+   "polys": 618,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyAurora_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.76,
+    4.444,
+    0.162
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyAurora"
+   ],
+   "parent": "WeeklyAurora",
+   "mats": [
+    "M_WeeklyAurora_Neon2"
+   ],
+   "polys": 101,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyCandy": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyCandy"
+   ],
+   "parent": null
+  },
+  "WeeklyCandy_Anim1": {
+   "type": "MESH",
+   "dim": [
+    0.6,
+    0.6,
+    0.06
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyCandy"
+   ],
+   "parent": "WeeklyCandy",
+   "mats": [
+    "M_WeeklyCandy"
+   ],
+   "polys": 34,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyCandy_Anim2": {
+   "type": "MESH",
+   "dim": [
+    0.6,
+    0.6,
+    0.06
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyCandy"
+   ],
+   "parent": "WeeklyCandy",
+   "mats": [
+    "M_WeeklyCandy"
+   ],
+   "polys": 34,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyCandy_Board": {
+   "type": "MESH",
+   "dim": [
+    1.72,
+    6.04,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyCandy"
+   ],
+   "parent": "WeeklyCandy",
+   "mats": [
+    "M_WeeklyCandy"
+   ],
+   "polys": 1922,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyCandy_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.22,
+    4.246,
+    0.04
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyCandy"
+   ],
+   "parent": "WeeklyCandy",
+   "mats": [
+    "M_WeeklyCandy_Neon"
+   ],
+   "polys": 268,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyCandy_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.93,
+    3.024,
+    0.033
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyCandy"
+   ],
+   "parent": "WeeklyCandy",
+   "mats": [
+    "M_WeeklyCandy_Neon2"
+   ],
+   "polys": 75,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyTiger": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyTiger"
+   ],
+   "parent": null
+  },
+  "WeeklyTiger_Board": {
+   "type": "MESH",
+   "dim": [
+    2.043,
+    6.0,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyTiger"
+   ],
+   "parent": "WeeklyTiger",
+   "mats": [
+    "M_WeeklyTiger"
+   ],
+   "polys": 1980,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyTiger_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.27,
+    3.286,
+    0.079
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyTiger"
+   ],
+   "parent": "WeeklyTiger",
+   "mats": [
+    "M_WeeklyTiger_Neon"
+   ],
+   "polys": 214,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "WeeklyTiger_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.682,
+    0.17,
+    0.076
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_WeeklyTiger"
+   ],
+   "parent": "WeeklyTiger",
+   "mats": [
+    "M_WeeklyTiger_Neon2"
+   ],
+   "polys": 120,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  }
+ },
+ "mats": {
+  "M_WeeklyAurora": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boardsW\\WeeklyAurora_color.png"
+   ]
+  ],
+  "M_WeeklyAurora_Anim1": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_WeeklyAurora_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_WeeklyAurora_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_WeeklyCandy": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boardsW\\WeeklyCandy_color.png"
+   ]
+  ],
+  "M_WeeklyCandy_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_WeeklyCandy_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_WeeklyTiger": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boardsW\\WeeklyTiger_color.png"
+   ]
+  ],
+  "M_WeeklyTiger_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_WeeklyTiger_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ]
+ }
+}

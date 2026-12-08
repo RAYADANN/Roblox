@@ -1,0 +1,1473 @@
+{
+ "file": "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\boards4.blend",
+ "objs": {
+  "Cam": {
+   "type": "CAMERA",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    -0.001,
+    13.0
+   ],
+   "rot": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Celestial": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Celestial"
+   ],
+   "parent": null
+  },
+  "Celestial_Anim1": {
+   "type": "MESH",
+   "dim": [
+    1.076,
+    1.108,
+    0.15
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Celestial"
+   ],
+   "parent": "Celestial",
+   "mats": [
+    "M_Celestial"
+   ],
+   "polys": 456,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Celestial_Board": {
+   "type": "MESH",
+   "dim": [
+    1.96,
+    6.08,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Celestial"
+   ],
+   "parent": "Celestial",
+   "mats": [
+    "M_Celestial"
+   ],
+   "polys": 1473,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Celestial_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.68,
+    1.34,
+    0.484
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Celestial"
+   ],
+   "parent": "Celestial",
+   "mats": [
+    "M_Celestial_Neon"
+   ],
+   "polys": 120,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Celestial_Neon2": {
+   "type": "MESH",
+   "dim": [
+    1.075,
+    3.957,
+    0.131
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Celestial"
+   ],
+   "parent": "Celestial",
+   "mats": [
+    "M_Celestial_Neon2"
+   ],
+   "polys": 221,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Fill": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.047,
+    0.0,
+    -0.698
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "GalaxyWhale": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_GalaxyWhale"
+   ],
+   "parent": null
+  },
+  "GalaxyWhale_Board": {
+   "type": "MESH",
+   "dim": [
+    2.24,
+    5.94,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_GalaxyWhale"
+   ],
+   "parent": "GalaxyWhale",
+   "mats": [
+    "M_GalaxyWhale"
+   ],
+   "polys": 1412,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "GalaxyWhale_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.02,
+    4.145,
+    0.077
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_GalaxyWhale"
+   ],
+   "parent": "GalaxyWhale",
+   "mats": [
+    "M_GalaxyWhale_Neon"
+   ],
+   "polys": 310,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "GalaxyWhale_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.696,
+    0.19,
+    0.528
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_GalaxyWhale"
+   ],
+   "parent": "GalaxyWhale",
+   "mats": [
+    "M_GalaxyWhale_Neon2"
+   ],
+   "polys": 218,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Key": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.698,
+    0.0,
+    2.443
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Kraken": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Kraken"
+   ],
+   "parent": null
+  },
+  "Kraken_Board": {
+   "type": "MESH",
+   "dim": [
+    1.84,
+    6.06,
+    0.909
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Kraken"
+   ],
+   "parent": "Kraken",
+   "mats": [
+    "M_Kraken"
+   ],
+   "polys": 2032,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Kraken_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.27,
+    4.184,
+    0.126
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Kraken"
+   ],
+   "parent": "Kraken",
+   "mats": [
+    "M_Kraken_Neon"
+   ],
+   "polys": 390,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Kraken_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.771,
+    0.18,
+    0.108
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Kraken"
+   ],
+   "parent": "Kraken",
+   "mats": [
+    "M_Kraken_Neon2"
+   ],
+   "polys": 120,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Mecha": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Mecha"
+   ],
+   "parent": null
+  },
+  "Mecha_Anim1": {
+   "type": "MESH",
+   "dim": [
+    0.896,
+    0.896,
+    0.07
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Mecha"
+   ],
+   "parent": "Mecha",
+   "mats": [
+    "M_Mecha"
+   ],
+   "polys": 254,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Mecha_Board": {
+   "type": "MESH",
+   "dim": [
+    1.52,
+    5.8,
+    0.615
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Mecha"
+   ],
+   "parent": "Mecha",
+   "mats": [
+    "M_Mecha"
+   ],
+   "polys": 850,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Mecha_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.05,
+    4.453,
+    0.127
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Mecha"
+   ],
+   "parent": "Mecha",
+   "mats": [
+    "M_Mecha_Neon"
+   ],
+   "polys": 219,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Mecha_Neon2": {
+   "type": "MESH",
+   "dim": [
+    1.17,
+    0.05,
+    0.162
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Mecha"
+   ],
+   "parent": "Mecha",
+   "mats": [
+    "M_Mecha_Neon2"
+   ],
+   "polys": 24,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "NeonViper": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_NeonViper"
+   ],
+   "parent": null
+  },
+  "NeonViper_Board": {
+   "type": "MESH",
+   "dim": [
+    1.707,
+    5.97,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_NeonViper"
+   ],
+   "parent": "NeonViper",
+   "mats": [
+    "M_NeonViper"
+   ],
+   "polys": 1233,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "NeonViper_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.195,
+    4.239,
+    0.103
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_NeonViper"
+   ],
+   "parent": "NeonViper",
+   "mats": [
+    "M_NeonViper_Neon"
+   ],
+   "polys": 498,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "NeonViper_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.733,
+    0.87,
+    0.248
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_NeonViper"
+   ],
+   "parent": "NeonViper",
+   "mats": [
+    "M_NeonViper_Neon2"
+   ],
+   "polys": 143,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Phantom": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phantom"
+   ],
+   "parent": null
+  },
+  "Phantom_Board": {
+   "type": "MESH",
+   "dim": [
+    1.429,
+    5.92,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phantom"
+   ],
+   "parent": "Phantom",
+   "mats": [
+    "M_Phantom"
+   ],
+   "polys": 1540,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Phantom_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.955,
+    4.302,
+    0.109
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phantom"
+   ],
+   "parent": "Phantom",
+   "mats": [
+    "M_Phantom_Neon"
+   ],
+   "polys": 358,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Phantom_Neon2": {
+   "type": "MESH",
+   "dim": [
+    1.544,
+    0.881,
+    0.874
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Phantom"
+   ],
+   "parent": "Phantom",
+   "mats": [
+    "M_Phantom_Neon2"
+   ],
+   "polys": 390,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Rim": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.222,
+    0.0,
+    -2.618
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Seraph": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Seraph"
+   ],
+   "parent": null
+  },
+  "Seraph_Anim1": {
+   "type": "MESH",
+   "dim": [
+    0.67,
+    0.67,
+    0.07
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Seraph"
+   ],
+   "parent": "Seraph",
+   "mats": [
+    "M_Seraph_Anim1"
+   ],
+   "polys": 256,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Seraph_Anim2": {
+   "type": "MESH",
+   "dim": [
+    0.297,
+    0.297,
+    0.64
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Seraph"
+   ],
+   "parent": "Seraph",
+   "mats": [
+    "M_Seraph"
+   ],
+   "polys": 8,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Seraph_Board": {
+   "type": "MESH",
+   "dim": [
+    2.767,
+    6.04,
+    0.616
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Seraph"
+   ],
+   "parent": "Seraph",
+   "mats": [
+    "M_Seraph"
+   ],
+   "polys": 1498,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Seraph_Neon": {
+   "type": "MESH",
+   "dim": [
+    2.391,
+    5.888,
+    0.407
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Seraph"
+   ],
+   "parent": "Seraph",
+   "mats": [
+    "M_Seraph_Neon"
+   ],
+   "polys": 440,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Seraph_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.275,
+    5.05,
+    0.156
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_Seraph"
+   ],
+   "parent": "Seraph",
+   "mats": [
+    "M_Seraph_Neon2"
+   ],
+   "polys": 132,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Under": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    2.531,
+    0.0,
+    0.524
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "VoidReaper": {
+   "type": "EMPTY",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_VoidReaper"
+   ],
+   "parent": null
+  },
+  "VoidReaper_Board": {
+   "type": "MESH",
+   "dim": [
+    2.138,
+    5.969,
+    0.78
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_VoidReaper"
+   ],
+   "parent": "VoidReaper",
+   "mats": [
+    "M_VoidReaper"
+   ],
+   "polys": 1418,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "VoidReaper_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.555,
+    4.298,
+    0.114
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_VoidReaper"
+   ],
+   "parent": "VoidReaper",
+   "mats": [
+    "M_VoidReaper_Neon"
+   ],
+   "polys": 433,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "VoidReaper_Neon2": {
+   "type": "MESH",
+   "dim": [
+    0.38,
+    0.14,
+    0.14
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Board_VoidReaper"
+   ],
+   "parent": "VoidReaper",
+   "mats": [
+    "M_VoidReaper_Neon2"
+   ],
+   "polys": 96,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  }
+ },
+ "mats": {
+  "M_Celestial": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\Celestial_color.png"
+   ]
+  ],
+  "M_Celestial_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Celestial_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_GalaxyWhale": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\GalaxyWhale_color.png"
+   ]
+  ],
+  "M_GalaxyWhale_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_GalaxyWhale_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Kraken": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\Kraken_color.png"
+   ]
+  ],
+  "M_Kraken_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Kraken_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Mecha": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\Mecha_color.png"
+   ]
+  ],
+  "M_Mecha_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Mecha_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_NeonViper": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\NeonViper_color.png"
+   ]
+  ],
+  "M_NeonViper_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_NeonViper_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Phantom": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\Phantom_color.png"
+   ]
+  ],
+  "M_Phantom_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Phantom_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Seraph": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\Seraph_color.png"
+   ]
+  ],
+  "M_Seraph_Anim1": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Seraph_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Seraph_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_VoidReaper": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\boards4\\VoidReaper_color.png"
+   ]
+  ],
+  "M_VoidReaper_Neon": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_VoidReaper_Neon2": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ]
+ }
+}

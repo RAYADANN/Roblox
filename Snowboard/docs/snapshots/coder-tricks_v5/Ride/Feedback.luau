@@ -1,0 +1,153 @@
+--!strict
+-- Feedback (moved out of init in v4): logic events → camera / sound / body / Fx, and the character attributes of the
+-- contract. Fx functions belong to the vfx role (src/shared/Fx); missing ones are skipped silently (optional), so
+-- new hooks can be called before they exist: Fx.Pop, Fx.LandClean, Fx.LandSloppy, Fx.GrindStart, Fx.GrindStop,
+-- Fx.Grab, Fx.Uber, Fx.BoostTrail(rider, on), Fx.ComboBank(rider, cash).
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Shared = ReplicatedStorage:WaitForChild("Shared")
+local Config = require(Shared:WaitForChild("RideConfig"))
+local Camera = require(script.Parent.Camera)
+local Grind = require(script.Parent.Grind)
+
+local Feedback = {}
+
+local function optional(parent: Instance, name: string): any
+	local m = parent:FindFirstChild(name)
+	if m and m:IsA("ModuleScript") then
+		local ok, res = pcall(require, m)
+		if ok then
+			return res
+		end
+		warn("[Ride] could not load", name, res)
+	end
+	return nil
+end
+Feedback.Optional = optional
+
+local fxModule: any = nil
+function Feedback.Fx(name: string, ...: any)
+	fxModule = fxModule or optional(Shared, "Fx")
+	local f = fxModule and fxModule[name]
+	if type(f) == "function" then
+		local ok, err = pcall(f, ...)
+		if not ok then
+			warn("[Ride] Fx." .. name, err)
+		end
+	end
+end
+local fx = Feedback.Fx
+
+-- s = the Ride session (Ctrl, Rider, Audio, Char).
+function Feedback.Route(s: any, kind: string, value: any)
+	local ctrl = s.Ctrl
+	local disturb = math.clamp(ctrl:Disturb(), 0.4, 2)
+	if kind == "Bump" then
+		Camera.AddTrauma(Config.CamBumpTrauma * disturb)
+		s.Rider:Compress(Config.BumpCompress)
+		s.Audio:OneShot("Bump", disturb)
+	elseif kind == "Boost" then
+		Camera.AddTrauma(Config.CamBoostTrauma)
+		s.Audio:OneShot("Boost")
+		fx("Boost", s.Char)
+	elseif kind == "Soft" then
+		Camera.AddTrauma(Config.CamSoftTrauma)
+		s.Rider:Compress(Config.SoftCompress)
+		s.Audio:OneShot("Soft")
+	elseif kind == "Wall" or kind == "RailBounce" then
+		Camera.AddTrauma(Config.CamWallTrauma)
+		s.Audio:OneShot("Wall")
+	elseif kind == "SpinStart" then -- switch 180: a hop of the knees + a soft scrape
+		s.Rider:Compress(0.35)
+		s.Audio:OneShot("Bump", 0.6)
+	elseif kind == "Switch" then
+		Camera.AddTrauma(Config.CamSwitchTrauma)
+	elseif kind == "BrakeStart" then
+		s.Rider:Compress(0.3)
+		Camera.AddTrauma(Config.CamBrakeTrauma * math.clamp(ctrl.Speed / 100, 0, 1.5))
+	elseif kind == "Stopped" then
+		s.Rider:Compress(0.45)
+	elseif kind == "Land" then
+		local impact = tonumber(value) or 0
+		Camera.AddTrauma(impact * Config.CamLandTraumaPerSpeed)
+		s.Rider:Compress(math.clamp(impact / Config.LandCompressRef, 0.15, 1.2))
+		Camera.Dip(Config.CamDipStuds * math.clamp(impact / Config.LandCompressRef, 0.2, 1.5))
+		s.Audio:OneShot("Land", impact / Config.LandCompressRef + 0.3)
+	elseif kind == "Pop" then -- legs snap straight, a light «tock»
+		s.Rider:Compress(-Config.PopExtend)
+		s.Audio:OneShot("Pop", 0.6 + 0.5 * (tonumber(value) or 0))
+		Camera.AddTrauma(Config.CamPopTrauma)
+		fx("Pop", s.Char)
+	elseif kind == "Landed" and type(value) == "table" then
+		if value.quality == "Clean" then
+			Camera.Kick(Config.CamCleanFovKick)
+			fx("LandClean", s.Char)
+		else
+			Camera.AddTrauma(Config.CamSloppyTrauma)
+			fx("LandSloppy", s.Char)
+		end
+	elseif kind == "GrindStart" then
+		s.Rider:Compress(0.4)
+		s.Audio:OneShot("GrindStart")
+		fx("GrindStart", s.Char)
+	elseif kind == "GrindEnd" then
+		fx("GrindStop", s.Char)
+	elseif kind == "Grab" then
+		fx("Grab", s.Char, value)
+	elseif kind == "UberStart" then
+		Camera.AddTrauma(Config.CamUberTrauma)
+		Camera.Kick(Config.CamUberFovKick)
+		s.Audio:OneShot("Uber")
+		fx("Uber", s.Char, value)
+	elseif kind == "BoostToggle" then
+		if value then
+			s.Audio:OneShot("Boost")
+		end
+		fx("BoostTrail", s.Char, value == true)
+	end
+end
+
+local function r2(x: number): number
+	return math.floor(x * 100 + 0.5) / 100
+end
+
+-- Character attributes (contracts: v1–v3 + v4 Trick / Grinding / ComboMult + v5 Hype / Boosting / Uber;
+-- extras for ui: JumpCharge 0..1, GrindBalance −1..1, Grab = grab name or "").
+function Feedback.SetAttrs(s: any, live: string, comboMult: number, hype: number)
+	local c, ctrl = s.Char, s.Ctrl
+	c:SetAttribute("Speed", math.floor(ctrl.Speed * 10 + 0.5) / 10)
+	c:SetAttribute("Lean", r2(ctrl.Balance.Lean))
+	c:SetAttribute("BalanceZone", ctrl.Zone)
+	c:SetAttribute("EdgeLean", math.floor(ctrl:LeanRight() + 0.5))
+	c:SetAttribute("Edge", ctrl.EdgeName)
+	c:SetAttribute("EdgeAngle", math.floor(math.abs(ctrl.Edge.Theta) + 0.5))
+	c:SetAttribute("Stance", if ctrl.Stance > 0 then "Regular" else "Goofy")
+	c:SetAttribute("Switch", ctrl.Dir < 0)
+	c:SetAttribute("Skid", r2(ctrl.Skid))
+	c:SetAttribute("Brake", ctrl.Braking)
+	c:SetAttribute("Danger", r2(ctrl.Danger))
+	c:SetAttribute("Airborne", ctrl.Airborne)
+	c:SetAttribute("Tuck", ctrl.Tuck > 0.5)
+	c:SetAttribute("Trick", live)
+	c:SetAttribute("Grinding", ctrl.Grind ~= nil)
+	c:SetAttribute("ComboMult", comboMult)
+	c:SetAttribute("Hype", math.floor(hype + 0.5))
+	c:SetAttribute("Boosting", ctrl.Boosting)
+	local a = ctrl.Air
+	c:SetAttribute("Uber", if a and a.Uber then a.Uber.Name else "")
+	c:SetAttribute("Grab", if a and a.GrabHeld and a.Grab then a.Grab else "")
+	c:SetAttribute("JumpCharge", r2(ctrl.Charge))
+	c:SetAttribute("GrindBalance", r2(Grind.Balance(ctrl) or 0))
+end
+
+function Feedback.ClearAttrs(c: Model)
+	for _, a in {
+		"Speed", "Lean", "BalanceZone", "Airborne", "Tuck", "RideActive", "EdgeLean", "Danger",
+		"Edge", "EdgeAngle", "Stance", "Switch", "Skid", "Brake",
+		"Trick", "Grinding", "ComboMult", "Hype", "Boosting", "Uber", "Grab", "JumpCharge", "GrindBalance",
+	} do
+		c:SetAttribute(a, nil)
+	end
+end
+
+return Feedback

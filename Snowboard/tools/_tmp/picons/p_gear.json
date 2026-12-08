@@ -1,0 +1,4 @@
+{"out": "C:\\Projects\\Roblox\\Snowboard\\tools\\_tmp\\picons\\renders", "res": 1024, "world": 1.0, "jobs": [
+ {"name": "Helmet_Rookie", "objs": ["Helmet_Rookie"], "ops": [["Z", -30], ["X", 15]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600},
+ {"name": "Helmet_Thunder", "objs": ["Helmet_Thunder","Helmet_Thunder_Neon"], "ops": [["Z", -30], ["X", 15]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600}
+]}

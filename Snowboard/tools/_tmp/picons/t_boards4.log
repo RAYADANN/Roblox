@@ -1,0 +1,20 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:05.687  blend            | Read blend: "C:\Projects\Roblox\Snowboard\assets\models\boards4\boards4.blend"
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+01:48.187  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\NeonViper_A.png'
+01:48.859  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\NeonViper_B.png'
+01:49.468  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Phantom_A.png'
+01:50.000  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Phantom_B.png'
+01:50.515  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Celestial_A.png'
+01:51.000  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Celestial_B.png'
+DONE NeonViper_A
+DONE NeonViper_B
+DONE Phantom_A
+DONE Phantom_B
+DONE Celestial_A
+DONE Celestial_B
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

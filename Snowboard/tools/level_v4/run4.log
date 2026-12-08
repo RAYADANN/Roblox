@@ -1,0 +1,26 @@
+  fit Гребень: lip s=2439 sL=3099 line_end=4047
+    zL=3176 zorig@sL=3036 zorig@sL+400=2923 land_slope=46
+  fit Гребень перил: lip s=1389 sL=2150 line_end=3066
+    zL=1903 zorig@sL=1593 zorig@sL+400=1450 land_slope=50
+  fit Левый край: lip s=1332 sL=2056 line_end=2448
+    zL=615 zorig@sL=387 zorig@sL+400=357 land_slope=48
+  fit Край каньона: lip s=333 sL=1187 line_end=2070
+    zL=-232 zorig@sL=-352 zorig@sL+400=-371 land_slope=54
+  fit Гребень: lip s=2424 sL=3084 line_end=4047
+    zL=3178 zorig@sL=3040 zorig@sL+400=2928 land_slope=46
+J1 uphill -0.42
+  fit Гребень перил: lip s=1392 sL=2153 line_end=3066
+    zL=1902 zorig@sL=1593 zorig@sL+400=1449 land_slope=50
+J2 uphill -1.18
+  fit Левый край: lip s=1314 sL=2038 line_end=2448
+    zL=620 zorig@sL=388 zorig@sL+400=358 land_slope=48
+J3 uphill -1.02
+  fit Край каньона: lip s=333 sL=1187 line_end=2070
+    zL=-232 zorig@sL=-352 zorig@sL+400=-371 land_slope=54
+J4 uphill -0.1
+J1 t 3.8 dist 660 h 289 rel 7 lipslope 19
+J2 t 4.4 dist 761 h 401 rel 4 lipslope 17
+J3 t 4.2 dist 724 h 396 rel 6 lipslope 16
+J4 t 5.0 dist 854 h 495 rel 5 lipslope 13
+Главная len 11991 time 73.8 drop 4588
+Рискованная: Гребень → J1 → перила → J2  len 13128 time 84.0 drop 4783

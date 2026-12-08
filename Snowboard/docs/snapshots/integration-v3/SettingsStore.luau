@@ -1,0 +1,62 @@
+--!strict
+-- SettingsStore (Snowboard ui 09.11, = Kart ui/SettingsStore): the player's settings on the client. Session-only for now
+-- (profile save = coder-systems: PlayerData.Settings + Net SaveSettings, see docs/reports/ui_v1.md). Every value is also
+-- mirrored to a LocalPlayer attribute «Setting_<key>» so game scripts can read it without requiring the UI:
+--   Setting_TiltSensitivity 0.5..1.5 (touch lean range here; keyboard / pad lean = coder-ride)
+--   Setting_HideGhost bool (applied here: Ride.SetGhostHidden)
+--   Setting_MusicVolume / Setting_SfxVolume 0..1 (applied here to SoundService SoundGroups «Music» / «Sfx» if they exist)
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Signal = require(ReplicatedStorage:WaitForChild("Packages").Signal)
+
+local SettingsStore = {}
+SettingsStore.changed = Signal.new()
+
+SettingsStore.Defaults = {
+	TiltSensitivity = 1,
+	HideGhost = false,
+	MusicVolume = 0.6,
+	SfxVolume = 0.8,
+}
+
+local values: { [string]: any } = table.clone(SettingsStore.Defaults)
+
+local function mirror(key: string, value: any)
+	local p = Players.LocalPlayer
+	if p then
+		p:SetAttribute("Setting_" .. key, value)
+	end
+end
+
+function SettingsStore.get(key: string): any
+	return values[key]
+end
+
+function SettingsStore.all(): { [string]: any }
+	return table.clone(values)
+end
+
+function SettingsStore.set(key: string, value: any)
+	if SettingsStore.Defaults[key] == nil or values[key] == value then
+		return
+	end
+	values[key] = value
+	mirror(key, value)
+	SettingsStore.changed:Fire(key, value)
+end
+
+function SettingsStore.load(t: { [string]: any }?)
+	for k, v in t or {} do
+		if SettingsStore.Defaults[k] ~= nil and typeof(v) == typeof(SettingsStore.Defaults[k]) then
+			SettingsStore.set(k, v)
+		end
+	end
+end
+
+if Players.LocalPlayer then
+	for k, v in values do
+		mirror(k, v)
+	end
+end
+
+return SettingsStore

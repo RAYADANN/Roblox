@@ -1,0 +1,14 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\build_props.py:7: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name); m.use_nodes=True
+PROPS ['ArrowHead', 'ArrowRing', 'Crown', 'CrownBall0', 'CrownBall1', 'CrownBall2', 'CrownBall3', 'CrownBall4', 'CrownGem0', 'CrownGem1', 'CrownGem2', 'CrownGem3', 'CrownGem4', 'CrownGemS0', 'CrownGemS1', 'CrownGemS2', 'CrownGemS3', 'CrownGemS4', 'CrownOrb', 'CrownRingB', 'CrownRingT', 'CrownTopGem', 'CrownVelvet', 'Heart', 'TrailNeon', 'TrailNeonCore', 'TrailVoid', 'TrailVoidPink', 'TVP_0', 'TVP_1', 'TVP_2', 'TVP_3', 'TVP_4', 'TVP_5', 'TVP_6', 'TVS_0', 'TVS_1', 'TVS_10', 'TVS_11', 'TVS_12', 'TVS_13', 'TVS_14', 'TVS_15', 'TVS_2', 'TVS_3', 'TVS_4', 'TVS_5', 'TVS_6', 'TVS_7', 'TVS_8', 'TVS_9']
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+00:06.640  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\TrailNeon.png'
+00:07.422  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\TrailVoid.png'
+DONE TrailNeon
+DONE TrailVoid
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

@@ -1,0 +1,5 @@
+{"out": "C:\\Projects\\Roblox\\Snowboard\\tools\\_tmp\\picons\\renders", "res": 1024, "world": 1.0, "jobs": [
+ {"name": "Aurora", "objs": ["Aurora"], "ops": [["X", 90], ["Z", 35], ["Y", 45]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600},
+ {"name": "Rookie", "objs": ["Rookie"], "ops": [["X", 90], ["Z", 35], ["Y", 45]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600},
+ {"name": "Thunder", "objs": ["Thunder"], "ops": [["X", 90], ["Z", 35], ["Y", 45]], "fill": 0.94, "key": 2600, "rimE": 3000, "fillE": 600}
+]}

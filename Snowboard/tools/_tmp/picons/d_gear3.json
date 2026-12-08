@@ -1,0 +1,3050 @@
+{
+ "file": "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\gear3.blend",
+ "objs": {
+  "Backpack_Rocket": {
+   "type": "MESH",
+   "dim": [
+    1.095,
+    2.136,
+    1.847
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Backpack_Rocket"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Backpack_Rocket"
+   ],
+   "polys": 220,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Backpack_Rocket_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.313,
+    0.319,
+    0.028
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Backpack_Rocket"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FFB23D"
+   ],
+   "polys": 12,
+   "attrs": [],
+   "uv": []
+  },
+  "Beanie_Bunny": {
+   "type": "MESH",
+   "dim": [
+    1.373,
+    1.373,
+    1.242
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Beanie_Bunny"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Beanie_Bunny"
+   ],
+   "polys": 416,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Beanie_Cat": {
+   "type": "MESH",
+   "dim": [
+    1.373,
+    1.373,
+    0.696
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Beanie_Cat"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Beanie_Cat"
+   ],
+   "polys": 320,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Buff_Glacier": {
+   "type": "MESH",
+   "dim": [
+    1.464,
+    1.411,
+    0.415
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Buff_Glacier"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Buff_Glacier"
+   ],
+   "polys": 180,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Buff_Pine": {
+   "type": "MESH",
+   "dim": [
+    1.464,
+    1.411,
+    0.415
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Buff_Pine"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Buff_Pine"
+   ],
+   "polys": 180,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Cam": {
+   "type": "CAMERA",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    4.5,
+    6.5,
+    3.0
+   ],
+   "rot": [
+    1.246,
+    0.0,
+    2.49
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Cape_Royal": {
+   "type": "MESH",
+   "dim": [
+    2.477,
+    1.613,
+    2.22
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Cape_Royal"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Cape_Royal"
+   ],
+   "polys": 452,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Cape_Royal_Neon": {
+   "type": "MESH",
+   "dim": [
+    2.475,
+    0.139,
+    0.038
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Cape_Royal"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FFC23D"
+   ],
+   "polys": 86,
+   "attrs": [],
+   "uv": []
+  },
+  "Crown_Frost": {
+   "type": "MESH",
+   "dim": [
+    1.48,
+    1.481,
+    0.641
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Crown_Frost"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Crown_Frost"
+   ],
+   "polys": 264,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Crown_Frost_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.538,
+    1.538,
+    0.102
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Crown_Frost"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CF2FF"
+   ],
+   "polys": 36,
+   "attrs": [],
+   "uv": []
+  },
+  "Deck_Aurora_Pixel": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.429
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Aurora_Pixel"
+   ],
+   "polys": 376,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Aurora_Splash": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.429
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Aurora_Splash"
+   ],
+   "polys": 376,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Comet_Pixel": {
+   "type": "MESH",
+   "dim": [
+    1.72,
+    5.4,
+    0.471
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Comet_Pixel"
+   ],
+   "polys": 416,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Comet_Synthwave": {
+   "type": "MESH",
+   "dim": [
+    1.72,
+    5.4,
+    0.471
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Comet_Synthwave"
+   ],
+   "polys": 416,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Glacier_Pixel": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.369
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Glacier_Pixel"
+   ],
+   "polys": 266,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Glacier_Tiger": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.369
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Glacier_Tiger"
+   ],
+   "polys": 266,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Phoenix_Splash": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.449
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Phoenix_Splash"
+   ],
+   "polys": 376,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Phoenix_Tiger": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.449
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Phoenix_Tiger"
+   ],
+   "polys": 376,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Sunset_Splash": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.409
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Sunset_Splash"
+   ],
+   "polys": 376,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Sunset_Synthwave": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.409
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Sunset_Synthwave"
+   ],
+   "polys": 376,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Thunder_Synthwave": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.368
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Thunder_Synthwave"
+   ],
+   "polys": 356,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Deck_Thunder_Tiger": {
+   "type": "MESH",
+   "dim": [
+    1.3,
+    5.4,
+    0.368
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "BoardParts3"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Deck_Thunder_Tiger"
+   ],
+   "polys": 356,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Fill": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    1.047,
+    0.0,
+    -0.698
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Goggles_Aurora": {
+   "type": "MESH",
+   "dim": [
+    1.355,
+    1.482,
+    0.438
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Aurora"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Goggles_Aurora"
+   ],
+   "polys": 342,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Goggles_Aurora_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.835,
+    0.156,
+    0.02
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Aurora"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CFFC8"
+   ],
+   "polys": 34,
+   "attrs": [],
+   "uv": []
+  },
+  "Goggles_Comet": {
+   "type": "MESH",
+   "dim": [
+    1.352,
+    1.515,
+    0.512
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Comet"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Goggles_Comet"
+   ],
+   "polys": 342,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Goggles_Comet_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.318,
+    0.369,
+    0.573
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Comet"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CF2FF"
+   ],
+   "polys": 168,
+   "attrs": [],
+   "uv": []
+  },
+  "Goggles_Phoenix": {
+   "type": "MESH",
+   "dim": [
+    1.354,
+    1.484,
+    0.45
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Phoenix"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Goggles_Phoenix"
+   ],
+   "polys": 342,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Goggles_Phoenix_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.247,
+    0.128,
+    0.251
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Phoenix"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FF9A1F"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "Goggles_Pine": {
+   "type": "MESH",
+   "dim": [
+    1.354,
+    1.431,
+    0.396
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Pine"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Goggles_Pine"
+   ],
+   "polys": 342,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Goggles_Rookie": {
+   "type": "MESH",
+   "dim": [
+    1.354,
+    1.431,
+    0.396
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Rookie"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Goggles_Rookie"
+   ],
+   "polys": 342,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Goggles_Sunset": {
+   "type": "MESH",
+   "dim": [
+    1.355,
+    1.41,
+    0.378
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Goggles_Sunset"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Goggles_Sunset"
+   ],
+   "polys": 342,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Halo_Gold": {
+   "type": "MESH",
+   "dim": [
+    0.98,
+    0.98,
+    0.071
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Halo_Gold"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Halo_Gold"
+   ],
+   "polys": 192,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Halo_Gold_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.011,
+    1.011,
+    0.051
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Halo_Gold"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FFE14A"
+   ],
+   "polys": 96,
+   "attrs": [],
+   "uv": []
+  },
+  "Helmet_Comet": {
+   "type": "MESH",
+   "dim": [
+    1.425,
+    1.413,
+    1.056
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Comet"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Comet"
+   ],
+   "polys": 244,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Comet_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.434,
+    1.462,
+    0.97
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Comet"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CF2FF"
+   ],
+   "polys": 134,
+   "attrs": [],
+   "uv": []
+  },
+  "Helmet_Glacier": {
+   "type": "MESH",
+   "dim": [
+    1.315,
+    1.413,
+    1.051
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Glacier"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Glacier"
+   ],
+   "polys": 90,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Horns": {
+   "type": "MESH",
+   "dim": [
+    1.816,
+    1.413,
+    1.56
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Horns"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Horns"
+   ],
+   "polys": 300,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Horns_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.486,
+    0.353,
+    0.053
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Horns"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FF3B5C"
+   ],
+   "polys": 120,
+   "attrs": [],
+   "uv": []
+  },
+  "Helmet_Phoenix": {
+   "type": "MESH",
+   "dim": [
+    1.362,
+    1.527,
+    1.391
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Phoenix"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Phoenix"
+   ],
+   "polys": 308,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Phoenix_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.428,
+    0.798,
+    0.637
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Phoenix"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FF9A1F"
+   ],
+   "polys": 60,
+   "attrs": [],
+   "uv": []
+  },
+  "Helmet_Pine": {
+   "type": "MESH",
+   "dim": [
+    1.362,
+    1.634,
+    1.056
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Pine"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Pine"
+   ],
+   "polys": 260,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Rookie": {
+   "type": "MESH",
+   "dim": [
+    1.362,
+    1.413,
+    1.056
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Rookie"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Rookie"
+   ],
+   "polys": 234,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Shark": {
+   "type": "MESH",
+   "dim": [
+    1.362,
+    1.428,
+    1.524
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Shark"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Shark"
+   ],
+   "polys": 328,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Thunder": {
+   "type": "MESH",
+   "dim": [
+    1.383,
+    1.468,
+    1.133
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Thunder"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Helmet_Thunder"
+   ],
+   "polys": 260,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Helmet_Thunder_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.433,
+    0.704,
+    0.242
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Helmet_Thunder"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FFE14A"
+   ],
+   "polys": 44,
+   "attrs": [],
+   "uv": []
+  },
+  "Jetpack": {
+   "type": "MESH",
+   "dim": [
+    1.112,
+    1.718,
+    1.884
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Jetpack"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Jetpack"
+   ],
+   "polys": 276,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Jetpack_Neon": {
+   "type": "MESH",
+   "dim": [
+    0.872,
+    0.259,
+    0.038
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Jetpack"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#FF8A1F"
+   ],
+   "polys": 24,
+   "attrs": [],
+   "uv": []
+  },
+  "Key": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.698,
+    0.0,
+    2.443
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Mask_Fox": {
+   "type": "MESH",
+   "dim": [
+    1.368,
+    1.626,
+    1.262
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Mask_Fox"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mask_Fox"
+   ],
+   "polys": 201,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "MQ_Eye-1": {
+   "type": "MESH",
+   "dim": [
+    0.085,
+    0.02,
+    0.16
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_MQEye"
+   ],
+   "polys": 8,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_Eye1": {
+   "type": "MESH",
+   "dim": [
+    0.085,
+    0.02,
+    0.16
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_MQEye"
+   ],
+   "polys": 8,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_Head": {
+   "type": "MESH",
+   "dim": [
+    1.16,
+    1.16,
+    1.182
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_MannequinHead"
+   ],
+   "polys": 140,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LeftFoot": {
+   "type": "MESH",
+   "dim": [
+    0.999,
+    0.991,
+    0.302
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LeftHand": {
+   "type": "MESH",
+   "dim": [
+    0.974,
+    1.018,
+    0.306
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LeftLowerArm": {
+   "type": "MESH",
+   "dim": [
+    0.99,
+    0.99,
+    1.108
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LeftLowerLeg": {
+   "type": "MESH",
+   "dim": [
+    0.983,
+    0.963,
+    1.291
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LeftUpperArm": {
+   "type": "MESH",
+   "dim": [
+    0.99,
+    0.99,
+    1.232
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LeftUpperLeg": {
+   "type": "MESH",
+   "dim": [
+    0.983,
+    0.963,
+    1.353
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_LowerTorso": {
+   "type": "MESH",
+   "dim": [
+    1.981,
+    0.994,
+    0.391
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_RightFoot": {
+   "type": "MESH",
+   "dim": [
+    0.999,
+    0.991,
+    0.302
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_RightHand": {
+   "type": "MESH",
+   "dim": [
+    0.974,
+    1.018,
+    0.306
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_RightLowerArm": {
+   "type": "MESH",
+   "dim": [
+    0.99,
+    0.99,
+    1.108
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_RightLowerLeg": {
+   "type": "MESH",
+   "dim": [
+    0.983,
+    0.963,
+    1.291
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_RightUpperArm": {
+   "type": "MESH",
+   "dim": [
+    0.99,
+    0.99,
+    1.232
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_RightUpperLeg": {
+   "type": "MESH",
+   "dim": [
+    0.983,
+    0.963,
+    1.353
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "MQ_UpperTorso": {
+   "type": "MESH",
+   "dim": [
+    1.933,
+    0.994,
+    1.688
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Mannequin"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Mannequin"
+   ],
+   "polys": 20,
+   "attrs": [],
+   "uv": []
+  },
+  "Scarf_Aurora": {
+   "type": "MESH",
+   "dim": [
+    1.509,
+    1.881,
+    1.529
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Scarf_Aurora"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Scarf_Aurora"
+   ],
+   "polys": 218,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Scarf_Aurora_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.46,
+    1.434,
+    0.066
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Scarf_Aurora"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CFFC8"
+   ],
+   "polys": 72,
+   "attrs": [],
+   "uv": []
+  },
+  "Scarf_Candy": {
+   "type": "MESH",
+   "dim": [
+    1.509,
+    3.533,
+    0.532
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Scarf_Candy"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Scarf_Candy"
+   ],
+   "polys": 260,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Scarf_Hero": {
+   "type": "MESH",
+   "dim": [
+    1.509,
+    3.533,
+    0.532
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Scarf_Hero"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Scarf_Hero"
+   ],
+   "polys": 260,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Under": {
+   "type": "LIGHT",
+   "dim": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    2.531,
+    0.0,
+    0.524
+   ],
+   "coll": [
+    "RenderRig"
+   ],
+   "parent": null
+  },
+  "Visor_Cyber": {
+   "type": "MESH",
+   "dim": [
+    1.487,
+    1.424,
+    0.295
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Visor_Cyber"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Visor_Cyber"
+   ],
+   "polys": 162,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Visor_Cyber_Neon": {
+   "type": "MESH",
+   "dim": [
+    1.497,
+    0.808,
+    0.197
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Visor_Cyber"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CF2FF"
+   ],
+   "polys": 86,
+   "attrs": [],
+   "uv": []
+  },
+  "Wings_Ice": {
+   "type": "MESH",
+   "dim": [
+    3.885,
+    1.837,
+    2.323
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Wings_Ice"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Wings_Ice"
+   ],
+   "polys": 163,
+   "attrs": [],
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "Wings_Ice_Neon": {
+   "type": "MESH",
+   "dim": [
+    3.897,
+    0.472,
+    1.635
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coll": [
+    "Gear_Wings_Ice"
+   ],
+   "parent": null,
+   "mats": [
+    "M_Neon_#5CF2FF"
+   ],
+   "polys": 40,
+   "attrs": [],
+   "uv": []
+  }
+ },
+ "mats": {
+  "M_Backpack_Rocket": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Backpack_Rocket_pal.png"
+   ]
+  ],
+  "M_Beanie_Bunny": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Beanie_Bunny_pal.png"
+   ]
+  ],
+  "M_Beanie_Cat": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Beanie_Cat_pal.png"
+   ]
+  ],
+  "M_Buff_Glacier": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Buff_Glacier_pal.png"
+   ]
+  ],
+  "M_Buff_Pine": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Buff_Pine_pal.png"
+   ]
+  ],
+  "M_Cape_Royal": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Cape_Royal_pal.png"
+   ]
+  ],
+  "M_Crown_Frost": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Crown_Frost_pal.png"
+   ]
+  ],
+  "M_Deck_Aurora_Pixel": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Aurora_Pixel.png"
+   ]
+  ],
+  "M_Deck_Aurora_Splash": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Aurora_Splash.png"
+   ]
+  ],
+  "M_Deck_Comet_Pixel": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Comet_Pixel.png"
+   ]
+  ],
+  "M_Deck_Comet_Synthwave": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Comet_Synthwave.png"
+   ]
+  ],
+  "M_Deck_Glacier_Pixel": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Glacier_Pixel.png"
+   ]
+  ],
+  "M_Deck_Glacier_Tiger": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Glacier_Tiger.png"
+   ]
+  ],
+  "M_Deck_Phoenix_Splash": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Phoenix_Splash.png"
+   ]
+  ],
+  "M_Deck_Phoenix_Tiger": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Phoenix_Tiger.png"
+   ]
+  ],
+  "M_Deck_Sunset_Splash": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Sunset_Splash.png"
+   ]
+  ],
+  "M_Deck_Sunset_Synthwave": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Sunset_Synthwave.png"
+   ]
+  ],
+  "M_Deck_Thunder_Synthwave": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Thunder_Synthwave.png"
+   ]
+  ],
+  "M_Deck_Thunder_Tiger": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\boardparts\\Deck_Thunder_Tiger.png"
+   ]
+  ],
+  "M_Goggles_Aurora": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Goggles_Aurora_pal.png"
+   ]
+  ],
+  "M_Goggles_Comet": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Goggles_Comet_pal.png"
+   ]
+  ],
+  "M_Goggles_Phoenix": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Goggles_Phoenix_pal.png"
+   ]
+  ],
+  "M_Goggles_Pine": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Goggles_Pine_pal.png"
+   ]
+  ],
+  "M_Goggles_Rookie": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Goggles_Rookie_pal.png"
+   ]
+  ],
+  "M_Goggles_Sunset": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Goggles_Sunset_pal.png"
+   ]
+  ],
+  "M_Halo_Gold": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Halo_Gold_pal.png"
+   ]
+  ],
+  "M_Helmet_Comet": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Helmet_Comet_pal.png"
+   ]
+  ],
+  "M_Helmet_Glacier": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Helmet_Glacier_pal.png"
+   ]
+  ],
+  "M_Helmet_Horns": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Helmet_Horns_pal.png"
+   ]
+  ],
+  "M_Helmet_Phoenix": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Helmet_Phoenix_pal.png"
+   ]
+  ],
+  "M_Helmet_Pine": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Helmet_Pine_pal.png"
+   ]
+  ],
+  "M_Helmet_Rookie": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Helmet_Rookie_pal.png"
+   ]
+  ],
+  "M_Helmet_Shark": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Helmet_Shark_pal.png"
+   ]
+  ],
+  "M_Helmet_Thunder": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Helmet_Thunder_pal.png"
+   ]
+  ],
+  "M_Jetpack": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Jetpack_pal.png"
+   ]
+  ],
+  "M_Mannequin": [
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ]
+  ],
+  "M_MannequinHead": [
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ]
+  ],
+  "M_Mask_Fox": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Mask_Fox_pal.png"
+   ]
+  ],
+  "M_MQEye": [
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ]
+  ],
+  "M_Neon_#5CF2FF": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#5CFFC8": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#FF3B5C": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#FF8A1F": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#FF9A1F": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#FFB23D": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#FFC23D": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Neon_#FFE14A": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "EMISSION",
+    "Emission",
+    null
+   ]
+  ],
+  "M_Scarf_Aurora": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear\\Scarf_Aurora_pal.png"
+   ]
+  ],
+  "M_Scarf_Candy": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Scarf_Candy_pal.png"
+   ]
+  ],
+  "M_Scarf_Hero": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Scarf_Hero_pal.png"
+   ]
+  ],
+  "M_Visor_Cyber": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Visor_Cyber_pal.png"
+   ]
+  ],
+  "M_Wings_Ice": [
+   [
+    "OUTPUT_MATERIAL",
+    "Material Output",
+    null
+   ],
+   [
+    "BSDF_PRINCIPLED",
+    "Principled BSDF",
+    null
+   ],
+   [
+    "TEX_IMAGE",
+    "Image Texture",
+    "C:\\Projects\\Roblox\\Snowboard\\assets\\models\\gear3\\Wings_Ice_pal.png"
+   ]
+  ]
+ }
+}

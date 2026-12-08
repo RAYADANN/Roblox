@@ -1,0 +1,138 @@
+--!strict
+-- Shop (coder-systems v3): действия кастомизации и Robux для ui (через RunClient). Ответы: Store.ShopReply,
+-- Store.CaseResult, Store.DataChanged. Robux-покупки открывает клиент (MarketplaceService) по Id из конфигов;
+-- Id = 0 (товар ещё не создан Daniil) → в Studio бесплатная выдача через DevAction, вне Studio — warn.
+local RunService = game:GetService("RunService")
+local Players = game:GetService("Players")
+local MarketplaceService = game:GetService("MarketplaceService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Shared = ReplicatedStorage:WaitForChild("Shared")
+local EconomyConfig = require(Shared:WaitForChild("EconomyConfig"))
+local CosmeticConfig = require(Shared:WaitForChild("CosmeticConfig"))
+local CaseConfig = require(Shared:WaitForChild("CaseConfig"))
+local ProductConfig = require(Shared:WaitForChild("ProductConfig"))
+local WeeklyConfig = require(Shared:WaitForChild("WeeklyConfig"))
+local Net = require(script.Parent.Parent:WaitForChild("net"):WaitForChild("NetClient"))
+
+local Shop = {}
+local player = Players.LocalPlayer
+
+local function dev(key: string)
+	if RunService:IsStudio() then
+		Net.DevAction.Fire({ key = key })
+	else
+		warn("[Shop] product id = 0 (not created yet):", key)
+	end
+end
+
+function Shop.BuyItem(id: string)
+	local it = CosmeticConfig.ById[id]
+	if it and it.Source == "Robux" then
+		if it.RobuxId and it.RobuxId ~= 0 then
+			MarketplaceService:PromptProductPurchase(player, it.RobuxId)
+		else
+			dev("Items.All")
+		end
+		return
+	end
+	Net.BuyItem.Fire({ id = id })
+end
+
+-- Надеть предмет; слот берётся из каталога. Слоты доски — через SetBoardCustom.
+function Shop.EquipItem(id: string)
+	local it = CosmeticConfig.ById[id]
+	if it then
+		Net.EquipItem.Fire({ slot = it.Slot, id = id })
+	end
+end
+
+function Shop.UnequipSlot(slot: string)
+	Net.EquipItem.Fire({ slot = slot, id = "" })
+end
+
+-- part: "Graphic" | "EdgeColor" | "Bindings" | "Sticker"; id = "" → по умолчанию
+function Shop.SetBoardCustom(boardId: string, part: string, id: string)
+	Net.SetBoardCustom.Fire({ board = boardId, part = part :: any, id = id })
+end
+
+-- Кейс за Cash: count 1 | 3 | 10
+function Shop.OpenCase(caseId: string, count: number)
+	Net.OpenCase.Fire({ caseId = caseId, count = count })
+end
+
+-- Кейс за Robux: count 1 | 3 | 10
+function Shop.BuyCaseRobux(caseId: string, count: number)
+	local case = CaseConfig.ById[caseId] -- v5: вкл. Secret Case
+	local prod = case and (case.Robux :: any)["x" .. count]
+	if not prod then
+		return
+	end
+	if prod.Id ~= 0 then
+		MarketplaceService:PromptProductPurchase(player, prod.Id)
+	else
+		dev(("Case.%s.%d"):format(caseId, count))
+	end
+end
+
+-- key: "CashX2" | "VIP" | "XpX2" | "ExclusiveBoard" (v5: устарел → покупка доски Comet за Robux)
+function Shop.BuyPass(key: string)
+	if key == "ExclusiveBoard" then
+		return Shop.BuyProduct("Board.Comet")
+	end
+	local pass = (EconomyConfig.Robux.Passes :: any)[key]
+	if not pass then
+		return
+	end
+	if pass.Id ~= 0 then
+		MarketplaceService:PromptGamePassPurchase(player, pass.Id)
+	else
+		dev("Buy.Pass." .. key)
+	end
+end
+
+-- i = 1..4 (EconomyConfig.Robux.CashPacks)
+function Shop.BuyCashPack(i: number)
+	Shop.BuyProduct("Cash." .. i)
+end
+
+-- v5: любой Robux-товар по ключу ProductConfig ("Board.NeonViper", "Bundle.Comet", "Starter", "Cash.2",
+-- "Weekly.TrailVoid", "Case.Secret.10", "Pass.XpX2"…). Id = 0 → Studio: бесплатно (DevAction), иначе warn.
+-- Ответ: Store.ShopReply{action = "Robux", ok, id = key, amount = Cash} (кейсы — Store.CaseResult).
+function Shop.BuyProduct(key: string)
+	local p = ProductConfig.Get(key)
+	if not p then
+		warn("[Shop] unknown product", key)
+		return
+	end
+	if p.Id == 0 then
+		dev("Buy." .. key)
+	elseif p.Kind == "Pass" then
+		MarketplaceService:PromptGamePassPurchase(player, p.Id)
+	else
+		MarketplaceService:PromptProductPurchase(player, p.Id)
+	end
+end
+
+-- v5: витрина недели сейчас: { week, items = { WeeklyConfig.Entry ×3 }, endsAt } (таймер = endsAt − ServerTimeNow).
+function Shop.Weekly(): WeeklyConfig.Rotation
+	return WeeklyConfig.Current(workspace:GetServerTimeNow())
+end
+
+function Shop.WeeklySecondsLeft(): number
+	return math.max(0, Shop.Weekly().endsAt - workspace:GetServerTimeNow())
+end
+
+-- v5: купить предмет витрины: Cash → Zap BuyWeekly (ответ ShopReply{action = "Weekly"}), Robux → BuyProduct("Weekly.<Id>").
+function Shop.BuyWeekly(id: string)
+	local e = WeeklyConfig.ById[id]
+	if not e then
+		return
+	end
+	if e.Cash then
+		Net.BuyWeekly.Fire({ id = id })
+	else
+		Shop.BuyProduct("Weekly." .. id)
+	end
+end
+
+return Shop

@@ -1,0 +1,24 @@
+00:00.032  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.110  blend            | Read blend: "C:\Projects\Roblox\Snowboard\assets\models\gear3\gear3.blend"
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+00:05.953  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Wings_Ice_F.png'
+00:06.594  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Wings_Ice_R.png'
+00:07.219  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Helmet_Horns_F.png'
+00:07.813  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Helmet_Horns_R.png'
+00:08.407  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Halo_Gold_F.png'
+00:08.985  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Halo_Gold_R.png'
+00:09.563  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Jetpack_F.png'
+00:10.672  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\test\Jetpack_R.png'
+DONE Wings_Ice_F
+DONE Wings_Ice_R
+DONE Helmet_Horns_F
+DONE Helmet_Horns_R
+DONE Halo_Gold_F
+DONE Halo_Gold_R
+DONE Jetpack_F
+DONE Jetpack_R
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

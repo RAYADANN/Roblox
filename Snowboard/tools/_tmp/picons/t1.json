@@ -1,0 +1,1 @@
+{"out": "C:\\Projects\\Roblox\\Snowboard\\tools\\_tmp\\picons\\test", "res": 512, "jobs": [{"name": "Comet_A", "objs": ["Comet"], "ops": [["X", 90], ["Z", 30], ["Y", 45]], "rim": [1, 0.7, 0.2]}, {"name": "Comet_B", "objs": ["Comet"], "ops": [["Y", 180], ["X", 90], ["Z", 30], ["Y", 45]], "rim": [1, 0.7, 0.2]}]}

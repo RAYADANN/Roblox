@@ -1,0 +1,176 @@
+--!nonstrict
+-- Screens (stories): story factories — each *.story file is one line `return Screens.X(...)`. They show the real UI
+-- components on the mock bridge (see mount.luau / MockBridge.luau). No game, players, network or purchases.
+local mount = require(script.Parent.mount)
+local Mocks = require(script.Parent.Mocks)
+
+local Screens = {}
+
+-- ── windows (Boards / Shop / Daily / Zones / Settings) through App, like the game ───────────────────────────
+function Screens.Window(id: string, args, data, kind: string?)
+	return mount.story(kind or "pc", function(env)
+		env.Mock.setData(data or Mocks.player())
+	end, function(env)
+		return env.React.createElement(env.req("App"), { initial = { id = id, args = args } })
+	end)
+end
+
+-- ── results (UiRoot's ResultsHost without the signals) ──────────────────────────────────────────────────────
+function Screens.Results(result, data, kind: string?)
+	return mount.story(kind or "pc", function(env)
+		env.Mock.setData(data or Mocks.player({ records = { { zone = 1, bestDistance = 1034, bestTime = 90.1, finished = true } } }))
+	end, function(env)
+		local e = env.React.createElement
+		local noop = function() end
+		return e(env.req("context.WindowContext").Provider, {
+			value = { accent = env.req("Theme").Windows.Results, open = noop, close = noop },
+		}, {
+			Results = e(env.req("windows.Results"), {
+				result = result,
+				visible = true,
+				touch = kind == "phone",
+				onClosed = noop,
+				onAgain = noop,
+				onLobby = noop,
+			}),
+		})
+	end)
+end
+
+-- ── lobby HUD (+ App so the tiles open the windows) ─────────────────────────────────────────────────────────
+function Screens.Lobby(kind: string?)
+	return mount.story(kind or "pc", function(env)
+		env.Mock.setData(Mocks.player()) -- daily ready + enough Cash for zone 2 → both badges
+		env.Mock.phase = "Lobby"
+	end, function(env)
+		local e = env.React.createElement
+		local function layer(z, child)
+			return e("Frame", { Size = UDim2.fromScale(1, 1), BackgroundTransparency = 1, ZIndex = z }, { Child = child })
+		end
+		return e(env.React.Fragment, nil, {
+			Hud = layer(1, e(env.req("hud.Canvas"), {
+				mode = "tall",
+				render = function()
+					return { Lobby = e(env.req("hud.Lobby"), { phase = "Lobby" }) }
+				end,
+			})),
+			App = layer(5, e(env.req("App"))),
+		})
+	end)
+end
+
+-- ── ride HUD ────────────────────────────────────────────────────────────────────────────────────────────────
+-- opts: kind "pc"|"phone", phase ("Riding"), ride {speed, lean, zone, distance, time}, danger 0..1, ghost {delta, prog,
+-- ghostProg}, edge ("Toe"|"Heel"|"Flat"), edgeAngle (°), stance ("Regular"|"Goofy"), switch (bool) (v3: the stance / edge tag), cash, sway, stunts (loop FLIP / CRACK / AIRTIME / TUMBLE popups + live counters) (green only: the arrow and speed breathe), countdown (loop 3-2-1-GO), bones (loop CRACK popups)
+function Screens.Ride(opts)
+	local kind = opts.kind or "pc"
+	local touch = kind == "phone"
+	local phase = opts.phase or "Riding"
+	return mount.story(kind, function(env)
+		local Mock = env.Mock
+		Mock.setData(Mocks.player())
+		Mock.phase = phase
+		local ride = { speed = 70, lean = 0, zone = "Green", distance = 1250, time = 38.4, greenHalf = 0.32 }
+		for k, v in opts.ride or {} do
+			ride[k] = v
+		end
+		for k, v in ride do
+			Mock.ride[k] = v
+		end
+		Mock.attrs = {
+			Danger = opts.danger or 0,
+			Edge = opts.edge or "Toe",
+			EdgeAngle = opts.edgeAngle or 28,
+			Stance = opts.stance or "Regular",
+			Switch = opts.switch == true,
+		}
+		Mock.ghost = opts.ghost
+		Mock.liveCash = opts.cash or 312
+		if opts.sway then
+			env.spawn(function()
+				while true do
+					local t = os.clock()
+					Mock.ride.lean = 0.16 * math.sin(t * 1.4)
+					Mock.ride.speed = 70 + 6 * math.sin(t * 0.7)
+					Mock.ride.distance += 1.2
+					Mock.ride.time += 1 / 30
+					task.wait(1 / 30)
+				end
+			end)
+		end
+		if opts.countdown then
+			env.loop(5, function()
+				for n = 3, 0, -1 do
+					Mock.Run.Countdown:Fire(n)
+					task.wait(1)
+				end
+			end)
+		end
+		if opts.stunts then -- mixed stack: FLIP, CRACK, AIRTIME, TUMBLE (+ the live counters from the character attributes)
+			Mock.attrs.CrashTumble, Mock.attrs.CrashAirtime, Mock.attrs.CrashFlips = 47, 1.4, 2
+			env.loop(4.2, function()
+				Mock.Run.RunStarted:Fire(1, "Rookie")
+				Mock.Run.Stunt:Fire(Mocks.Stunts[1])
+				task.wait(0.35)
+				Mock.Run.BoneBroken:Fire(Mocks.Bones[1])
+				task.wait(0.35)
+				Mock.Run.Stunt:Fire(Mocks.Stunts[2])
+				task.wait(0.35)
+				Mock.Run.BoneBroken:Fire(Mocks.Bones[4])
+				task.wait(0.35)
+				Mock.Run.Stunt:Fire(Mocks.Stunts[3])
+			end)
+		end
+		if opts.bones then
+			env.loop(3.8, function()
+				Mock.Run.RunStarted:Fire(1, "Rookie") -- clears the previous stack
+				for i = 1, opts.bones do
+					Mock.Run.BoneBroken:Fire(Mocks.Bones[i])
+					task.wait(0.3)
+				end
+			end)
+		end
+	end, function(env)
+		local e = env.React.createElement
+		return e(env.req("hud.Canvas"), {
+			mode = "hud",
+			render = function(dw, dh, tier, scale)
+				return {
+					Touch = touch and phase ~= "Crashed" and e(env.req("hud.TouchControls"), { dh = dh, scale = scale }) or nil,
+					Hud = e(env.req("hud.RideHud"), { dw = dw, dh = dh, tier = tier, touch = touch, phase = phase }),
+					Countdown = e(env.req("hud.Countdown")),
+					Bones = e(env.req("hud.BonePopups"), { phase = phase, position = UDim2.fromOffset(36, 210) }),
+				}
+			end,
+		})
+	end)
+end
+
+-- ── leaderboard (SurfaceGui content drawn into a plain frame, shown at 2× of its 585×335 canvas) ────────────────
+function Screens.LeaderBoard(entries)
+	return mount.story("board", function(env)
+		if entries then
+			env.Mock.setLeaderboard(1, entries)
+			env.Mock.setLeaderboard(2, entries)
+		end
+		env.Mock.setData(Mocks.player())
+	end, function(env)
+		return function(stage)
+			local host = Instance.new("Frame")
+			host.Name = "LeaderBoardFrame"
+			host.Size = UDim2.fromOffset(585, 335)
+			host.BackgroundTransparency = 1
+			local sc = Instance.new("UIScale")
+			sc.Scale = 2
+			sc.Parent = host
+			host.Parent = stage
+			local stop = env.req("world.LeaderBoard").Start(stage, host)
+			return function()
+				stop()
+				host:Destroy()
+			end
+		end
+	end)
+end
+
+return Screens

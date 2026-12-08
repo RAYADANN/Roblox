@@ -1,0 +1,20 @@
+--!strict
+-- Fx (API GDD §9.1) — ЗАГЛУШКА coder-systems. Наполнит vfx (владелец файла после передачи — vfx).
+-- Код игры зовёт только эти функции; внутри vfx проигрывает шаблоны из ReplicatedStorage.Assets.Vfx.
+-- Вызовы идут на клиенте владельца райдера.
+local Fx = {}
+
+-- rider: character (Model). speed: studs/s.
+function Fx.SnowSpray(_rider: Model, _speed: number) end
+function Fx.Boost(_rider: Model) end
+-- level: 0 зелёная, 1 жёлтая, 2 красная зона баланса
+function Fx.Wobble(_rider: Model, _level: number) end
+-- impact: скорость в момент краха, studs/s
+function Fx.Crash(_rider: Model, _impact: number) end
+-- part: часть тела R15; boneName: английское имя (BoneConfig.Name); amount: Cash за кость
+function Fx.BoneBreak(_part: BasePart, _boneName: string, _amount: number) end
+function Fx.Record(_rider: Model) end
+-- [добавлено coder-systems] подбор снежинки (тег Pickup): part — сам пикап (RunClient прячет его локально)
+function Fx.Pickup(_part: BasePart) end
+
+return Fx

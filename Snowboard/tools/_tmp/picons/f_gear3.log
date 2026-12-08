@@ -1,0 +1,16 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:04.516  blend            | Read blend: "C:\Projects\Roblox\Snowboard\assets\models\gear3\gear3.blend"
+C:\Projects\Roblox\Snowboard\tools\_tmp\picons\render.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('IconWorld'); w.use_nodes=True
+01:27.828  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\Wings_Ice.png'
+01:28.703  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\Helmet_Horns.png'
+01:29.485  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\Halo_Gold.png'
+01:30.485  render           | Saved: 'C:\Projects\Roblox\Snowboard\tools\_tmp\picons\renders\Jetpack.png'
+DONE Wings_Ice
+DONE Helmet_Horns
+DONE Halo_Gold
+DONE Jetpack
+ALLDONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit
