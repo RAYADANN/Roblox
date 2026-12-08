@@ -1,0 +1,172 @@
+{
+ "TwinFang_Gambit": {
+  "Body": 4952,
+  "Anim_KnightF_Gem": 88,
+  "Anim_KnightF_Outline": 124,
+  "Anim_KnightR_Gem": 88,
+  "Anim_KnightR_Outline": 124,
+  "Gem": 216,
+  "Glow": 120,
+  "Outline": 1716,
+  "TOTAL": 7428,
+  "len": 0.3623,
+  "wid": 0.0985,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.199,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  }
+ },
+ "TwinFang_Koi": {
+  "Body": 4304,
+  "Anim_FinF1_Outline": 52,
+  "Anim_FinF2_Outline": 52,
+  "Anim_FinR1_Outline": 52,
+  "Anim_FinR2_Outline": 52,
+  "Anim_Pond_Gem": 128,
+  "Anim_Pond_Outline": 312,
+  "Gem": 256,
+  "Glow": 416,
+  "Outline": 2240,
+  "TOTAL": 7864,
+  "len": 0.3587,
+  "wid": 0.0685,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.199,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  }
+ },
+ "TwinFang_Obsidian": {
+  "Body": 4888,
+  "Anim_PlumeF_Outline": 276,
+  "Anim_PlumeR_Outline": 276,
+  "Gem": 264,
+  "Glow": 440,
+  "Outline": 1824,
+  "TOTAL": 7968,
+  "len": 0.3596,
+  "wid": 0.0746,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.199,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  }
+ },
+ "TwinFang_Shinobi": {
+  "Body": 4304,
+  "Anim_Scarf_Outline": 152,
+  "Anim_Star_Glow": 288,
+  "Anim_Star_Outline": 640,
+  "Gem": 128,
+  "Glow": 312,
+  "Outline": 2040,
+  "TOTAL": 7864,
+  "len": 0.3585,
+  "wid": 0.0654,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.199,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  }
+ },
+ "TwinFang_Outrun": {
+  "Body": 3816,
+  "Gem": 128,
+  "Glow": 336,
+  "Outline": 2152,
+  "TOTAL": 6432,
+  "len": 0.3586,
+  "wid": 0.0594,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.199,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  }
+ }
+}

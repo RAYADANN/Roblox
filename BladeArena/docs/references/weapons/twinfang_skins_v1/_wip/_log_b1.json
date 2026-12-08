@@ -1,0 +1,71 @@
+{
+ "cmds": [
+  "build(list(BUILDERS))",
+  "[wip(t) for t in BUILDERS]"
+ ],
+ "build(list(BUILDERS))": {
+  "TwinFang_Pumpkin": {
+   "Body": 6308,
+   "Anim_Ghost_Outline": 332,
+   "Anim_Pumpkin_Glow": 232,
+   "Anim_Pumpkin_Outline": 660,
+   "Gem": 128,
+   "Glow": 272,
+   "Outline": 1436,
+   "TOTAL": 9368,
+   "len": 0.3708,
+   "wid": 0.0537
+  },
+  "TwinFang_Photon": {
+   "Body": 2968,
+   "Anim_Rotor_Outline": 720,
+   "Gem": 292,
+   "Glow": 292,
+   "Outline": 1448,
+   "TOTAL": 5720,
+   "len": 0.367,
+   "wid": 0.0622
+  },
+  "TwinFang_AngelDemon": {
+   "Body": 4188,
+   "Anim_Halo_Glow": 448,
+   "Anim_Tail_Outline": 112,
+   "Gem": 304,
+   "Glow": 224,
+   "Outline": 1460,
+   "TOTAL": 6736,
+   "len": 0.3712,
+   "wid": 0.0708
+  },
+  "TwinFang_UFO": {
+   "Body": 3852,
+   "Anim_Saucer_Gem": 384,
+   "Anim_Saucer_Glow": 96,
+   "Anim_Saucer_Outline": 860,
+   "Gem": 424,
+   "Glow": 1620,
+   "Outline": 1432,
+   "TOTAL": 8668,
+   "len": 0.3713,
+   "wid": 0.0837
+  },
+  "TwinFang_Diamond": {
+   "Body": 7532,
+   "Anim_Gem_Gem": 52,
+   "Anim_Sparkles_Glow": 112,
+   "Gem": 176,
+   "Outline": 1580,
+   "TOTAL": 9452,
+   "len": 0.3707,
+   "wid": 0.0644
+  }
+ },
+ "[wip(t) for t in BUILDERS]": [
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "_sec": 263.2
+}

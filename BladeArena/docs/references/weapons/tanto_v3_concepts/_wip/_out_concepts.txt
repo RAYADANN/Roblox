@@ -1,0 +1,17 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:05.547  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\tanto_v3_concepts\BladeArena_tanto_v3_concepts.blend"
+00:07.781  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_00_base.png'
+00:08.187  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_01.png'
+00:08.594  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_02.png'
+00:08.969  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_03.png'
+00:09.484  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_04.png'
+00:09.922  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_05.png'
+00:10.359  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_06.png'
+00:10.750  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_07.png'
+00:11.156  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_08.png'
+00:11.547  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_09.png'
+00:11.937  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_v3_concepts\_wip\tile_10.png'
+Info: Saved "BladeArena_tanto_v3_concepts.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

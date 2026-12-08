@@ -1,0 +1,20 @@
+19:30:35 build ['TwinFang_FireIce', 'Stiletto_Phoenix', 'Stiletto_Gargoyle']
+19:40:24 TwinFang_FireIce: baked + fbx
+19:42:26 TwinFang_FireIce: renders + motion
+19:43:23 TwinFang_FireIce: joints
+20:07:44 Stiletto_Phoenix: baked + fbx
+20:10:57 Stiletto_Phoenix: renders + motion
+20:12:35 Stiletto_Phoenix: joints
+20:33:50 Stiletto_Gargoyle: baked + fbx
+20:37:23 Stiletto_Gargoyle: renders + motion
+20:38:47 Stiletto_Gargoyle: joints
+20:38:47 DONE
+--- rerun 20:50:56 Phoenix+Gargoyle
+20:50:57 build ['Stiletto_Phoenix', 'Stiletto_Gargoyle']
+21:23:54 Stiletto_Phoenix: baked + fbx
+21:27:25 Stiletto_Phoenix: renders + motion
+21:29:03 Stiletto_Phoenix: joints
+21:51:50 Stiletto_Gargoyle: baked + fbx
+21:55:25 Stiletto_Gargoyle: renders + motion
+21:56:50 Stiletto_Gargoyle: joints
+21:56:50 DONE

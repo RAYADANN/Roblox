@@ -1,0 +1,74 @@
+{
+ "cmds": [
+  "rc_build('A')",
+  "rc_bake('A', 16)",
+  "rc_render('A', 16, (1200, 750))",
+  "rc_build('B')",
+  "rc_bake('B', 16)",
+  "rc_render('B', 16, (1200, 750))",
+  "rc_build('C')",
+  "rc_bake('C', 16)",
+  "rc_render('C', 16, (1200, 750))",
+  "rc_build('D')",
+  "rc_bake('D', 16)",
+  "rc_render('D', 16, (1200, 750))"
+ ],
+ "rc_build('A')": {
+  "Body": 1204,
+  "Anim_Shards_Outline": 132,
+  "Gem": 264,
+  "Glow": 88,
+  "Outline": 1072,
+  "TOTAL": 2760,
+  "len": 0.3692,
+  "wid": 0.0566
+ },
+ "_sec": 454.7,
+ "rc_bake('A', 16)": [
+  "TwinFang_RainbowCrystal_A_Anim_Shards"
+ ],
+ "rc_render('A', 16, (1200, 750))": "ok",
+ "rc_build('B')": {
+  "Body": 1204,
+  "Anim_Shards_Outline": 132,
+  "Gem": 264,
+  "Glow": 328,
+  "Outline": 1072,
+  "TOTAL": 3000,
+  "len": 0.3692,
+  "wid": 0.0566
+ },
+ "rc_bake('B', 16)": [
+  "TwinFang_RainbowCrystal_B_Anim_Shards"
+ ],
+ "rc_render('B', 16, (1200, 750))": "ok",
+ "rc_build('C')": {
+  "Body": 1204,
+  "Anim_Shards_Outline": 132,
+  "Gem": 264,
+  "Glow": 88,
+  "Outline": 1072,
+  "TOTAL": 2760,
+  "len": 0.3692,
+  "wid": 0.0566
+ },
+ "rc_bake('C', 16)": [
+  "TwinFang_RainbowCrystal_C_Anim_Shards"
+ ],
+ "rc_render('C', 16, (1200, 750))": "ok",
+ "rc_build('D')": {
+  "Body": 1204,
+  "Anim_Shards_Outline": 132,
+  "Gem": 264,
+  "Glow": 88,
+  "Outline": 1072,
+  "TOTAL": 2760,
+  "len": 0.3692,
+  "wid": 0.0566
+ },
+ "rc_bake('D', 16)": [
+  "TwinFang_RainbowCrystal_D_Anim_Shards"
+ ],
+ "rc_render('D', 16, (1200, 750))": "ok",
+ "DONE": true
+}

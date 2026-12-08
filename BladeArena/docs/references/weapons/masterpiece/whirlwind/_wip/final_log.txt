@@ -1,0 +1,1 @@
+DONE {"Body": 4668, "Anim_Scarf_Outline": 324, "Anim_Shuriken_Gem": 64, "Anim_Shuriken_Glow": 704, "Anim_Shuriken_Outline": 632, "Anim_Wind_Glow": 196, "Anim_Wind_Outline": 536, "Glow": 284, "Outline": 1420, "TOTAL": 8828, "len": 0.3798, "wid": 0.0977, "anchors": {"Grip": [0.0, 0.0, 0.0], "Tip": [0.0, 0.243, 0.0], "TrailA": [0.007, -0.109, 0.0], "TrailB": [-0.007, -0.109, 0.0]}}

@@ -1,0 +1,19 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:04.422  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\twinfang_skins_v1\BladeArena_twinfang_skins_v1.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:08.891  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:37.032  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\1_broom_side.png'
+01:08.125  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\1_broom_hero.png'
+01:39.297  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\3_angeldemon_side.png'
+02:06.953  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\3_angeldemon_hero.png'
+02:42.657  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\4_crystal_side.png'
+03:13.578  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\4_crystal_hero.png'
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Saved "BladeArena_twinfang_skins_v1.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

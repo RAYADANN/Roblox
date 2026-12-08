@@ -1,0 +1,35 @@
+20:32:59 build ['TwinFang_SunMoon', 'TwinFang_BatWings', 'TwinFang_OceanWave', 'TwinFang_PlasmaStaff']
+20:32:59 build ['Stiletto_IceQueen', 'Stiletto_Cupid', 'Stiletto_WishingStar', 'Stiletto_PoisonApple']
+20:51:39 Stiletto_IceQueen: baked + fbx
+20:55:36 Stiletto_IceQueen: renders + motion
+20:57:40 Stiletto_IceQueen: joints
+20:59:22 TwinFang_SunMoon: baked + fbx
+21:03:34 TwinFang_SunMoon: renders + motion
+21:05:36 TwinFang_SunMoon: joints
+21:22:28 Stiletto_Cupid: baked + fbx
+21:26:38 Stiletto_Cupid: renders + motion
+21:28:26 Stiletto_Cupid: joints
+21:34:56 TwinFang_BatWings: baked + fbx
+21:39:35 TwinFang_BatWings: renders + motion
+21:41:41 TwinFang_BatWings: joints
+21:50:58 Stiletto_WishingStar: baked + fbx
+21:54:50 Stiletto_WishingStar: renders + motion
+21:56:57 Stiletto_WishingStar: joints
+22:02:26 TwinFang_OceanWave: baked + fbx
+22:05:36 TwinFang_OceanWave: renders + motion
+22:07:05 TwinFang_OceanWave: joints
+22:15:52 Stiletto_PoisonApple: baked + fbx
+22:18:29 Stiletto_PoisonApple: renders + motion
+23:38:47 [resume] build all 8
+23:38:55 [resume] TwinFang_SunMoon: reused bake + fbx
+23:38:57 [resume] TwinFang_BatWings: reused bake + fbx
+23:38:59 [resume] TwinFang_OceanWave: reused bake + fbx
+23:50:48 [resume] TwinFang_PlasmaStaff: baked + fbx
+23:52:00 [resume] TwinFang_PlasmaStaff: renders + motion
+23:52:39 [resume] TwinFang_PlasmaStaff: joints
+23:52:40 [resume] Stiletto_IceQueen: reused bake + fbx
+23:52:42 [resume] Stiletto_Cupid: reused bake + fbx
+23:52:44 [resume] Stiletto_WishingStar: reused bake + fbx
+23:52:45 [resume] Stiletto_PoisonApple: reused bake + fbx
+23:53:26 [resume] Stiletto_PoisonApple: joints
+23:53:26 [resume] DONE

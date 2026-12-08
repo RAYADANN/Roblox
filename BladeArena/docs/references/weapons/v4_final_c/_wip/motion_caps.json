@@ -1,0 +1,8 @@
+{"1_sunmoon": "Rays — корона солнца Spin 35°/с (Z); Stars — 3 звезды вокруг ночного диска Spin 45°/с (Z)",
+ "2_batwings": "WingF / WingR — крылья машут Sway ±7° вокруг оси ножа (Y), 1,6 Гц, в противофазе; Eyes — моргание Pulse",
+ "3_oceanwave": "Spray — брызги над гребнями Float ±2,2 мм (X); PearlF / PearlR — жемчужины Pulse ×1,10",
+ "4_plasmastaff": "RingF / RingR — энергокольца скользят по лучам Float ±7 мм (Y), в противофазе",
+ "5_icequeen": "Snowflake — снежинка Spin 20°/с (Z); Flakes — 3 снежинки по орбите вокруг клинка 70°/с (Y)",
+ "6_cupid": "Heart — сердце бьётся Pulse ×1,14; WingU / WingD — крылья машут Sway ±10° (Y), зеркально",
+ "7_wishingstar": "Star — звезда Spin 25°/с (Z); Tails — ленты-хвосты Sway ±6° (Y)",
+ "8_poisonapple": "Skull — череп «проявляется» Pulse ×1,08; Drip — капля яда Float ±2 мм (X)"}

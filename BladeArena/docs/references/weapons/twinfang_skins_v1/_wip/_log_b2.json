@@ -1,0 +1,67 @@
+{
+ "cmds": [
+  "build(list(BUILDERS))",
+  "[wip(t) for t in BUILDERS]"
+ ],
+ "build(list(BUILDERS))": {
+  "TwinFang_Broom": {
+   "Body": 4348,
+   "Anim_Lantern_Glow": 232,
+   "Anim_Lantern_Outline": 444,
+   "Gem": 64,
+   "Outline": 1436,
+   "TOTAL": 6524,
+   "len": 0.3697,
+   "wid": 0.0853
+  },
+  "TwinFang_Photon": {
+   "Body": 2968,
+   "Anim_Rotor_Outline": 720,
+   "Gem": 292,
+   "Glow": 292,
+   "Outline": 1448,
+   "TOTAL": 5720,
+   "len": 0.367,
+   "wid": 0.0742
+  },
+  "TwinFang_AngelDemon": {
+   "Body": 4104,
+   "Anim_Halo_Glow": 448,
+   "Anim_Tail_Outline": 112,
+   "Gem": 208,
+   "Glow": 160,
+   "Outline": 1940,
+   "TOTAL": 6972,
+   "len": 0.3734,
+   "wid": 0.0822
+  },
+  "TwinFang_Crystal": {
+   "Body": 1364,
+   "Anim_Shards_Outline": 132,
+   "Gem": 176,
+   "Glow": 328,
+   "Outline": 1072,
+   "TOTAL": 3072,
+   "len": 0.3692,
+   "wid": 0.0552
+  },
+  "TwinFang_Pirate": {
+   "Body": 3404,
+   "Anim_Sash_Outline": 104,
+   "Gem": 88,
+   "Glow": 120,
+   "Outline": 1908,
+   "TOTAL": 5624,
+   "len": 0.3167,
+   "wid": 0.0734
+  }
+ },
+ "[wip(t) for t in BUILDERS]": [
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "_sec": 243.8
+}

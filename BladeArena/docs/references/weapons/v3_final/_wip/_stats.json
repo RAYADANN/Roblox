@@ -1,0 +1,127 @@
+{
+ "TwinFang_FireIce": {
+  "Body": 3750,
+  "Anim_Embers_Glow": 408,
+  "Anim_Embers_Outline": 324,
+  "Anim_Frost_Outline": 132,
+  "Anim_Medallion_Gem": 464,
+  "Anim_Medallion_Glow": 464,
+  "Anim_Medallion_Outline": 220,
+  "Gem": 264,
+  "Glow": 136,
+  "Outline": 1434,
+  "TOTAL": 7596,
+  "len": 0.3724,
+  "wid": 0.099,
+  "ymin": -0.1641,
+  "ymax": 0.2083,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.206,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.0,
+   0.199
+  ]
+ },
+ "Stiletto_Phoenix": {
+  "Body": 5546,
+  "Anim_Core_Gem": 184,
+  "Anim_Embers_Glow": 368,
+  "Anim_Embers_Outline": 324,
+  "Anim_Flare_Outline": 500,
+  "Gem": 160,
+  "Glow": 200,
+  "Outline": 1594,
+  "TOTAL": 8876,
+  "len": 0.3698,
+  "wid": 0.0858,
+  "ymin": -0.1076,
+  "ymax": 0.2622,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.003,
+    0.26,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.003,
+   0.24
+  ]
+ },
+ "Stiletto_Gargoyle": {
+  "Body": 4310,
+  "Anim_Eyes_Gem": 136,
+  "Anim_WingD_Glow": 152,
+  "Anim_WingD_Outline": 228,
+  "Anim_WingU_Glow": 152,
+  "Anim_WingU_Outline": 228,
+  "Glow": 592,
+  "Outline": 2518,
+  "TOTAL": 8316,
+  "len": 0.3665,
+  "wid": 0.1582,
+  "ymin": -0.1023,
+  "ymax": 0.2642,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.264,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.0,
+   0.244
+  ]
+ }
+}

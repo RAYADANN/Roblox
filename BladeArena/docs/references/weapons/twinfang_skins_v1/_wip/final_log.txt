@@ -1,0 +1,17 @@
+16:34:30 build ['TwinFang_Broom', 'TwinFang_Photon', 'TwinFang_AngelDemon', 'TwinFang_Crystal', 'TwinFang_Pirate']
+16:36:01 TwinFang_Broom: baked + fbx
+16:37:40 TwinFang_Broom: hero/side
+16:38:33 TwinFang_Broom: motion
+16:39:44 TwinFang_Photon: baked + fbx
+16:40:58 TwinFang_Photon: hero/side
+16:41:58 TwinFang_Photon: motion
+16:43:09 TwinFang_AngelDemon: baked + fbx
+16:44:21 TwinFang_AngelDemon: hero/side
+16:45:14 TwinFang_AngelDemon: motion
+16:46:16 TwinFang_Crystal: baked + fbx
+16:47:23 TwinFang_Crystal: hero/side
+16:48:18 TwinFang_Crystal: motion
+16:49:29 TwinFang_Pirate: baked + fbx
+16:50:44 TwinFang_Pirate: hero/side
+16:51:35 TwinFang_Pirate: motion
+16:51:35 DONE

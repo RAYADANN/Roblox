@@ -1,0 +1,26 @@
+# import-v4b Open Cloud operations (23.11 21:42 UTC)
+Fang_CandyCane.fbx b10ed56c-7a15-4634-b2ab-e06f38f4dda0
+Fang_Medusa.fbx 52b6bc09-1c92-4cf1-b196-5f021563193a
+Fang_Sunset.fbx a9d3f038-3f8a-41bb-bcca-e99c21a0b1e5
+Fang_SpiderQueen.fbx d47c8c9f-62e3-4f40-b6a1-5ab9163ebd99
+Fang_SweetTeddy.fbx a640be97-e2be-427c-9c92-337711b513fd
+Fang_PumpkinKing.fbx 03e796d8-75ac-4db9-ab51-439a53abfcc2
+Dragon_NeonJellyfish.fbx 6c23dbec-8c1a-4d60-8f55-0a9160ea232c
+Dragon_JingleBells.fbx 55f92121-4180-4a6c-820c-e1521c4b2dfe
+T_Fang_CandyCane a226c4b4-ac8c-4032-b5d5-440deadb416f
+T_Fang_Medusa 52169117-b00f-4426-a000-b98d6c5e15fa
+T_Fang_Sunset ae40e89d-9817-445c-900e-c732c20e11fd
+T_Fang_SpiderQueen 814d4896-b3b0-48de-a8fb-f0c6f44ff494
+T_Fang_SweetTeddy b3e36c63-bd99-47d7-919d-93d04d8a95c4
+T_Fang_PumpkinKing a67fa7b2-6446-4292-8cf8-d5cfb03a98b5
+T_Dragon_NeonJellyfish 30d00e90-6248-49c5-a66b-eceb5b7f053a
+T_Dragon_JingleBells 8391b1fb-16b6-4ae0-ad74-9cbd3d74830f
+# RESULT (all Approved): skin model decal
+CandyCane 108506015770724 119330951976127
+Medusa 118017858558142 83563003573469
+Sunset 86865982494890 101144295855248
+SpiderQueen 108756574483506 134578679761024
+SweetTeddy 137645052804481 89639043978715
+PumpkinKing 137054235730062 125936661937852
+NeonJellyfish 126307932187617 134239160814226
+JingleBells 85708603013315 112980784531172

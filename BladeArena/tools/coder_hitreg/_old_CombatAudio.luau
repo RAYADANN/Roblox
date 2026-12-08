@@ -1,0 +1,444 @@
+--!strict
+-- Звук боя/движения/матча BladeArena (sound v1). Подписан на сигналы CombatClient/MatchClient/Viewmodel.
+-- Данные — shared/data/SoundDatabase (blade_*, ui_*). 2D — свои действия, 3D — чужие броски/попадания/втыкания.
+-- Все play в pcall; битый assetId не роняет клиент. Лог: Logger.debug("CombatAudio", "play <id>").
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local SoundService = game:GetService("SoundService")
+local TweenService = game:GetService("TweenService")
+
+local SoundDatabase = require(ReplicatedStorage.shared.data.SoundDatabase)
+local Logger = require(ReplicatedStorage.shared.util.Logger)
+local SurfaceKind = require(ReplicatedStorage.shared.combat.SurfaceKind)
+-- perf v4 28.11: голоса из пула (≤16 одновременных 3D, ≤24 2D) вместо Instance.new на каждое событие.
+-- Studio-замер «до»: workspace.BA_PerfLegacy = true — старый путь (новый Sound на событие).
+local SoundPool = require(script.Parent.SoundPool)
+
+local CombatAudio = {}
+
+local VARIANTS: { [string]: { string } } = {
+	throw = { "blade_throw_1", "blade_throw_2", "blade_throw_3" },
+	clink = { "blade_clink_1", "blade_clink_2" },
+}
+
+-- звук втыкания: бакет SurfaceKind → суффикс blade_stick_*; отдельного звука земли нет — глухой бетон
+local STICK_SOUND: { [string]: string } = { metal = "metal", concrete = "concrete", wood = "wood", ground = "concrete", other = "other" }
+local STEP_BY_MATERIAL: { [string]: string } = {
+	Metal = "metal", DiamondPlate = "metal", CorrodedMetal = "metal", Foil = "metal",
+	Wood = "wood", WoodPlanks = "wood",
+}
+
+local MAX_3D_DISTANCE = 140
+local FADE = 0.08
+local FOOT_STRIDE = 9 -- studs между шагами
+local WALLRUN_STRIDE = 6
+local LAND_MIN_AIR = 0.25
+
+local rng = Random.new()
+local lastVariant: { [string]: number } = {}
+local lastHitAt = 0
+local sfxGroup: SoundGroup
+local uiGroup: SoundGroup
+local started = false
+local playCount = 0
+
+-- Звуки попадания/убийства — в группу BladeHit (громкость Settings → Hit sounds; группу создаёт client/settings).
+local HIT_IDS = { blade_hit = true, blade_hit_confirm = true, blade_kill_chime = true, blade_headshot = true }
+
+local function groupFor(id: string): SoundGroup
+	if HIT_IDS[id] then
+		local g = SoundService:FindFirstChild("BladeHit")
+		if g and g:IsA("SoundGroup") then
+			return g
+		end
+	end
+	return if string.sub(id, 1, 3) == "ui_" then uiGroup else sfxGroup
+end
+
+local function pick(listName: string): string
+	local list = VARIANTS[listName]
+	local n = #list
+	local i = rng:NextInteger(1, n)
+	if n > 1 and i == lastVariant[listName] then
+		i = i % n + 1
+	end
+	lastVariant[listName] = i
+	return list[i]
+end
+
+local function configure(sound: Sound, entry: SoundDatabase.SoundEntry, volumeScale: number, pitchScale: number)
+	local pmin = entry.pitchMin or 1
+	local pmax = entry.pitchMax or pmin
+	sound.SoundId = entry.id
+	sound.Volume = entry.volume * volumeScale
+	sound.PlaybackSpeed = rng:NextNumber(pmin, pmax) * pitchScale
+	sound.TimePosition = entry.start or 0
+end
+
+local function scheduleStop(sound: Sound, entry: SoundDatabase.SoundEntry)
+	local length = entry.length
+	if length then
+		task.delay(math.max(0, length - FADE), function()
+			if sound.Parent then
+				TweenService:Create(sound, TweenInfo.new(FADE), { Volume = 0 }):Play()
+			end
+		end)
+		task.delay(length, function()
+			if sound.Parent then
+				sound:Destroy()
+			end
+		end)
+	else
+		sound.Ended:Once(function()
+			sound:Destroy()
+		end)
+		task.delay(6, function()
+			if sound.Parent then
+				sound:Destroy()
+			end
+		end)
+	end
+end
+
+local function legacyPlayback(): boolean
+	return RunService:IsStudio() and workspace:GetAttribute("BA_PerfLegacy") == true
+end
+
+-- 2D: свой звук (HUD, свой бросок, подтверждения).
+function CombatAudio.play2D(id: string, volumeScale: number?, pitchScale: number?)
+	local entry = SoundDatabase[id]
+	if not entry or entry.id == "rbxassetid://0" then
+		return
+	end
+	local ok, err = pcall(function()
+		if not legacyPlayback() then
+			SoundPool.play2D(SoundService, groupFor(id), entry.length, function(sound: Sound)
+				configure(sound, entry, volumeScale or 1, pitchScale or 1)
+			end)
+			return
+		end
+		local sound = Instance.new("Sound")
+		configure(sound, entry, volumeScale or 1, pitchScale or 1)
+		sound.SoundGroup = groupFor(id)
+		sound.Parent = SoundService
+		sound:Play()
+		scheduleStop(sound, entry)
+	end)
+	if ok then
+		playCount += 1
+		Logger.debug("CombatAudio", `2D {id}`)
+	else
+		Logger.warn("CombatAudio", `play2D failed {id}: {err}`)
+	end
+end
+
+-- 3D: чужой звук в мире (Attachment на Terrain, инвертированно-сужающееся затухание).
+function CombatAudio.play3D(id: string, position: Vector3, volumeScale: number?, pitchScale: number?)
+	local entry = SoundDatabase[id]
+	if not entry or entry.id == "rbxassetid://0" then
+		return
+	end
+	local cam = workspace.CurrentCamera
+	if cam and (cam.CFrame.Position - position).Magnitude > MAX_3D_DISTANCE * 1.5 then
+		return
+	end
+	local ok, err = pcall(function()
+		if not legacyPlayback() then
+			local dist = if cam then (cam.CFrame.Position - position).Magnitude else 0
+			SoundPool.play3D(workspace.Terrain, position, dist, groupFor(id), entry.length, function(sound: Sound)
+				configure(sound, entry, volumeScale or 1, pitchScale or 1)
+				sound.RollOffMode = Enum.RollOffMode.InverseTapered
+				sound.RollOffMinDistance = 8
+				sound.RollOffMaxDistance = MAX_3D_DISTANCE
+			end)
+			return
+		end
+		local att = Instance.new("Attachment")
+		att.WorldPosition = position
+		att.Parent = workspace.Terrain
+		local sound = Instance.new("Sound")
+		configure(sound, entry, volumeScale or 1, pitchScale or 1)
+		sound.RollOffMode = Enum.RollOffMode.InverseTapered
+		sound.RollOffMinDistance = 8
+		sound.RollOffMaxDistance = MAX_3D_DISTANCE
+		sound.SoundGroup = groupFor(id)
+		sound.Parent = att
+		sound:Play()
+		scheduleStop(sound, entry)
+		task.delay((entry.length or 6) + 0.2, function()
+			att:Destroy()
+		end)
+	end)
+	if ok then
+		playCount += 1
+		Logger.debug("CombatAudio", `3D {id}`)
+	else
+		Logger.warn("CombatAudio", `play3D failed {id}: {err}`)
+	end
+end
+
+function CombatAudio.getPlayCount(): number
+	return playCount
+end
+
+local function localCharacter(): Model?
+	return Players.LocalPlayer.Character
+end
+
+local function isLocal(model: Model?): boolean
+	return model ~= nil and model == Players.LocalPlayer.Character
+end
+
+local function modelPosition(model: Model?): Vector3?
+	if not model then
+		return nil
+	end
+	local root = model:FindFirstChild("HumanoidRootPart")
+	if root and root:IsA("BasePart") then
+		return root.Position
+	end
+	return nil
+end
+
+-- ── Бой ─────────────────────────────────────────────────────────────
+
+local function bindCombat()
+	local CombatClient = require(script.Parent.Parent.combat.CombatClient)
+
+	CombatClient.Thrown:Connect(function()
+		CombatAudio.play2D(pick("throw"), 1)
+	end)
+	CombatClient.RemoteThrown:Connect(function(shooter: Model)
+		if isLocal(shooter) then
+			return
+		end
+		local pos = modelPosition(shooter)
+		if pos then
+			CombatAudio.play3D(pick("throw"), pos, 0.8)
+		end
+	end)
+	CombatClient.ReloadStart:Connect(function()
+		CombatAudio.play2D("blade_grab", 0.8)
+	end)
+	CombatClient.ReloadEnd:Connect(function()
+		CombatAudio.play2D("blade_reload_end", 1)
+	end)
+	CombatClient.HitPredicted:Connect(function()
+		-- мгновенный отклик по своему попаданию; Hit(mine) в течение 0.3 с не дублируем
+		lastHitAt = os.clock()
+		CombatAudio.play2D("blade_hit", 1)
+		CombatAudio.play2D("blade_hit_confirm", 1)
+	end)
+	CombatClient.Hit:Connect(function(victim: Model, position: Vector3, mine: boolean)
+		if mine then
+			if os.clock() - lastHitAt > 0.3 then
+				CombatAudio.play2D("blade_hit", 1)
+				CombatAudio.play2D("blade_hit_confirm", 1)
+			end
+			lastHitAt = 0
+			return
+		end
+		if isLocal(victim) then
+			CombatAudio.play2D("blade_hit", 0.9, 0.9) -- в меня попали
+		else
+			CombatAudio.play3D("blade_hit", position, 0.8)
+		end
+	end)
+	CombatClient.Stuck:Connect(function(part, material: string, position: Vector3, _normal, mine: boolean)
+		local kind = SurfaceKind.resolve(part, material)
+		local bucket = STICK_SOUND[kind] or "other"
+		if RunService:IsStudio() then
+			Logger.info("CombatAudio", `stick {material} -> {kind} ({bucket})`)
+		end
+		CombatAudio.play3D("blade_stick_" .. bucket, position, if mine then 1 else 0.8)
+	end)
+	CombatClient.Kill:Connect(function(killer: Model?, victim: Model?, _kn, _vn, streak: number, _knifeId, _coins, headshot: boolean?)
+		if isLocal(killer) then
+			CombatAudio.play2D("blade_kill", 1)
+			CombatAudio.play2D("blade_kill_chime", 0.9)
+			if headshot then
+				CombatAudio.play2D("blade_headshot", 1)
+			end
+			if streak == 2 then
+				task.delay(0.12, CombatAudio.play2D, "blade_streak_2")
+			elseif streak >= 3 then
+				task.delay(0.12, CombatAudio.play2D, "blade_streak_3")
+			end
+		elseif isLocal(victim) then
+			CombatAudio.play2D("blade_death", 1)
+		else
+			local pos = modelPosition(victim)
+			if pos then
+				CombatAudio.play3D("blade_death", pos, 0.6)
+			end
+		end
+	end)
+end
+
+-- События анимаций рук: release (звук даёт Thrown), knife_in_hand, clink, flip, plant, grab.
+local function bindViewmodel()
+	local Viewmodel = require(script.Parent.Parent.viewmodel.Viewmodel)
+	Viewmodel.onAnimEvent(function(name: string, _hand: string?, _clip: string)
+		if name == "knife_in_hand" then
+			CombatAudio.play2D("blade_draw")
+		elseif name == "clink" then
+			CombatAudio.play2D(pick("clink"))
+		elseif name == "flip" then
+			CombatAudio.play2D("blade_flip")
+		elseif name == "grab" or name == "plant" then
+			CombatAudio.play2D("blade_grab")
+		end
+	end)
+end
+
+-- ── Движение ────────────────────────────────────────────────────────
+
+local function bindMovement()
+	local player = Players.LocalPlayer
+	local slideLoop = Instance.new("Sound")
+	local slideEntry = SoundDatabase.blade_slide_loop
+	slideLoop.Name = "SlideLoop"
+	slideLoop.SoundId = slideEntry.id
+	slideLoop.Looped = true
+	slideLoop.Volume = 0
+	slideLoop.PlaybackSpeed = slideEntry.pitchMin or 1
+	slideLoop.SoundGroup = sfxGroup
+	slideLoop.Parent = SoundService
+	slideLoop:Play()
+
+	local stepAccum = 0
+	local airTime = 0
+	local prevState = "Run"
+	local sliding = false
+
+	RunService.Heartbeat:Connect(function(dt: number)
+		local char = player.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		if not char or not hum or hum.Health <= 0 then
+			if sliding then
+				sliding = false
+				TweenService:Create(slideLoop, TweenInfo.new(0.1), { Volume = 0 }):Play()
+			end
+			return
+		end
+		local state = char:GetAttribute("MoveState") or "Run"
+		local speed = char:GetAttribute("Speed") or 0
+
+		if state ~= prevState then
+			if state == "Air" and prevState ~= "WallRun" and prevState ~= "Vault" and prevState ~= "Climb" then
+				CombatAudio.play2D("blade_jump")
+			end
+			if prevState == "Air" and state ~= "Air" and airTime >= LAND_MIN_AIR then
+				CombatAudio.play2D("blade_land", math.clamp(airTime / 0.8, 0.5, 1.2))
+			end
+			if state == "Slide" then
+				CombatAudio.play2D("blade_grab", 0.5, 0.7)
+			end
+			prevState = state
+			stepAccum = 0
+		end
+
+		if state == "Air" then
+			airTime += dt
+		else
+			airTime = 0
+		end
+
+		local wantSlide = state == "Slide" and speed > 4
+		if wantSlide ~= sliding then
+			sliding = wantSlide
+			TweenService:Create(slideLoop, TweenInfo.new(if wantSlide then 0.08 else 0.15), {
+				Volume = if wantSlide then slideEntry.volume else 0,
+			}):Play()
+		end
+
+		if state == "Run" and speed > 3 then
+			stepAccum += speed * dt
+			if stepAccum >= FOOT_STRIDE then
+				stepAccum -= FOOT_STRIDE
+				local mat = STEP_BY_MATERIAL[hum.FloorMaterial.Name] or "concrete"
+				CombatAudio.play2D("blade_step_" .. mat, math.clamp(speed / 26, 0.5, 1.1))
+			end
+		elseif state == "WallRun" then
+			stepAccum += math.max(speed, 12) * dt
+			if stepAccum >= WALLRUN_STRIDE then
+				stepAccum -= WALLRUN_STRIDE
+				CombatAudio.play2D("blade_wallrun_step")
+			end
+		end
+	end)
+
+	player.CharacterAdded:Connect(function()
+		prevState = "Run"
+		airTime = 0
+		stepAccum = 0
+		task.delay(0.25, CombatAudio.play2D, "blade_respawn")
+	end)
+end
+
+-- ── Матч / UI ───────────────────────────────────────────────────────
+
+local function bindMatch()
+	local MatchClient = require(script.Parent.Parent.match.MatchClient)
+	local lastSecond = -1
+
+	MatchClient.MatchEnded:Connect(function()
+		CombatAudio.play2D("ui_match_end")
+	end)
+	MatchClient.VoteStarted:Connect(function()
+		CombatAudio.play2D("ui_vote_open")
+	end)
+	MatchClient.VoteUpdated:Connect(function(_counts, yourVote: number?)
+		if yourVote then
+			CombatAudio.play2D("ui_vote_pick")
+		end
+	end)
+	MatchClient.StateChanged:Connect(function()
+		lastSecond = -1
+	end)
+
+	local acc = 0
+	RunService.Heartbeat:Connect(function(dt: number)
+		acc += dt
+		if acc < 0.1 then
+			return
+		end
+		acc = 0
+		local s = MatchClient.getState()
+		if not s or s.phase ~= "Playing" then
+			return
+		end
+		local left = math.ceil(MatchClient.getTimeLeft())
+		if left <= 10 and left >= 1 and left ~= lastSecond then
+			lastSecond = left
+			CombatAudio.play2D(if left <= 3 then "ui_tick_final" else "ui_tick")
+		end
+	end)
+end
+
+function CombatAudio.start()
+	if started then
+		return
+	end
+	started = true
+	sfxGroup = Instance.new("SoundGroup")
+	sfxGroup.Name = "BladeSfx"
+	sfxGroup.Volume = 1
+	sfxGroup.Parent = SoundService
+	uiGroup = Instance.new("SoundGroup")
+	uiGroup.Name = "BladeUi"
+	uiGroup.Volume = 1
+	uiGroup.Parent = SoundService
+
+	for name, fn in { combat = bindCombat, viewmodel = bindViewmodel, movement = bindMovement, match = bindMatch } do
+		local ok, err = pcall(fn)
+		if not ok then
+			Logger.warn("CombatAudio", `bind {name} failed: {err}`)
+		end
+	end
+	Logger.info("CombatAudio", "started")
+end
+
+return CombatAudio

@@ -1,0 +1,69 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:04.234  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\tanto_skins_v2\BladeArena_tanto_skins_v2.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:11.938  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+01:35.547  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\1_xmas_hero.png'
+02:10.875  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\1_xmas_side.png'
+02:39.609  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\1_xmas_motion0.png'
+03:07.125  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\1_xmas_motion1.png'
+04:32.266  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\2_snowflake_hero.png'
+05:08.688  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\2_snowflake_side.png'
+05:32.203  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\2_snowflake_motion0.png'
+05:55.203  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\2_snowflake_motion1.png'
+07:29.828  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\3_angeldemon_hero.png'
+08:03.531  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\3_angeldemon_side.png'
+08:30.875  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\3_angeldemon_motion0.png'
+09:00.594  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\3_angeldemon_motion1.png'
+10:50.672  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\4_neon_hero.png'
+11:29.422  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\4_neon_side.png'
+11:57.594  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\4_neon_motion0.png'
+12:25.219  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\4_neon_motion1.png'
+14:01.859  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\5_royal_hero.png'
+14:33.563  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\5_royal_side.png'
+14:59.469  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\5_royal_motion0.png'
+15:26.891  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\5_royal_motion1.png'
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\tk2_job.py", line 10, in <module>
+    try: log[c] = eval(c)
+         ~~~^^^
+TypeError: 'function' object does not support item assignment
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\tk2_job.py", line 11, in <module>
+    except Exception: log[c] = "ERR " + traceback.format_exc()[-3000:]; break
+                      ~~~^^^
+TypeError: 'function' object does not support item assignment
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\tanto_skins_v2\\Tanto_Xmas.fbx'
+export finished in 0.0807 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\tanto_skins_v2\\Tanto_Snowflake.fbx'
+export finished in 0.0626 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\tanto_skins_v2\\Tanto_AngelDemon.fbx'
+export finished in 0.0565 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\tanto_skins_v2\\Tanto_Neon.fbx'
+export finished in 0.0643 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\tanto_skins_v2\\Tanto_Royal.fbx'
+export finished in 0.0623 sec.
+Info: Saved "BladeArena_tanto_skins_v2.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

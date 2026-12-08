@@ -1,0 +1,3 @@
+Tanto v3 concepts — launch (background only). Via execute_blender_code_for_cli (any blend), Popen:
+  blender --background assets/models/tanto_v3_concepts/BladeArena_tanto_v3_concepts.blend --python tools/blender/tv3_concepts.py [-- ONLY=1,2]
+Then boards (VM python/PIL): python3 tools/blender/tv3_board.py docs/references/weapons/tanto_v3_concepts

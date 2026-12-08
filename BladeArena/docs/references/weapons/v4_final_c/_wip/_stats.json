@@ -1,0 +1,318 @@
+{
+ "TwinFang_SunMoon": {
+  "Body": 4704,
+  "Anim_Rays_Outline": 624,
+  "Anim_Stars_Gem": 84,
+  "Gem": 792,
+  "Glow": 308,
+  "Outline": 2208,
+  "TOTAL": 8720,
+  "len": 0.3709,
+  "wid": 0.0804,
+  "ymin": -0.1668,
+  "ymax": 0.2041,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    -0.0,
+    0.202,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   -0.0,
+   0.195
+  ]
+ },
+ "TwinFang_BatWings": {
+  "Body": 3368,
+  "Anim_Eyes_Gem": 272,
+  "Anim_WingF_Glow": 264,
+  "Anim_WingF_Outline": 588,
+  "Anim_WingR_Glow": 264,
+  "Anim_WingR_Outline": 588,
+  "Glow": 284,
+  "Outline": 1448,
+  "TOTAL": 7076,
+  "len": 0.3723,
+  "wid": 0.0761,
+  "ymin": -0.1672,
+  "ymax": 0.2052,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    -0.006,
+    0.203,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   -0.006,
+   0.196
+  ]
+ },
+ "TwinFang_OceanWave": {
+  "Body": 5464,
+  "Anim_PearlF_Gem": 220,
+  "Anim_PearlR_Gem": 220,
+  "Anim_Spray_Glow": 216,
+  "Glow": 460,
+  "Outline": 2104,
+  "TOTAL": 8684,
+  "len": 0.3743,
+  "wid": 0.0767,
+  "ymin": -0.1682,
+  "ymax": 0.2061,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    -0.0,
+    0.204,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   -0.0,
+   0.197
+  ]
+ },
+ "TwinFang_PlasmaStaff": {
+  "Body": 2672,
+  "Anim_RingF_Glow": 192,
+  "Anim_RingR_Gem": 192,
+  "Gem": 580,
+  "Glow": 580,
+  "Outline": 1856,
+  "TOTAL": 6072,
+  "len": 0.367,
+  "wid": 0.046,
+  "ymin": -0.165,
+  "ymax": 0.202,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    -0.0,
+    0.202,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.1425,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.1425,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   -0.0,
+   0.195
+  ]
+ },
+ "Stiletto_IceQueen": {
+  "Body": 3310,
+  "Anim_Flakes_Glow": 108,
+  "Anim_Snowflake_Glow": 240,
+  "Anim_Snowflake_Outline": 984,
+  "Gem": 760,
+  "Glow": 176,
+  "Outline": 1410,
+  "TOTAL": 6988,
+  "len": 0.3472,
+  "wid": 0.0698,
+  "ymin": -0.0961,
+  "ymax": 0.2511,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.0,
+   0.23
+  ]
+ },
+ "Stiletto_Cupid": {
+  "Body": 4550,
+  "Anim_Heart_Gem": 280,
+  "Anim_WingD_Outline": 444,
+  "Anim_WingU_Outline": 444,
+  "Glow": 360,
+  "Outline": 1954,
+  "TOTAL": 8032,
+  "len": 0.3574,
+  "wid": 0.1217,
+  "ymin": -0.1051,
+  "ymax": 0.2523,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.0,
+   0.23
+  ]
+ },
+ "Stiletto_WishingStar": {
+  "Body": 3010,
+  "Anim_Star_Outline": 236,
+  "Anim_Tails_Glow": 176,
+  "Anim_Tails_Outline": 440,
+  "Gem": 728,
+  "Glow": 204,
+  "Outline": 1686,
+  "TOTAL": 6480,
+  "len": 0.3313,
+  "wid": 0.0916,
+  "ymin": -0.0802,
+  "ymax": 0.2511,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.0,
+   0.23
+  ]
+ },
+ "Stiletto_PoisonApple": {
+  "Body": 3006,
+  "Anim_Drip_Glow": 28,
+  "Anim_Skull_Glow": 224,
+  "Gem": 44,
+  "Glow": 408,
+  "Outline": 1746,
+  "TOTAL": 5456,
+  "len": 0.3411,
+  "wid": 0.0647,
+  "ymin": -0.09,
+  "ymax": 0.2511,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  },
+  "tip_pre": [
+   0.0,
+   0.23
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+00:00.062  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:05.734  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\twinfang_skins_v1\BladeArena_twinfang_skins_v1.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:13.031  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+02:38.828  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\1_broom_hero.png'
+03:17.156  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\1_broom_side.png'
+03:43.640  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\1_broom_motion0.png'
+04:10.000  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\1_broom_motion1.png'
+05:58.094  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\2_photon_hero.png'
+06:34.828  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\2_photon_side.png'
+06:59.906  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\2_photon_motion0.png'
+07:34.375  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\2_photon_motion1.png'
+09:22.719  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\3_angeldemon_hero.png'
+09:58.109  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\3_angeldemon_side.png'
+10:25.922  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\3_angeldemon_motion0.png'
+10:51.140  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\3_angeldemon_motion1.png'
+12:25.937  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\4_crystal_hero.png'
+13:00.125  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\4_crystal_side.png'
+13:25.922  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\4_crystal_motion0.png'
+13:55.062  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\4_crystal_motion1.png'
+15:46.906  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\5_pirate_hero.png'
+16:20.984  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\5_pirate_side.png'
+16:47.156  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\5_pirate_motion0.png'
+17:11.703  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\5_pirate_motion1.png'
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\tw1_job.py", line 10, in <module>
+    try: log[c] = eval(c)
+         ~~~^^^
+TypeError: 'function' object does not support item assignment
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\tw1_job.py", line 11, in <module>
+    except Exception: log[c] = "ERR " + traceback.format_exc()[-3000:]; break
+                      ~~~^^^
+TypeError: 'function' object does not support item assignment
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_Broom.fbx'
+export finished in 0.4440 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_Photon.fbx'
+export finished in 0.0938 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_AngelDemon.fbx'
+export finished in 0.1125 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_Crystal.fbx'
+export finished in 0.0512 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_Pirate.fbx'
+export finished in 0.0833 sec.
+Info: Saved "BladeArena_twinfang_skins_v1.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

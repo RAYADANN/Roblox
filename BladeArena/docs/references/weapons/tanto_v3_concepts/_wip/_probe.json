@@ -1,0 +1,2942 @@
+{
+"objs": [
+{
+"n": "Knife_A_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.043,
+-0.12,
+-0.0199
+],
+[
+0.043,
+0.221,
+0.0199
+]
+],
+"mats": [
+"M_Knife_A_v3"
+],
+"tris": 3786,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_EdgeC",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_Ring",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_Gem",
+"t": "MESH",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0054,
+0.0718,
+-0.0137
+],
+[
+0.0054,
+0.0826,
+0.0137
+]
+],
+"mats": [
+"KV3_Gem_magenta"
+],
+"tris": 88,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_Glow",
+"t": "MESH",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0153,
+-0.1002,
+-0.0203
+],
+[
+0.0153,
+0.1864,
+0.0203
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 476,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_Grip",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_Outline",
+"t": "MESH",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0445,
+-0.1222,
+-0.02
+],
+[
+0.0445,
+0.2227,
+0.02
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1938,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_Tip",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_TrailA",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_A_TrailB",
+"t": "EMPTY",
+"p": "Knife_A_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_A"
+]
+},
+{
+"n": "Knife_B_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.03,
+-0.0785,
+-0.0147
+],
+[
+0.031,
+0.21,
+0.0147
+]
+],
+"mats": [
+"M_Knife_B_v3"
+],
+"tris": 3423,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_Cell",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_Gem2",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_Gem",
+"t": "MESH",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0031,
+-0.0576,
+-0.0123
+],
+[
+0.0047,
+0.0575,
+0.0123
+]
+],
+"mats": [
+"KV3_Gem_orange"
+],
+"tris": 176,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_Glow",
+"t": "MESH",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0024,
+-0.0206,
+-0.0143
+],
+[
+0.0043,
+0.1451,
+0.0143
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 320,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_Grip",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_Outline",
+"t": "MESH",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0316,
+-0.0807,
+-0.0132
+],
+[
+0.0323,
+0.21,
+0.0132
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1075,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_Tip",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_TrailA",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_B_TrailB",
+"t": "EMPTY",
+"p": "Knife_B_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_B"
+]
+},
+{
+"n": "Knife_C_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0754,
+-0.0985,
+-0.0119
+],
+[
+0.0257,
+0.1484,
+0.0119
+]
+],
+"mats": [
+"M_Knife_C_v3"
+],
+"tris": 4077,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_Cell",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_EdgeC",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_Gem2",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_Ring",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_Gem",
+"t": "MESH",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0011,
+-0.0134,
+-0.0151
+],
+[
+0.0069,
+0.041,
+0.0151
+]
+],
+"mats": [
+"KV3_Gem_red"
+],
+"tris": 152,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_Glow",
+"t": "MESH",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0503,
+-0.0807,
+-0.0118
+],
+[
+-0.0008,
+0.1337,
+0.0118
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 444,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_Grip",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_Outline",
+"t": "MESH",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0761,
+-0.1001,
+-0.0105
+],
+[
+0.0273,
+0.1494,
+0.0105
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1633,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_Tip",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_TrailA",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_C_TrailB",
+"t": "EMPTY",
+"p": "Knife_C_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV3_Knife_C"
+]
+},
+{
+"n": "Knife_I_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0356,
+-0.089,
+-0.0115
+],
+[
+0.0356,
+0.236,
+0.0115
+]
+],
+"mats": [
+"M_Knife_I_v5"
+],
+"tris": 3895,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_Gem2",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_Ring",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_Gem",
+"t": "MESH",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0039,
+-0.0674,
+-0.0133
+],
+[
+0.0052,
+0.0666,
+0.0133
+]
+],
+"mats": [
+"KV3_Gem_amber"
+],
+"tris": 152,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_Glow",
+"t": "MESH",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0334,
+-0.0699,
+-0.0116
+],
+[
+0.0334,
+0.1621,
+0.0116
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 596,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_Grip",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_Outline",
+"t": "MESH",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0367,
+-0.0901,
+-0.0125
+],
+[
+0.0368,
+0.2364,
+0.0125
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1663,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_Tip",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_TrailA",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_I_TrailB",
+"t": "EMPTY",
+"p": "Knife_I_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_I"
+]
+},
+{
+"n": "Knife_J_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0308,
+-0.0838,
+-0.0119
+],
+[
+0.0288,
+0.246,
+0.0119
+]
+],
+"mats": [
+"M_Knife_J_v5"
+],
+"tris": 3235,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_Gem2",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_Gem",
+"t": "MESH",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0073,
+-0.0628,
+-0.0139
+],
+[
+0.0045,
+0.0657,
+0.0139
+]
+],
+"mats": [
+"KV3_Gem_orange"
+],
+"tris": 152,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_Glow",
+"t": "MESH",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0227,
+-0.0809,
+-0.0115
+],
+[
+0.0172,
+0.1897,
+0.0115
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 732,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_Grip",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_Outline",
+"t": "MESH",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0319,
+-0.0849,
+-0.0124
+],
+[
+0.03,
+0.2462,
+0.0124
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1635,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_Tip",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_TrailA",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_J_TrailB",
+"t": "EMPTY",
+"p": "Knife_J_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_J"
+]
+},
+{
+"n": "Knife_K_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.023,
+-0.08,
+-0.0257
+],
+[
+0.023,
+0.258,
+0.0257
+]
+],
+"mats": [
+"M_Knife_K_v5"
+],
+"tris": 4047,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_EdgeC",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_Gem",
+"t": "MESH",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.003,
+-0.072,
+-0.0133
+],
+[
+0.003,
+-0.066,
+0.0133
+]
+],
+"mats": [
+"KV3_Gem_emerald"
+],
+"tris": 88,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_Glow",
+"t": "MESH",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0226,
+-0.065,
+-0.0254
+],
+[
+0.0226,
+0.224,
+0.0254
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 416,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_Grip",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_Outline",
+"t": "MESH",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0242,
+-0.0811,
+-0.0269
+],
+[
+0.0242,
+0.2586,
+0.0269
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1623,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_Tip",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_TrailA",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_K_TrailB",
+"t": "EMPTY",
+"p": "Knife_K_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_K"
+]
+},
+{
+"n": "Knife_L_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0288,
+-0.159,
+-0.0125
+],
+[
+0.0288,
+0.199,
+0.0125
+]
+],
+"mats": [
+"M_Knife_L_v5"
+],
+"tris": 3396,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_EdgeC",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Gem2",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Gem3",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Gem4",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Gem5",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_FX_Spark2",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_Gem",
+"t": "MESH",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0272,
+-0.0527,
+-0.0145
+],
+[
+0.0272,
+0.0547,
+0.0145
+]
+],
+"mats": [
+"KV3_Gem_violet"
+],
+"tris": 344,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_Glow",
+"t": "MESH",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.017,
+-0.1216,
+-0.0109
+],
+[
+0.017,
+0.1487,
+0.0109
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 728,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_Grip",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_Outline",
+"t": "MESH",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.03,
+-0.1606,
+-0.012
+],
+[
+0.03,
+0.2003,
+0.012
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 2140,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_Tip",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_TrailA",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_L_TrailB",
+"t": "EMPTY",
+"p": "Knife_L_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_L"
+]
+},
+{
+"n": "Knife_M_Body",
+"t": "MESH",
+"p": null,
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0386,
+-0.1265,
+-0.0132
+],
+[
+0.0347,
+0.23,
+0.0132
+]
+],
+"mats": [
+"M_Knife_M_v5"
+],
+"tris": 3938,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_Aura",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+-0.01,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_Breath",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0055,
+-0.108,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_EdgeA",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0126,
+0.078,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_EdgeB",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.23,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_EdgeC",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+-0.0126,
+0.078,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_EnergyA",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.086,
+0.0079
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_EnergyB",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.1788,
+0.0048
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_Gem1",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.0645,
+0.0129
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_Gem2",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+-0.0107,
+-0.0738,
+0.0144
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_FX_Spark",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.23,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_Gem",
+"t": "MESH",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0153,
+-0.0772,
+-0.0148
+],
+[
+0.0039,
+0.1788,
+0.0148
+]
+],
+"mats": [
+"KV3_Gem_red"
+],
+"tris": 280,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_Glow",
+"t": "MESH",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0321,
+-0.1223,
+-0.0133
+],
+[
+0.0321,
+0.0762,
+0.0133
+]
+],
+"mats": [
+"KV3_Glow_cyan"
+],
+"tris": 436,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_Grip",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_Outline",
+"t": "MESH",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.0,
+0.0
+],
+"bb": [
+[
+-0.0398,
+-0.1278,
+-0.0129
+],
+[
+0.0358,
+0.231,
+0.0129
+]
+],
+"mats": [
+"KV2_Outline"
+],
+"tris": 1718,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_Tip",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.0,
+0.23,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_TrailA",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+0.007,
+-0.11,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "Knife_M_TrailB",
+"t": "EMPTY",
+"p": "Knife_M_Body",
+"loc": [
+-0.007,
+-0.11,
+0.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"KV5_Knife_M"
+]
+},
+{
+"n": "KV2_Cam",
+"t": "CAMERA",
+"p": null,
+"loc": [
+0.0516,
+0.002,
+1.0
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+},
+{
+"n": "KV2_Fill",
+"t": "LIGHT",
+"p": null,
+"loc": [
+0.4,
+0.1,
+0.5
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+},
+{
+"n": "KV2_Key",
+"t": "LIGHT",
+"p": null,
+"loc": [
+-0.35,
+0.45,
+0.6
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+},
+{
+"n": "KV2_Rim",
+"t": "LIGHT",
+"p": null,
+"loc": [
+0.4,
+-0.3,
+-0.2
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+},
+{
+"n": "L_fill",
+"t": "LIGHT",
+"p": null,
+"loc": [
+-0.7,
+0.0,
+0.15
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+},
+{
+"n": "L_key",
+"t": "LIGHT",
+"p": null,
+"loc": [
+0.55,
+0.05,
+0.55
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+},
+{
+"n": "L_rim",
+"t": "LIGHT",
+"p": null,
+"loc": [
+0.0,
+1.0,
+0.45
+],
+"bb": null,
+"mats": null,
+"tris": 0,
+"hide": false,
+"coll": [
+"Scene Collection"
+]
+}
+],
+"bin": "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+"ver": "5.1.2",
+"scenes": [
+"Scene"
+],
+"eng": "CYCLES"
+}

@@ -1,0 +1,17 @@
+16:08:04 build ['Stiletto_Bloodmoon', 'Stiletto_Masquerade', 'Stiletto_Pharaoh', 'Stiletto_Arcane', 'Stiletto_Thornrose']
+16:08:56 Stiletto_Bloodmoon: baked + fbx
+16:10:00 Stiletto_Bloodmoon: hero/side
+16:10:47 Stiletto_Bloodmoon: motion
+16:11:50 Stiletto_Masquerade: baked + fbx
+16:12:56 Stiletto_Masquerade: hero/side
+16:13:44 Stiletto_Masquerade: motion
+16:14:38 Stiletto_Pharaoh: baked + fbx
+16:15:44 Stiletto_Pharaoh: hero/side
+16:16:32 Stiletto_Pharaoh: motion
+16:17:33 Stiletto_Arcane: baked + fbx
+16:18:39 Stiletto_Arcane: hero/side
+16:19:28 Stiletto_Arcane: motion
+16:20:15 Stiletto_Thornrose: baked + fbx
+16:21:17 Stiletto_Thornrose: hero/side
+16:22:06 Stiletto_Thornrose: motion
+16:22:06 DONE

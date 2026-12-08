@@ -1,0 +1,19 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.641  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\twinfang_skins_v1\_rc_work.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:08.235  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+01:02.781  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_A_hero.png'
+01:18.594  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_A_side.png'
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_RainbowCrystal_A.fbx'
+export finished in 0.0667 sec.
+Info: Saved "_rc_work.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

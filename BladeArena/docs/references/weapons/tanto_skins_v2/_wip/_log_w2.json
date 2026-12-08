@@ -1,0 +1,70 @@
+{
+ "cmds": [
+  "build(list(BUILDERS))",
+  "wip('Tanto_Xmas')",
+  "wip('Tanto_Snowflake')",
+  "wip('Tanto_AngelDemon')",
+  "wip('Tanto_Neon')"
+ ],
+ "build(list(BUILDERS))": {
+  "Tanto_Xmas": {
+   "Body": 4803,
+   "Anim_Star_Gem": 36,
+   "Anim_Star_Glow": 36,
+   "Anim_Star_Outline": 76,
+   "Gem": 448,
+   "Glow": 804,
+   "Outline": 2495,
+   "TOTAL": 8698,
+   "len": 0.3265,
+   "wid": 0.0795
+  },
+  "Tanto_Snowflake": {
+   "Body": 5867,
+   "Anim_Flake_Glow": 240,
+   "Anim_Flake_Outline": 672,
+   "Gem": 64,
+   "Glow": 1696,
+   "Outline": 1147,
+   "TOTAL": 9686,
+   "len": 0.3379,
+   "wid": 0.0887
+  },
+  "Tanto_AngelDemon": {
+   "Body": 4968,
+   "Anim_AngelWing_Outline": 460,
+   "Anim_DemonWing_Outline": 136,
+   "Gem": 368,
+   "Glow": 708,
+   "Outline": 3064,
+   "TOTAL": 9704,
+   "len": 0.3453,
+   "wid": 0.1263
+  },
+  "Tanto_Neon": {
+   "Body": 2188,
+   "Anim_Rotor_Outline": 532,
+   "Gem": 300,
+   "Glow": 620,
+   "Outline": 1092,
+   "TOTAL": 4732,
+   "len": 0.3334,
+   "wid": 0.1191
+  },
+  "Tanto_Royal": {
+   "Body": 4427,
+   "Anim_Diamonds_Glow": 192,
+   "Gem": 548,
+   "Glow": 488,
+   "Outline": 2475,
+   "TOTAL": 8130,
+   "len": 0.3391,
+   "wid": 0.0828
+  }
+ },
+ "wip('Tanto_Xmas')": null,
+ "wip('Tanto_Snowflake')": null,
+ "wip('Tanto_AngelDemon')": null,
+ "wip('Tanto_Neon')": null,
+ "_sec": 234.4
+}

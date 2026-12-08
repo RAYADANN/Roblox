@@ -1,0 +1,23 @@
+{
+ "cmds": [
+  "rc_build('A')",
+  "rc_bake('A', 16)",
+  "rc_render('A', 16, (1200, 750))"
+ ],
+ "rc_build('A')": {
+  "Body": 1364,
+  "Anim_Shards_Outline": 132,
+  "Gem": 264,
+  "Glow": 88,
+  "Outline": 1072,
+  "TOTAL": 2920,
+  "len": 0.3692,
+  "wid": 0.0566
+ },
+ "_sec": 74.7,
+ "rc_bake('A', 16)": [
+  "TwinFang_RainbowCrystal_A_Anim_Shards"
+ ],
+ "rc_render('A', 16, (1200, 750))": "ok",
+ "DONE": true
+}

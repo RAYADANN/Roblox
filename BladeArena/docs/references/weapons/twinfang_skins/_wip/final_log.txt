@@ -1,0 +1,17 @@
+19:58:01 build ['TwinFang_Gambit', 'TwinFang_Koi', 'TwinFang_Obsidian', 'TwinFang_Shinobi', 'TwinFang_Outrun']
+19:59:20 TwinFang_Gambit: baked + fbx
+20:00:46 TwinFang_Gambit: hero/side
+20:01:46 TwinFang_Gambit: motion
+20:03:10 TwinFang_Koi: baked + fbx
+20:04:27 TwinFang_Koi: hero/side
+20:05:19 TwinFang_Koi: motion
+20:06:34 TwinFang_Obsidian: baked + fbx
+20:07:50 TwinFang_Obsidian: hero/side
+20:08:44 TwinFang_Obsidian: motion
+20:09:43 TwinFang_Shinobi: baked + fbx
+20:10:47 TwinFang_Shinobi: hero/side
+20:11:35 TwinFang_Shinobi: motion
+20:12:37 TwinFang_Outrun: baked + fbx
+20:13:48 TwinFang_Outrun: hero/side
+20:14:42 TwinFang_Outrun: motion
+20:14:42 DONE

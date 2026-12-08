@@ -1,0 +1,37 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.671  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\twinfang_skins_v1\_rc_work.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:07.359  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+01:10.640  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_A_hero.png'
+01:25.937  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_A_side.png'
+04:05.093  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_B_hero.png'
+04:48.906  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_B_side.png'
+05:55.156  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_C_hero.png'
+06:13.687  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_C_side.png'
+07:20.156  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_D_hero.png'
+07:38.531  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\twinfang_skins_v1\_wip\rc\rc_D_side.png'
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_RainbowCrystal_A.fbx'
+export finished in 0.3597 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_RainbowCrystal_B.fbx'
+export finished in 0.1106 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_RainbowCrystal_C.fbx'
+export finished in 0.2115 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\twinfang_skins_v1\\TwinFang_RainbowCrystal_D.fbx'
+export finished in 0.0577 sec.
+Info: Saved "_rc_work.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

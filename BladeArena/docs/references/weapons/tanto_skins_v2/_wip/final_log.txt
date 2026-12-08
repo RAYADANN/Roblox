@@ -1,0 +1,17 @@
+15:43:36 build ['Tanto_Xmas', 'Tanto_Snowflake', 'Tanto_AngelDemon', 'Tanto_Neon', 'Tanto_Royal']
+15:44:31 Tanto_Xmas: baked + fbx
+15:45:42 Tanto_Xmas: hero/side
+15:46:39 Tanto_Xmas: motion
+15:47:28 Tanto_Snowflake: baked + fbx
+15:48:40 Tanto_Snowflake: hero/side
+15:49:27 Tanto_Snowflake: motion
+15:50:30 Tanto_AngelDemon: baked + fbx
+15:51:35 Tanto_AngelDemon: hero/side
+15:52:32 Tanto_AngelDemon: motion
+15:53:46 Tanto_Neon: baked + fbx
+15:55:01 Tanto_Neon: hero/side
+15:55:57 Tanto_Neon: motion
+15:57:02 Tanto_Royal: baked + fbx
+15:58:05 Tanto_Royal: hero/side
+15:58:58 Tanto_Royal: motion
+15:58:59 DONE

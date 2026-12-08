@@ -1,0 +1,17 @@
+18:18:22 build ['Tanto_Lantern', 'Tanto_Ink', 'Tanto_Panda', 'Tanto_Furin', 'Tanto_Sensu']
+18:19:19 Tanto_Lantern: baked + fbx
+18:20:19 Tanto_Lantern: hero/side
+18:21:26 Tanto_Lantern: motion
+18:23:11 Tanto_Ink: baked + fbx
+18:24:23 Tanto_Ink: hero/side
+18:25:15 Tanto_Ink: motion
+18:26:36 Tanto_Panda: baked + fbx
+18:28:05 Tanto_Panda: hero/side
+18:29:07 Tanto_Panda: motion
+18:30:08 Tanto_Furin: baked + fbx
+18:31:17 Tanto_Furin: hero/side
+18:32:03 Tanto_Furin: motion
+18:33:07 Tanto_Sensu: baked + fbx
+18:34:11 Tanto_Sensu: hero/side
+18:34:55 Tanto_Sensu: motion
+18:34:55 DONE

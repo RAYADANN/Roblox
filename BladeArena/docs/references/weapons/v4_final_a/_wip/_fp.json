@@ -1,0 +1,74 @@
+{
+ "Kunai_Gingerbread": [
+  0.0142,
+  [
+   "Kunai_Gingerbread_Body",
+   -0.0142,
+   -0.0703,
+   -0.0014
+  ]
+ ],
+ "Kunai_Kitsune": [
+  0.0137,
+  [
+   "Kunai_Kitsune_Body",
+   0.0133,
+   -0.0863,
+   0.0047
+  ]
+ ],
+ "Kunai_Void": [
+  0.0137,
+  [
+   "Kunai_Void_Body",
+   0.0133,
+   -0.0863,
+   0.0047
+  ]
+ ],
+ "Kunai_CottonCandy": [
+  0.0137,
+  [
+   "Kunai_CottonCandy_Body",
+   0.0133,
+   -0.0863,
+   0.0047
+  ]
+ ],
+ "Kunai_HolidayLights": [
+  0.0138,
+  [
+   "Kunai_HolidayLights_Body",
+   -0.0134,
+   -0.0701,
+   0.0041
+  ]
+ ],
+ "Dragon_Sakura": [
+  0.016,
+  [
+   "Dragon_Sakura_Body",
+   -0.016,
+   -0.07,
+   0.0012
+  ]
+ ],
+ "Dragon_Firework": [
+  0.0139,
+  [
+   "Dragon_Firework_Body",
+   -0.011,
+   -0.055,
+   0.0119
+  ]
+ ],
+ "Dragon_ZombieHand": [
+  0.0116,
+  [
+   "Dragon_ZombieHand_Body",
+   0.0108,
+   -0.0781,
+   0.0058
+  ]
+ ]
+}

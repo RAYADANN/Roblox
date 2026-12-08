@@ -1,0 +1,21 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:07.953  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\tanto_skins_v2\BladeArena_tanto_skins_v2.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:17.297  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:56.703  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\1_xmas_side.png'
+01:32.406  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\1_xmas_hero.png'
+02:09.156  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\2_snowflake_side.png'
+02:42.578  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\2_snowflake_hero.png'
+03:03.578  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\3_angeldemon_side.png'
+03:24.469  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\3_angeldemon_hero.png'
+03:44.797  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\4_neon_side.png'
+04:02.985  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\tanto_skins_v2\_wip\4_neon_hero.png'
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

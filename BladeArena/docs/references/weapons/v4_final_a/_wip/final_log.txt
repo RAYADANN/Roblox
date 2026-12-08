@@ -1,0 +1,27 @@
+21:00:25 build ['Kunai_Gingerbread', 'Kunai_Kitsune', 'Kunai_Void', 'Kunai_CottonCandy', 'Kunai_HolidayLights', 'Dragon_Sakura', 'Dragon_Firework', 'Dragon_ZombieHand']
+21:11:27 Kunai_Gingerbread: baked + fbx
+21:14:57 Kunai_Gingerbread: renders + motion
+21:17:07 Kunai_Gingerbread: joints
+21:30:03 Kunai_Kitsune: baked + fbx
+21:33:11 Kunai_Kitsune: renders + motion
+21:35:01 Kunai_Kitsune: joints
+21:47:20 Kunai_Void: baked + fbx
+21:50:33 Kunai_Void: renders + motion
+21:52:30 Kunai_Void: joints
+22:00:41 Kunai_CottonCandy: baked + fbx
+22:03:08 Kunai_CottonCandy: renders + motion
+22:04:24 Kunai_CottonCandy: joints
+22:12:09 Kunai_HolidayLights: baked + fbx
+22:14:41 Kunai_HolidayLights: renders + motion
+22:16:11 Kunai_HolidayLights: joints
+23:38:46 build ['Dragon_Sakura', 'Dragon_Firework', 'Dragon_ZombieHand']
+23:47:46 Dragon_Sakura: baked + fbx
+23:49:59 Dragon_Sakura: renders + motion
+23:51:17 Dragon_Sakura: joints
+23:58:40 Dragon_Firework: baked + fbx
+23:59:58 Dragon_Firework: renders + motion
+00:00:42 Dragon_Firework: joints
+00:06:45 Dragon_ZombieHand: baked + fbx
+00:08:16 Dragon_ZombieHand: renders + motion
+00:09:12 Dragon_ZombieHand: joints
+00:09:12 DONE

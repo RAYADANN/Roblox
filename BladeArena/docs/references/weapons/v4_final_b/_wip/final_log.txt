@@ -1,0 +1,47 @@
+21:23:10 build ['Fang_CandyCane', 'Dragon_JingleBells', 'Fang_Medusa', 'Fang_Sunset', 'Fang_SpiderQueen', 'Fang_SweetTeddy', 'Fang_PumpkinKing', 'Dragon_NeonJellyfish']
+21:39:40 Fang_CandyCane: baked + fbx
+21:42:43 Fang_CandyCane: renders + motion
+21:43:55 Fang_CandyCane: joints
+21:43:55 Fang_CandyCane: blend saved
+21:59:15 Dragon_JingleBells: baked + fbx
+22:01:42 Dragon_JingleBells: renders + motion
+22:02:38 Dragon_JingleBells: joints
+22:02:38 Dragon_JingleBells: blend saved
+22:13:22 Fang_Medusa: baked + fbx
+22:15:47 Fang_Medusa: renders + motion
+22:16:38 Fang_Medusa: joints
+22:16:38 Fang_Medusa: blend saved
+23:38:46 build ['Fang_Sunset', 'Fang_SpiderQueen', 'Fang_SweetTeddy', 'Fang_PumpkinKing', 'Dragon_NeonJellyfish']
+23:53:32 Fang_Sunset: baked + fbx
+23:54:55 Fang_Sunset: renders + motion
+23:55:31 Fang_Sunset: joints
+23:55:31 Fang_Sunset: blend saved
+00:02:40 Fang_SpiderQueen: baked + fbx
+00:04:19 Fang_SpiderQueen: renders + motion
+00:04:57 Fang_SpiderQueen: joints
+00:04:57 Fang_SpiderQueen: blend saved
+00:11:56 Fang_SweetTeddy: baked + fbx
+00:12:46 Fang_SweetTeddy: renders + motion
+00:13:07 Fang_SweetTeddy: joints
+00:13:07 Fang_SweetTeddy: blend saved
+00:17:24 Fang_PumpkinKing: baked + fbx
+00:18:11 Fang_PumpkinKing: renders + motion
+00:18:32 Fang_PumpkinKing: joints
+00:18:32 Fang_PumpkinKing: blend saved
+00:23:09 Dragon_NeonJellyfish: baked + fbx
+00:23:54 Dragon_NeonJellyfish: renders + motion
+00:24:13 Dragon_NeonJellyfish: joints
+00:24:13 Dragon_NeonJellyfish: blend saved
+00:24:13 DONE
+00:25:43 build ['Fang_Medusa']
+00:29:37 Fang_Medusa: baked + fbx
+00:30:27 Fang_Medusa: renders + motion
+00:30:44 Fang_Medusa: joints
+00:30:44 Fang_Medusa: blend saved
+00:30:44 DONE
+00:30:56 build ['Fang_SpiderQueen']
+00:34:27 Fang_SpiderQueen: baked + fbx
+00:35:18 Fang_SpiderQueen: renders + motion
+00:35:38 Fang_SpiderQueen: joints
+00:35:38 Fang_SpiderQueen: blend saved
+00:35:38 DONE
