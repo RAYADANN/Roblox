@@ -1,0 +1,22 @@
+{
+ "total": 3,
+ "done": 3,
+ "log": [
+  [
+   "render A",
+   6.7,
+   "ok"
+  ],
+  [
+   "render B",
+   7.0,
+   "ok"
+  ],
+  [
+   "render C",
+   6.5,
+   "ok"
+  ]
+ ],
+ "running": false
+}

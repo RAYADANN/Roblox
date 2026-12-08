@@ -1,0 +1,29 @@
+SkyGlider model 121951963633079 (op 697dc12b)
+GoldenAurora model 105026393015998 (op a674efd1)
+Celestial op a15fd4ff-60a4-4f37-aa5b-1d469019b205
+Asphalt op 4a4b9f29-bea9-4714-8882-3c35d7bbd1b2
+GateRush op be2e8c18-c593-48b3-b43b-c8f40ba4799c
+Switchback op 70c05b82-a561-44e5-bf0e-017b7b0f91f5
+Oilslick op 960b4136-996b-4c38-9d1b-53e0cbdd308a
+StealthCarbon op 8250ab82-99d2-4667-a264-0c748d81ff94
+PolarLight op aae87a48-16c4-4fde-b591-d2dac906facf
+RetroWave op 73cbd5cc-7987-44dc-99c7-56370be3d589
+Thunderbolt op f57db600-b051-4279-a294-51db6d2225e6
+RallyRed op 4e631852-d741-4901-96a0-4ca8e6b780ec
+MechaCore op fc96a7aa-23ea-43f2-91a6-040cc5c6a8f4
+VikingLongride op 360dd8af-80d5-4622-8556-1ab019114d61
+BoneRider op ddf3bcb9-466e-4737-9b45-1518c41d2e67
+StormBringer op 38bee046-7498-4b49-9d82-92b693632eb3
+PrismSeraph op 718dc2a8-823b-437f-af79-9f1eb67ddeea
+TigerClaw op 7a988695-7aa3-47c5-ae68-8630a4b39bf4
+CrewRider op d6bcd57f-2bb5-4339-9919-43aa4cc27554
+GoldenWeek op 8d160596-beb8-4336-8b05-86319cf384cd
+mask Celestial op a78aec24-e6e1-45ad-b458-69b373b7f11a
+mask RetroWave op 0ba06cd5-34b0-4a42-a520-aae0b596bfbc
+mask MechaCore op 568cbd2b-1f7f-4c71-b220-53c987cf2a79
+mask VikingLongride op 80f25a0b-4eb2-4122-b900-4449abc5d616
+mask BoneRider op 9b178383-6d4d-4b02-86b8-8e20e8fc4fc0
+mask StormBringer op 3066cad6-03fc-4904-a862-477c22b58c2c
+mask PrismSeraph op e7ab43f1-8f52-4d0c-9f7f-ea299f624855
+mask TigerClaw op fea5371c-0f24-430c-afdd-12376d4b2c42
+mask GoldenWeek op da3102f6-857c-4fb4-967c-1d051336137c

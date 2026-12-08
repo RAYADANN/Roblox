@@ -1,0 +1,196 @@
+{
+ "RampS": {
+  "group": "ramps",
+  "tris": {
+   "RampS_Mesh": 204,
+   "RampS_Col": 84
+  },
+  "size_studs_XYZ_roblox": [
+   10.4,
+   4.0,
+   12.92
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    4.0,
+    -2.367
+   ],
+   "Entry": [
+    0,
+    0,
+    6.461
+   ]
+  },
+  "info": {
+   "lip_height": 4.0,
+   "lip_angle": 50,
+   "transition_radius": 11.2
+  },
+  "collision": "*_Col: CollisionFidelity=PreciseConvexDecomposition (concave transition, Hull would turn it into a wedge); *_Mesh: CanCollide=false"
+ },
+ "RampM": {
+  "group": "ramps",
+  "tris": {
+   "RampM_Mesh": 236,
+   "RampM_Col": 84
+  },
+  "size_studs_XYZ_roblox": [
+   16.0,
+   8.0,
+   22.47
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    8.0,
+    -4.431
+   ],
+   "Entry": [
+    0,
+    0,
+    11.237
+   ]
+  },
+  "info": {
+   "lip_height": 8.0,
+   "lip_angle": 55,
+   "transition_radius": 18.76
+  },
+  "collision": "*_Col: CollisionFidelity=PreciseConvexDecomposition (concave transition, Hull would turn it into a wedge); *_Mesh: CanCollide=false"
+ },
+ "RampL": {
+  "group": "ramps",
+  "tris": {
+   "RampL_Mesh": 300,
+   "RampL_Col": 116
+  },
+  "size_studs_XYZ_roblox": [
+   22.6,
+   14.0,
+   36.13
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    14.0,
+    -7.594
+   ],
+   "Entry": [
+    0,
+    0,
+    18.063
+   ]
+  },
+  "info": {
+   "lip_height": 14.0,
+   "lip_angle": 58,
+   "transition_radius": 29.78
+  },
+  "collision": "*_Col: CollisionFidelity=PreciseConvexDecomposition (concave transition, Hull would turn it into a wedge); *_Mesh: CanCollide=false"
+ },
+ "Quarter": {
+  "group": "ramps",
+  "tris": {
+   "Quarter_Mesh": 320,
+   "Quarter_Col": 92
+  },
+  "size_studs_XYZ_roblox": [
+   16.62,
+   10.16,
+   15.92
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    10.0,
+    -3.958
+   ],
+   "Entry": [
+    0,
+    0,
+    7.959
+   ]
+  },
+  "info": {
+   "lip_height": 10.0,
+   "lip_angle": 80,
+   "transition_radius": 12.1,
+   "deck": 4.0
+  },
+  "collision": "*_Col: CollisionFidelity=PreciseConvexDecomposition (concave transition, Hull would turn it into a wedge); *_Mesh: CanCollide=false"
+ },
+ "Step": {
+  "group": "ramps",
+  "tris": {
+   "Step_Mesh": 296,
+   "Step_ColKick": 76,
+   "Step_ColLand": 44
+  },
+  "size_studs_XYZ_roblox": [
+   18.1,
+   9.0,
+   54.03
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    5.0,
+    13.74
+   ],
+   "Entry": [
+    0,
+    0,
+    27.015
+   ],
+   "Landing": [
+    0,
+    9.0,
+    4.99
+   ]
+  },
+  "info": {
+   "lip_height": 5.0,
+   "lip_angle": 42,
+   "landing_height": 9.0,
+   "gap": 8.0,
+   "deck": 10.0
+  },
+  "collision": "Step_ColKick: PreciseConvexDecomposition; Step_ColLand: Hull (convex); Step_Mesh: CanCollide=false"
+ },
+ "Rail": {
+  "group": "ramps",
+  "tris": {
+   "Rail_Mesh": 268,
+   "Rail_Col": 12
+  },
+  "size_studs_XYZ_roblox": [
+   3.0,
+   2.6,
+   24.0
+  ],
+  "points_roblox": {
+   "RailStart": [
+    0,
+    2.6,
+    12.0
+   ],
+   "RailEnd": [
+    0,
+    2.6,
+    -12.0
+   ]
+  },
+  "info": {
+   "length": 24.0,
+   "top": 2.6,
+   "radius": 0.32
+  },
+  "collision": "Rail_Col: Box (pipe top = slide surface at points RailStart/RailEnd); Rail_Mesh: CanCollide=false"
+ },
+ "_notes": {
+  "units": "1 Blender unit = 1 stud",
+  "axes": "FBX axis_forward=Z, axis_up=Y; roblox = (x, z, -y)_blender; front = LookVector (-Z)",
+  "empties": "FBX empties are not imported by Roblox: recreate as Attachments from points_roblox (model space, origin = asset root)"
+ }
+}

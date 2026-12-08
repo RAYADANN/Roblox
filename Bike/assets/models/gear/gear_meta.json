@@ -1,0 +1,2537 @@
+{
+ "Helmet_TrailRookie": {
+  "name": "Trail Rookie",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_TrailRookie",
+    "tris": 1136,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.4101,
+     -0.1154
+    ],
+    "size_rbx": [
+     1.4553,
+     1.2048,
+     1.7872
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.4101,
+      0.1154
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_TrailRookie/Helmet_TrailRookie_Color.png",
+   "Metalness": "Helmet_TrailRookie/Helmet_TrailRookie_Metalness.png",
+   "Roughness": "Helmet_TrailRookie/Helmet_TrailRookie_Roughness.png",
+   "Emissive": "Helmet_TrailRookie/Helmet_TrailRookie_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1136,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_BMXClassic": {
+  "name": "BMX Classic",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_BMXClassic",
+    "tris": 1136,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.3568,
+     -0.0741
+    ],
+    "size_rbx": [
+     1.4553,
+     1.0983,
+     1.7046
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.3568,
+      0.0741
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_BMXClassic/Helmet_BMXClassic_Color.png",
+   "Metalness": "Helmet_BMXClassic/Helmet_BMXClassic_Metalness.png",
+   "Roughness": "Helmet_BMXClassic/Helmet_BMXClassic_Roughness.png",
+   "Emissive": "Helmet_BMXClassic/Helmet_BMXClassic_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1136,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_Enduro": {
+  "name": "Ridge Enduro",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Uncommon",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_Enduro",
+    "tris": 1136,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.4456,
+     -0.1493
+    ],
+    "size_rbx": [
+     1.5328,
+     1.347,
+     1.9258
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.4456,
+      0.1493
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_Enduro/Helmet_Enduro_Color.png",
+   "Metalness": "Helmet_Enduro/Helmet_Enduro_Metalness.png",
+   "Roughness": "Helmet_Enduro/Helmet_Enduro_Roughness.png",
+   "Emissive": "Helmet_Enduro/Helmet_Enduro_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1136,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_DHRedline": {
+  "name": "Redline DH",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_DHRedline",
+    "tris": 1784,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0,
+     -0.49,
+     -0.1463
+    ],
+    "size_rbx": [
+     1.642,
+     1.3647,
+     1.8491
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0,
+      0.49,
+      0.1463
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_DHRedline/Helmet_DHRedline_Color.png",
+   "Metalness": "Helmet_DHRedline/Helmet_DHRedline_Metalness.png",
+   "Roughness": "Helmet_DHRedline/Helmet_DHRedline_Roughness.png",
+   "Emissive": "Helmet_DHRedline/Helmet_DHRedline_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1784,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_DHInferno": {
+  "name": "Inferno DH",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_DHInferno",
+    "tris": 1784,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0,
+     -0.49,
+     -0.1463
+    ],
+    "size_rbx": [
+     1.642,
+     1.3647,
+     1.8491
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0,
+      0.49,
+      0.1463
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_DHInferno/Helmet_DHInferno_Color.png",
+   "Metalness": "Helmet_DHInferno/Helmet_DHInferno_Metalness.png",
+   "Roughness": "Helmet_DHInferno/Helmet_DHInferno_Roughness.png",
+   "Emissive": "Helmet_DHInferno/Helmet_DHInferno_Emissive.png",
+   "EmissiveMask": "Helmet_DHInferno/Helmet_DHInferno_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "tris_total": 1784,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_DHGalaxy": {
+  "name": "Galaxy DH",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Legendary",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_DHGalaxy",
+    "tris": 1784,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0,
+     -0.49,
+     -0.1463
+    ],
+    "size_rbx": [
+     1.642,
+     1.3647,
+     1.8491
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0,
+      0.49,
+      0.1463
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_DHGalaxy/Helmet_DHGalaxy_Color.png",
+   "Metalness": "Helmet_DHGalaxy/Helmet_DHGalaxy_Metalness.png",
+   "Roughness": "Helmet_DHGalaxy/Helmet_DHGalaxy_Roughness.png",
+   "Emissive": "Helmet_DHGalaxy/Helmet_DHGalaxy_Emissive.png",
+   "EmissiveMask": "Helmet_DHGalaxy/Helmet_DHGalaxy_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1784,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_Mohawk": {
+  "name": "Punk Mohawk",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_Mohawk",
+    "tris": 1108,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.155,
+     0.0067
+    ],
+    "size_rbx": [
+     1.4553,
+     1.5019,
+     1.543
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.155,
+      -0.0067
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_Mohawk/Helmet_Mohawk_Color.png",
+   "Metalness": "Helmet_Mohawk/Helmet_Mohawk_Metalness.png",
+   "Roughness": "Helmet_Mohawk/Helmet_Mohawk_Roughness.png",
+   "Emissive": "Helmet_Mohawk/Helmet_Mohawk_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1108,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_NeonPulse": {
+  "name": "Neon Pulse",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Uncommon",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_NeonPulse",
+    "tris": 1680,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.3956,
+     -0.0999
+    ],
+    "size_rbx": [
+     1.4553,
+     1.2339,
+     1.8181
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.3956,
+      0.0999
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_NeonPulse/Helmet_NeonPulse_Color.png",
+   "Metalness": "Helmet_NeonPulse/Helmet_NeonPulse_Metalness.png",
+   "Roughness": "Helmet_NeonPulse/Helmet_NeonPulse_Roughness.png",
+   "Emissive": "Helmet_NeonPulse/Helmet_NeonPulse_Emissive.png",
+   "EmissiveMask": "Helmet_NeonPulse/Helmet_NeonPulse_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1680,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_Viking": {
+  "name": "Viking Horns",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_Viking",
+    "tris": 2240,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.1218,
+     0.0153
+    ],
+    "size_rbx": [
+     2.5392,
+     1.7815,
+     1.598
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.1218,
+      -0.0153
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_Viking/Helmet_Viking_Color.png",
+   "Metalness": "Helmet_Viking/Helmet_Viking_Metalness.png",
+   "Roughness": "Helmet_Viking/Helmet_Viking_Roughness.png",
+   "Emissive": "Helmet_Viking/Helmet_Viking_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 2240,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_Dragon": {
+  "name": "Dragon Skull",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_Dragon",
+    "tris": 2636,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0,
+     -0.3894,
+     -0.0947
+    ],
+    "size_rbx": [
+     1.642,
+     1.5659,
+     1.7459
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0,
+      0.3894,
+      0.0947
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_Dragon/Helmet_Dragon_Color.png",
+   "Metalness": "Helmet_Dragon/Helmet_Dragon_Metalness.png",
+   "Roughness": "Helmet_Dragon/Helmet_Dragon_Roughness.png",
+   "Emissive": "Helmet_Dragon/Helmet_Dragon_Emissive.png",
+   "EmissiveMask": "Helmet_Dragon/Helmet_Dragon_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 2636,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_Astro": {
+  "name": "Astro Dome",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Legendary",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_Astro",
+    "tris": 1968,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.2974,
+     -0.0215
+    ],
+    "size_rbx": [
+     1.6804,
+     1.8463,
+     1.715
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.2974,
+      0.0215
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_Astro/Helmet_Astro_Color.png",
+   "Metalness": "Helmet_Astro/Helmet_Astro_Metalness.png",
+   "Roughness": "Helmet_Astro/Helmet_Astro_Roughness.png",
+   "Emissive": "Helmet_Astro/Helmet_Astro_Emissive.png",
+   "EmissiveMask": "Helmet_Astro/Helmet_Astro_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1968,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Helmet_Crown": {
+  "name": "Royal Crown",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Legendary",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_Crown",
+    "tris": 2512,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.3263,
+     -0.0
+    ],
+    "size_rbx": [
+     1.6038,
+     1.1593,
+     1.6328
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.3263,
+      0.0
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_Crown/Helmet_Crown_Color.png",
+   "Metalness": "Helmet_Crown/Helmet_Crown_Metalness.png",
+   "Roughness": "Helmet_Crown/Helmet_Crown_Roughness.png",
+   "Emissive": "Helmet_Crown/Helmet_Crown_Emissive.png",
+   "EmissiveMask": "Helmet_Crown/Helmet_Crown_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 2512,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Goggles_MXClear": {
+  "name": "Clear MX Goggles",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Goggles_MXClear",
+    "tris": 660,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.2504,
+     0.5522
+    ],
+    "size_rbx": [
+     1.2759,
+     0.3337,
+     1.3809
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.2504,
+      -0.5522
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Goggles_MXClear/Goggles_MXClear_Color.png",
+   "Metalness": "Goggles_MXClear/Goggles_MXClear_Metalness.png",
+   "Roughness": "Goggles_MXClear/Goggles_MXClear_Roughness.png",
+   "Emissive": "Goggles_MXClear/Goggles_MXClear_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 660,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Goggles_MXAmber": {
+  "name": "Amber MX Goggles",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Goggles_MXAmber",
+    "tris": 660,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.2504,
+     0.5522
+    ],
+    "size_rbx": [
+     1.2759,
+     0.3337,
+     1.3809
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.2504,
+      -0.5522
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Goggles_MXAmber/Goggles_MXAmber_Color.png",
+   "Metalness": "Goggles_MXAmber/Goggles_MXAmber_Metalness.png",
+   "Roughness": "Goggles_MXAmber/Goggles_MXAmber_Roughness.png",
+   "Emissive": "Goggles_MXAmber/Goggles_MXAmber_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 660,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Buff_Camo": {
+  "name": "Camo Buff",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Uncommon",
+  "parts": {
+   "Handle": {
+    "mesh": "Buff_Camo",
+    "tris": 784,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0103,
+     -0.2504,
+     0.597
+    ],
+    "size_rbx": [
+     1.352,
+     0.7531,
+     1.3573
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0103,
+      0.2504,
+      -0.597
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Buff_Camo/Buff_Camo_Color.png",
+   "Metalness": "Buff_Camo/Buff_Camo_Metalness.png",
+   "Roughness": "Buff_Camo/Buff_Camo_Roughness.png",
+   "Emissive": "Buff_Camo/Buff_Camo_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 784,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Goggles_Iridium": {
+  "name": "Iridium Goggles",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Goggles_Iridium",
+    "tris": 660,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.2504,
+     0.5522
+    ],
+    "size_rbx": [
+     1.2759,
+     0.3337,
+     1.3809
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.2504,
+      -0.5522
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Goggles_Iridium/Goggles_Iridium_Color.png",
+   "Metalness": "Goggles_Iridium/Goggles_Iridium_Metalness.png",
+   "Roughness": "Goggles_Iridium/Goggles_Iridium_Roughness.png",
+   "Emissive": "Goggles_Iridium/Goggles_Iridium_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 660,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Mask_Skull": {
+  "name": "Skull Mask",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Mask_Skull",
+    "tris": 2704,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.0163,
+     0.1603
+    ],
+    "size_rbx": [
+     1.2903,
+     1.1195,
+     0.619
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.0163,
+      -0.1603
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Mask_Skull/Mask_Skull_Color.png",
+   "Metalness": "Mask_Skull/Mask_Skull_Metalness.png",
+   "Roughness": "Mask_Skull/Mask_Skull_Roughness.png",
+   "Emissive": "Mask_Skull/Mask_Skull_Emissive.png",
+   "EmissiveMask": "Mask_Skull/Mask_Skull_EmissiveMask.png"
+  },
+  "emissive_strength": 3.5,
+  "tris_total": 2704,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Goggles_Plasma": {
+  "name": "Plasma Goggles",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Legendary",
+  "parts": {
+   "Handle": {
+    "mesh": "Goggles_Plasma",
+    "tris": 1004,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0003,
+     0.2504,
+     0.5414
+    ],
+    "size_rbx": [
+     1.3209,
+     0.4343,
+     1.4026
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0003,
+      -0.2504,
+      -0.5414
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Goggles_Plasma/Goggles_Plasma_Color.png",
+   "Metalness": "Goggles_Plasma/Goggles_Plasma_Metalness.png",
+   "Roughness": "Goggles_Plasma/Goggles_Plasma_Roughness.png",
+   "Emissive": "Goggles_Plasma/Goggles_Plasma_Emissive.png",
+   "EmissiveMask": "Goggles_Plasma/Goggles_Plasma_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1004,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Mask_Oni": {
+  "name": "Oni Mask",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Mask_Oni",
+    "tris": 2524,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.066,
+     0.1603
+    ],
+    "size_rbx": [
+     1.2903,
+     1.284,
+     0.619
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.066,
+      -0.1603
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Mask_Oni/Mask_Oni_Color.png",
+   "Metalness": "Mask_Oni/Mask_Oni_Metalness.png",
+   "Roughness": "Mask_Oni/Mask_Oni_Roughness.png",
+   "Emissive": "Mask_Oni/Mask_Oni_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 2524,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Visor_Holo": {
+  "name": "Holo Visor",
+  "slot": "Face",
+  "folder": "Goggles",
+  "accessory_type": "Face",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Visor_Holo",
+    "tris": 1116,
+    "attachment": "FaceFrontAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.586,
+     -0.581
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.2534,
+     0.5635
+    ],
+    "size_rbx": [
+     1.4119,
+     0.2402,
+     1.3533
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.2534,
+      -0.5635
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Visor_Holo/Visor_Holo_Color.png",
+   "Metalness": "Visor_Holo/Visor_Holo_Metalness.png",
+   "Roughness": "Visor_Holo/Visor_Holo_Roughness.png",
+   "Emissive": "Visor_Holo/Visor_Holo_Emissive.png",
+   "EmissiveMask": "Visor_Holo/Visor_Holo_EmissiveMask.png"
+  },
+  "emissive_strength": 2.5,
+  "tris_total": 1116,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Bandana_Red": {
+  "name": "Red Bandana",
+  "slot": "Neck",
+  "folder": "Neck",
+  "accessory_type": "Neck",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Bandana_Red",
+    "tris": 664,
+    "attachment": "NeckAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.049,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0082,
+     -0.2488,
+     0.0299
+    ],
+    "size_rbx": [
+     1.3483,
+     0.7255,
+     1.3745
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0082,
+      0.2488,
+      -0.0299
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Bandana_Red/Bandana_Red_Color.png",
+   "Metalness": "Bandana_Red/Bandana_Red_Metalness.png",
+   "Roughness": "Bandana_Red/Bandana_Red_Roughness.png",
+   "Emissive": "Bandana_Red/Bandana_Red_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 664,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Brace_Pro": {
+  "name": "Pro Neck Brace",
+  "slot": "Neck",
+  "folder": "Neck",
+  "accessory_type": "Neck",
+  "rarity": "Uncommon",
+  "parts": {
+   "Handle": {
+    "mesh": "Brace_Pro",
+    "tris": 712,
+    "attachment": "NeckAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.049,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.2393,
+     -0.0
+    ],
+    "size_rbx": [
+     1.7291,
+     0.9328,
+     1.6733
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.2393,
+      0.0
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Brace_Pro/Brace_Pro_Color.png",
+   "Metalness": "Brace_Pro/Brace_Pro_Metalness.png",
+   "Roughness": "Brace_Pro/Brace_Pro_Roughness.png",
+   "Emissive": "Brace_Pro/Brace_Pro_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 712,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Brace_Gold": {
+  "name": "VIP Gold Brace",
+  "slot": "Neck",
+  "folder": "Neck",
+  "accessory_type": "Neck",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Brace_Gold",
+    "tris": 712,
+    "attachment": "NeckAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.049,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.2393,
+     -0.0
+    ],
+    "size_rbx": [
+     1.7291,
+     0.9328,
+     1.6733
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.2393,
+      0.0
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Brace_Gold/Brace_Gold_Color.png",
+   "Metalness": "Brace_Gold/Brace_Gold_Metalness.png",
+   "Roughness": "Brace_Gold/Brace_Gold_Roughness.png",
+   "Emissive": "Brace_Gold/Brace_Gold_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 712,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Bandana_Checker": {
+  "name": "Checker Bandana",
+  "slot": "Neck",
+  "folder": "Neck",
+  "accessory_type": "Neck",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Bandana_Checker",
+    "tris": 664,
+    "attachment": "NeckAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.049,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0082,
+     -0.2488,
+     0.0299
+    ],
+    "size_rbx": [
+     1.3483,
+     0.7255,
+     1.3745
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0082,
+      0.2488,
+      -0.0299
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Bandana_Checker/Bandana_Checker_Color.png",
+   "Metalness": "Bandana_Checker/Bandana_Checker_Metalness.png",
+   "Roughness": "Bandana_Checker/Bandana_Checker_Roughness.png",
+   "Emissive": "Bandana_Checker/Bandana_Checker_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 664,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Bandana_Flame": {
+  "name": "Flame Bandana",
+  "slot": "Neck",
+  "folder": "Neck",
+  "accessory_type": "Neck",
+  "rarity": "Uncommon",
+  "parts": {
+   "Handle": {
+    "mesh": "Bandana_Flame",
+    "tris": 664,
+    "attachment": "NeckAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.049,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0082,
+     -0.2488,
+     0.0299
+    ],
+    "size_rbx": [
+     1.3483,
+     0.7255,
+     1.3745
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0082,
+      0.2488,
+      -0.0299
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Bandana_Flame/Bandana_Flame_Color.png",
+   "Metalness": "Bandana_Flame/Bandana_Flame_Metalness.png",
+   "Roughness": "Bandana_Flame/Bandana_Flame_Roughness.png",
+   "Emissive": "Bandana_Flame/Bandana_Flame_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 664,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Brace_Mecha": {
+  "name": "Mecha Collar",
+  "slot": "Neck",
+  "folder": "Neck",
+  "accessory_type": "Neck",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Brace_Mecha",
+    "tris": 1112,
+    "attachment": "NeckAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     1.049,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     -0.2393,
+     -0.0
+    ],
+    "size_rbx": [
+     1.7291,
+     0.9328,
+     1.6733
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      0.2393,
+      0.0
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Brace_Mecha/Brace_Mecha_Color.png",
+   "Metalness": "Brace_Mecha/Brace_Mecha_Metalness.png",
+   "Roughness": "Brace_Mecha/Brace_Mecha_Roughness.png",
+   "Emissive": "Brace_Mecha/Brace_Mecha_Emissive.png",
+   "EmissiveMask": "Brace_Mecha/Brace_Mecha_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1112,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Hydro_Basic": {
+  "name": "Hydro Pack",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Common",
+  "parts": {
+   "Handle": {
+    "mesh": "Hydro_Basic",
+    "tris": 780,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.4347,
+     -0.4253
+    ],
+    "size_rbx": [
+     2.0939,
+     1.4121,
+     1.4343
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.4347,
+      0.4253
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Hydro_Basic/Hydro_Basic_Color.png",
+   "Metalness": "Hydro_Basic/Hydro_Basic_Metalness.png",
+   "Roughness": "Hydro_Basic/Hydro_Basic_Roughness.png",
+   "Emissive": "Hydro_Basic/Hydro_Basic_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 780,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Hydro_Pro": {
+  "name": "Trail Hydro Pro",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Uncommon",
+  "parts": {
+   "Handle": {
+    "mesh": "Hydro_Pro",
+    "tris": 1036,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.4305,
+     -0.2983
+    ],
+    "size_rbx": [
+     2.0939,
+     1.4038,
+     1.6882
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.4305,
+      0.2983
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Hydro_Pro/Hydro_Pro_Color.png",
+   "Metalness": "Hydro_Pro/Hydro_Pro_Metalness.png",
+   "Roughness": "Hydro_Pro/Hydro_Pro_Roughness.png",
+   "Emissive": "Hydro_Pro/Hydro_Pro_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1036,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Pack_Turbo": {
+  "name": "Turbo Fan",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Pack_Turbo",
+    "tris": 1588,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.4616,
+     -0.2498
+    ],
+    "size_rbx": [
+     2.0939,
+     1.2963,
+     1.6908
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.4616,
+      0.2498
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Pack_Turbo/Pack_Turbo_Color.png",
+   "Metalness": "Pack_Turbo/Pack_Turbo_Metalness.png",
+   "Roughness": "Pack_Turbo/Pack_Turbo_Roughness.png",
+   "Emissive": "Pack_Turbo/Pack_Turbo_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1588,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Wings_Angel": {
+  "name": "Angel Wings",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Wings_Angel",
+    "tris": 1752,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.6599,
+     -0.1306
+    ],
+    "size_rbx": [
+     5.3257,
+     1.4602,
+     1.9223
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.6599,
+      0.1306
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Wings_Angel/Wings_Angel_Color.png",
+   "Metalness": "Wings_Angel/Wings_Angel_Metalness.png",
+   "Roughness": "Wings_Angel/Wings_Angel_Roughness.png",
+   "Emissive": "Wings_Angel/Wings_Angel_Emissive.png",
+   "EmissiveMask": "Wings_Angel/Wings_Angel_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1752,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Pack_Rocket": {
+  "name": "Rocket Pack",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Rare",
+  "parts": {
+   "Handle": {
+    "mesh": "Pack_Rocket",
+    "tris": 884,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.1856,
+     -0.1996
+    ],
+    "size_rbx": [
+     2.1013,
+     1.8562,
+     1.7843
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.1856,
+      0.1996
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Pack_Rocket/Pack_Rocket_Color.png",
+   "Metalness": "Pack_Rocket/Pack_Rocket_Metalness.png",
+   "Roughness": "Pack_Rocket/Pack_Rocket_Roughness.png",
+   "Emissive": "Pack_Rocket/Pack_Rocket_Emissive.png",
+   "EmissiveMask": "Pack_Rocket/Pack_Rocket_EmissiveMask.png"
+  },
+  "emissive_strength": 3.5,
+  "tris_total": 884,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Wings_Dragon": {
+  "name": "Dragon Wings",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Wings_Dragon",
+    "tris": 1836,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.5664,
+     -0.2405
+    ],
+    "size_rbx": [
+     3.6812,
+     1.4542,
+     1.706
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.5664,
+      0.2405
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Wings_Dragon/Wings_Dragon_Color.png",
+   "Metalness": "Wings_Dragon/Wings_Dragon_Metalness.png",
+   "Roughness": "Wings_Dragon/Wings_Dragon_Roughness.png",
+   "Emissive": "Wings_Dragon/Wings_Dragon_Emissive.png",
+   "EmissiveMask": "Wings_Dragon/Wings_Dragon_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "tris_total": 1836,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Jetpack_Twin": {
+  "name": "Twin Turbine",
+  "slot": "Back",
+  "folder": "Backpacks",
+  "accessory_type": "Back",
+  "rarity": "Legendary",
+  "parts": {
+   "Handle": {
+    "mesh": "Jetpack_Twin",
+    "tris": 1736,
+    "attachment": "BodyBackAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     -0.012,
+     0.502
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0,
+     0.367,
+     -0.2186
+    ],
+    "size_rbx": [
+     2.1046,
+     1.4746,
+     1.7679
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0,
+      -0.367,
+      0.2186
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0292,
+   0.9422,
+   0.996
+  ],
+  "textures": {
+   "Color": "Jetpack_Twin/Jetpack_Twin_Color.png",
+   "Metalness": "Jetpack_Twin/Jetpack_Twin_Metalness.png",
+   "Roughness": "Jetpack_Twin/Jetpack_Twin_Roughness.png",
+   "Emissive": "Jetpack_Twin/Jetpack_Twin_Emissive.png",
+   "EmissiveMask": "Jetpack_Twin/Jetpack_Twin_EmissiveMask.png"
+  },
+  "emissive_strength": 3.5,
+  "tris_total": 1736,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Gloves_Trail": {
+  "name": "Trail Gloves",
+  "slot": "Hands",
+  "folder": "Gloves",
+  "accessory_type": "Unknown",
+  "rarity": "Common",
+  "parts": {
+   "Left": {
+    "mesh": "Gloves_Trail_Left",
+    "tris": 444,
+    "attachment": "LeftGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     -1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0125,
+     0.233,
+     -0.0275
+    ],
+    "size_rbx": [
+     1.215,
+     0.55,
+     1.285
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0125,
+      -0.233,
+      0.0275
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   },
+   "Right": {
+    "mesh": "Gloves_Trail_Right",
+    "tris": 444,
+    "attachment": "RightGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0125,
+     0.233,
+     -0.0275
+    ],
+    "size_rbx": [
+     1.215,
+     0.55,
+     1.285
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0125,
+      -0.233,
+      0.0275
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": null,
+  "textures": {
+   "Color": "Gloves_Trail/Gloves_Trail_Color.png",
+   "Metalness": "Gloves_Trail/Gloves_Trail_Metalness.png",
+   "Roughness": "Gloves_Trail/Gloves_Trail_Roughness.png",
+   "Emissive": "Gloves_Trail/Gloves_Trail_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 888,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Gloves_Neon": {
+  "name": "Neon Gloves",
+  "slot": "Hands",
+  "folder": "Gloves",
+  "accessory_type": "Unknown",
+  "rarity": "Uncommon",
+  "parts": {
+   "Left": {
+    "mesh": "Gloves_Neon_Left",
+    "tris": 504,
+    "attachment": "LeftGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     -1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.01,
+     0.233,
+     -0.025
+    ],
+    "size_rbx": [
+     1.22,
+     0.55,
+     1.29
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.01,
+      -0.233,
+      0.025
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   },
+   "Right": {
+    "mesh": "Gloves_Neon_Right",
+    "tris": 504,
+    "attachment": "RightGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.01,
+     0.233,
+     -0.025
+    ],
+    "size_rbx": [
+     1.22,
+     0.55,
+     1.29
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.01,
+      -0.233,
+      0.025
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": null,
+  "textures": {
+   "Color": "Gloves_Neon/Gloves_Neon_Color.png",
+   "Metalness": "Gloves_Neon/Gloves_Neon_Metalness.png",
+   "Roughness": "Gloves_Neon/Gloves_Neon_Roughness.png",
+   "Emissive": "Gloves_Neon/Gloves_Neon_Emissive.png",
+   "EmissiveMask": "Gloves_Neon/Gloves_Neon_EmissiveMask.png"
+  },
+  "emissive_strength": 2.5,
+  "tris_total": 1008,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Gloves_Claw": {
+  "name": "Dragon Claws",
+  "slot": "Hands",
+  "folder": "Gloves",
+  "accessory_type": "Unknown",
+  "rarity": "Legendary",
+  "parts": {
+   "Left": {
+    "mesh": "Gloves_Claw_Left",
+    "tris": 916,
+    "attachment": "LeftGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     -1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0425,
+     0.067,
+     -0.0275
+    ],
+    "size_rbx": [
+     1.275,
+     0.882,
+     1.285
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0425,
+      -0.067,
+      0.0275
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   },
+   "Right": {
+    "mesh": "Gloves_Claw_Right",
+    "tris": 916,
+    "attachment": "RightGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0425,
+     0.067,
+     -0.0275
+    ],
+    "size_rbx": [
+     1.275,
+     0.882,
+     1.285
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0425,
+      -0.067,
+      0.0275
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": null,
+  "textures": {
+   "Color": "Gloves_Claw/Gloves_Claw_Color.png",
+   "Metalness": "Gloves_Claw/Gloves_Claw_Metalness.png",
+   "Roughness": "Gloves_Claw/Gloves_Claw_Roughness.png",
+   "Emissive": "Gloves_Claw/Gloves_Claw_Emissive.png",
+   "EmissiveMask": "Gloves_Claw/Gloves_Claw_EmissiveMask.png"
+  },
+  "emissive_strength": 3.5,
+  "tris_total": 1832,
+  "check": {
+   "tris_ok": true
+  }
+ },
+ "Helmet_DHVolthorn": {
+  "name": "Volthorn DH",
+  "slot": "Head",
+  "folder": "Helmets",
+  "accessory_type": "Hat",
+  "rarity": "Epic",
+  "parts": {
+   "Handle": {
+    "mesh": "Helmet_DHVolthorn",
+    "tris": 1784,
+    "attachment": "HatAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     0.0,
+     2.176,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0,
+     -0.49,
+     -0.1463
+    ],
+    "size_rbx": [
+     1.642,
+     1.3647,
+     1.8491
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0,
+      0.49,
+      0.1463
+     ],
+     "rot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": [
+   1.0321,
+   1.0177,
+   1.0321
+  ],
+  "textures": {
+   "Color": "Helmet_DHVolthorn/Helmet_DHVolthorn_Color.png",
+   "Metalness": "Helmet_DHVolthorn/Helmet_DHVolthorn_Metalness.png",
+   "Roughness": "Helmet_DHVolthorn/Helmet_DHVolthorn_Roughness.png",
+   "Emissive": "Helmet_DHVolthorn/Helmet_DHVolthorn_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 1784,
+  "check": {
+   "tris_ok": true,
+   "head_poke": "0/106"
+  }
+ },
+ "Gloves_Volthorn": {
+  "name": "Volthorn Gloves",
+  "slot": "Hands",
+  "folder": "Gloves",
+  "accessory_type": "Unknown",
+  "rarity": "Rare",
+  "parts": {
+   "Left": {
+    "mesh": "Gloves_Volthorn_Left",
+    "tris": 444,
+    "attachment": "LeftGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     -1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     -0.0125,
+     0.233,
+     -0.0275
+    ],
+    "size_rbx": [
+     1.215,
+     0.55,
+     1.285
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      0.0125,
+      -0.233,
+      0.0275
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   },
+   "Right": {
+    "mesh": "Gloves_Volthorn_Right",
+    "tris": 444,
+    "attachment": "RightGripAttachment",
+    "attachment_pos_from_HRP_rbx": [
+     1.5,
+     -1.008,
+     -0.0
+    ],
+    "handle_center_from_attachment_rbx": [
+     0.0125,
+     0.233,
+     -0.0275
+    ],
+    "size_rbx": [
+     1.215,
+     0.55,
+     1.285
+    ],
+    "attachment_in_handle": {
+     "pos": [
+      -0.0125,
+      -0.233,
+      0.0275
+     ],
+     "rot_deg": [
+      -90,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rotation_deg": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0,
+  "prescale_baked_in_rbx": null,
+  "textures": {
+   "Color": "Gloves_Volthorn/Gloves_Volthorn_Color.png",
+   "Metalness": "Gloves_Volthorn/Gloves_Volthorn_Metalness.png",
+   "Roughness": "Gloves_Volthorn/Gloves_Volthorn_Roughness.png",
+   "Emissive": "Gloves_Volthorn/Gloves_Volthorn_Emissive.png"
+  },
+  "emissive_strength": 0.0,
+  "tris_total": 888,
+  "check": {
+   "tris_ok": true
+  }
+ }
+}

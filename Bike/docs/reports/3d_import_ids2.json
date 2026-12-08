@@ -1,0 +1,37 @@
+{
+ "ids": {
+  "SkyGlider": 121951963633079,
+  "GoldenAurora": 105026393015998,
+  "Celestial": 81231230098317,
+  "Asphalt": 94898659412502,
+  "GateRush": 129169983977112,
+  "Switchback": 77534143811660,
+  "Oilslick": 73376613366052,
+  "StealthCarbon": 118096687777773,
+  "PolarLight": 74025740076011,
+  "RetroWave": 113235150489357,
+  "Thunderbolt": 78451982912164,
+  "RallyRed": 112655250195671,
+  "MechaCore": 86126293508060,
+  "VikingLongride": 71055293096499,
+  "BoneRider": 76845845084555,
+  "StormBringer": 106649586548564,
+  "PrismSeraph": 137943574914536,
+  "TigerClaw": 98661380503680,
+  "CrewRider": 102631358221859,
+  "GoldenWeek": 76401530558388
+ },
+ "masks": {
+  "SkyGlider": 88014948305663,
+  "GoldenAurora": 99997193600835,
+  "Celestial": 131476605865382,
+  "RetroWave": 135226884382616,
+  "MechaCore": 131072809011943,
+  "VikingLongride": 123449803256379,
+  "BoneRider": 75118024028051,
+  "StormBringer": 139434843582303,
+  "PrismSeraph": 128687687401513,
+  "TigerClaw": 109293731021676,
+  "GoldenWeek": 123041203983841
+ }
+}

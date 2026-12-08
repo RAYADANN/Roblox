@@ -1,0 +1,51 @@
+# Bike — журнал lead
+
+## 13.11 — старт
+- GDD v1 написан (форк Snowboard Universe), 4 открытых вопроса Daniil (§12).
+- Каркас: скопированы конфиги, src, пакеты, tools/terrain_data из Snowboard; default.project.json name=Bike. DataStore отдельный автоматически (новое experience).
+- Ждём: Daniil создаёт place Bike и подключает Rojo; ответы на §12.
+- 13.11 12:16 Daniil: тема лес+песчаный каньон, BMX+MTB, W крутит педали, название позже. Rojo подключён.
+- 13.11 12:28 Daniil: из place Snowboard ничего не переносим, кроме UI-кода. Запущен coder-systems этап 0 (Board→Bike, чистый запуск без ассетов).
+- 13.11 12:30 Daniil: референсы ок, Descenders Next — исключение для каньона. Запущен 3d: рампы + BMX + MTB (без импорта). builder — после этапа 0 (Studio занята).
+- 13.11 этап 0 закрыт (coder-systems): Board→Bike, Zap пересобран, store BikePlayerData_v1, Play без ошибок. contracts.md обновлён. Запускаю builder: рельеф.
+- 13.11 3d: 6 рамп (S/M/L/Quarter/Step/Rail, *_Col, нужен PreciseConvexDecomposition) + BMX/MTB, meta json. Превью ждут Daniil. StartRamp не нужен (DropIn); Step-up ок. Перенос превью в чат: 503.
+- 13.11 13:00 связь восстановлена. builder-terrain оборвался: рельеф+свет есть, нет порталов пещеры/скринов. Daniil: рампы и велосипеды «слишком просто» → 3d варианты стиля. Запуск builder-finish + 3d-variants.
+- 13.11 13:07 Daniil: карта не должна повторять гору Snowboard → новая карта, старый рельеф скрыть (уберём из place перед стройкой новой; пересборка tools/builder/build_terrain_bike.luau). Запущен level-designer: 3 варианта раскладки (схемы).
+- 13.11 13:27 Daniil: строить и V2, и V3 (стены плато V3 — ок как вариант), потом выберет. Строим по очереди: builder-V2, затем builder-V3. Старый рельеф C убирается (пересборка tools/builder/build_terrain_bike.luau).
+- 13.11 13:33 Daniil: A по умолчанию, B/C — платные наборы (велосипеды, рампы, карта). ~40 велосипедов со статами, много фантазийных. Запуск 3d: каталог 40 + партия 1.
+- 13.11 3d-batch1: каталог 40 (docs/bikes_catalog.md), 10 моделей. Статы = поля BikeConfig. Запуск batch2 (10 шт).
+- 13.11 V3 построена рядом с V2 (X 7800–12200). Обе карты ждут заезда Daniil. Вопросы: хребты V2, «пила» стен V3, цвет плато.
+- 13.11 13:59 Daniil: 10 велосипедов batch1 приняты → импорт. V3 не нравится → убрать (скрыть: Map_V3 в ServerStorage, рельеф V3 стереть; пересборка tools/builder/build_map_v3.luau). Studio Bike не отвечает (Edit DataModel unreachable) — ждём Daniil.
+- 13.11 14:18 Daniil: batch2 принят. V3 убрана (рельеф стёрт, Map_V3_hidden в ServerStorage). Запуск 3d-import batch2.
+- 13.11 3d-import остановлен: нужна папка assets/models в Studio Assistant Settings → MCP Permissions (Daniil). Код: Attach ищет FootFront/Back, сварка Weld (нельзя крутить колёса), BikeModelScale 1.3, BikeConfig не по каталогу → задача coder (после импорта).
+- 13.11 batch1 перепечён (металл), Dusty хардтейл, batch3 готов (5A/2B/3C). Phantom: прозрачность — решать Transparency в Roblox. Ждём MCP Permissions для импорта.
+- 13.11 14:27 Daniil: Phantom — настоящая прозрачность в игре (Transparency рамы при импорте). batch3 ок → batch4 запущен. Разрешение MCP на assets/models — позже. Daniil ушёл. Запущен coder-ride v1 (езда велосипеда, Motor6D, заглушка без моделей, карта V2).
+- 13.11 14:29 Daniil: большой акцент на трюках и Uber, как в сноуборде → GDD, coder-ride v2 следом за v1.
+- 13.11 batch4 готов: все 40 байков + EmissiveMask (12 светящихся) в bikes_meta.json. Импорт ждёт MCP Permissions. coder-ride v1 в работе.
+- 13.11 coder-ride v1 готов (BikeGround/BikeRig/BikeRider, dev free ride на V2, 0 ошибок; W/S вживую не проверены). Запущен coder-ride v2 (трюки+Uber). Ждут: лобби/DropIn V2 (нужны рефы → Daniil), Fx FootFront/Back, поза призрака/чужих, статуи пьедестала.
+- 13.11 coder-ride v2: 8 трюков+EXTEND, 6 Uber, Manual, грайнды на пегах; трюки вживую не нажаты. QuestConfig.Grabs — сноубордные имена (coder-systems).
+- 13.11 20:47 Daniil: MCP Permissions на assets/models дал → импорт 40. VFX ещё не начинали → refs VFX + лобби.
+- 13.11 импорт: 20/40 в Assets.Bikes (BikeRig ок, Phantom 0.45). Open Cloud 401 Invalid Grant → Daniil переподключить. Place надо сохранить (Daniil). Refs VFX/лобби показаны, ждём решения (трюки-VFX из Snowboard vfx_v3? Descenders Next?).
+- 13.11 vfx-showcase: 11 эффектов в Assets.Vfx + workspace.VFX_Showcase (Demo 40 мин). Вопросы: клубы реализм vs аниме, цвета трюков. Place не сохранён — Daniil.
+- 13.11 22:09 Daniil: VFX v2 ок, финишеры падения — качественнее (передано vfx). Езда: без толчка, без педалей стоп на ровном/подъёме, накат под гору; обучение выключить. → coder-ride v3.
+- 13.11 vfx-v2: Trail-эффекты живые, UberBurst чёрный край исправлен, 10 аур, 6 трейлов, 6 финишеров v2 + BoneCrack, игровые и амбиент. Удалить перед релизом: VFX_Showcase, _vfxlib, _vfxshow, _BikeShowcase.
+- 13.11 coder-ride v3: старт с места, стоп без педалей, накат, обучение выкл, Booster/бонус приземления выкл флагами; Wall-подброс возвращён (BikeWall*). Вопросы Daniil: RampPop, GrindMinSpeed. Не проверено вживую.
+- 13.11 22:27 Daniil: RampPop и GrindMinSpeed оставить. Дальше: импорт оставшихся 20, 3d рампы стиль A (+B/C), coder-systems (каталог 40 в BikeConfig, ауры, Fx-подключение VFX, квесты, вылет через руль).
+- 13.11 22:31 Daniil: экипировка велосипедиста (шлемы/лицо/шея/спина/руки) — делать; лобби — 3 варианта на вершине V2. Второй слот кастомизации (Bindings) → колёса/покрышки [решение lead, Daniil не возразил].
+- 13.11 импорт 40/40 в Assets.Bikes (BikeRig 40/40). Studio показывает имя place «Place7» — проверить сохранение у Daniil.
+- 13.11 лобби: 3 варианта (A активен как workspace.Lobby, B/C в ServerStorage.LobbyVariants, K.switch). Старый SpawnLocation выключен. Названия линий PlayConfig от Snowboard. Ждём выбор Daniil.
+- 13.11 coder-systems v1: 40 байков в BikeConfig+Case/Weekly/Bundle/Group/Daily/VIP, ауры, FxBike (VFX v2 подключены), крах OverNose/OnBack с отдельным байком, квесты, позы чужих/призрака/статуй. Creator Hub: 3 пасса + 30 продуктов (список в coder-systems_v1.md) — Daniil. ui: 22 stories со старыми Id.
+- 13.11 рампы v2: кит A/B/C (S/M/L, Quarter, Step, Rail, NorthShore, StartTower, антураж), коллизия гладкая, B/C — подмена текстур. Ждёт одобрения Daniil → импорт + замена блокаута V2.
+- 13.11 экипировка: 36 вещей (gear_catalog.md, assets/models/gear), посадка под R15. Слабые: скулл-маска, когти, перчатки как манжеты. Ждёт одобрения → импорт + CosmeticConfig.
+- 14.11 11:52 Daniil: рампы v2 — да, экипировка — да + ещё одна вещь в раскраске «как Red Bull» (без их бренда/логотипа). Лобби видит только один вариант → выставить B и C для просмотра. ID Creator Hub — позже.
+- 14.11 place сохранён (40 байков, VFX, Lobby A, V2 на месте). Превью лобби B/C выставлены в workspace.LobbyPreviews (X≈8000, Z −4628 / −1628), без тегов, удалить после выбора. Запущены: 3d-gear-rb (шлем-ливрея VOLTHORN), import-ramps-gear.
+- 14.11 12:04 тест Open Cloud: dev product создан (3731131475, 1 R$, не в продаже, иконка Dragon). Права developer-product:write / game-pass:write выданы.
+- 14.11 import-ramps-gear: 19 рамп A в Assets.Ramps, скины B/C, 38 вещей в Assets.Gear. Не сделано: CollisionFidelity рамп (fix_ramp_fidelity.luau), скрины (ПК заблокирован). Coder: CosmeticConfig→gear_catalog, Tutorial Lip=Attachment. Запуск builder-ramps + coder-gear.
+- 14.11 builder-ramps: 38 рамп + 3 north-shore линии на V2, 73 пропа; блокаут в ServerStorage._snapshots.Blockout_V2. CollisionFidelity 13 *_Col — вручную Daniil, потом shore/place/decor.
+- 14.11 coder-gear: 38 вещей в CosmeticConfig (+LegacyIds, BundleConfig), WHEELS-подписи, Tutorial Lip рекурсивно, 22 сторис. Play без ошибок.
+- 14.11 15:09 Daniil: коллизию шаблонов выставил (кроме Step_ColKick, StartTower_ColRoll, NS_Turn*); заезд «прикольно», проблемы с коллизией рамп → builder-ramps-fix (пересоздать копии). Лобби A оставить, поправим позже; превью B/C удалены. Продукты — позже. Идея: режим гонок с другими игроками [Открыто].
+- 14.11 builder-ramps-fix: копии пересозданы (374 *_Col = шаблон), лучи ок, Terrain у въезда подрезан у 20; пограничные Quarter_M_01/02, Ramp_M_02. Step_ColKick можно оставить.
+- 14.11 23:14 Daniil: два режима FREERIDE + RACE (пады-очереди, 3 с, боты, группы через общий пад), новое окно PLAY. Studio занята — только код. Daniil спит, решения — lead. Запуск: coder-systems race, coder-ride bots, ui play+race hud.
+- 15.11 coder-ride race: клиент гонки (Race/RaceGates/RaceBody/RaceBots), Boost от Hype, позы ботов; не запускалось. Предупредил coder-systems не перезаписывать RunClient/init.luau.
+- 15.11 coder-systems race: net.zap Race*, RaceConfig/RaceTrack(12 ворот)/RacePath, RaceService+Race/*, боты, награды, квесты; selene 0. Не запускалось. Daniil: Max Players 20.
+- 15.11 ui play+race: PLAY v2 (A/B/C, UI_VARIANT=A в Play/init.luau), HUD гонки, итоги, билборды падов, 25 сторис. lead: PlayConfig зона 1 = REDROCK RIDGE, имена линий V2 (Id оставлены — DropIn в лобби), зона 2 DESERT MESAS Soon, зона 3 убрана. Всё ждёт проверки в Studio.

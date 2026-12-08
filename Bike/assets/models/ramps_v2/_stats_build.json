@@ -1,0 +1,782 @@
+{
+ "RampS": {
+  "group": "ramp",
+  "tag": "Ramp (Size=S)",
+  "tris": {
+   "RampS_Mesh": 1764,
+   "RampS_Col": 204
+  },
+  "bbox_roblox_min": [
+   -5.92,
+   -0.5,
+   8.661
+  ],
+  "bbox_roblox_max": [
+   5.92,
+   4.12,
+   -8.061
+  ],
+  "size_studs_XYZ_roblox": [
+   11.84,
+   4.62,
+   16.72
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    4.0,
+    -2.367
+   ],
+   "Entry": [
+    0,
+    0,
+    6.461
+   ]
+  },
+  "info": {
+   "lip_height": 4.0,
+   "lip_angle": 50,
+   "transition_radius": 11.2,
+   "ride_width": 6.0
+  },
+  "collision": {
+   "RampS_Col": "PreciseConvexDecomposition"
+  },
+  "per_style_mesh": false
+ },
+ "RampM": {
+  "group": "ramp",
+  "tag": "Ramp (Size=M)",
+  "tris": {
+   "RampM_Mesh": 2025,
+   "RampM_Col": 204
+  },
+  "bbox_roblox_min": [
+   -8.72,
+   -0.5,
+   13.437
+  ],
+  "bbox_roblox_max": [
+   8.72,
+   8.12,
+   -12.837
+  ],
+  "size_studs_XYZ_roblox": [
+   17.44,
+   8.62,
+   26.27
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    8.0,
+    -4.431
+   ],
+   "Entry": [
+    0,
+    0,
+    11.237
+   ]
+  },
+  "info": {
+   "lip_height": 8.0,
+   "lip_angle": 55,
+   "transition_radius": 18.76,
+   "ride_width": 8.0
+  },
+  "collision": {
+   "RampM_Col": "PreciseConvexDecomposition"
+  },
+  "per_style_mesh": false
+ },
+ "RampL": {
+  "group": "ramp",
+  "tag": "Ramp (Size=L)",
+  "tris": {
+   "RampL_Mesh": 2343,
+   "RampL_Col": 204
+  },
+  "bbox_roblox_min": [
+   -12.02,
+   -0.5,
+   20.263
+  ],
+  "bbox_roblox_max": [
+   12.02,
+   14.12,
+   -19.663
+  ],
+  "size_studs_XYZ_roblox": [
+   24.04,
+   14.62,
+   39.93
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    14.0,
+    -7.594
+   ],
+   "Entry": [
+    0,
+    0,
+    18.063
+   ]
+  },
+  "info": {
+   "lip_height": 14.0,
+   "lip_angle": 58,
+   "transition_radius": 29.78,
+   "ride_width": 10.0
+  },
+  "collision": {
+   "RampL_Col": "PreciseConvexDecomposition"
+  },
+  "per_style_mesh": false
+ },
+ "Quarter": {
+  "group": "ramp",
+  "tag": "Quarter",
+  "tris": {
+   "Quarter_Mesh": 2600,
+   "Quarter_Col": 184
+  },
+  "bbox_roblox_min": [
+   -8.1,
+   -0.72,
+   7.959
+  ],
+  "bbox_roblox_max": [
+   8.1,
+   13.11,
+   -8.358
+  ],
+  "size_studs_XYZ_roblox": [
+   16.2,
+   13.83,
+   16.32
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    10.0,
+    -3.958
+   ],
+   "Entry": [
+    0,
+    0,
+    7.959
+   ]
+  },
+  "info": {
+   "lip_height": 10.0,
+   "lip_angle": 80,
+   "transition_radius": 12.1,
+   "deck": 4.0,
+   "ride_width": 16.0
+  },
+  "collision": {
+   "Quarter_Col": "PreciseConvexDecomposition"
+  },
+  "per_style_mesh": false
+ },
+ "Step": {
+  "group": "ramp",
+  "tag": "Step",
+  "tris": {
+   "Step_Mesh": 2419,
+   "Step_ColKick": 204,
+   "Step_ColLand": 64
+  },
+  "bbox_roblox_min": [
+   -9.65,
+   -0.5,
+   29.215
+  ],
+  "bbox_roblox_max": [
+   9.65,
+   9.0,
+   -28.615
+  ],
+  "size_studs_XYZ_roblox": [
+   19.3,
+   9.5,
+   57.83
+  ],
+  "points_roblox": {
+   "Lip": [
+    0,
+    5.0,
+    13.74
+   ],
+   "Entry": [
+    0,
+    0,
+    27.015
+   ],
+   "Landing": [
+    0,
+    9.0,
+    4.99
+   ]
+  },
+  "info": {
+   "lip_height": 5.0,
+   "lip_angle": 42,
+   "landing_height": 9.0,
+   "gap": 8.0,
+   "deck": 10.0
+  },
+  "collision": {
+   "Step_ColKick": "PreciseConvexDecomposition",
+   "Step_ColLand": "Hull"
+  },
+  "per_style_mesh": false
+ },
+ "Rail": {
+  "group": "ramp",
+  "tag": "Rail",
+  "tris": {
+   "Rail_Mesh": 812,
+   "Rail_Col": 12
+  },
+  "bbox_roblox_min": [
+   -1.5,
+   -0.02,
+   12.06
+  ],
+  "bbox_roblox_max": [
+   1.5,
+   2.634,
+   -12.06
+  ],
+  "size_studs_XYZ_roblox": [
+   3.0,
+   2.65,
+   24.12
+  ],
+  "points_roblox": {
+   "RailStart": [
+    0,
+    2.6,
+    12.0
+   ],
+   "RailEnd": [
+    0,
+    2.6,
+    -12.0
+   ]
+  },
+  "info": {
+   "length": 24.0,
+   "top": 2.6,
+   "radius": 0.32
+  },
+  "collision": {
+   "Rail_Col": "Box"
+  },
+  "per_style_mesh": false
+ },
+ "NS_Straight": {
+  "group": "northshore",
+  "tag": "Step (Kind=NorthShore)",
+  "tris": {
+   "NS_Straight_Mesh": 992,
+   "NS_Straight_Col": 12
+  },
+  "bbox_roblox_min": [
+   -4.62,
+   -1.0,
+   -0.0
+  ],
+  "bbox_roblox_max": [
+   4.62,
+   0.0,
+   -16.0
+  ],
+  "size_studs_XYZ_roblox": [
+   9.24,
+   1.0,
+   16.0
+  ],
+  "points_roblox": {
+   "Start": [
+    0,
+    0,
+    0
+   ],
+   "End": [
+    0,
+    0,
+    -16.0
+   ]
+  },
+  "info": {
+   "length": 16.0,
+   "width": 9.0,
+   "thickness": 1.0
+  },
+  "collision": {
+   "NS_Straight_Col": "Box"
+  },
+  "per_style_mesh": false
+ },
+ "NS_TurnL": {
+  "group": "northshore",
+  "tag": "Step (Kind=NorthShore)",
+  "tris": {
+   "NS_TurnL_Mesh": 484,
+   "NS_TurnL_Col": 100
+  },
+  "bbox_roblox_min": [
+   -6.681,
+   -1.0,
+   -0.0
+  ],
+  "bbox_roblox_max": [
+   4.62,
+   0.0,
+   -12.31
+  ],
+  "size_studs_XYZ_roblox": [
+   11.3,
+   1.0,
+   12.31
+  ],
+  "points_roblox": {
+   "Start": [
+    0,
+    0,
+    0
+   ],
+   "End": [
+    -2.679,
+    0.0,
+    -10.0
+   ]
+  },
+  "info": {
+   "angle_deg": -30.0,
+   "radius": 20.0,
+   "end_yaw_deg": 30.0,
+   "width": 9.0
+  },
+  "collision": {
+   "NS_TurnL_Col": "PreciseConvexDecomposition"
+  },
+  "per_style_mesh": false
+ },
+ "NS_TurnR": {
+  "group": "northshore",
+  "tag": "Step (Kind=NorthShore)",
+  "tris": {
+   "NS_TurnR_Mesh": 484,
+   "NS_TurnR_Col": 100
+  },
+  "bbox_roblox_min": [
+   -4.62,
+   -1.0,
+   -0.0
+  ],
+  "bbox_roblox_max": [
+   6.681,
+   0.0,
+   -12.31
+  ],
+  "size_studs_XYZ_roblox": [
+   11.3,
+   1.0,
+   12.31
+  ],
+  "points_roblox": {
+   "Start": [
+    0,
+    0,
+    0
+   ],
+   "End": [
+    2.679,
+    0.0,
+    -10.0
+   ]
+  },
+  "info": {
+   "angle_deg": 30.0,
+   "radius": 20.0,
+   "end_yaw_deg": -30.0,
+   "width": 9.0
+  },
+  "collision": {
+   "NS_TurnR_Col": "PreciseConvexDecomposition"
+  },
+  "per_style_mesh": false
+ },
+ "NS_Drop": {
+  "group": "northshore",
+  "tag": "Step (Kind=NorthShore)",
+  "tris": {
+   "NS_Drop_Mesh": 640,
+   "NS_Drop_Col": 12
+  },
+  "bbox_roblox_min": [
+   -4.62,
+   -1.0,
+   -0.0
+  ],
+  "bbox_roblox_max": [
+   4.62,
+   0.0,
+   -8.32
+  ],
+  "size_studs_XYZ_roblox": [
+   9.24,
+   1.0,
+   8.32
+  ],
+  "points_roblox": {
+   "Start": [
+    0,
+    0,
+    0
+   ],
+   "DropEdge": [
+    0,
+    0,
+    -8.3
+   ]
+  },
+  "info": {
+   "length": 8.3,
+   "width": 9.0
+  },
+  "collision": {
+   "NS_Drop_Col": "Box"
+  },
+  "per_style_mesh": false
+ },
+ "NS_Support4": {
+  "group": "northshore",
+  "tag": "— (decor)",
+  "tris": {
+   "NS_Support4_Mesh": 374,
+   "NS_Support4_Col": 12
+  },
+  "bbox_roblox_min": [
+   -4.7,
+   -0.96,
+   0.772
+  ],
+  "bbox_roblox_max": [
+   4.7,
+   3.0,
+   -0.816
+  ],
+  "size_studs_XYZ_roblox": [
+   9.4,
+   3.96,
+   1.59
+  ],
+  "points_roblox": {
+   "DeckTop": [
+    0,
+    4.0,
+    0
+   ],
+   "Top": [
+    0,
+    3.0,
+    0
+   ]
+  },
+  "info": {
+   "deck_top": 4.0,
+   "top": 3.0
+  },
+  "collision": {
+   "NS_Support4_Col": "Box"
+  },
+  "per_style_mesh": false
+ },
+ "NS_Support7": {
+  "group": "northshore",
+  "tag": "— (decor)",
+  "tris": {
+   "NS_Support7_Mesh": 418,
+   "NS_Support7_Col": 12
+  },
+  "bbox_roblox_min": [
+   -4.7,
+   -0.96,
+   0.723
+  ],
+  "bbox_roblox_max": [
+   4.7,
+   6.0,
+   -0.775
+  ],
+  "size_studs_XYZ_roblox": [
+   9.4,
+   6.96,
+   1.5
+  ],
+  "points_roblox": {
+   "DeckTop": [
+    0,
+    7.0,
+    0
+   ],
+   "Top": [
+    0,
+    6.0,
+    0
+   ]
+  },
+  "info": {
+   "deck_top": 7.0,
+   "top": 6.0
+  },
+  "collision": {
+   "NS_Support7_Col": "Box"
+  },
+  "per_style_mesh": false
+ },
+ "NS_Support10": {
+  "group": "northshore",
+  "tag": "— (decor)",
+  "tris": {
+   "NS_Support10_Mesh": 419,
+   "NS_Support10_Col": 12
+  },
+  "bbox_roblox_min": [
+   -4.7,
+   -0.96,
+   0.825
+  ],
+  "bbox_roblox_max": [
+   4.7,
+   9.0,
+   -0.862
+  ],
+  "size_studs_XYZ_roblox": [
+   9.4,
+   9.96,
+   1.69
+  ],
+  "points_roblox": {
+   "DeckTop": [
+    0,
+    10.0,
+    0
+   ],
+   "Top": [
+    0,
+    9.0,
+    0
+   ]
+  },
+  "info": {
+   "deck_top": 10.0,
+   "top": 9.0
+  },
+  "collision": {
+   "NS_Support10_Col": "Box"
+  },
+  "per_style_mesh": false
+ },
+ "StartTower": {
+  "group": "ramp",
+  "tag": "DropIn (roll-in surface)",
+  "tris": {
+   "StartTower_Mesh": 5032,
+   "StartTower_ColDeck": 12,
+   "StartTower_ColRoll": 280,
+   "StartTower_ColRail": 36
+  },
+  "bbox_roblox_min": [
+   -7.836,
+   -0.96,
+   14.875
+  ],
+  "bbox_roblox_max": [
+   7.836,
+   30.5,
+   -29.536
+  ],
+  "size_studs_XYZ_roblox": [
+   15.67,
+   31.46,
+   44.41
+  ],
+  "points_roblox": {
+   "DropIn": [
+    0,
+    16.0,
+    0
+   ],
+   "Deck": [
+    0,
+    16.0,
+    7.0
+   ],
+   "Exit": [
+    0,
+    0,
+    -29.53
+   ]
+  },
+  "info": {
+   "deck_height": 16.0,
+   "deck": [
+    14.0,
+    14.0
+   ],
+   "rollin_width": 10.0,
+   "rollin_angle": 34.0,
+   "rollin_length": 29.53
+  },
+  "collision": {
+   "StartTower_ColDeck": "Box",
+   "StartTower_ColRoll": "PreciseConvexDecomposition",
+   "StartTower_ColRail": "PreciseConvexDecomposition (3 boxes) or CanCollide=false"
+  },
+  "per_style_mesh": false
+ },
+ "Banner": {
+  "group": "prop",
+  "tag": "— (decor)",
+  "tris": {
+   "Banner_Mesh": 748
+  },
+  "bbox_roblox_min": [
+   -4.3,
+   -0.5,
+   1.623
+  ],
+  "bbox_roblox_max": [
+   4.3,
+   4.52,
+   -1.623
+  ],
+  "size_studs_XYZ_roblox": [
+   8.6,
+   5.02,
+   3.25
+  ],
+  "points_roblox": {},
+  "info": {
+   "size": [
+    8.0,
+    4.4
+   ]
+  },
+  "collision": {},
+  "per_style_mesh": true
+ },
+ "Bunting": {
+  "group": "prop",
+  "tag": "— (decor)",
+  "tris": {
+   "Bunting_Mesh": 354
+  },
+  "bbox_roblox_min": [
+   -7.419,
+   -0.5,
+   0.08
+  ],
+  "bbox_roblox_max": [
+   7.419,
+   5.0,
+   -0.08
+  ],
+  "size_studs_XYZ_roblox": [
+   14.84,
+   5.5,
+   0.16
+  ],
+  "points_roblox": {},
+  "info": {
+   "length": 12.0,
+   "height": 5.0
+  },
+  "collision": {},
+  "per_style_mesh": false
+ },
+ "HayBales": {
+  "group": "prop",
+  "tag": "— (decor)",
+  "tris": {
+   "HayBales_Mesh": 204
+  },
+  "bbox_roblox_min": [
+   -2.466,
+   -0.015,
+   0.703
+  ],
+  "bbox_roblox_max": [
+   2.47,
+   2.215,
+   -0.774
+  ],
+  "size_studs_XYZ_roblox": [
+   4.94,
+   2.23,
+   1.48
+  ],
+  "points_roblox": {},
+  "info": {},
+  "collision": {},
+  "per_style_mesh": false
+ },
+ "TireStack": {
+  "group": "prop",
+  "tag": "— (decor)",
+  "tris": {
+   "TireStack_Mesh": 1232
+  },
+  "bbox_roblox_min": [
+   -1.101,
+   0.001,
+   1.135
+  ],
+  "bbox_roblox_max": [
+   3.007,
+   2.279,
+   -1.168
+  ],
+  "size_studs_XYZ_roblox": [
+   4.11,
+   2.28,
+   2.3
+  ],
+  "points_roblox": {},
+  "info": {},
+  "collision": {},
+  "per_style_mesh": false
+ },
+ "Rocks": {
+  "group": "prop",
+  "tag": "— (decor)",
+  "tris": {
+   "Rocks_Mesh": 716
+  },
+  "bbox_roblox_min": [
+   -1.844,
+   -0.365,
+   1.666
+  ],
+  "bbox_roblox_max": [
+   2.903,
+   2.064,
+   -1.806
+  ],
+  "size_studs_XYZ_roblox": [
+   4.75,
+   2.43,
+   3.47
+  ],
+  "points_roblox": {},
+  "info": {},
+  "collision": {},
+  "per_style_mesh": false
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "B_MTB": {
+  "tris": {
+   "Frame": 4306,
+   "Fork": 1000,
+   "Handlebar": 1344,
+   "WheelFront": 1834,
+   "WheelBack": 2266,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "total": 11806,
+  "decal_tris": 802
+ },
+ "B_BMX": {
+  "tris": {
+   "Frame": 3442,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1864,
+   "WheelBack": 1932,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "total": 9822,
+  "decal_tris": 736
+ },
+ "B_RampM": {
+  "dirt": 524,
+  "lip": 1204
+ },
+ "B_ramp_pts": [
+  -11.250474591923528,
+  4.417382423845799,
+  8.0
+ ]
+}

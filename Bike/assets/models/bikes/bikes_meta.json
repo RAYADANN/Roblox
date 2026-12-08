@@ -1,0 +1,8350 @@
+{
+ "MTB": {
+  "group": "bikes",
+  "tris": {
+   "Frame": 700,
+   "Fork": 292,
+   "Handlebar": 208,
+   "WheelFront": 1488,
+   "WheelBack": 1540,
+   "Crank": 128,
+   "PedalL": 64,
+   "PedalR": 64
+  },
+  "size_studs_XYZ_roblox": [
+   2.44,
+   3.5,
+   7.15
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "part_bbox_centre_roblox": {
+   "Frame": [
+    -0.018,
+    1.911,
+    0.355
+   ],
+   "Fork": [
+    0.0,
+    2.126,
+    -1.783
+   ],
+   "Handlebar": [
+    0.0,
+    3.26,
+    -1.359
+   ],
+   "WheelFront": [
+    -0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    -0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.765,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.765,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  }
+ },
+ "BMX": {
+  "group": "bikes",
+  "tris": {
+   "Frame": 536,
+   "Fork": 220,
+   "Handlebar": 252,
+   "WheelFront": 1352,
+   "WheelBack": 1404,
+   "Crank": 128,
+   "PedalL": 64,
+   "PedalR": 64
+  },
+  "size_studs_XYZ_roblox": [
+   2.24,
+   3.63,
+   5.55
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "part_bbox_centre_roblox": {
+   "Frame": [
+    0.0,
+    1.637,
+    0.141
+   ],
+   "Fork": [
+    0.0,
+    1.762,
+    -1.545
+   ],
+   "Handlebar": [
+    0.0,
+    3.095,
+    -1.342
+   ],
+   "WheelFront": [
+    -0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    -0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.765,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.765,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  }
+ },
+ "_notes": {
+  "units": "1 Blender unit = 1 stud",
+  "axes": "FBX axis_forward=Z, axis_up=Y; roblox = (x, z, -y)_blender; front = LookVector (-Z)",
+  "empties": "FBX empties are not imported by Roblox: recreate as Attachments from points_roblox (model space, origin = asset root)"
+ },
+ "Rookie": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Common",
+  "name": "Rookie",
+  "tris": {
+   "Frame": 4034,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10430,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "Rookie/Rookie_Color.png",
+   "Metalness": "Rookie/Rookie_Metalness.png",
+   "Roughness": "Rookie/Rookie_Roughness.png",
+   "Emissive": "Rookie/Rookie_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10430
+  }
+ },
+ "Sandstorm": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Uncommon",
+  "name": "Sandstorm",
+  "tris": {
+   "Frame": 4874,
+   "Fork": 912,
+   "Handlebar": 1226,
+   "WheelFront": 1736,
+   "WheelBack": 2130,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11934,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.57,
+   7.2
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Sandstorm/Sandstorm_Color.png",
+   "Metalness": "Sandstorm/Sandstorm_Metalness.png",
+   "Roughness": "Sandstorm/Sandstorm_Roughness.png",
+   "Emissive": "Sandstorm/Sandstorm_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12890
+  }
+ },
+ "Gravity": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Gravity",
+  "tris": {
+   "Frame": 4554,
+   "Fork": 932,
+   "Handlebar": 1254,
+   "WheelFront": 1858,
+   "WheelBack": 2262,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11916,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.56,
+   7.2
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Gravity/Gravity_Color.png",
+   "Metalness": "Gravity/Gravity_Metalness.png",
+   "Roughness": "Gravity/Gravity_Roughness.png",
+   "Emissive": "Gravity/Gravity_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12662
+  }
+ },
+ "ChromeClassic": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Chrome Classic",
+  "tris": {
+   "Frame": 4428,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10824,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "ChromeClassic/ChromeClassic_Color.png",
+   "Metalness": "ChromeClassic/ChromeClassic_Metalness.png",
+   "Roughness": "ChromeClassic/ChromeClassic_Roughness.png",
+   "Emissive": "ChromeClassic/ChromeClassic_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10824
+  }
+ },
+ "NeonRush": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Neon Rush",
+  "tris": {
+   "Frame": 4366,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1864,
+   "WheelBack": 1932,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10746,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.72,
+   5.61
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "NeonRush/NeonRush_Color.png",
+   "Metalness": "NeonRush/NeonRush_Metalness.png",
+   "Roughness": "NeonRush/NeonRush_Roughness.png",
+   "Emissive": "NeonRush/NeonRush_Emissive.png",
+   "EmissiveMask": "NeonRush/NeonRush_EmissiveMask.png"
+  },
+  "emissive_strength": 2.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10746
+  }
+ },
+ "Mudzilla": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Mudzilla",
+  "tris": {
+   "Frame": 4852,
+   "Fork": 962,
+   "Handlebar": 1294,
+   "WheelFront": 1652,
+   "WheelBack": 2068,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11884,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.61,
+   7.25
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Mudzilla/Mudzilla_Color.png",
+   "Metalness": "Mudzilla/Mudzilla_Metalness.png",
+   "Roughness": "Mudzilla/Mudzilla_Roughness.png",
+   "Emissive": "Mudzilla/Mudzilla_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12268
+  }
+ },
+ "SharkBite": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Shark Bite",
+  "tris": {
+   "Frame": 5272,
+   "Fork": 876,
+   "Handlebar": 1178,
+   "WheelFront": 1608,
+   "WheelBack": 1986,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11976,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.59,
+   7.22
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "SharkBite/SharkBite_Color.png",
+   "Metalness": "SharkBite/SharkBite_Metalness.png",
+   "Roughness": "SharkBite/SharkBite_Roughness.png",
+   "Emissive": "SharkBite/SharkBite_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 13388
+  }
+ },
+ "Hoverbike": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Hoverbike",
+  "tris": {
+   "Frame": 4864,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1540,
+   "WheelBack": 1608,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10596,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.65,
+   5.66
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "Hoverbike/Hoverbike_Color.png",
+   "Metalness": "Hoverbike/Hoverbike_Metalness.png",
+   "Roughness": "Hoverbike/Hoverbike_Roughness.png",
+   "Emissive": "Hoverbike/Hoverbike_Emissive.png",
+   "EmissiveMask": "Hoverbike/Hoverbike_EmissiveMask.png"
+  },
+  "emissive_strength": 4.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10596
+  }
+ },
+ "FrostCrystal": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Mythic",
+  "name": "Frost Crystal",
+  "tris": {
+   "Frame": 5014,
+   "Fork": 892,
+   "Handlebar": 1034,
+   "WheelFront": 1792,
+   "WheelBack": 2110,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.92,
+   7.24
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "FrostCrystal/FrostCrystal_Color.png",
+   "Metalness": "FrostCrystal/FrostCrystal_Metalness.png",
+   "Roughness": "FrostCrystal/FrostCrystal_Roughness.png",
+   "Emissive": "FrostCrystal/FrostCrystal_Emissive.png",
+   "EmissiveMask": "FrostCrystal/FrostCrystal_EmissiveMask.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 15134
+  }
+ },
+ "Dragon": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Mythic",
+  "name": "Dragon",
+  "tris": {
+   "Frame": 4952,
+   "Fork": 1292,
+   "Handlebar": 974,
+   "WheelFront": 1664,
+   "WheelBack": 1960,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   4.81,
+   4.02,
+   7.97
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Dragon/Dragon_Color.png",
+   "Metalness": "Dragon/Dragon_Metalness.png",
+   "Roughness": "Dragon/Dragon_Roughness.png",
+   "Emissive": "Dragon/Dragon_Emissive.png",
+   "EmissiveMask": "Dragon/Dragon_EmissiveMask.png"
+  },
+  "emissive_strength": 3.5,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 15972
+  }
+ },
+ "Dusty": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Common",
+  "name": "Dusty",
+  "tris": {
+   "Frame": 4130,
+   "Fork": 972,
+   "Handlebar": 1306,
+   "WheelFront": 1994,
+   "WheelBack": 2414,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11872,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Dusty/Dusty_Color.png",
+   "Metalness": "Dusty/Dusty_Metalness.png",
+   "Roughness": "Dusty/Dusty_Roughness.png",
+   "Emissive": "Dusty/Dusty_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12170
+  }
+ },
+ "Parkline": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Common",
+  "name": "Parkline",
+  "tris": {
+   "Frame": 3876,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10272,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "Parkline/Parkline_Color.png",
+   "Metalness": "Parkline/Parkline_Metalness.png",
+   "Roughness": "Parkline/Parkline_Roughness.png",
+   "Emissive": "Parkline/Parkline_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10272
+  }
+ },
+ "Mossback": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Common",
+  "name": "Mossback",
+  "tris": {
+   "Frame": 4794,
+   "Fork": 888,
+   "Handlebar": 1194,
+   "WheelFront": 1824,
+   "WheelBack": 2208,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11964,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Mossback/Mossback_Color.png",
+   "Metalness": "Mossback/Mossback_Metalness.png",
+   "Roughness": "Mossback/Mossback_Roughness.png",
+   "Emissive": "Mossback/Mossback_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 13216
+  }
+ },
+ "Frostbite": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Uncommon",
+  "name": "Frostbite",
+  "tris": {
+   "Frame": 4182,
+   "Fork": 810,
+   "Handlebar": 1088,
+   "WheelFront": 2210,
+   "WheelBack": 2552,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.58,
+   7.23
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Frostbite/Frostbite_Color.png",
+   "Metalness": "Frostbite/Frostbite_Metalness.png",
+   "Roughness": "Frostbite/Frostbite_Roughness.png",
+   "Emissive": "Frostbite/Frostbite_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 14466
+  }
+ },
+ "Gummy": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Gummy",
+  "tris": {
+   "Frame": 4162,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1864,
+   "WheelBack": 1932,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10542,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.72,
+   5.61
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "Gummy/Gummy_Color.png",
+   "Metalness": "Gummy/Gummy_Metalness.png",
+   "Roughness": "Gummy/Gummy_Roughness.png",
+   "Emissive": "Gummy/Gummy_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10542
+  }
+ },
+ "GraffitiKing": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Graffiti King",
+  "tris": {
+   "Frame": 4988,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1864,
+   "WheelBack": 1932,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11368,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.72,
+   5.61
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "GraffitiKing/GraffitiKing_Color.png",
+   "Metalness": "GraffitiKing/GraffitiKing_Metalness.png",
+   "Roughness": "GraffitiKing/GraffitiKing_Roughness.png",
+   "Emissive": "GraffitiKing/GraffitiKing_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 11368
+  }
+ },
+ "NeonViper": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Neon Viper",
+  "tris": {
+   "Frame": 4382,
+   "Fork": 1568,
+   "Handlebar": 992,
+   "WheelFront": 1864,
+   "WheelBack": 1932,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11726,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.72,
+   5.61
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "NeonViper/NeonViper_Color.png",
+   "Metalness": "NeonViper/NeonViper_Metalness.png",
+   "Roughness": "NeonViper/NeonViper_Roughness.png",
+   "Emissive": "NeonViper/NeonViper_Emissive.png",
+   "EmissiveMask": "NeonViper_EmissiveMask.png"
+  },
+  "emissive_strength": 2.5,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 11726
+  }
+ },
+ "SkyGlider": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Sky Glider",
+  "tris": {
+   "Frame": 4892,
+   "Fork": 682,
+   "Handlebar": 888,
+   "WheelFront": 2058,
+   "WheelBack": 2322,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   5.31,
+   4.5,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "SkyGlider/SkyGlider_Color.png",
+   "Metalness": "SkyGlider/SkyGlider_Metalness.png",
+   "Roughness": "SkyGlider/SkyGlider_Roughness.png",
+   "Emissive": "SkyGlider/SkyGlider_Emissive.png",
+   "EmissiveMask": "SkyGlider_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 17386
+  }
+ },
+ "LavaCore": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Lava Core",
+  "tris": {
+   "Frame": 4546,
+   "Fork": 716,
+   "Handlebar": 932,
+   "WheelFront": 2182,
+   "WheelBack": 2466,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "LavaCore/LavaCore_Color.png",
+   "Metalness": "LavaCore/LavaCore_Metalness.png",
+   "Roughness": "LavaCore/LavaCore_Roughness.png",
+   "Emissive": "LavaCore/LavaCore_Emissive.png",
+   "EmissiveMask": "LavaCore_EmissiveMask.png"
+  },
+  "emissive_strength": 2.4,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 16648
+  }
+ },
+ "GoldenAurora": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Golden Aurora",
+  "tris": {
+   "Frame": 4380,
+   "Fork": 732,
+   "Handlebar": 954,
+   "WheelFront": 2242,
+   "WheelBack": 2534,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "GoldenAurora/GoldenAurora_Color.png",
+   "Metalness": "GoldenAurora/GoldenAurora_Metalness.png",
+   "Roughness": "GoldenAurora/GoldenAurora_Roughness.png",
+   "Emissive": "GoldenAurora/GoldenAurora_Emissive.png",
+   "EmissiveMask": "GoldenAurora_EmissiveMask.png"
+  },
+  "emissive_strength": 2.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 16310
+  }
+ },
+ "RocketRider": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Rocket Rider",
+  "tris": {
+   "Frame": 4938,
+   "Fork": 466,
+   "Handlebar": 766,
+   "WheelFront": 2344,
+   "WheelBack": 2396,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.7,
+   6.38
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "RocketRider/RocketRider_Color.png",
+   "Metalness": "RocketRider/RocketRider_Metalness.png",
+   "Roughness": "RocketRider/RocketRider_Roughness.png",
+   "Emissive": "RocketRider/RocketRider_Emissive.png",
+   "EmissiveMask": "RocketRider/RocketRider_EmissiveMask.png"
+  },
+  "emissive_strength": 2.6,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 15070
+  }
+ },
+ "Phantom": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Mythic",
+  "name": "Phantom",
+  "tris": {
+   "Frame": 3860,
+   "Fork": 580,
+   "Handlebar": 756,
+   "WheelFront": 2710,
+   "WheelBack": 2936,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Phantom/Phantom_Color.png",
+   "Metalness": "Phantom/Phantom_Metalness.png",
+   "Roughness": "Phantom/Phantom_Roughness.png",
+   "Emissive": "Phantom/Phantom_Emissive.png",
+   "EmissiveMask": "Phantom/Phantom_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 20386
+  }
+ },
+ "Celestial": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Mythic",
+  "name": "Celestial",
+  "tris": {
+   "Frame": 3912,
+   "Fork": 614,
+   "Handlebar": 800,
+   "WheelFront": 2638,
+   "WheelBack": 2878,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Celestial/Celestial_Color.png",
+   "Metalness": "Celestial/Celestial_Metalness.png",
+   "Roughness": "Celestial/Celestial_Roughness.png",
+   "Emissive": "Celestial/Celestial_Emissive.png",
+   "EmissiveMask": "Celestial/Celestial_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 19264
+  }
+ },
+ "Asphalt": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Uncommon",
+  "name": "Asphalt",
+  "tris": {
+   "Frame": 4274,
+   "Fork": 780,
+   "Handlebar": 992,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10846,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "Asphalt/Asphalt_Color.png",
+   "Metalness": "Asphalt/Asphalt_Metalness.png",
+   "Roughness": "Asphalt/Asphalt_Roughness.png",
+   "Emissive": "Asphalt/Asphalt_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10846
+  }
+ },
+ "GateRush": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Gate Rush",
+  "tris": {
+   "Frame": 4034,
+   "Fork": 604,
+   "Handlebar": 1316,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10754,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "GateRush/GateRush_Color.png",
+   "Metalness": "GateRush/GateRush_Metalness.png",
+   "Roughness": "GateRush/GateRush_Roughness.png",
+   "Emissive": "GateRush/GateRush_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10754
+  }
+ },
+ "Switchback": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Uncommon",
+  "name": "Switchback",
+  "tris": {
+   "Frame": 4640,
+   "Fork": 908,
+   "Handlebar": 1220,
+   "WheelFront": 1864,
+   "WheelBack": 2256,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11944,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Switchback/Switchback_Color.png",
+   "Metalness": "Switchback/Switchback_Metalness.png",
+   "Roughness": "Switchback/Switchback_Roughness.png",
+   "Emissive": "Switchback/Switchback_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12976
+  }
+ },
+ "Oilslick": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Uncommon",
+  "name": "Oilslick",
+  "tris": {
+   "Frame": 4136,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10532,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "Oilslick/Oilslick_Color.png",
+   "Metalness": "Oilslick/Oilslick_Metalness.png",
+   "Roughness": "Oilslick/Oilslick_Roughness.png",
+   "Emissive": "Oilslick/Oilslick_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10532
+  }
+ },
+ "StealthCarbon": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Stealth Carbon",
+  "tris": {
+   "Frame": 4494,
+   "Fork": 926,
+   "Handlebar": 1244,
+   "WheelFront": 1900,
+   "WheelBack": 2302,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11922,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "StealthCarbon/StealthCarbon_Color.png",
+   "Metalness": "StealthCarbon/StealthCarbon_Metalness.png",
+   "Roughness": "StealthCarbon/StealthCarbon_Roughness.png",
+   "Emissive": "StealthCarbon/StealthCarbon_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12750
+  }
+ },
+ "PolarLight": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Polar Light",
+  "tris": {
+   "Frame": 4902,
+   "Fork": 926,
+   "Handlebar": 1244,
+   "WheelFront": 1698,
+   "WheelBack": 2098,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11924,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.59,
+   7.22
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "PolarLight/PolarLight_Color.png",
+   "Metalness": "PolarLight/PolarLight_Metalness.png",
+   "Roughness": "PolarLight/PolarLight_Roughness.png",
+   "Emissive": "PolarLight/PolarLight_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 12720
+  }
+ },
+ "RetroWave": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "B",
+  "rarity": "Epic",
+  "name": "Retro Wave",
+  "tris": {
+   "Frame": 4318,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1864,
+   "WheelBack": 1932,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 10698,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.72,
+   5.61
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "RetroWave/RetroWave_Color.png",
+   "Metalness": "RetroWave/RetroWave_Metalness.png",
+   "Roughness": "RetroWave/RetroWave_Roughness.png",
+   "Emissive": "RetroWave/RetroWave_Emissive.png",
+   "EmissiveMask": "RetroWave/RetroWave_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 10698
+  }
+ },
+ "Thunderbolt": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Thunderbolt",
+  "tris": {
+   "Frame": 4620,
+   "Fork": 942,
+   "Handlebar": 1218,
+   "WheelFront": 1858,
+   "WheelBack": 2250,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11944,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "Thunderbolt/Thunderbolt_Color.png",
+   "Metalness": "Thunderbolt/Thunderbolt_Metalness.png",
+   "Roughness": "Thunderbolt/Thunderbolt_Roughness.png",
+   "Emissive": "Thunderbolt/Thunderbolt_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 13014
+  }
+ },
+ "RallyRed": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Rally Red",
+  "tris": {
+   "Frame": 4454,
+   "Fork": 870,
+   "Handlebar": 1646,
+   "WheelFront": 1788,
+   "WheelBack": 2166,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11980,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.92,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "RallyRed/RallyRed_Color.png",
+   "Metalness": "RallyRed/RallyRed_Metalness.png",
+   "Roughness": "RallyRed/RallyRed_Roughness.png",
+   "Emissive": "RallyRed/RallyRed_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 13518
+  }
+ },
+ "MechaCore": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Mecha Core",
+  "tris": {
+   "Frame": 4912,
+   "Fork": 792,
+   "Handlebar": 870,
+   "WheelFront": 2004,
+   "WheelBack": 2264,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "MechaCore/MechaCore_Color.png",
+   "Metalness": "MechaCore/MechaCore_Metalness.png",
+   "Roughness": "MechaCore/MechaCore_Roughness.png",
+   "Emissive": "MechaCore/MechaCore_Emissive.png",
+   "EmissiveMask": "MechaCore/MechaCore_EmissiveMask.png"
+  },
+  "emissive_strength": 2.4,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 17702
+  }
+ },
+ "VikingLongride": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Viking Longride",
+  "tris": {
+   "Frame": 4024,
+   "Fork": 990,
+   "Handlebar": 668,
+   "WheelFront": 2592,
+   "WheelBack": 2636,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.7,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "VikingLongride/VikingLongride_Color.png",
+   "Metalness": "VikingLongride/VikingLongride_Metalness.png",
+   "Roughness": "VikingLongride/VikingLongride_Roughness.png",
+   "Emissive": "VikingLongride/VikingLongride_Emissive.png",
+   "EmissiveMask": "VikingLongride/VikingLongride_EmissiveMask.png"
+  },
+  "emissive_strength": 2.5,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 17102
+  }
+ },
+ "BoneRider": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Mythic",
+  "name": "Bone Rider",
+  "tris": {
+   "Frame": 4472,
+   "Fork": 974,
+   "Handlebar": 654,
+   "WheelFront": 2276,
+   "WheelBack": 2466,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.54,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "BoneRider/BoneRider_Color.png",
+   "Metalness": "BoneRider/BoneRider_Metalness.png",
+   "Roughness": "BoneRider/BoneRider_Roughness.png",
+   "Emissive": "BoneRider/BoneRider_Emissive.png",
+   "EmissiveMask": "BoneRider/BoneRider_EmissiveMask.png"
+  },
+  "emissive_strength": 2.4,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 23192
+  }
+ },
+ "StormBringer": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Mythic",
+  "name": "Storm Bringer",
+  "tris": {
+   "Frame": 5164,
+   "Fork": 656,
+   "Handlebar": 854,
+   "WheelFront": 1956,
+   "WheelBack": 2212,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.85,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "StormBringer/StormBringer_Color.png",
+   "Metalness": "StormBringer/StormBringer_Metalness.png",
+   "Roughness": "StormBringer/StormBringer_Roughness.png",
+   "Emissive": "StormBringer/StormBringer_Emissive.png",
+   "EmissiveMask": "StormBringer/StormBringer_EmissiveMask.png"
+  },
+  "emissive_strength": 2.4,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 18128
+  }
+ },
+ "PrismSeraph": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "C",
+  "rarity": "Secret",
+  "name": "Prism Seraph",
+  "tris": {
+   "Frame": 4680,
+   "Fork": 484,
+   "Handlebar": 794,
+   "WheelFront": 2450,
+   "WheelBack": 2502,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   5.2,
+   4.27,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "PrismSeraph/PrismSeraph_Color.png",
+   "Metalness": "PrismSeraph/PrismSeraph_Metalness.png",
+   "Roughness": "PrismSeraph/PrismSeraph_Roughness.png",
+   "Emissive": "PrismSeraph/PrismSeraph_Emissive.png",
+   "EmissiveMask": "PrismSeraph/PrismSeraph_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 14548
+  }
+ },
+ "TigerClaw": {
+  "group": "bikes",
+  "base": "MTB",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Tiger Claw",
+  "tris": {
+   "Frame": 4102,
+   "Fork": 1414,
+   "Handlebar": 1056,
+   "WheelFront": 2004,
+   "WheelBack": 2266,
+   "Crank": 736,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.52,
+   3.55,
+   7.19
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "Fork": [
+    0.0,
+    2.42,
+    -1.536
+   ],
+   "Handlebar": [
+    0.0,
+    3.1,
+    -1.189
+   ],
+   "WheelFront": [
+    0.0,
+    1.25,
+    -2.3
+   ],
+   "WheelBack": [
+    0.0,
+    1.25,
+    2.3
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.62
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    1.17
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    0.07
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.98,
+     3.38,
+     -1.289
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     1.17
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     0.07
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.8,
+     1.22
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     2.3
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.25,
+     -2.3
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.25,
+     2.3
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.62
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     3.1,
+     -1.189
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.42,
+     -1.536
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     1.17
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     0.07
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.5,
+   "wheelbase": 4.6,
+   "head_angle": 63,
+   "bar_width": 2.4,
+   "bar_height": 3.38,
+   "seat_height": 2.8,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.891,
+    0.454
+   ]
+  },
+  "textures": {
+   "Color": "TigerClaw/TigerClaw_Color.png",
+   "Metalness": "TigerClaw/TigerClaw_Metalness.png",
+   "Roughness": "TigerClaw/TigerClaw_Roughness.png",
+   "Emissive": "TigerClaw/TigerClaw_Emissive.png",
+   "EmissiveMask": "TigerClaw/TigerClaw_EmissiveMask.png"
+  },
+  "emissive_strength": 2.2,
+  "check": {
+   "points_delta": 0.028,
+   "pivots_delta": 0.0005,
+   "tris_raw": 17778
+  }
+ },
+ "CrewRider": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "A",
+  "rarity": "Rare",
+  "name": "Crew Rider",
+  "tris": {
+   "Frame": 4642,
+   "Fork": 604,
+   "Handlebar": 992,
+   "WheelFront": 1872,
+   "WheelBack": 1940,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11038,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.68,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "CrewRider/CrewRider_Color.png",
+   "Metalness": "CrewRider/CrewRider_Metalness.png",
+   "Roughness": "CrewRider/CrewRider_Roughness.png",
+   "Emissive": "CrewRider/CrewRider_Emissive.png"
+  },
+  "emissive_strength": 3.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 11038
+  }
+ },
+ "GoldenWeek": {
+  "group": "bikes",
+  "base": "BMX",
+  "style": "C",
+  "rarity": "Legendary",
+  "name": "Golden Week",
+  "tris": {
+   "Frame": 4360,
+   "Fork": 740,
+   "Handlebar": 802,
+   "WheelFront": 2478,
+   "WheelBack": 2530,
+   "Crank": 668,
+   "PedalL": 160,
+   "PedalR": 160
+  },
+  "tris_total": 11898,
+  "size_studs_XYZ_roblox": [
+   2.32,
+   3.69,
+   5.59
+  ],
+  "pivots_roblox": {
+   "Frame": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "Fork": [
+    0.0,
+    2.05,
+    -1.415
+   ],
+   "Handlebar": [
+    0.0,
+    2.62,
+    -1.262
+   ],
+   "WheelFront": [
+    0.0,
+    1.0,
+    -1.8
+   ],
+   "WheelBack": [
+    0.0,
+    1.0,
+    1.75
+   ],
+   "Crank": [
+    0.0,
+    1.12,
+    0.42
+   ],
+   "PedalL": [
+    -0.48,
+    1.12,
+    0.94
+   ],
+   "PedalR": [
+    0.48,
+    1.12,
+    -0.1
+   ]
+  },
+  "points_roblox": {
+   "HandL": {
+    "part": "Handlebar",
+    "pos": [
+     -0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "HandR": {
+    "part": "Handlebar",
+    "pos": [
+     0.88,
+     3.53,
+     -1.322
+    ]
+   },
+   "FootL": {
+    "part": "PedalL",
+    "pos": [
+     -0.81,
+     1.17,
+     0.94
+    ]
+   },
+   "FootR": {
+    "part": "PedalR",
+    "pos": [
+     0.81,
+     1.17,
+     -0.1
+    ]
+   },
+   "Seat": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.5,
+     1.08
+    ]
+   },
+   "TrailPoint": {
+    "part": "Frame",
+    "pos": [
+     0,
+     0.0,
+     1.75
+    ]
+   },
+   "AxleFront": {
+    "part": "Fork",
+    "pos": [
+     0.0,
+     1.0,
+     -1.8
+    ]
+   },
+   "AxleBack": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.0,
+     1.75
+    ]
+   },
+   "BottomBracket": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     1.12,
+     0.42
+    ]
+   },
+   "SteerTop": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.62,
+     -1.262
+    ]
+   },
+   "SteerBottom": {
+    "part": "Frame",
+    "pos": [
+     0.0,
+     2.05,
+     -1.415
+    ]
+   },
+   "PedalAxisL": {
+    "part": "Crank",
+    "pos": [
+     -0.48,
+     1.12,
+     0.94
+    ]
+   },
+   "PedalAxisR": {
+    "part": "Crank",
+    "pos": [
+     0.48,
+     1.12,
+     -0.1
+    ]
+   }
+  },
+  "info": {
+   "wheel_diameter": 2.0,
+   "wheelbase": 3.55,
+   "head_angle": 75,
+   "bar_width": 2.2,
+   "bar_height": 3.53,
+   "seat_height": 2.5,
+   "bb_height": 1.1200000047683716,
+   "steer_axis_up_dir_roblox": [
+    -0.0,
+    0.966,
+    0.259
+   ]
+  },
+  "textures": {
+   "Color": "GoldenWeek/GoldenWeek_Color.png",
+   "Metalness": "GoldenWeek/GoldenWeek_Metalness.png",
+   "Roughness": "GoldenWeek/GoldenWeek_Roughness.png",
+   "Emissive": "GoldenWeek/GoldenWeek_Emissive.png",
+   "EmissiveMask": "GoldenWeek/GoldenWeek_EmissiveMask.png"
+  },
+  "emissive_strength": 2.0,
+  "check": {
+   "points_delta": 0.02,
+   "pivots_delta": 0.0004,
+   "tris_raw": 14404
+  }
+ }
+}
