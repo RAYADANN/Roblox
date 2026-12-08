@@ -1,0 +1,22 @@
+19:12:03 build ['Fang_Jade', 'Fang_Stinger', 'Fang_Legion', 'Fang_Rift', 'Fang_Sovereign']
+19:13:08 Fang_Jade: baked + fbx
+19:14:16 Fang_Jade: hero/side
+19:15:03 Fang_Jade: motion
+19:16:02 Fang_Stinger: baked + fbx
+19:17:05 Fang_Stinger: hero/side
+19:17:52 Fang_Stinger: motion
+19:18:50 Fang_Legion: baked + fbx
+19:19:56 Fang_Legion: hero/side
+19:20:44 Fang_Legion: motion
+19:21:53 Fang_Rift: baked + fbx
+19:22:57 Fang_Rift: hero/side
+19:23:45 Fang_Rift: motion
+19:24:37 Fang_Sovereign: baked + fbx
+19:25:40 Fang_Sovereign: hero/side
+19:26:28 Fang_Sovereign: motion
+19:26:28 DONE
+19:27:38 build ['Fang_Legion']
+19:28:40 Fang_Legion: baked + fbx
+19:29:45 Fang_Legion: hero/side
+19:30:32 Fang_Legion: motion
+19:30:32 DONE

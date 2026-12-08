@@ -1,0 +1,43 @@
+{
+ "Dra_MP_Breath": {
+  "Body": 2068,
+  "Anim_Jaw_Gem": 112,
+  "Anim_Jaw_Glow": 88,
+  "Anim_Jaw_Outline": 432,
+  "Gem": 2552,
+  "Glow": 3128,
+  "Outline": 1060,
+  "TOTAL": 9440,
+  "len": 0.3612,
+  "wid": 0.089
+ },
+ "Dra_MP_Ouro": {
+  "Body": 3872,
+  "Anim_Ouroboros_Gem": 112,
+  "Anim_Ouroboros_Glow": 728,
+  "Anim_Ouroboros_Outline": 1348,
+  "Anim_Pearl_Glow": 160,
+  "Anim_Pearl_Outline": 216,
+  "Glow": 112,
+  "Outline": 1192,
+  "TOTAL": 7740,
+  "len": 0.3693,
+  "wid": 0.1134
+ },
+ "Dra_MP_Hydra": {
+  "Body": 4360,
+  "Anim_HeadDown_Gem": 112,
+  "Anim_HeadDown_Glow": 88,
+  "Anim_HeadDown_Outline": 432,
+  "Anim_HeadUp_Gem": 112,
+  "Anim_HeadUp_Glow": 88,
+  "Anim_HeadUp_Outline": 432,
+  "Gem": 224,
+  "Glow": 328,
+  "Outline": 2152,
+  "TOTAL": 8328,
+  "len": 0.3642,
+  "wid": 0.1052
+ },
+ "_sec": 178.7
+}

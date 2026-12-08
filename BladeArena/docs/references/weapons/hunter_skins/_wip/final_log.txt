@@ -1,0 +1,17 @@
+16:47:13 build ['Hunter_Outlaw', 'Hunter_Corsair', 'Hunter_Mammoth', 'Hunter_Antler', 'Hunter_Honeyhunter']
+16:48:21 Hunter_Outlaw: baked + fbx
+16:49:30 Hunter_Outlaw: hero/side
+16:50:21 Hunter_Outlaw: motion
+16:51:19 Hunter_Corsair: baked + fbx
+16:52:21 Hunter_Corsair: hero/side
+16:53:08 Hunter_Corsair: motion
+16:54:09 Hunter_Mammoth: baked + fbx
+16:55:17 Hunter_Mammoth: hero/side
+16:56:05 Hunter_Mammoth: motion
+16:56:55 Hunter_Antler: baked + fbx
+16:58:06 Hunter_Antler: hero/side
+16:59:00 Hunter_Antler: motion
+16:59:51 Hunter_Honeyhunter: baked + fbx
+17:01:00 Hunter_Honeyhunter: hero/side
+17:01:50 Hunter_Honeyhunter: motion
+17:01:50 DONE

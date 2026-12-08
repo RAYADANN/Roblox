@@ -1,0 +1,68 @@
+{
+ "cmds": [
+  "build(list(BUILDERS))",
+  "wip('Dragon_Candy')",
+  "wip('Dragon_Gift')",
+  "wip('Dragon_Toxic')",
+  "wip('Dragon_Frost')",
+  "wip('Dragon_Ghost')"
+ ],
+ "build(list(BUILDERS))": {
+  "Dragon_Candy": {
+   "Body": 7828,
+   "Anim_Lolly_Gem": 112,
+   "Anim_Lolly_Glow": 408,
+   "Anim_Lolly_Outline": 1116,
+   "Glow": 68,
+   "Outline": 2440,
+   "TOTAL": 11972,
+   "len": 0.3232,
+   "wid": 0.0774
+  },
+  "Dragon_Gift": {
+   "Body": 4252,
+   "Anim_Lid_Outline": 500,
+   "Gem": 176,
+   "Glow": 148,
+   "Outline": 1976,
+   "TOTAL": 7052,
+   "len": 0.3382,
+   "wid": 0.0757
+  },
+  "Dragon_Toxic": {
+   "Body": 7140,
+   "Anim_Badge_Glow": 88,
+   "Anim_Badge_Outline": 572,
+   "Anim_Iris_Glow": 184,
+   "Glow": 428,
+   "Outline": 2416,
+   "TOTAL": 10828,
+   "len": 0.3253,
+   "wid": 0.0822
+  },
+  "Dragon_Frost": {
+   "Body": 2364,
+   "Anim_Eye_Gem": 256,
+   "Anim_Shards_Glow": 104,
+   "Anim_Shards_Outline": 72,
+   "Glow": 496,
+   "Outline": 1236,
+   "TOTAL": 4528,
+   "len": 0.3351,
+   "wid": 0.1172
+  },
+  "Dragon_Ghost": {
+   "Body": 5256,
+   "Anim_ArmDown_Outline": 188,
+   "Anim_ArmUp_Outline": 188,
+   "Gem": 368,
+   "Glow": 260,
+   "Outline": 3128,
+   "TOTAL": 9388,
+   "len": 0.338,
+   "wid": 0.0832
+  }
+ },
+ "_sec": 49.4,
+ "wip('Dragon_Candy')": null
+}

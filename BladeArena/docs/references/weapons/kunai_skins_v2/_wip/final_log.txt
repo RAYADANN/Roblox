@@ -1,0 +1,17 @@
+18:42:13 build ['Kunai_Pixel', 'Kunai_Geode', 'Kunai_Raptor', 'Kunai_Stag', 'Kunai_Galaxy']
+18:43:25 Kunai_Pixel: baked + fbx
+18:44:28 Kunai_Pixel: hero/side
+18:45:15 Kunai_Pixel: motion
+18:46:22 Kunai_Geode: baked + fbx
+18:47:26 Kunai_Geode: hero/side
+18:48:14 Kunai_Geode: motion
+18:49:27 Kunai_Raptor: baked + fbx
+18:50:32 Kunai_Raptor: hero/side
+18:51:19 Kunai_Raptor: motion
+18:52:28 Kunai_Stag: baked + fbx
+18:53:36 Kunai_Stag: hero/side
+18:54:24 Kunai_Stag: motion
+18:55:29 Kunai_Galaxy: baked + fbx
+18:56:34 Kunai_Galaxy: hero/side
+18:57:23 Kunai_Galaxy: motion
+18:57:23 DONE

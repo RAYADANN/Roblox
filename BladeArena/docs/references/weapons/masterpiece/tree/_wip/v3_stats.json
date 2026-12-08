@@ -1,0 +1,21 @@
+{
+ "Body": 5560,
+ "Anim_Core_Glow": 36,
+ "Anim_Core_Outline": 76,
+ "Anim_GarlandA_Glow": 448,
+ "Anim_GarlandB_Gem": 448,
+ "Anim_Star_Gem": 36,
+ "Anim_Star_Glow": 36,
+ "Anim_Star_Outline": 76,
+ "Gem": 144,
+ "Outline": 2944,
+ "TOTAL": 9804,
+ "len": 0.3572,
+ "wid": 0.0879,
+ "probe": {
+  "tip_pre": [
+   0.0,
+   0.213
+  ]
+ }
+}

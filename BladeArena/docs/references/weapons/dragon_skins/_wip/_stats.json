@@ -1,0 +1,175 @@
+{
+ "Dragon_Heart": {
+  "Body": 4390,
+  "Anim_Heart_Gem": 328,
+  "Gem": 60,
+  "Glow": 496,
+  "Outline": 1602,
+  "TOTAL": 6876,
+  "len": 0.3375,
+  "wid": 0.0825,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.23,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Egg": {
+  "Body": 6820,
+  "Anim_ShardsTop_Glow": 80,
+  "Anim_ShardsTop_Outline": 112,
+  "Anim_ShellBot_Outline": 668,
+  "Anim_ShellTop_Outline": 656,
+  "Gem": 352,
+  "Glow": 172,
+  "Outline": 1520,
+  "TOTAL": 10380,
+  "len": 0.3224,
+  "wid": 0.0735,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.23,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Fire": {
+  "Body": 3424,
+  "Anim_RingA_Gem": 256,
+  "Anim_RingA_Outline": 576,
+  "Anim_RingB_Gem": 96,
+  "Anim_RingB_Outline": 576,
+  "Gem": 1400,
+  "Glow": 1852,
+  "Outline": 1152,
+  "TOTAL": 9332,
+  "len": 0.3113,
+  "wid": 0.0664,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.23,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Pearl": {
+  "Body": 3916,
+  "Anim_Flames_Glow": 1088,
+  "Anim_Flames_Outline": 1376,
+  "Gem": 344,
+  "Glow": 156,
+  "Outline": 1868,
+  "TOTAL": 8748,
+  "len": 0.3243,
+  "wid": 0.0864,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.23,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Rune": {
+  "Body": 2900,
+  "Anim_Seg1_Glow": 56,
+  "Anim_Seg1_Outline": 76,
+  "Anim_Seg2_Glow": 56,
+  "Anim_Seg2_Outline": 76,
+  "Anim_Stone_Gem": 128,
+  "Anim_Stone_Glow": 96,
+  "Anim_Stone_Outline": 44,
+  "Gem": 88,
+  "Glow": 156,
+  "Outline": 1140,
+  "TOTAL": 4816,
+  "len": 0.3175,
+  "wid": 0.0565,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.23,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ }
+}

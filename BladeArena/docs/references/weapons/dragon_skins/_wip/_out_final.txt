@@ -1,0 +1,74 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:04.641  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\dragon_skins\BladeArena_dragon_skins.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:14.579  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+02:00.516  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\1_heart_hero.png'
+02:34.172  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\1_heart_side.png'
+03:01.032  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\1_heart_motion0.png'
+03:31.594  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\1_heart_motion1.png'
+05:02.860  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\2_egg_hero.png'
+05:35.438  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\2_egg_side.png'
+05:59.860  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\2_egg_motion0.png'
+06:28.125  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\2_egg_motion1.png'
+08:08.235  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\3_fire_hero.png'
+08:44.266  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\3_fire_side.png'
+09:10.844  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\3_fire_motion0.png'
+09:40.766  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\3_fire_motion1.png'
+11:18.219  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\4_pearl_hero.png'
+11:51.110  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\4_pearl_side.png'
+12:16.125  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\4_pearl_motion0.png'
+12:40.188  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\4_pearl_motion1.png'
+14:22.157  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\5_rune_hero.png'
+14:57.547  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\5_rune_side.png'
+15:23.516  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\5_rune_motion0.png'
+15:48.625  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\5_rune_motion1.png'
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\ds1_job.py", line 10, in <module>
+    try: log[c] = eval(c)
+         ~~~^^^
+TypeError: 'function' object does not support item assignment
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\ds1_job.py", line 11, in <module>
+    except Exception: log[c] = "ERR " + traceback.format_exc()[-3000:]; break
+                      ~~~^^^
+TypeError: 'function' object does not support item assignment
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\dragon_skins\\Dragon_Heart.fbx'
+export finished in 0.0825 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\dragon_skins\\Dragon_Egg.fbx'
+export finished in 0.1674 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\dragon_skins\\Dragon_Fire.fbx'
+export finished in 0.0949 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\dragon_skins\\Dragon_Pearl.fbx'
+export finished in 0.0735 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\dragon_skins\\Dragon_Rune.fbx'
+export finished in 0.0609 sec.
+Info: Saved "BladeArena_dragon_skins.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

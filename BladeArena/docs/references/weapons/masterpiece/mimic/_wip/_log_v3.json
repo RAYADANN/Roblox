@@ -1,0 +1,51 @@
+{
+ "cmds": [
+  "mt_build('Mimic')",
+  "mt_wip('Mimic','v3')"
+ ],
+ "kw": {},
+ "mt_build('Mimic')": {
+  "Body": 5426,
+  "Anim_Jaw_Glow": 320,
+  "Anim_Jaw_Outline": 388,
+  "Anim_Lock_Gem": 88,
+  "Anim_Lock_Outline": 316,
+  "Anim_Loot_Gem": 32,
+  "Anim_Loot_Glow": 224,
+  "Gem": 352,
+  "Outline": 1502,
+  "TOTAL": 8648,
+  "len": 0.3602,
+  "wid": 0.0807
+ },
+ "mt_wip('Mimic','v3')": {
+  "Body": 5426,
+  "Anim_Jaw_Glow": 320,
+  "Anim_Jaw_Outline": 388,
+  "Anim_Lock_Gem": 88,
+  "Anim_Lock_Outline": 316,
+  "Anim_Loot_Gem": 32,
+  "Anim_Loot_Glow": 224,
+  "Gem": 352,
+  "Outline": 1502,
+  "TOTAL": 8648,
+  "len": 0.3602,
+  "wid": 0.0807,
+  "probe": {
+   "jaw_min_y_open_max": [
+    -0.0161,
+    0.0005
+   ],
+   "jaw_top_x_open_max": -0.0489,
+   "grip_top_third_y": [
+    -0.038,
+    -0.003
+   ],
+   "tip_pre": [
+    -0.003,
+    0.22
+   ]
+  }
+ },
+ "_sec": 104.3
+}

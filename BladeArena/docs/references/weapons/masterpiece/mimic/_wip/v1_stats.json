@@ -1,0 +1,29 @@
+{
+ "Body": 6996,
+ "Anim_Jaw_Glow": 320,
+ "Anim_Jaw_Outline": 1156,
+ "Anim_Lock_Gem": 88,
+ "Anim_Lock_Outline": 380,
+ "Anim_Loot_Gem": 16,
+ "Anim_Loot_Glow": 252,
+ "Gem": 352,
+ "Outline": 2336,
+ "TOTAL": 11896,
+ "len": 0.3582,
+ "wid": 0.0751,
+ "probe": {
+  "jaw_min_y_open_max": [
+   -0.0119,
+   -0.0049
+  ],
+  "jaw_top_x_open_max": -0.0467,
+  "grip_top_third_y": [
+   -0.038,
+   -0.003
+  ],
+  "tip_pre": [
+   -0.003,
+   0.218
+  ]
+ }
+}

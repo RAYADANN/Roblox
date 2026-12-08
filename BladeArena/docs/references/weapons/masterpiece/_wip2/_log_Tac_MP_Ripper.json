@@ -1,0 +1,37 @@
+{
+ "Tac_MP_Ripper": {
+  "Body": 3292,
+  "Anim_Chain_Glow": 384,
+  "Anim_Chain_Outline": 864,
+  "Anim_Cord_Outline": 228,
+  "Gem": 136,
+  "Glow": 588,
+  "Outline": 1152,
+  "TOTAL": 6644,
+  "len": 0.3426,
+  "wid": 0.098
+ },
+ "Tac_MP_Trap": {
+  "Body": 4271,
+  "Anim_Chain_Outline": 932,
+  "Anim_Jaws_Outline": 848,
+  "Gem": 112,
+  "Glow": 272,
+  "Outline": 1987,
+  "TOTAL": 8422,
+  "len": 0.3609,
+  "wid": 0.089
+ },
+ "Tac_MP_Deadeye": {
+  "Body": 3379,
+  "Anim_Reticle_Glow": 832,
+  "Anim_Reticle_Outline": 1152,
+  "Gem": 136,
+  "Glow": 220,
+  "Outline": 1755,
+  "TOTAL": 7474,
+  "len": 0.3431,
+  "wid": 0.0847
+ },
+ "_sec": 181.0
+}

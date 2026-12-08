@@ -1,0 +1,164 @@
+{
+ "Kunai_Pixel": {
+  "Body": 2276,
+  "Anim_Coin_Outline": 120,
+  "Gem": 40,
+  "Glow": 452,
+  "Outline": 1036,
+  "TOTAL": 3924,
+  "len": 0.3634,
+  "wid": 0.0982,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.225,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.109,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.109,
+    0.0
+   ]
+  }
+ },
+ "Kunai_Geode": {
+  "Body": 3632,
+  "Anim_ShardBot_Outline": 16,
+  "Anim_ShardTop_Outline": 16,
+  "Gem": 64,
+  "Glow": 408,
+  "Outline": 2680,
+  "TOTAL": 6816,
+  "len": 0.3578,
+  "wid": 0.0944,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.223,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.109,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.109,
+    0.0
+   ]
+  }
+ },
+ "Kunai_Raptor": {
+  "Body": 3916,
+  "Anim_Jaw_Outline": 148,
+  "Gem": 88,
+  "Glow": 304,
+  "Outline": 2696,
+  "TOTAL": 7152,
+  "len": 0.3487,
+  "wid": 0.0648,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    -0.02,
+    0.227,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.109,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.109,
+    0.0
+   ]
+  }
+ },
+ "Kunai_Stag": {
+  "Body": 4380,
+  "Anim_ElytraBot_Outline": 60,
+  "Anim_ElytraTop_Outline": 60,
+  "Gem": 176,
+  "Glow": 372,
+  "Outline": 2332,
+  "TOTAL": 7380,
+  "len": 0.3334,
+  "wid": 0.0893,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.225,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.109,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.109,
+    0.0
+   ]
+  }
+ },
+ "Kunai_Galaxy": {
+  "Body": 4080,
+  "Anim_Core_Glow": 28,
+  "Anim_Moon_Outline": 92,
+  "Glow": 624,
+  "Outline": 2812,
+  "TOTAL": 7636,
+  "len": 0.3344,
+  "wid": 0.0945,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.227,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.109,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.109,
+    0.0
+   ]
+  }
+ }
+}

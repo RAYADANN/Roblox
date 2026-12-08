@@ -1,0 +1,14 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:04.859  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\masterpiece\chandelier\BladeArena_chandelier.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:07.187  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:32.844  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\chandelier\_wip\v1_hero.png'
+00:55.656  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\chandelier\_wip\v1_side.png'
+01:16.812  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\chandelier\_wip\v1_low.png'
+Info: Saved "BladeArena_chandelier.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

@@ -1,0 +1,14 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.844  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\masterpiece\unicorn\BladeArena_unicorn.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:06.344  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:38.094  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\v4_hero.png'
+01:13.469  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\v4_side.png'
+01:42.672  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\v4_low.png'
+Info: Saved "BladeArena_unicorn.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

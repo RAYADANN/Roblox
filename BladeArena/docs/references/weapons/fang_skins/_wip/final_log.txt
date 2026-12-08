@@ -1,0 +1,17 @@
+17:21:40 build ['Fang_Magma', 'Fang_SweetTooth', 'Fang_Catalyst', 'Fang_Rocket', 'Fang_Shredder']
+17:22:46 Fang_Magma: baked + fbx
+17:23:52 Fang_Magma: hero/side
+17:24:39 Fang_Magma: motion
+17:25:30 Fang_SweetTooth: baked + fbx
+17:26:36 Fang_SweetTooth: hero/side
+17:27:27 Fang_SweetTooth: motion
+17:28:26 Fang_Catalyst: baked + fbx
+17:29:30 Fang_Catalyst: hero/side
+17:30:17 Fang_Catalyst: motion
+17:31:14 Fang_Rocket: baked + fbx
+17:32:23 Fang_Rocket: hero/side
+17:33:12 Fang_Rocket: motion
+17:34:08 Fang_Shredder: baked + fbx
+17:35:13 Fang_Shredder: hero/side
+17:36:00 Fang_Shredder: motion
+17:36:00 DONE

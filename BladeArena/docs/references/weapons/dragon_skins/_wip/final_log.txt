@@ -1,0 +1,22 @@
+14:28:16 build ['Dragon_Heart', 'Dragon_Egg', 'Dragon_Fire', 'Dragon_Pearl', 'Dragon_Rune']
+14:29:38 Dragon_Heart: baked + fbx
+14:30:45 Dragon_Heart: hero/side
+14:31:43 Dragon_Heart: motion
+14:32:40 Dragon_Egg: baked + fbx
+14:33:46 Dragon_Egg: hero/side
+14:34:39 Dragon_Egg: motion
+14:35:43 Dragon_Fire: baked + fbx
+14:36:55 Dragon_Fire: hero/side
+14:37:52 Dragon_Fire: motion
+14:38:55 Dragon_Pearl: baked + fbx
+14:40:02 Dragon_Pearl: hero/side
+14:40:51 Dragon_Pearl: motion
+14:42:00 Dragon_Rune: baked + fbx
+14:43:08 Dragon_Rune: hero/side
+14:44:00 Dragon_Rune: motion
+14:44:00 DONE
+14:49:43 build ['Dragon_Egg']
+14:50:40 Dragon_Egg: baked + fbx
+14:51:53 Dragon_Egg: hero/side
+14:52:48 Dragon_Egg: motion
+14:52:48 DONE

@@ -1,0 +1,81 @@
+{
+ "cmds": [
+  "build(list(BUILDERS))",
+  "[wip(t, samples=12) for t in BUILDERS]"
+ ],
+ "build(list(BUILDERS))": {
+  "Dragon_Heart": {
+   "Body": 3718,
+   "Anim_Heart_Gem": 328,
+   "Gem": 60,
+   "Glow": 496,
+   "Outline": 1602,
+   "TOTAL": 6204,
+   "len": 0.3375,
+   "wid": 0.0735
+  },
+  "Dragon_Egg": {
+   "Body": 4948,
+   "Anim_ShardsBot_Glow": 80,
+   "Anim_ShardsBot_Outline": 112,
+   "Anim_ShardsTop_Glow": 120,
+   "Anim_ShardsTop_Outline": 168,
+   "Anim_ShellBot_Outline": 620,
+   "Anim_ShellTop_Outline": 608,
+   "Gem": 352,
+   "Glow": 172,
+   "Outline": 1520,
+   "TOTAL": 8700,
+   "len": 0.3224,
+   "wid": 0.0699
+  },
+  "Dragon_Fire": {
+   "Body": 3424,
+   "Anim_RingA_Gem": 256,
+   "Anim_RingA_Outline": 576,
+   "Anim_RingB_Gem": 96,
+   "Anim_RingB_Outline": 576,
+   "Gem": 2544,
+   "Glow": 2996,
+   "Outline": 1152,
+   "TOTAL": 11620,
+   "len": 0.3113,
+   "wid": 0.0664
+  },
+  "Dragon_Pearl": {
+   "Body": 4044,
+   "Anim_Flames_Glow": 1088,
+   "Anim_Flames_Outline": 1504,
+   "Gem": 344,
+   "Glow": 156,
+   "Outline": 1868,
+   "TOTAL": 9004,
+   "len": 0.3243,
+   "wid": 0.0732
+  },
+  "Dragon_Rune": {
+   "Body": 2756,
+   "Anim_Seg1_Glow": 64,
+   "Anim_Seg1_Outline": 76,
+   "Anim_Seg2_Glow": 64,
+   "Anim_Seg2_Outline": 76,
+   "Anim_Stone_Gem": 128,
+   "Anim_Stone_Glow": 96,
+   "Anim_Stone_Outline": 44,
+   "Gem": 88,
+   "Glow": 164,
+   "Outline": 1140,
+   "TOTAL": 4696,
+   "len": 0.3175,
+   "wid": 0.0465
+  }
+ },
+ "[wip(t, samples=12) for t in BUILDERS]": [
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "_sec": 415.7
+}

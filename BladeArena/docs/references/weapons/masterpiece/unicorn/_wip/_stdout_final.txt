@@ -1,0 +1,24 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:06.329  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\masterpiece\unicorn\BladeArena_unicorn.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:11.422  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+01:40.391  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\unicorn_hero.png'
+02:16.500  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\unicorn_side.png'
+03:05.797  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\unicorn_low.png'
+04:00.344  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\motion0.png'
+05:13.172  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\motion_hero0.png'
+06:05.282  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\motion1.png'
+06:51.719  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\unicorn\_wip\motion_hero1.png'
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\masterpiece\\unicorn\\Unicorn.fbx'
+export finished in 0.0761 sec.
+Info: Saved "BladeArena_unicorn.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

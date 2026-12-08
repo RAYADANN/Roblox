@@ -1,0 +1,58 @@
+{
+ "Body": 2840,
+ "Anim_Chain": 1044,
+ "Anim_Chain_Glow": 360,
+ "Anim_ChainB": 1160,
+ "Anim_ChainB_Glow": 360,
+ "Anim_Drive": 496,
+ "Anim_Drive_Gem": 88,
+ "Anim_Drive_Glow": 200,
+ "Anim_Nose": 304,
+ "Anim_Nose_Gem": 64,
+ "Gem": 112,
+ "Glow": 324,
+ "Outline": 1264,
+ "TOTAL": 8616,
+ "len": 0.3657,
+ "wid": 0.0936,
+ "thick": 0.0442,
+ "anchors": {
+  "Grip": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "Tip": [
+   0.0,
+   0.2725,
+   0.0
+  ],
+  "TrailA": [
+   0.007,
+   -0.078,
+   0.0
+  ],
+  "TrailB": [
+   -0.007,
+   -0.078,
+   0.0
+  ]
+ },
+ "fx": [
+  "Ripper_FX_Aura",
+  "Ripper_FX_ChainA",
+  "Ripper_FX_ChainB",
+  "Ripper_FX_Drive",
+  "Ripper_FX_EdgeA",
+  "Ripper_FX_EdgeB",
+  "Ripper_FX_EdgeC",
+  "Ripper_FX_EnergyA",
+  "Ripper_FX_EnergyB",
+  "Ripper_FX_Exhaust",
+  "Ripper_FX_Fuel",
+  "Ripper_FX_Gem1",
+  "Ripper_FX_Gem2",
+  "Ripper_FX_Nose",
+  "Ripper_FX_Spark"
+ ]
+}

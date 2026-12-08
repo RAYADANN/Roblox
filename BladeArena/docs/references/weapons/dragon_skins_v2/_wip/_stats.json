@@ -1,0 +1,166 @@
+{
+ "Dragon_Candy": {
+  "Body": 5064,
+  "Anim_Lolly_Gem": 112,
+  "Anim_Lolly_Glow": 536,
+  "Anim_Lolly_Outline": 780,
+  "Glow": 68,
+  "Outline": 2284,
+  "TOTAL": 8844,
+  "len": 0.3232,
+  "wid": 0.0778,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.236,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Gift": {
+  "Body": 4252,
+  "Anim_Lid_Outline": 500,
+  "Gem": 176,
+  "Glow": 164,
+  "Outline": 1976,
+  "TOTAL": 7068,
+  "len": 0.3378,
+  "wid": 0.0892,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.236,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Toxic": {
+  "Body": 5400,
+  "Anim_Badge_Glow": 88,
+  "Anim_Badge_Outline": 476,
+  "Anim_Iris_Glow": 184,
+  "Glow": 852,
+  "Outline": 1972,
+  "TOTAL": 8972,
+  "len": 0.3306,
+  "wid": 0.0822,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.016,
+    0.234,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Frost": {
+  "Body": 2420,
+  "Anim_Eye_Gem": 256,
+  "Anim_Shards_Glow": 104,
+  "Anim_Shards_Outline": 72,
+  "Glow": 544,
+  "Outline": 1292,
+  "TOTAL": 4688,
+  "len": 0.3351,
+  "wid": 0.1294,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.235,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ },
+ "Dragon_Ghost": {
+  "Body": 4992,
+  "Anim_ArmL_Outline": 164,
+  "Anim_ArmR_Outline": 164,
+  "Gem": 368,
+  "Glow": 260,
+  "Outline": 2864,
+  "TOTAL": 8812,
+  "len": 0.3438,
+  "wid": 0.0674,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.234,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.11,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.11,
+    0.0
+   ]
+  }
+ }
+}

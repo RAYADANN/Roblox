@@ -1,0 +1,57 @@
+{
+ "cmds": [
+  "u_build()",
+  "u_final(samples=48)"
+ ],
+ "u_build()": {
+  "Body": 4830,
+  "Anim_Crystal_Gem": 40,
+  "Anim_Crystal_Glow": 160,
+  "Anim_Mane_Glow": 280,
+  "Anim_Mane_Outline": 520,
+  "Anim_Sparkles_Glow": 224,
+  "Gem": 176,
+  "Glow": 364,
+  "Outline": 2338,
+  "TOTAL": 8932,
+  "len": 0.3611,
+  "wid": 0.0905
+ },
+ "u_final(samples=48)": {
+  "Body": 4830,
+  "Anim_Crystal_Gem": 40,
+  "Anim_Crystal_Glow": 160,
+  "Anim_Mane_Glow": 280,
+  "Anim_Mane_Outline": 520,
+  "Anim_Sparkles_Glow": 224,
+  "Gem": 176,
+  "Glow": 364,
+  "Outline": 2338,
+  "TOTAL": 8932,
+  "len": 0.3611,
+  "wid": 0.0905,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0,
+    0.266,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.104,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.104,
+    0.0
+   ]
+  }
+ },
+ "_sec": 405.2
+}

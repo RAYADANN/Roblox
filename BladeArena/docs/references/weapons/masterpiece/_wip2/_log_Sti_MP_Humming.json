@@ -1,0 +1,36 @@
+{
+ "Sti_MP_Humming": {
+  "Body": 4636,
+  "Anim_Wings_Glow": 56,
+  "Anim_Wings_Outline": 1120,
+  "Gem": 112,
+  "Glow": 272,
+  "Outline": 1712,
+  "TOTAL": 7908,
+  "len": 0.3727,
+  "wid": 0.0801
+ },
+ "Sti_MP_Chandelier": {
+  "Body": 3440,
+  "Anim_Prisms_Gem": 168,
+  "Anim_Prisms_Outline": 872,
+  "Gem": 128,
+  "Glow": 320,
+  "Outline": 2328,
+  "TOTAL": 7256,
+  "len": 0.3724,
+  "wid": 0.1018
+ },
+ "Sti_MP_Unicorn": {
+  "Body": 2786,
+  "Anim_Mane_Glow": 240,
+  "Anim_Mane_Outline": 816,
+  "Gem": 224,
+  "Glow": 636,
+  "Outline": 1602,
+  "TOTAL": 6304,
+  "len": 0.3693,
+  "wid": 0.0856
+ },
+ "_sec": 182.7
+}

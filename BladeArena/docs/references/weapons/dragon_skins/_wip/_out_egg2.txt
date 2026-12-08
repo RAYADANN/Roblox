@@ -1,0 +1,36 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:03.359  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\dragon_skins\BladeArena_dragon_skins.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:06.031  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:438: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:452: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+01:36.390  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\2_egg_hero.png'
+02:14.031  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\2_egg_side.png'
+02:42.781  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\2_egg_motion0.png'
+03:09.125  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\2_egg_motion1.png'
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\ds1_job.py", line 10, in <module>
+    try: log[c] = eval(c)
+         ~~~^^^
+TypeError: 'function' object does not support item assignment
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Roblox\BladeArena\tools\blender\ds1_job.py", line 11, in <module>
+    except Exception: log[c] = "ERR " + traceback.format_exc()[-3000:]; break
+                      ~~~^^^
+TypeError: 'function' object does not support item assignment
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Baking map saved to internal image, save it externally or pack it
+
+FBX export starting... 'C:\\Projects\\Roblox\\BladeArena\\assets\\models\\dragon_skins\\Dragon_Egg.fbx'
+export finished in 0.1040 sec.
+Info: Saved "BladeArena_dragon_skins.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

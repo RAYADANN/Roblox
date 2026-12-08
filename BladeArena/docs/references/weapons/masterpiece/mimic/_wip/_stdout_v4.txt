@@ -1,0 +1,14 @@
+00:00.109  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:07.859  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\masterpiece\mimic\BladeArena_mimic.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:10.015  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:34.094  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\mimic\_wip\v4_hero.png'
+01:08.437  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\mimic\_wip\v4_side.png'
+01:40.703  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\masterpiece\mimic\_wip\v4_low.png'
+Info: Saved "BladeArena_mimic.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

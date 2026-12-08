@@ -1,0 +1,167 @@
+{
+ "Fang_Jade": {
+  "Body": 4303,
+  "Anim_Tassel_Glow": 64,
+  "Anim_Tassel_Outline": 156,
+  "Gem": 176,
+  "Glow": 380,
+  "Outline": 2579,
+  "TOTAL": 7658,
+  "len": 0.3801,
+  "wid": 0.1085,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0095,
+    0.246,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.074,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.074,
+    0.0
+   ]
+  }
+ },
+ "Fang_Stinger": {
+  "Body": 4675,
+  "Anim_ClawA_Outline": 328,
+  "Anim_ClawB_Outline": 328,
+  "Gem": 176,
+  "Glow": 500,
+  "Outline": 1967,
+  "TOTAL": 7974,
+  "len": 0.3431,
+  "wid": 0.099,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0095,
+    0.246,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.074,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.074,
+    0.0
+   ]
+  }
+ },
+ "Fang_Legion": {
+  "Body": 4155,
+  "Anim_Cape_Outline": 84,
+  "Gem": 88,
+  "Glow": 388,
+  "Outline": 1583,
+  "TOTAL": 6298,
+  "len": 0.3419,
+  "wid": 0.0857,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0095,
+    0.246,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.074,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.074,
+    0.0
+   ]
+  }
+ },
+ "Fang_Rift": {
+  "Body": 3339,
+  "Anim_Ring_Gem": 120,
+  "Anim_Ring_Glow": 256,
+  "Anim_Ring_Outline": 596,
+  "Anim_Shard_Outline": 124,
+  "Glow": 632,
+  "Outline": 891,
+  "TOTAL": 5958,
+  "len": 0.331,
+  "wid": 0.0712,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0095,
+    0.246,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.074,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.074,
+    0.0
+   ]
+  }
+ },
+ "Fang_Sovereign": {
+  "Body": 4811,
+  "Anim_Orb_Gem": 64,
+  "Anim_Orb_Outline": 248,
+  "Gem": 264,
+  "Glow": 232,
+  "Outline": 1767,
+  "TOTAL": 7386,
+  "len": 0.3523,
+  "wid": 0.0748,
+  "anchors": {
+   "Grip": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Tip": [
+    0.0095,
+    0.246,
+    0.0
+   ],
+   "TrailA": [
+    0.007,
+    -0.074,
+    0.0
+   ],
+   "TrailB": [
+    -0.007,
+    -0.074,
+    0.0
+   ]
+  }
+ }
+}

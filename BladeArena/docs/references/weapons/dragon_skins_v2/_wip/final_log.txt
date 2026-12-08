@@ -1,0 +1,17 @@
+19:36:43 build ['Dragon_Candy', 'Dragon_Gift', 'Dragon_Toxic', 'Dragon_Frost', 'Dragon_Ghost']
+19:44:04 Dragon_Candy: baked + fbx
+19:44:53 Dragon_Candy: hero/side
+19:45:17 Dragon_Candy: motion
+19:54:24 Dragon_Gift: baked + fbx
+19:55:07 Dragon_Gift: hero/side
+19:55:27 Dragon_Gift: motion
+20:06:17 Dragon_Toxic: baked + fbx
+20:07:04 Dragon_Toxic: hero/side
+20:07:27 Dragon_Toxic: motion
+20:16:52 Dragon_Frost: baked + fbx
+20:17:31 Dragon_Frost: hero/side
+20:17:51 Dragon_Frost: motion
+20:32:03 Dragon_Ghost: baked + fbx
+20:33:23 Dragon_Ghost: hero/side
+20:34:00 Dragon_Ghost: motion
+20:34:00 DONE

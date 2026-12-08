@@ -1,0 +1,29 @@
+00:00.079  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.1\5.1\datafiles\colormanagement\config.ocio
+00:07.719  blend            | Read blend: "C:\Projects\Roblox\BladeArena\assets\models\dragon_skins\BladeArena_dragon_skins.blend"
+<string>:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:265: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:14.641  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:44.391  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\1_heart_side.png'
+01:16.922  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\1_heart_hero.png'
+02:07.532  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\2_egg_side.png'
+03:18.172  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\2_egg_hero.png'
+04:08.688  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\3_fire_side.png'
+04:48.891  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\3_fire_hero.png'
+05:26.282  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\4_pearl_side.png'
+05:57.485  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\4_pearl_hero.png'
+06:29.079  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\5_rune_side.png'
+07:03.782  render           | Saved: 'C:\Projects\Roblox\BladeArena\docs\references\weapons\dragon_skins\_wip\5_rune_hero.png'
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Warning: No mesh data to join
+Info: Saved "BladeArena_dragon_skins.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

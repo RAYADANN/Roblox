@@ -1,0 +1,44 @@
+{
+ "cmds": [
+  "mt_build('Tree')",
+  "mt_wip('Tree','v1')"
+ ],
+ "kw": {},
+ "mt_build('Tree')": {
+  "Body": 9776,
+  "Anim_Core_Glow": 36,
+  "Anim_Core_Outline": 76,
+  "Anim_GarlandA_Glow": 792,
+  "Anim_GarlandB_Gem": 792,
+  "Anim_Star_Gem": 36,
+  "Anim_Star_Glow": 36,
+  "Anim_Star_Outline": 76,
+  "Gem": 288,
+  "Outline": 4088,
+  "TOTAL": 15996,
+  "len": 0.3572,
+  "wid": 0.0855
+ },
+ "mt_wip('Tree','v1')": {
+  "Body": 9776,
+  "Anim_Core_Glow": 36,
+  "Anim_Core_Outline": 76,
+  "Anim_GarlandA_Glow": 792,
+  "Anim_GarlandB_Gem": 792,
+  "Anim_Star_Gem": 36,
+  "Anim_Star_Glow": 36,
+  "Anim_Star_Outline": 76,
+  "Gem": 288,
+  "Outline": 4088,
+  "TOTAL": 15996,
+  "len": 0.3572,
+  "wid": 0.0855,
+  "probe": {
+   "tip_pre": [
+    0.0,
+    0.213
+   ]
+  }
+ },
+ "_sec": 110.3
+}

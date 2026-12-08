@@ -1,0 +1,17 @@
+{
+ "cmd": "wip",
+ "ver": "v1",
+ "stats": {
+  "Body": 5604,
+  "Anim_Crown_Outline": 544,
+  "Anim_Flames_Glow": 544,
+  "Anim_Prisms_Outline": 384,
+  "Gem": 216,
+  "Glow": 500,
+  "Outline": 3500,
+  "TOTAL": 11292,
+  "len": 0.3773,
+  "wid": 0.1065
+ },
+ "_sec": 71.6
+}
