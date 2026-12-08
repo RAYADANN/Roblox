@@ -1,0 +1,27 @@
+{
+ "note": "3d-import v3 (17.11.2026). Assets live only in the place (Rojo does not describe them). Place NOT saved by agent. Rebuild = InsertService:LoadAsset(assetId) -> parts renamed without '<Model>_' prefix, CFrame = CFrame.Angles(0,pi,0)*cf (FBX front +Z -> LookVector -Z), untextured MeshParts -> Neon with colors below, Portal -> SmoothPlastic #12101A.",
+ "creator_user": 7814861363,
+ "doors": {
+  "Common":    {"assetId": 134732939222834, "fbx": "assets/models/doors/v3/Door_Common_A.fbx", "neon": {"default": "#FFB547"}},
+  "Rare":      {"assetId": 92347342255855,  "fbx": "assets/models/doors/v3/Door_Rare.fbx", "neon": {"default": "#4FE3FF"}},
+  "Epic":      {"assetId": 110338020752430, "fbx": "assets/models/doors/v3/Door_Epic.fbx", "neon": {"default": "#A050FF", "Glow_Keystone": "#E0A0FF"}},
+  "Legendary": {"assetId": 94549603627586,  "fbx": "assets/models/doors/v3/Door_Legendary.fbx", "neon": {"default": "#FFB238", "Glow_Jewel": "#FFC23D", "Glow_Leaf_L": "#FFC23D", "Glow_Leaf_R": "#FFC23D"}},
+  "Mythic":    {"assetId": 78924079607428,  "fbx": "assets/models/doors/v3/Door_Mythic_A.fbx", "neon": {"default": "#FF4FD8", "Glow_Rim": "#FFD6F6"}}
+ },
+ "lootboxes_forest": {
+  "Common":    {"assetId": 88897399423396,  "fbx": "assets/models/lootboxes/v3/Lootbox_Forest_A_Common.fbx"},
+  "Rare":      {"assetId": 124460163988998, "fbx": "assets/models/lootboxes/v3/Lootbox_Forest_A_Rare.fbx"},
+  "Epic":      {"assetId": 89672220308910,  "fbx": "assets/models/lootboxes/v3/Lootbox_Forest_A_Epic.fbx", "neon": {"default": "#C070FF"}},
+  "Legendary": {"assetId": 118889317149526, "fbx": "assets/models/lootboxes/v3/Lootbox_Forest_A_Legendary.fbx", "neon": {"default": "#FFB238", "Glow_Q": "#FFC23D", "Glow_QTop": "#FFC23D"}},
+  "Mythic":    {"assetId": 119892109610384, "fbx": "assets/models/lootboxes/v3/Lootbox_Forest_A_Mythic.fbx", "neon": {"default": "#FF4FD8", "Glow_Q": "#FF7AE6", "Glow_QTop": "#FF7AE6"}}
+ },
+ "pedestal_forest": {"assetId": 123269456301836, "fbx": "assets/models/pedestals/v2/Pedestal_Forest.fbx", "neon": {"default": "#7CFF6B", "Body_Neon2": "#5CF2C8"}, "placed": "ServerStorage.Worlds.Forest.Gameplay.Pedestal, pivot (0, 300.1, -4185) = stub bottom center; Top upper face Y=303.1 = stub top"},
+ "changed_in_place": [
+  "ReplicatedStorage.Assets.Doors.<Common|Rare|Epic|Legendary|Mythic> (new)",
+  "ReplicatedStorage.Assets.Lootboxes.Forest (new, = Common)",
+  "ReplicatedStorage.Assets.LootboxVariants.Forest.<Rarity> (new)",
+  "ServerStorage.Worlds.Forest.Gameplay.Pedestal: Part stub -> Model; old stub + PedestalFoot + PedestalGlow moved to ServerStorage._Import3d.OldPedestalStub",
+  "ServerStorage._Import3d (raw LoadAsset results, can be deleted after place save)",
+  "workspace._Preview (TEMPORARY showcase)"
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "Door_Common_A": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 1400,
+   "Glow_Gem": 10,
+   "Glow_Lantern": 16,
+   "Float_1": 20,
+   "Float_2": 20,
+   "Leaf_L": 86,
+   "Leaf_R": 86,
+   "Portal": 12
+  },
+  "total": 1650,
+  "size_xyz": [
+   12.0,
+   14.5,
+   5.0
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ]
+  },
+  "notes": {
+   "idea": "Common A Stone Gate: mossy stone trilithon, wooden double gate, amber keystone gem + sconces, 2 hovering stones"
+  }
+ },
+ "Door_Common_B": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 2286,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12,
+   "Float_5": 12,
+   "Float_6": 12,
+   "Leaf_L": 92,
+   "Leaf_R": 92,
+   "Portal": 12
+  },
+  "total": 2554,
+  "size_xyz": [
+   12.0,
+   15.5,
+   5.5
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ]
+  },
+  "notes": {
+   "idea": "Common B Tree Gate: two trunks + roots, leafy crown, vines, 6 fireflies (Float_1..6)"
+  }
+ },
+ "Door_Rare": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 1092,
+   "Float_1": 44,
+   "Glow_Runes": 60,
+   "Glow_Rim": 46,
+   "Float_2": 44,
+   "Float_1_Glow": 10,
+   "Float_2_Glow": 10,
+   "Leaf_L": 84,
+   "Leaf_R": 84,
+   "Glow_Leaf_L": 50,
+   "Glow_Leaf_R": 50,
+   "Portal": 12
+  },
+  "total": 1586,
+  "size_xyz": [
+   12.0,
+   15.0,
+   5.5
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ]
+  },
+  "notes": {
+   "idea": "Rare Frost Rune Gate: pointed slate arch, ice trim, cyan rim + runes, ice spire, 2 floating rune monoliths"
+  }
+ },
+ "Door_Epic": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 1164,
+   "Glow_Obelisk": 26,
+   "Glow_Rim": 48,
+   "Float_5": 12,
+   "Float_1": 12,
+   "Glow_Keystone": 8,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12,
+   "Leaf_L": 276,
+   "Leaf_R": 276,
+   "Glow_Leaf_L": 80,
+   "Glow_Leaf_R": 80,
+   "Portal": 12
+  },
+  "total": 2030,
+  "size_xyz": [
+   12.0,
+   15.5,
+   5.5
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ]
+  },
+  "notes": {
+   "idea": "Epic Arcane Gate: violet arch w/ gold band, twin obelisks, keystone crystal, arc of 6 floating cubes"
+  }
+ },
+ "Door_Legendary": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 746,
+   "Glow_Rim": 56,
+   "Float_2": 22,
+   "Sun": 316,
+   "Glow_Sun": 132,
+   "Glow_Jewel": 10,
+   "Float_1": 22,
+   "Float_3": 22,
+   "Float_4": 22,
+   "Leaf_L": 134,
+   "Leaf_R": 134,
+   "Glow_Leaf_L": 10,
+   "Glow_Leaf_R": 10,
+   "Portal": 12
+  },
+  "total": 1648,
+  "size_xyz": [
+   12.0,
+   16.0,
+   6.0
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ],
+   "SunCenter": [
+    0,
+    -1.5,
+    9.6
+   ]
+  },
+  "notes": {
+   "idea": "Legendary Sun Gate: sandstone+gold arch, big gold sun disk with rays behind (part Sun, spin), amber rim, 4 floating shards"
+  }
+ },
+ "Door_Mythic_A": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 938,
+   "Glow_Base": 50,
+   "Glow_Cracks": 106,
+   "Glow_Rim": 54,
+   "Float_1": 42,
+   "Float_4": 46,
+   "Glow_Crystals": 86,
+   "Float_1_Glow": 10,
+   "Float_2": 46,
+   "Float_2_Glow": 10,
+   "Float_3": 42,
+   "Float_3_Glow": 10,
+   "Float_4_Glow": 10,
+   "Float_5": 12,
+   "Float_6": 12,
+   "Float_7": 12,
+   "Float_8": 12,
+   "Leaf_L": 346,
+   "Leaf_R": 346,
+   "Glow_Leaf_R": 70,
+   "Glow_Leaf_L": 70,
+   "Portal": 12
+  },
+  "total": 2342,
+  "size_xyz": [
+   12.0,
+   15.5,
+   6.0
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ]
+  },
+  "notes": {
+   "idea": "Mythic A Void Rift: broken obsidian pointed arch, crown pieces float in the gap, neon cracks, pink crystals, shards"
+  }
+ },
+ "Door_Mythic_B": {
+  "cat": "doors/v3",
+  "tris": {
+   "Frame": 658,
+   "Glow_Lines": 72,
+   "Glow_Rim": 48,
+   "Glow_Crown": 36,
+   "Halo": 284,
+   "Float_1": 36,
+   "Float_2": 36,
+   "Float_3": 36,
+   "Float_4": 36,
+   "Float_5": 12,
+   "Float_6": 12,
+   "Leaf_L": 62,
+   "Leaf_R": 64,
+   "Glow_Leaf_L": 26,
+   "Glow_Leaf_R": 26,
+   "Portal": 12
+  },
+  "total": 1456,
+  "size_xyz": [
+   12.0,
+   16.0,
+   6.0
+  ],
+  "pts": {
+   "Hinge_L": [
+    -3.0,
+    0.5,
+    1.0
+   ],
+   "Hinge_R": [
+    3.0,
+    0.5,
+    1.0
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.5
+   ],
+   "Threshold": [
+    0,
+    0,
+    1.0
+   ],
+   "HaloCenter": [
+    0,
+    -2.25,
+    8.5
+   ]
+  },
+  "notes": {
+   "idea": "Mythic B Celestial Crown: navy+silver arch, crescent crown, pink halo ring behind (part Halo, spin), 6 floating stars"
+  }
+ },
+ "Lootbox_Forest_A_Common": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 750,
+   "Lid": 282
+  },
+  "total": 1032,
+  "size_xyz": [
+   3.6,
+   3.6,
+   3.6
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Rare": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 652,
+   "Lid": 440
+  },
+  "total": 1092,
+  "size_xyz": [
+   3.6,
+   4.2,
+   3.6
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Epic": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 628,
+   "Lid": 440,
+   "Glow_Seam": 16
+  },
+  "total": 1084,
+  "size_xyz": [
+   3.6,
+   4.2,
+   3.6
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Legendary": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 366,
+   "Lid": 372,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12
+  },
+  "total": 1108,
+  "size_xyz": [
+   5.0,
+   4.4,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Mythic": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 382,
+   "Glow_Edge": 32,
+   "Lid": 372,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12,
+   "Halo": 144
+  },
+  "total": 1300,
+  "size_xyz": [
+   5.0,
+   5.6,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Common": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 750,
+   "Lid": 282
+  },
+  "total": 1032,
+  "size_xyz": [
+   3.6,
+   3.6,
+   3.6
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Rare": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 652,
+   "Lid": 440
+  },
+  "total": 1092,
+  "size_xyz": [
+   3.6,
+   4.2,
+   3.6
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Epic": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 628,
+   "Lid": 440,
+   "Glow_Seam": 16
+  },
+  "total": 1084,
+  "size_xyz": [
+   3.6,
+   4.2,
+   3.6
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Legendary": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 382,
+   "Lid": 380,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12
+  },
+  "total": 1132,
+  "size_xyz": [
+   5.0,
+   4.4,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Mythic": {
+  "cat": "lootboxes/v3",
+  "tris": {
+   "Body": 398,
+   "Glow_Edge": 32,
+   "Lid": 380,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12,
+   "Halo": 144
+  },
+  "total": 1324,
+  "size_xyz": [
+   5.0,
+   5.6,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ }
+}

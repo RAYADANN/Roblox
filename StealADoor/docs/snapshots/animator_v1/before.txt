@@ -1,0 +1,1 @@
+До animator_v1: ReplicatedStorage.Assets.Anims отсутствует; GuardianPreview/Pets в workspace._Preview в позе покоя (Transform=0). Place не сохраняется.

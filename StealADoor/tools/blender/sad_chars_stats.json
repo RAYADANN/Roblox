@@ -1,0 +1,229 @@
+{
+ "Guardian_Forest": {
+  "cat": "guardians",
+  "tris": {
+   "Torso": 504,
+   "LegL": 12,
+   "Head": 290,
+   "LegR": 12,
+   "ForearmL": 44,
+   "ForearmR": 44,
+   "Tail": 12,
+   "Torso_Neon1": 10,
+   "FootL": 54,
+   "FootR": 54,
+   "ArmL": 38,
+   "ArmR": 38,
+   "ForearmL_Neon1": 20,
+   "ForearmR_Neon1": 20,
+   "HandL": 54,
+   "HandR": 54,
+   "Head_Neon1": 12,
+   "Jaw": 38
+  },
+  "total": 1310,
+  "size_xyz": [
+   18.0,
+   17.0,
+   13.5
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_Hedgehog": {
+  "cat": "pets",
+  "tris": {
+   "Body": 172,
+   "Head": 98,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12
+  },
+  "total": 318,
+  "size_xyz": [
+   3.0,
+   3.0,
+   4.5
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_FoxCub": {
+  "cat": "pets",
+  "tris": {
+   "Body": 32,
+   "Head": 142,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 30
+  },
+  "total": 252,
+  "size_xyz": [
+   2.0,
+   3.75,
+   5.0
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_Owlet": {
+  "cat": "pets",
+  "tris": {
+   "Body": 40,
+   "Head": 126,
+   "WingL": 24,
+   "WingR": 24,
+   "LegL": 12,
+   "LegR": 12
+  },
+  "total": 238,
+  "size_xyz": [
+   3.0,
+   4.0,
+   2.5
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_Bunny": {
+  "cat": "pets",
+  "tris": {
+   "Body": 36,
+   "Head": 62,
+   "EarL": 20,
+   "EarR": 20,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12
+  },
+  "total": 186,
+  "size_xyz": [
+   2.0,
+   4.25,
+   3.0
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_FlowerDeer": {
+  "cat": "pets",
+  "tris": {
+   "Body": 56,
+   "Head": 304,
+   "Head_Neon1": 4,
+   "LegFL": 20,
+   "LegFR": 20,
+   "LegBL": 20,
+   "LegBR": 20,
+   "Tail": 12
+  },
+  "total": 456,
+  "size_xyz": [
+   2.5,
+   4.75,
+   4.0
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_WoodDragon": {
+  "cat": "pets",
+  "tris": {
+   "Body": 42,
+   "Head": 140,
+   "Head_Neon1": 8,
+   "WingL": 52,
+   "WingR": 52,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 44
+  },
+  "total": 386,
+  "size_xyz": [
+   5.0,
+   3.75,
+   5.25
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_CrystalUnicorn": {
+  "cat": "pets",
+  "tris": {
+   "Body": 28,
+   "Head": 188,
+   "Head_Neon1": 10,
+   "LegFL": 20,
+   "LegFR": 20,
+   "LegBL": 20,
+   "LegBR": 20,
+   "Tail": 24
+  },
+  "total": 330,
+  "size_xyz": [
+   2.0,
+   4.75,
+   4.75
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_NeonUnicorn": {
+  "cat": "pets",
+  "tris": {
+   "Body": 28,
+   "Head": 136,
+   "Head_Neon1": 30,
+   "Head_Neon2": 10,
+   "Head_Neon3": 22,
+   "LegFL_Neon1": 10,
+   "LegFL": 10,
+   "LegFR_Neon1": 10,
+   "LegFR": 10,
+   "LegBL_Neon1": 10,
+   "LegBL": 10,
+   "LegBR_Neon1": 10,
+   "LegBR": 10,
+   "Tail_Neon1": 12,
+   "Tail_Neon2": 12
+  },
+  "total": 330,
+  "size_xyz": [
+   2.0,
+   4.75,
+   4.75
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_CrownDragon": {
+  "cat": "pets",
+  "tris": {
+   "Body": 42,
+   "Head": 180,
+   "Head_Neon1": 8,
+   "Head_Neon2": 6,
+   "WingL": 52,
+   "WingR": 52,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 44
+  },
+  "total": 432,
+  "size_xyz": [
+   5.0,
+   3.75,
+   5.25
+  ],
+  "pts": {},
+  "notes": {}
+ }
+}

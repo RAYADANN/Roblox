@@ -1,0 +1,13 @@
+Place было пустым до builder v1: workspace = Camera, Baseplate (2048x16x2048, Texture rbxassetid://6372755229), Terrain (пусто), SpawnLocation (дефолт). ServerStorage пуст.
+Lighting.Ambient=0.27451, 0.27451, 0.27451
+Lighting.OutdoorAmbient=0.27451, 0.27451, 0.27451
+Lighting.Brightness=3
+Lighting.ClockTime=14.5
+Lighting.ColorShift_Top=0,0,0 ColorShift_Bottom=0,0,0
+Lighting.EnvironmentDiffuseScale=1 EnvironmentSpecularScale=1 ExposureCompensation=0
+Lighting.FogEnd=100000 FogColor=0.75,0.75,0.75 GlobalShadows=true ShadowSoftness=0.2
+Sky: SkyboxBk=rbxassetid://6444884337 SkyboxUp=rbxassetid://6412503613 Sun=rbxassetid://6196665106 Moon=rbxassetid://6444320592 StarCount=3000 SunAngularSize=11 MoonAngularSize=11
+SunRays Intensity=0.01 Spread=0.1
+Atmosphere Density=0.3 Offset=0.25 Color=0.78,0.78,0.78 Decay=0.416,0.439,0.49 Glare=0 Haze=0
+Bloom Intensity=1 Size=24 Threshold=2
+DepthOfField Enabled=false

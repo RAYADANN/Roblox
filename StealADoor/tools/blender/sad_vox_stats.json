@@ -1,0 +1,681 @@
+{
+ "Door_Mythic_B": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame_Neon2": 380,
+   "Frame": 1278,
+   "Frame_Neon1": 172,
+   "Sign": 26,
+   "Sign_Neon1": 10,
+   "Leaf": 88,
+   "Leaf_Neon1": 128,
+   "Portal": 56
+  },
+  "total": 2138,
+  "size_xyz": [
+   14.0,
+   14.0,
+   10.0
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    12.75
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=12.75"
+  }
+ },
+ "Pedestal_Forest": {
+  "cat": "pedestals/v2",
+  "tris": {
+   "Body": 1194,
+   "Body_Neon1": 16,
+   "Top": 346,
+   "Top_Neon1": 48,
+   "Body_Neon2": 70
+  },
+  "total": 1674,
+  "size_xyz": [
+   12.5,
+   4.5,
+   11.5
+  ],
+  "pts": {
+   "BoxPoint": [
+    0,
+    0,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.0
+   ]
+  },
+  "notes": {
+   "top": "PrimaryPart = Pedestal_Forest_Top; lootbox bottom on BoxPoint (0, 3.0, 0) Roblox Y-up"
+  }
+ },
+ "Lootbox_Forest_A": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 652,
+   "Lid": 222
+  },
+  "total": 874,
+  "size_xyz": [
+   3.2,
+   3.4,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Common": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 652,
+   "Lid": 222
+  },
+  "total": 874,
+  "size_xyz": [
+   3.2,
+   3.4,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Rare": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 652,
+   "Lid": 414
+  },
+  "total": 1066,
+  "size_xyz": [
+   3.2,
+   4.0,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Epic": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 640,
+   "Lid": 414,
+   "Body_Neon1": 16
+  },
+  "total": 1070,
+  "size_xyz": [
+   3.2,
+   4.0,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Legendary": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 394,
+   "Lid": 354,
+   "Body_Neon2": 16,
+   "Body_Neon1": 246,
+   "Lid_Neon1": 60
+  },
+  "total": 1070,
+  "size_xyz": [
+   3.2,
+   4.0,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_A_Mythic": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 410,
+   "Lid": 354,
+   "Body_Neon2": 32,
+   "Body_Neon1": 246,
+   "Lid_Neon1": 60,
+   "Halo_Neon1": 96
+  },
+  "total": 1198,
+  "size_xyz": [
+   3.2,
+   4.8,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 1244,
+   "Lid": 588
+  },
+  "total": 1832,
+  "size_xyz": [
+   3.2,
+   3.4,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Common": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 1244,
+   "Lid": 588
+  },
+  "total": 1832,
+  "size_xyz": [
+   3.2,
+   3.4,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Rare": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 1244,
+   "Lid": 756
+  },
+  "total": 2000,
+  "size_xyz": [
+   3.2,
+   3.8,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Epic": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 1204,
+   "Lid": 756,
+   "Body_Neon1": 16
+  },
+  "total": 1976,
+  "size_xyz": [
+   3.2,
+   3.8,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Legendary": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 958,
+   "Lid": 696,
+   "Body_Neon2": 16,
+   "Body_Neon1": 246,
+   "Lid_Neon1": 60
+  },
+  "total": 1976,
+  "size_xyz": [
+   3.2,
+   3.8,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Forest_B_Mythic": {
+  "cat": "lootboxes/v2",
+  "tris": {
+   "Body": 990,
+   "Lid": 696,
+   "Body_Neon2": 32,
+   "Body_Neon1": 246,
+   "Lid_Neon1": 60,
+   "Halo_Neon1": 96
+  },
+  "total": 2120,
+  "size_xyz": [
+   3.2,
+   4.8,
+   3.2
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.4,
+    2.8
+   ],
+   "Top": [
+    0,
+    0,
+    3.2
+   ],
+   "Center": [
+    0,
+    0,
+    1.6
+   ]
+  },
+  "notes": {}
+ },
+ "Door_Common_A": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame": 652,
+   "Leaf": 144,
+   "Frame_Neon1": 16,
+   "Sign": 56,
+   "Portal": 12
+  },
+  "total": 880,
+  "size_xyz": [
+   13.0,
+   14.0,
+   3.5
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    12.75
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=12.75"
+  }
+ },
+ "Door_Common_B": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame": 826,
+   "Sign": 86,
+   "Leaf": 258,
+   "Frame_Neon1": 16,
+   "Portal": 56
+  },
+  "total": 1242,
+  "size_xyz": [
+   11.0,
+   14.5,
+   3.0
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    12.25
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=12.25"
+  }
+ },
+ "Door_Rare": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame": 1216,
+   "Leaf": 240,
+   "Frame_Neon1": 66,
+   "Sign": 28,
+   "Leaf_Neon1": 114,
+   "Portal": 56
+  },
+  "total": 1720,
+  "size_xyz": [
+   12.0,
+   14.5,
+   3.5
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    13.25
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=13.25"
+  }
+ },
+ "Door_Epic": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame": 1122,
+   "Leaf": 944,
+   "Sign": 78,
+   "Portal": 56
+  },
+  "total": 2200,
+  "size_xyz": [
+   12.0,
+   14.0,
+   3.5
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    11.75
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=11.75"
+  }
+ },
+ "Door_Legendary": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame": 1366,
+   "Leaf": 434,
+   "Sign": 42,
+   "Frame_Neon1": 56,
+   "Leaf_Neon1": 10,
+   "Portal": 56
+  },
+  "total": 1964,
+  "size_xyz": [
+   15.0,
+   14.5,
+   3.5
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    13.25
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=13.25"
+  }
+ },
+ "Door_Mythic_A": {
+  "cat": "doors/v2",
+  "tris": {
+   "Frame": 660,
+   "Frame_Neon2": 380,
+   "Frame_Neon1": 54,
+   "Sign": 26,
+   "Frame_Neon3": 36,
+   "Sign_Neon1": 10,
+   "Leaf": 64,
+   "Leaf_Neon1": 44,
+   "Portal": 56
+  },
+  "total": 1330,
+  "size_xyz": [
+   14.5,
+   14.5,
+   4.5
+  ],
+  "pts": {
+   "SignPoint": [
+    0,
+    0.5,
+    13.25
+   ],
+   "Hinge": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "PortalCenter": [
+    0,
+    -0.3,
+    5.0
+   ]
+  },
+  "notes": {
+   "sign": "Sign board 7.0 x 1.5 studs, front face y=0.5 (Blender), centre z=13.25"
+  }
+ }
+}

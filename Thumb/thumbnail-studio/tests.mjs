@@ -1,0 +1,44 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawn} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+test('review persistence, reference reads, image lineage, export and request boundaries',async()=>{
+ const temp=fs.mkdtempSync(path.join(os.tmpdir(),'thumbnail-test-'));
+ const child=spawn(process.execPath,['server.mjs'],{cwd:root,env:{...process.env,PORT:'4318',THUMBNAIL_DATA_DIR:temp},stdio:['ignore','pipe','pipe']});
+ await new Promise((resolve,reject)=>{child.stdout.once('data',resolve);child.once('error',reject);child.once('exit',code=>reject(Error('Server exited '+code)));});
+ const base='http://127.0.0.1:4318';
+ const request=async(p,data)=>{const r=await fetch(base+p,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{});return {status:r.status,body:await r.json()};};
+ try{
+ let s=(await request('/api/state')).body;assert.equal(s.concepts.length,6);assert.ok(s.references.length>0);
+ const image=await fetch(base+'/reference/'+s.references[0].id);assert.equal(image.status,200);assert.ok((await image.arrayBuffer()).byteLength>0);
+ assert.equal((await request('/api/review',{collection:'concepts',id:'c01',status:'approved',feedback:'Keep the silhouette'})).status,200);
+ assert.equal(JSON.parse(fs.readFileSync(path.join(temp,'project.json'))).concepts[0].feedback,'Keep the silhouette');
+ assert.equal((await request('/api/brief')).body.concepts.length,1);
+ assert.equal((await request('/api/review',{collection:'concepts',id:'c01',status:'oops'})).status,400);
+ const bytes=fs.readFileSync('C:/Roblox/References/'+s.references[0].name),ext=path.extname(s.references[0].name).toLowerCase();
+ const data='data:image/'+(ext==='.png'?'png':ext==='.webp'?'webp':'jpeg')+';base64,'+bytes.toString('base64');
+ const first=(await request('/api/import',{data,title:'TEST',conceptId:'c01',prompt:'test prompt'})).body;assert.ok(first.id);
+ const second=(await request('/api/import',{data,title:'TEST v2',parentId:first.id})).body;assert.ok(second.id);
+ s=(await request('/api/state')).body;assert.equal(s.images[1].version,2);assert.equal(s.images[1].parentId,first.id);assert.equal(s.images[1].conceptId,'c01');
+ await request('/api/review',{collection:'images',id:second.id,status:'approved'});
+ const exported=(await request('/api/export',{})).body;assert.equal(exported.count,1);assert.equal(fs.readdirSync(exported.folder).length,2);fs.rmSync(exported.folder,{recursive:true});
+ assert.equal((await fetch(base+'/api/project',{method:'POST',headers:{Origin:'https://example.com','Content-Type':'application/json'},body:'{}'})).status,403);
+ assert.equal((await fetch(base+'/image/../../server.mjs')).status,404);
+ const created=await request('/api/projects',{name:'Second game'});assert.equal(created.status,201);const projectId=created.body.id;
+ const scope='?projectId='+projectId;
+ const fresh=(await request('/api/state'+scope)).body;assert.equal(fresh.project.name,'Second game');assert.equal(fresh.images.length,0);assert.equal(fresh.concepts.length,0);
+ assert.equal((await request('/api/import'+scope,{data,parentId:first.id})).status,400);
+ assert.equal((await request('/api/review'+scope,{collection:'images',id:second.id,status:'rejected'})).status,400);
+ const isolated=(await request('/api/import'+scope,{data,title:'Second game image'})).body;
+ assert.equal((await fetch(base+'/image/'+isolated.id+scope)).status,200);assert.equal((await fetch(base+'/image/'+isolated.id)).status,404);
+ await request('/api/project'+scope,{name:'Renamed second game'});
+ assert.equal((await request('/api/state')).body.images.length,2);assert.equal((await request('/api/state')).body.images[1].status,'approved');
+ assert.equal((await request('/api/state'+scope)).body.project.name,'Renamed second game');
+ assert.equal((await request('/api/projects')).body.projects.length,2);
+ assert.equal((await request('/api/state?projectId=../project')).status,400);
+ }finally{child.kill();await new Promise(resolve=>child.once('exit',resolve));fs.rmSync(temp,{recursive:true,force:true});}
+});

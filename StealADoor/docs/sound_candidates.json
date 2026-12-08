@@ -1,0 +1,735 @@
+{
+ "date": "2026-11-17",
+ "status": "candidates, ждут 'да' Daniil",
+ "note": "Ничего не загружено/не вставлено. dur=null — длительности нет в описании. Прослушивание обязательно.",
+ "items": {
+  "music_lobby": {
+   "title": "Музыка лобби (весёлая, вайбовая)",
+   "kind": "music",
+   "c": [
+    {
+     "id": 1837710635,
+     "name": "Play Time",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "название и жанр APM про игривость, лучший по настроению из найденных",
+     "flag": "слушать"
+    },
+    {
+     "id": 1845742740,
+     "name": "Fun Gang",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "весёлый, групповой вайб",
+     "flag": "слушать"
+    },
+    {
+     "id": 1848275378,
+     "name": "Life Is A Peach (60, Alt1, NoLeads)",
+     "author": "APMOfficial",
+     "dur": 60,
+     "why": "квирки-вальс с маримбой и гитарами, без лидов (без вокала), 60 с",
+     "flag": "нужен луп, чуть медленный"
+    }
+   ]
+  },
+  "music_forest": {
+   "title": "Музыка мира Forest (сказочная)",
+   "kind": "music",
+   "c": [
+    {
+     "id": 9042623779,
+     "name": "Spring Weaver",
+     "author": "APMOfficial",
+     "dur": 116,
+     "why": "щипковые струнные + деревянные духовые, любопытно-таинственно, нет слов",
+     "flag": ""
+    },
+    {
+     "id": 1847063040,
+     "name": "Pixies C",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "название и тема 'феи', вероятно лёгкая сказочная",
+     "flag": "слушать"
+    },
+    {
+     "id": 77744020125766,
+     "name": "Gentle Forest Fairy Tales",
+     "author": "DistrokidOfficial",
+     "dur": null,
+     "why": "прямо про лесные сказки, но лоу-фай",
+     "flag": "проверить на слова/вокал; DistroKid, лицензия за пределы Roblox не подходит"
+    }
+   ]
+  },
+  "music_chase": {
+   "title": "Музыка погони (напряжённая)",
+   "kind": "music",
+   "c": [
+    {
+     "id": 1839622618,
+     "name": "Fighting Fear",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "напряжённое название, драйв",
+     "flag": "слушать"
+    },
+    {
+     "id": 1848107453,
+     "name": "Adrenalin Overkill C",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "энергичный, уже кандидат в Snowboard",
+     "flag": "слушать"
+    },
+    {
+     "id": 107651138576223,
+     "name": "Night Fight 1",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "экшен-трек",
+     "flag": "слушать"
+    },
+    {
+     "id": 1843867314,
+     "name": "Tension Repeat Drones 29",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "низ-слой напряжения под основной трек, не самостоятельный",
+     "flag": "только слой"
+    }
+   ]
+  },
+  "door_buy": {
+   "title": "Покупка двери",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 97539362955458,
+     "name": "Coin Sack Drop",
+     "author": "Hyeon_Ill",
+     "dur": null,
+     "why": "мешок монет, ощущение траты (уже в кандидатах Snowboard)",
+     "flag": ""
+    },
+    {
+     "id": 111800271424476,
+     "name": "coinsfx",
+     "author": "Moe21YT",
+     "dur": null,
+     "why": "монетный звон, запас",
+     "flag": ""
+    },
+    {
+     "id": 9121189379,
+     "name": "BagOfCoins",
+     "author": "DataSigh",
+     "dur": null,
+     "why": "мешок монет, запас",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "portal_open": {
+   "title": "Открытие портала (дверь открыта)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9120052909,
+     "name": "Time Breach Sting 1",
+     "author": "ProSoundEffects",
+     "dur": 3.2,
+     "why": "интенсивный взрыв-прорыв из другого измерения, годится как рекламный кадр",
+     "flag": ""
+    },
+    {
+     "id": 9039693350,
+     "name": "Dramatic Whoosh",
+     "author": "APMOfficial",
+     "dur": 3.4,
+     "why": "нарастающий вжух, слоится под вспышку",
+     "flag": ""
+    },
+    {
+     "id": 9114377525,
+     "name": "Fast Whoosh Bys Air Mass 2",
+     "author": "ProSoundEffects",
+     "dur": 2.4,
+     "why": "чистый воздушный пролёт для самой вспышки",
+     "flag": ""
+    }
+   ]
+  },
+  "portal_enter_exit": {
+   "title": "Вход / выход через портал (~0.2 с вспышка)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9120718279,
+     "name": "Whoosh Fast Swish By 1",
+     "author": "ProSoundEffects",
+     "dur": 1.5,
+     "why": "короткий свист, вход",
+     "flag": ""
+    },
+    {
+     "id": 9114159112,
+     "name": "Doppler Whooshes 2",
+     "author": "ProSoundEffects",
+     "dur": 2.1,
+     "why": "доплер, выход",
+     "flag": ""
+    },
+    {
+     "id": 9126283592,
+     "name": "Wood Swish Ruler Whoosh 17",
+     "author": "ProSoundEffects",
+     "dur": 0.7,
+     "why": "очень короткий, на вспышку 0.2 с",
+     "flag": ""
+    }
+   ]
+  },
+  "guardian_roar": {
+   "title": "Рык / пробуждение хранителя (медведь)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9116296503,
+     "name": "Lion Roar Cu 7",
+     "author": "ProSoundEffects",
+     "dur": 2.6,
+     "why": "настоящий рык, питч 0.7 даёт бас медведя",
+     "flag": "нет чистого медведя; питчить"
+    },
+    {
+     "id": 9113980319,
+     "name": "Creature Mix Giant Crab Monster Roar Growl 1",
+     "author": "ProSoundEffects",
+     "dur": 4.1,
+     "why": "рык + урчание, крупный зверь",
+     "flag": "смесь с другими звуками, слушать"
+    },
+    {
+     "id": 9113980644,
+     "name": "Creature Mix Giant Crab Monster Roar Growl 4",
+     "author": "ProSoundEffects",
+     "dur": 2.9,
+     "why": "короткий вариант",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "guardian_steps": {
+   "title": "Шаги хранителя",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9125965053,
+     "name": "Snow Impact Big Hits Stomping 1",
+     "author": "ProSoundEffects",
+     "dur": 0.8,
+     "why": "плотный стомп, питч 0.7 для веса, вариации 9125965330",
+     "flag": ""
+    },
+    {
+     "id": 9114036511,
+     "name": "Deep Impacts 7",
+     "author": "ProSoundEffects",
+     "dur": 2.2,
+     "why": "глубокий низкий удар, слой под шаг (Cartoon)",
+     "flag": ""
+    },
+    {
+     "id": 9113135630,
+     "name": "Apartment Bumps 5",
+     "author": "ProSoundEffects",
+     "dur": 2.8,
+     "why": "глухие стуки, питч вниз как земля",
+     "flag": "слабо, запасной"
+    }
+   ]
+  },
+  "catch_ragdoll": {
+   "title": "Удар / поимка + рэгдолл",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9114036511,
+     "name": "Deep Impacts 7",
+     "author": "ProSoundEffects",
+     "dur": 2.2,
+     "why": "тело удара",
+     "flag": ""
+    },
+    {
+     "id": 9113542363,
+     "name": "Bone Cracks 10",
+     "author": "ProSoundEffects",
+     "dur": 0.6,
+     "why": "щелчок, слой на рэгдолл",
+     "flag": ""
+    },
+    {
+     "id": 9119560180,
+     "name": "Squishy Bone Cracks 10",
+     "author": "ProSoundEffects",
+     "dur": 2.2,
+     "why": "тяжёлый влажный, для сильного удара",
+     "flag": "жёстко для детской аудитории, сначала проверить"
+    }
+   ]
+  },
+  "lootbox_grab": {
+   "title": "Схватил лутбокс",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 130378474223829,
+     "name": "Coin Pickup",
+     "author": "Daily Sounds",
+     "dur": null,
+     "why": "чистый подбор, используется в Kart",
+     "flag": ""
+    },
+    {
+     "id": 9113563794,
+     "name": "Box Grab Department Store 24",
+     "author": "ProSoundEffects",
+     "dur": 0.6,
+     "why": "шорох/хватание коробки, слой под сверкание",
+     "flag": ""
+    },
+    {
+     "id": 1848281810,
+     "name": "Everything Works Out - Tag2",
+     "author": "APMOfficial",
+     "dur": 3,
+     "why": "оптимистичный стинг на 'взял'",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "safe_zone": {
+   "title": "Сейф-зона (облегчение)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9041792228,
+     "name": "How The Story Goes",
+     "author": "APMOfficial",
+     "dur": 4,
+     "why": "подъёмный позитивный стинг, 'добежал'",
+     "flag": ""
+    },
+    {
+     "id": 9048757954,
+     "name": "White Owl - Tag2",
+     "author": "APMOfficial",
+     "dur": 7,
+     "why": "тёплое, магическое облегчение",
+     "flag": ""
+    },
+    {
+     "id": 1848281810,
+     "name": "Everything Works Out - Tag2",
+     "author": "APMOfficial",
+     "dur": 3,
+     "why": "короткий, пробивной",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "unbox_build": {
+   "title": "Распаковка: нарастание",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 1837834257,
+     "name": "REVERSE HARD STOP Noise Build 01",
+     "author": "APMOfficial",
+     "dur": 3.4,
+     "why": "уже в Snowboard (BoostRiser), подходит",
+     "flag": ""
+    },
+    {
+     "id": 1837834342,
+     "name": "REVERSE HARD STOP Noise Build 12",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "вариант",
+     "flag": "слушать"
+    },
+    {
+     "id": 1837834556,
+     "name": "RISER Digital Riser",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "цифровой подъём",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "unbox_reveal_1": {
+   "title": "Распаковка: раскрытие, уровень 1 (Common/Uncommon)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 130378474223829,
+     "name": "Coin Pickup",
+     "author": "Daily Sounds",
+     "dur": null,
+     "why": "мягкий, не перегружает",
+     "flag": ""
+    },
+    {
+     "id": 9044739323,
+     "name": "Sugar Crash (sting)",
+     "author": "APMOfficial",
+     "dur": 4,
+     "why": "лёгкий, воздушный",
+     "flag": "слушать"
+    },
+    {
+     "id": 1848281810,
+     "name": "Everything Works Out - Tag2",
+     "author": "APMOfficial",
+     "dur": 3,
+     "why": "бодрый",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "unbox_reveal_2": {
+   "title": "Распаковка: раскрытие, уровень 2 (Rare/Epic/Legendary)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9041792228,
+     "name": "How The Story Goes",
+     "author": "APMOfficial",
+     "dur": 4,
+     "why": "подъём, эмоциональный",
+     "flag": ""
+    },
+    {
+     "id": 9047100306,
+     "name": "Hustler Sting 2",
+     "author": "APMOfficial",
+     "dur": 4,
+     "why": "финальный удар с брассом",
+     "flag": "слушать"
+    },
+    {
+     "id": 93219962075549,
+     "name": "levelwin",
+     "author": "KAYAKNYA COMMUNITY",
+     "dur": null,
+     "why": "победный джингл",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "unbox_reveal_3": {
+   "title": "Распаковка: раскрытие, уровень 3 (Mythic/Godly/Secret, оповещение серверу)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9042409054,
+     "name": "Fanfare Sting",
+     "author": "APMOfficial",
+     "dur": 6,
+     "why": "фанфары, явное 'вау'",
+     "flag": ""
+    },
+    {
+     "id": 9113966184,
+     "name": "Crash Cymbal Metal Hit 2",
+     "author": "ProSoundEffects",
+     "dur": 5.6,
+     "why": "удар тарелок, слой под фанфары",
+     "flag": ""
+    },
+    {
+     "id": 91714740388595,
+     "name": "levelUp.wav",
+     "author": null,
+     "dur": null,
+     "why": "запас",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "coins_income": {
+   "title": "Монеты / доход",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 130378474223829,
+     "name": "Coin Pickup",
+     "author": "Daily Sounds",
+     "dur": null,
+     "why": "короткий, серии с растущим питчем",
+     "flag": ""
+    },
+    {
+     "id": 111800271424476,
+     "name": "coinsfx",
+     "author": "Moe21YT",
+     "dur": null,
+     "why": "запас",
+     "flag": ""
+    },
+    {
+     "id": 9121189379,
+     "name": "BagOfCoins",
+     "author": "DataSigh",
+     "dur": null,
+     "why": "для сбора накопленного",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "theft_alarm": {
+   "title": "Кража (тревога владельцу)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9118805558,
+     "name": "Sci Fi Alarm Buzzy Whining Klaxon 1",
+     "author": "ProSoundEffects",
+     "dur": 6.9,
+     "why": "ритмичная тревога, обрезать до 1.5-2 с",
+     "flag": "sci-fi тембр"
+    },
+    {
+     "id": 9100608788,
+     "name": "Raid alarm",
+     "author": "kdan555",
+     "dur": null,
+     "why": "название по теме",
+     "flag": "слушать"
+    },
+    {
+     "id": 8080601605,
+     "name": "Short Alarm",
+     "author": "nou_xs",
+     "dur": null,
+     "why": "короткий",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "bat_hit": {
+   "title": "Удар битой (замах + попадание)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9126283592,
+     "name": "Wood Swish Ruler Whoosh 17 (замах)",
+     "author": "ProSoundEffects",
+     "dur": 0.7,
+     "why": "замах; варианты 9126283272, 9126284094",
+     "flag": ""
+    },
+    {
+     "id": 9119909107,
+     "name": "Table Hit on Wood 10 (попадание)",
+     "author": "ProSoundEffects",
+     "dur": 0.8,
+     "why": "сухой удар дерева",
+     "flag": ""
+    },
+    {
+     "id": 9118628761,
+     "name": "Rock Impacts 9",
+     "author": "ProSoundEffects",
+     "dur": 0.5,
+     "why": "дерево о гранит, слой",
+     "flag": ""
+    }
+   ]
+  },
+  "protect_on_off": {
+   "title": "Защита вкл / выкл",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9120052909,
+     "name": "Time Breach Sting 1",
+     "author": "ProSoundEffects",
+     "dur": 3.2,
+     "why": "вкл: щит схлопывается",
+     "flag": "слишком мощно, подрезать/питч"
+    },
+    {
+     "id": 1837834284,
+     "name": "REVERSE HARD STOP Noise Build 06",
+     "author": "APMOfficial",
+     "dur": null,
+     "why": "выкл: реверсная тяга вниз",
+     "flag": "слушать"
+    },
+    {
+     "id": 84590104457978,
+     "name": "PowerUp",
+     "author": "yeeeeeetking",
+     "dur": null,
+     "why": "вкл: простой power-up",
+     "flag": "слабо, слушать"
+    }
+   ]
+  },
+  "base_upgrade": {
+   "title": "Улучшение базы",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9041792228,
+     "name": "How The Story Goes",
+     "author": "APMOfficial",
+     "dur": 4,
+     "why": "подъём",
+     "flag": ""
+    },
+    {
+     "id": 9044739323,
+     "name": "Sugar Crash (sting)",
+     "author": "APMOfficial",
+     "dur": 4,
+     "why": "лёгкий",
+     "flag": "слушать"
+    },
+    {
+     "id": 111800271424476,
+     "name": "coinsfx",
+     "author": "Moe21YT",
+     "dur": null,
+     "why": "слой монет",
+     "flag": ""
+    }
+   ]
+  },
+  "rebirth": {
+   "title": "Перерождение",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9120052909,
+     "name": "Time Breach Sting 1",
+     "author": "ProSoundEffects",
+     "dur": 3.2,
+     "why": "перерождение как 'прорыв'",
+     "flag": ""
+    },
+    {
+     "id": 9042409054,
+     "name": "Fanfare Sting",
+     "author": "APMOfficial",
+     "dur": 6,
+     "why": "финальные фанфары",
+     "flag": ""
+    },
+    {
+     "id": 1837834257,
+     "name": "REVERSE HARD STOP Noise Build 01",
+     "author": "APMOfficial",
+     "dur": 3.4,
+     "why": "нарастание перед",
+     "flag": ""
+    }
+   ]
+  },
+  "ui_click": {
+   "title": "Клик UI",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 88442833509532,
+     "name": "ui-simple-button-click",
+     "author": "AmbientSorcery",
+     "dur": null,
+     "why": "мягкий клик (Snowboard)",
+     "flag": ""
+    },
+    {
+     "id": 72467819049463,
+     "name": "ClickUp",
+     "author": null,
+     "dur": null,
+     "why": "запас",
+     "flag": "слушать"
+    },
+    {
+     "id": 74354585591493,
+     "name": "Default Button Sound - 1",
+     "author": "Val_DaMage",
+     "dur": null,
+     "why": "'Nice button sound for a game'",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "error_no_money": {
+   "title": "Ошибка / нет денег",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 98396066857216,
+     "name": "Error",
+     "author": "Rosedinosaur1414",
+     "dur": null,
+     "why": "простой error",
+     "flag": "слабо, слушать"
+    },
+    {
+     "id": 9118413281,
+     "name": "Robot Servos High Pitch Scis 133",
+     "author": "ProSoundEffects",
+     "dur": 1.0,
+     "why": "короткий скрежет-отказ",
+     "flag": "нестандартно, слушать"
+    },
+    {
+     "id": 133633787294732,
+     "name": "mixkit synth mechanical notification or alert 650",
+     "author": "Rain_Stormed",
+     "dur": null,
+     "why": "синтетический алерт",
+     "flag": "слушать"
+    }
+   ]
+  },
+  "treadmill": {
+   "title": "Беговая дорожка (луп)",
+   "kind": "sfx",
+   "c": [
+    {
+     "id": 9125955711,
+     "name": "Skateboard Constant Rolling 14.7",
+     "author": "ProSoundEffects",
+     "dur": 14.7,
+     "why": "ровный катящийся гул, луп, как ремень",
+     "flag": ""
+    },
+    {
+     "id": 9113120822,
+     "name": "Amtrak Viewliner 2",
+     "author": "ProSoundEffects",
+     "dur": 59.1,
+     "why": "ровный механический гул+клац, луп",
+     "flag": "не по теме, запас"
+    },
+    {
+     "id": 82061425977808,
+     "name": "Repair Tool Activation Loop 01",
+     "author": "Zeroolen83",
+     "dur": null,
+     "why": "электро-гул луп",
+     "flag": "слушать"
+    }
+   ]
+  }
+ }
+}

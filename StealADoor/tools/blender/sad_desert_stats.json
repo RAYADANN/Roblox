@@ -1,0 +1,354 @@
+{
+ "Guardian_Desert": {
+  "cat": "guardians",
+  "tris": {
+   "Torso": 626,
+   "LegL": 48,
+   "LegR": 48,
+   "Head": 448,
+   "ArmL": 60,
+   "ArmR": 60,
+   "Torso_Neon1": 10,
+   "Tail": 56,
+   "FootL": 78,
+   "FootR": 78,
+   "ForearmL": 62,
+   "ForearmR": 62,
+   "ForearmL_Neon1": 10,
+   "ForearmR_Neon1": 10,
+   "HandL": 68,
+   "HandR": 68,
+   "Jaw": 50,
+   "Head_Neon1": 8
+  },
+  "total": 1850,
+  "size_xyz": [
+   19.0,
+   19.0,
+   15.5
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_Fennec": {
+  "cat": "pets",
+  "tris": {
+   "Body": 58,
+   "Head": 206,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 44
+  },
+  "total": 356,
+  "size_xyz": [
+   3.0,
+   5.0,
+   5.25
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_Scarab": {
+  "cat": "pets",
+  "tris": {
+   "Body": 52,
+   "WingL": 64,
+   "Head": 94,
+   "WingR": 64,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12
+  },
+  "total": 322,
+  "size_xyz": [
+   2.5,
+   2.5,
+   4.0
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_CamelCalf": {
+  "cat": "pets",
+  "tris": {
+   "Body": 132,
+   "Head": 172,
+   "LegFL": 20,
+   "LegFR": 20,
+   "LegBL": 20,
+   "LegBR": 20,
+   "Tail": 20
+  },
+  "total": 404,
+  "size_xyz": [
+   2.0,
+   4.5,
+   4.25
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_SandLizard": {
+  "cat": "pets",
+  "tris": {
+   "Body": 98,
+   "Head": 134,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 66
+  },
+  "total": 346,
+  "size_xyz": [
+   3.0,
+   1.75,
+   5.75
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_GoldenCobra": {
+  "cat": "pets",
+  "tris": {
+   "Body": 72,
+   "Head": 190,
+   "Head_Neon1": 12,
+   "Tail": 36
+  },
+  "total": 310,
+  "size_xyz": [
+   2.5,
+   4.75,
+   4.0
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_SphinxCat": {
+  "cat": "pets",
+  "tris": {
+   "Body": 46,
+   "Head": 288,
+   "Head_Neon1": 4,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 36
+  },
+  "total": 422,
+  "size_xyz": [
+   2.5,
+   4.5,
+   4.25
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pedestal_Desert": {
+  "cat": "pedestals/desert",
+  "tris": {
+   "Body": 932,
+   "Body_Neon1": 48,
+   "Top": 36,
+   "Top_Neon1": 8
+  },
+  "total": 1024,
+  "size_xyz": [
+   13.5,
+   3.5,
+   13.5
+  ],
+  "pts": {
+   "BoxPoint": [
+    0,
+    0,
+    3.5
+   ],
+   "Top": [
+    0,
+    0,
+    3.5
+   ]
+  },
+  "notes": {
+   "top": "PrimaryPart = Top (z 2.5..3.5), highest part; lootbox bottom on BoxPoint"
+  }
+ },
+ "Lootbox_Desert_Common": {
+  "cat": "lootboxes/desert",
+  "tris": {
+   "Body": 1182,
+   "Lid": 760
+  },
+  "total": 1942,
+  "size_xyz": [
+   4.4,
+   4.0,
+   4.4
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Desert_Rare": {
+  "cat": "lootboxes/desert",
+  "tris": {
+   "Body": 1084,
+   "Lid": 900
+  },
+  "total": 1984,
+  "size_xyz": [
+   4.4,
+   4.2,
+   4.4
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Desert_Epic": {
+  "cat": "lootboxes/desert",
+  "tris": {
+   "Body": 1060,
+   "Lid": 900,
+   "Glow_Seam": 16
+  },
+  "total": 1976,
+  "size_xyz": [
+   4.4,
+   4.2,
+   4.4
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Desert_Legendary": {
+  "cat": "lootboxes/desert",
+  "tris": {
+   "Body": 798,
+   "Lid": 832,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12
+  },
+  "total": 2000,
+  "size_xyz": [
+   5.0,
+   4.4,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Desert_Mythic": {
+  "cat": "lootboxes/desert",
+  "tris": {
+   "Body": 814,
+   "Glow_Edge": 32,
+   "Lid": 832,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12,
+   "Halo": 144
+  },
+  "total": 2192,
+  "size_xyz": [
+   5.0,
+   5.6,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ }
+}

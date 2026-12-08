@@ -1,0 +1,389 @@
+{
+ "Guardian_Ice": {
+  "cat": "guardians",
+  "tris": {
+   "Torso": 680,
+   "ForearmL": 114,
+   "LegL": 70,
+   "Head": 342,
+   "LegR": 70,
+   "ForearmR": 114,
+   "ArmL": 112,
+   "ArmR": 112,
+   "Torso_Neon1": 10,
+   "Tail": 26,
+   "FootL": 54,
+   "FootR": 54,
+   "ForearmL_Neon1": 10,
+   "ForearmR_Neon1": 10,
+   "HandL": 66,
+   "HandR": 66,
+   "Head_Neon1": 20,
+   "Jaw": 40
+  },
+  "total": 1970,
+  "size_xyz": [
+   19.0,
+   17.0,
+   13.5
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_Penguin": {
+  "cat": "pets",
+  "tris": {
+   "Body": 54,
+   "Head": 94,
+   "WingL": 28,
+   "WingR": 26,
+   "LegL": 12,
+   "LegR": 12
+  },
+  "total": 226,
+  "size_xyz": [
+   3.0,
+   3.75,
+   3.0
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_ArcticFox": {
+  "cat": "pets",
+  "tris": {
+   "Body": 40,
+   "Head": 156,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 60
+  },
+  "total": 304,
+  "size_xyz": [
+   2.5,
+   3.75,
+   5.25
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_SealPup": {
+  "cat": "pets",
+  "tris": {
+   "Body": 128,
+   "Head": 94,
+   "LegFL": 24,
+   "LegFR": 24,
+   "Tail": 26
+  },
+  "total": 296,
+  "size_xyz": [
+   3.0,
+   2.25,
+   4.75
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_SnowOwl": {
+  "cat": "pets",
+  "tris": {
+   "Body": 50,
+   "Head": 152,
+   "WingL": 32,
+   "WingR": 32,
+   "LegL": 22,
+   "LegR": 22
+  },
+  "total": 310,
+  "size_xyz": [
+   3.0,
+   3.75,
+   2.5
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_IceWolf": {
+  "cat": "pets",
+  "tris": {
+   "Body": 122,
+   "Head": 118,
+   "LegBL": 20,
+   "LegFL": 20,
+   "LegBR": 20,
+   "LegFR": 20,
+   "Head_Neon1": 8,
+   "Tail": 52
+  },
+  "total": 380,
+  "size_xyz": [
+   2.0,
+   4.0,
+   5.75
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pet_FrostDragon": {
+  "cat": "pets",
+  "tris": {
+   "Body": 42,
+   "Head": 140,
+   "Head_Neon1": 8,
+   "WingL": 52,
+   "WingR": 52,
+   "LegFL": 12,
+   "LegFR": 12,
+   "LegBL": 12,
+   "LegBR": 12,
+   "Tail": 44
+  },
+  "total": 386,
+  "size_xyz": [
+   5.0,
+   3.75,
+   5.25
+  ],
+  "pts": {},
+  "notes": {}
+ },
+ "Pedestal_Ice": {
+  "cat": "pedestals/ice",
+  "tris": {
+   "Body": 870,
+   "Body_Neon1": 36,
+   "Top": 344,
+   "Top_Neon1": 24
+  },
+  "total": 1274,
+  "size_xyz": [
+   12.5,
+   3.5,
+   11.5
+  ],
+  "pts": {
+   "BoxPoint": [
+    0,
+    0,
+    3.5
+   ],
+   "Top": [
+    0,
+    0,
+    3.5
+   ]
+  },
+  "notes": {
+   "top": "PrimaryPart = Top (z 2.5..3.5), highest part; lootbox bottom on BoxPoint"
+  }
+ },
+ "Treadmill": {
+  "cat": "props",
+  "tris": {
+   "Frame": 374,
+   "Frame_Neon1": 20,
+   "Belt": 12
+  },
+  "total": 406,
+  "size_xyz": [
+   9.0,
+   12.5,
+   16.0
+  ],
+  "pts": {
+   "BeltTop": [
+    0,
+    -1,
+    1.5
+   ],
+   "ScreenCenter": [
+    0,
+    4.95,
+    7.25
+   ],
+   "Top": [
+    0,
+    5.5,
+    12.5
+   ]
+  },
+  "notes": {
+   "belt": "Belt x -3..3, y -7.5..5.5, z 1..1.5 (top = standing surface)"
+  }
+ },
+ "Lootbox_Ice_Common": {
+  "cat": "lootboxes/ice",
+  "tris": {
+   "Body": 750,
+   "Lid": 910
+  },
+  "total": 1660,
+  "size_xyz": [
+   4.0,
+   4.0,
+   4.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Ice_Rare": {
+  "cat": "lootboxes/ice",
+  "tris": {
+   "Body": 652,
+   "Lid": 1048
+  },
+  "total": 1700,
+  "size_xyz": [
+   4.0,
+   4.2,
+   4.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Ice_Epic": {
+  "cat": "lootboxes/ice",
+  "tris": {
+   "Body": 628,
+   "Lid": 1048,
+   "Glow_Seam": 16
+  },
+  "total": 1692,
+  "size_xyz": [
+   4.0,
+   4.2,
+   4.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Ice_Legendary": {
+  "cat": "lootboxes/ice",
+  "tris": {
+   "Body": 366,
+   "Lid": 980,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12
+  },
+  "total": 1716,
+  "size_xyz": [
+   5.0,
+   4.4,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ },
+ "Lootbox_Ice_Mythic": {
+  "cat": "lootboxes/ice",
+  "tris": {
+   "Body": 382,
+   "Glow_Edge": 32,
+   "Lid": 980,
+   "Glow_Seam": 16,
+   "Glow_Q": 246,
+   "Glow_QTop": 60,
+   "Float_1": 12,
+   "Float_2": 12,
+   "Float_3": 12,
+   "Float_4": 12,
+   "Halo": 144
+  },
+  "total": 1908,
+  "size_xyz": [
+   5.0,
+   5.6,
+   5.0
+  ],
+  "pts": {
+   "LidHinge": [
+    0,
+    -1.8,
+    3.0
+   ],
+   "Top": [
+    0,
+    0,
+    3.6
+   ],
+   "Center": [
+    0,
+    0,
+    1.8
+   ]
+  },
+  "notes": {}
+ }
+}

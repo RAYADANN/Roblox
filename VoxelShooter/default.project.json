@@ -1,0 +1,60 @@
+{
+    "name": "VoxelShooter",
+    "globIgnorePaths": ["**/*.test.luau", "**/__pycache__/**", "**/*.py"],
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "$className": "ReplicatedStorage",
+            "$ignoreUnknownInstances": true,
+            "Packages": {
+                "$path": "Packages"
+            },
+            "shared": {
+                "$path": "src/shared"
+            },
+            "Shared": {
+                "$path": "destruction/shared"
+            },
+            "UI": {
+                "$path": "src/client/ui",
+                "$ignoreUnknownInstances": true
+            }
+        },
+        "ServerScriptService": {
+            "$className": "ServerScriptService",
+            "$ignoreUnknownInstances": true,
+            "server": {
+                "$path": "src/server"
+            },
+            "Server": {
+                "$path": "destruction/server"
+            },
+            "ServerPackages": {
+                "$path": "ServerPackages"
+            }
+        },
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "$ignoreUnknownInstances": true,
+            "StarterPlayerScripts": {
+                "$className": "StarterPlayerScripts",
+                "client": {
+                    "$path": "src/client"
+                },
+                "Client": {
+                    "$path": "destruction/client"
+                }
+            }
+        },
+        "Workspace": {
+            "$className": "Workspace",
+            "$ignoreUnknownInstances": true,
+            "$properties": {
+                "FilteringEnabled": true
+            },
+            "$attributes": {
+                "ShooterMode": true
+            }
+        }
+    }
+}
