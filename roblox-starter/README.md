@@ -44,7 +44,8 @@
 | [`docs/GAME_ARCHITECTURE.md`](docs/GAME_ARCHITECTURE.md) | Архитектура игры |
 | [`docs/CLIENT_SERVER.md`](docs/CLIENT_SERVER.md) | Client vs Server, репликация косметики |
 | [`docs/VFX_ENGINE.md`](docs/VFX_ENGINE.md) | World VFX — ядро + демо-пресеты (см. doc) |
-| [`docs/UI_ADAPTIVITY.md`](docs/UI_ADAPTIVITY.md) | Адаптив без подгонки |
+| [`docs/UI_ADAPTIVITY.md`](docs/UI_ADAPTIVITY.md) | Адаптив: абсолютные design px |
+| [`docs/STUDIO.md`](docs/STUDIO.md) | Маркеры сцены и GameAssets |
 | [`docs/ui-ux-canon/README.md`](docs/ui-ux-canon/README.md) | **Проф. UI/UX канон** — цвет, тип, chrome, HUD, attention, DoD |
 | [`docs/NEW_PROJECT.md`](docs/NEW_PROJECT.md) | Пошаговый чеклист копирования шаблона |
 | [`docs/BACKLOG.md`](docs/BACKLOG.md) | Идеи вне scope |
@@ -80,6 +81,12 @@ UpgradeLogic (shared) → EconomyManager (server) → NetServer → NetClient �
 | `client/core/RemoteCosmeticVisual.luau` | Подписка на всех Player |
 
 Подробно: [`docs/CLIENT_SERVER.md`](docs/CLIENT_SERVER.md).
+
+### Эталон экрана
+
+Папка `client/ui/reference/`: design-пиксели, один `UIScale`, Hoarcekat-story, `MockData`. Копируй её на следующий экран. Доли экрана (`UDim2.fromScale` для размера виджета) не используй.
+
+FTUE: `TutorialLogic` (два шага-заглушки) → `TutorialController`. Блеск текста: `ColorSheenLogic` / `RarityShineLogic` → `TextShine`. Шаблоны мира: `ContentRoots`, маркеры — `docs/STUDIO.md`. Чужой плот: `PlotOwnership` + `PromptGate`.
 
 
 ```sh

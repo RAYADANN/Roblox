@@ -1,0 +1,56 @@
+session,cfg,rarity,vehicle,level,depth,stopZone,allowedZone,inAllowed,z,x,money_norm,flightS,launch,note
+1,C1,Epic,HotRod,1,737,4,4,1,-1887,34,1515,43.8,127,stuck at zone-4 ledge lip (DropFace + CrystalCluster_5)
+1,C1,Mythic,DragonTruck,1,1545,6,6,1,-4048,14,10721,36.1,222,gate 7 bounce
+1,C1,Legendary,BigRed07,1,1180,5,5,1,-2988,-37,4649,49.4,164,
+1,C1,Legendary,BigRed07,1,165,1,5,0,-512,-614,504,34.9,164,out of map (zone 1) paid 165
+1,C1,Epic,HotRod,1,896,4,4,1,-2289,-5,1436,52.7,127,gate 5 bounce
+1,C1,Mythic,DragonTruck,1,874,4,6,0,-2114,-39,3598,40.1,222,Geode_6 wall pocket
+1,C1,Legendary,BigRed07,1,886,4,5,0,-2197,26,2325,50.7,164,zone 4 runout
+1,C2,Epic,HotRod,1,896,4,4,1,-2291,18,1517,55.8,127,gate 5 bounce (z4 friction .28)
+1,C2,Mythic,DragonTruck,1,1548,6,6,1,-4038,28,10562,29.8,222,gate 7 bounce
+1,C3,Epic,HotRod,1,874,4,4,1,-2115,-36,2392,43.8,127,Geode_6 wall pocket
+1,C3,Legendary,BigRed07,1,1173,5,5,1,-2931,35,4874,47.9,164,
+1,C3,Mythic,DragonTruck,1,737,4,6,0,-1885,36,2041,36.0,222,ledge lip / CrystalCluster_5 pocket
+1,C3,Epic,HotRod,1,895,4,4,1,-2287,5,1763,46.5,127,gate 5 bounce
+1,C3,Legendary,BigRed07,1,1176,5,5,1,-2956,-31,6243,35.0,164,
+1,C3,Mythic,DragonTruck,1,270,2,6,0,-1954,429,379,29.4,222,out of map at zone-4 ledge (304 studs/s) paid 270
+1,C4,Epic,HotRod,1,881,4,4,1,-2165,-34,1788,40.7,127,Geode_6 wall pocket
+1,C4,Legendary,BigRed07,1,885,4,5,0,-2191,26,2111,42.4,164,zone 4 runout (friction .30 without floor rows)
+1,C4,Mythic,DragonTruck,1,870,4,6,0,-2087,-41,3570,30.2,222,Geode_6 wall pocket
+2,D1,Epic,HotRod,1,888,4,4,1,-2219,41,2860,60.6,127,
+2,D1,Legendary,BigRed07,1,732,4,5,0,-1857,37,2268,36.4,164,CrystalCluster_5 pocket (chute A right)
+2,D1,Mythic,DragonTruck,1,1544,6,6,1,-4046,12,16579,58.4,222,
+2,D1,Epic,HotRod,1,876,4,4,1,-2126,3,1517,40.2,127,
+2,D1,Legendary,BigRed07,1,1180,5,5,1,-2991,-38,5590,55.1,164,
+2,D1,Mythic,DragonTruck,1,1173,5,6,0,-2930,5,10202,32.1,222,Lost City Pendulum_2 / Pots_6
+2,D1,Epic,HotRod,1,881,4,4,1,-2166,33,1277,39.3,127,
+2,D1,Legendary,BigRed07,1,1194,5,5,1,-3117,11,4918,36.1,164,
+2,D2,Legendary,BigRed07,1,882,4,5,0,-2173,36,3804,26.8,164,zone 4 runout (pass 160)
+2,D2,Mythic,DragonTruck,1,1169,5,6,0,-2897,34,11326,23.0,222,Pots_6 / Column_4 pocket
+2,D2,Epic,HotRod,1,886,4,4,1,-2196,-29,2166,46.5,127,
+2,D2,Legendary,BigRed07,1,883,4,5,0,-2179,-1,2742,53.2,164,zone 4 runout (pass 160)
+2,D2,Mythic,DragonTruck,1,245,2,6,0,-1353,-546,626,28.4,222,out of map (Old Mine) paid 245
+2,D2,Legendary,BigRed07,1,712,4,5,0,-1744,-39,2484,34.6,164,chute A left wall (CrystalPillar_1)
+2,D2,Mythic,DragonTruck,1,231,1,6,0,-1171,-472,546,28.9,222,out of map (Old Mine) paid 231
+2,D2,Epic,HotRod,10,421,3,4,0,-1012,-32,1067,24.1,152,Old Mine
+2,D2,Legendary,BigRed07,10,1170,5,5,1,-2904,22,7475,44.4,197,
+2,D3,Mythic,DragonTruck,10,1171,5,6,0,-2914,39,11113,29.3,266,Pots_6 / Column_4 pocket
+2,D3,Epic,HotRod,10,736,4,4,1,-1879,-8,1999,22.0,152,zone-4 ledge lip (DropFace)
+2,D3,Legendary,BigRed07,10,1194,5,5,1,-3116,-14,7618,44.1,197,
+2,D3,Mythic,DragonTruck,10,1544,6,6,1,-4045,6,27759,50.0,266,
+2,D3,Epic,HotRod,10,465,3,4,0,-1239,34,1189,28.2,152,Old Mine runout
+2,D3,Legendary,BigRed07,10,1196,5,5,1,-3135,-38,7904,37.6,197,
+2,D3,Mythic,DragonTruck,10,1548,6,6,1,-4016,2,19475,30.2,266,
+2,D3,Epic,MuscleCar,1,890,4,4,1,-2240,-25,1873,45.8,127,
+2,D3,Legendary,Bulldozer,1,894,4,5,0,-2268,-23,3885,40.6,164,zone 4 runout (pass 160)
+2,D3,Mythic,PhoenixBike,1,1544,6,6,1,-4044,-23,18209,61.1,214,
+2,D4,Epic,MuscleCar,1,728,4,4,1,-1834,-36,1617,34.2,127,CrystalCluster_4 pocket (chute A left)
+2,D4,Legendary,Bulldozer,1,730,4,5,0,-1849,34,2120,42.4,164,CrystalCluster_5 pocket
+2,D4,Mythic,PhoenixBike,1,510,4,6,0,-1505,331,2106,45.3,214,out of map at gate 4 (x 331) paid 510
+2,D4,Epic,MuscleCar,1,875,4,4,1,-2123,37,1384,45.0,127,
+2,D4,Legendary,Bulldozer,1,731,4,5,0,-1851,36,2076,37.7,164,CrystalCluster_5 pocket
+2,D4,Mythic,PhoenixBike,1,315,2,6,0,-1937,-262,660,30.9,214,out of map at zone-4 ledge (x -262) paid 315
+2,D4,Epic,HotRod,10,720,4,4,1,-1790,41,2177,39.2,152,Geode_2 pocket (chute A right)
+2,D4,Epic,HotRod,10,880,4,4,1,-2154,28,2110,47.2,152,
+2,D4,Epic,HotRod,10,878,4,4,1,-2143,34,2586,35.1,152,
+2,D4,Legendary,Bulldozer,1,1189,5,5,1,-3066,-29,6293,44.7,164,

@@ -73,7 +73,7 @@ local Icon = {
 	inactiveAlpha = 0.45,
 }
 
--- Design-space константы (переводить через layout.px/text)
+-- Design-space константы (абсолютные px). HUD: layout.px. Окно: сырые числа + один UIScale.
 local Design = {
 	MODAL_W = 600,
 	MODAL_H = 450,

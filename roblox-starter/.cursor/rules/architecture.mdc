@@ -90,7 +90,7 @@ FX-моменты — `client/ui/fx/`, imperative, вне React-дерева.
 3. `shared/data` — конфиги
 4. `shared/util/*Logic` + тест
 5. `server/core/*Manager` + Zap
-6. `client/ui` компоненты
+6. `client/ui` — атом или папка экрана (`reference/`: layout в design px, story, MockData)
 7. Wire в `init.server` / `init.client`
 8. CI зелёный + playtest
 

@@ -1,8 +1,9 @@
 --!strict
 -- Профили ScreenGui: единый порядок слоёв.
 
-export type Profile = "hud" | "modal" | "toast" | "tutorial" | "tooltip" | "fx" | "loading"
+export type Profile = "hud" | "modal" | "toast" | "tutorial" | "tooltip" | "fx" | "currency" | "loading"
 
+-- ScreenGui.DisplayOrder. Currency stays above FX so the balance remains readable.
 local DISPLAY_ORDERS: { [Profile]: number } = {
 	hud = 20,
 	tutorial = 80,
@@ -10,10 +11,21 @@ local DISPLAY_ORDERS: { [Profile]: number } = {
 	toast = 100,
 	tooltip = 110,
 	fx = 200,
+	currency = 250,
 	loading = 1000,
 }
 
-local UiScreen = {}
+-- ZIndex when several layers share one ScreenGui.
+local LAYER: { [string]: number } = {
+	icons = 10,
+	window = 50,
+	fx = 60,
+	money = 100,
+}
+
+local UiScreen = {
+	Layer = LAYER,
+}
 
 function UiScreen.apply(gui: ScreenGui, profile: Profile)
 	gui.ResetOnSpawn = false

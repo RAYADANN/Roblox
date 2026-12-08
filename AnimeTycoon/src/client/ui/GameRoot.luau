@@ -141,6 +141,7 @@ local function GameRoot(): React.Node
                         color = Color3.fromRGB(80, 220, 120),
                     })
                 elseif payload.kind == "boost_owned" then
+                    SoundManager.play("purchase")
                     SoundManager.play("confetti_pop")
                     FxKit.confetti.play({ count = 420 })
                     Notification.show({
@@ -148,6 +149,7 @@ local function GameRoot(): React.Node
                         color = Color3.fromRGB(80, 220, 120),
                     })
                 elseif payload.kind == "robux_purchase" then
+                    SoundManager.play("purchase")
                     SoundManager.play("confetti_pop")
                     FxKit.confetti.play({ count = 420 })
                     Notification.show({

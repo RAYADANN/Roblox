@@ -1,9 +1,11 @@
 --!strict
--- Размеры HUD = StarterGui.ScreenGui.HUD.
+-- Размеры HUD = StarterGui.ScreenGui.HUD (scale matched to Collapse −15%).
+
+local HUD_SCALE = 0.85 -- global −15% vs prior layout (Collapse)
 
 local SG = {
     money = {
-        size = UDim2.fromScale(0.3, 0.1),
+        size = UDim2.fromScale(0.3 * HUD_SCALE, 0.1 * HUD_SCALE),
         pos = UDim2.fromScale(0.14, 0.92),
         anchor = Vector2.new(0.5, 0.5),
         icon = {
@@ -18,11 +20,11 @@ local SG = {
         },
     },
     icons = {
-        size = UDim2.fromScale(0.2, 0.5),
+        size = UDim2.fromScale(0.2 * HUD_SCALE, 0.5 * HUD_SCALE),
         pos = UDim2.fromScale(0.12, 0.5),
         anchor = Vector2.new(0.5, 0.5),
         buttonSize = UDim2.fromScale(0.4, 0.3),
-        -- 2×2: Shop / Rebirth top; Gift / Index bottom
+        -- 2×2: Shop / Upgrades top; Gift / Index bottom
         shop = { pos = UDim2.fromScale(0.25, 0.2), anchor = Vector2.new(0.5, 0.5) },
         rebirth = { pos = UDim2.fromScale(0.75, 0.2), anchor = Vector2.new(0.5, 0.5) },
         gift = { pos = UDim2.fromScale(0.25, 0.6), anchor = Vector2.new(0.5, 0.5) },

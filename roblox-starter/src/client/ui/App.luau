@@ -27,8 +27,8 @@ local function App(): React.Node
 			Chip = React.createElement(ResourceChip, { amount = ctx.hud.coins }),
 		}),
 		Upgrades = React.createElement("Frame", {
-			Size = UDim2.new(0.4, 0, 0.4, 0),
-			Position = UDim2.new(1, -layout.gap(16), 0.5, 0),
+			Size = UDim2.fromOffset(layout.px(420), layout.px(280)),
+			Position = UDim2.new(1, -layout.px(16), 0.5, 0),
 			AnchorPoint = Vector2.new(1, 0.5),
 			BackgroundColor3 = theme.Colors.panelBg,
 			BorderSizePixel = 0,

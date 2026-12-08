@@ -11,6 +11,10 @@
             },
             "shared": {
                 "$path": "src/shared"
+            },
+            "UI": {
+                "$path": "src/client/ui",
+                "$ignoreUnknownInstances": true
             }
         },
         "ServerScriptService": {

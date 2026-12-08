@@ -3,8 +3,8 @@
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local React = require(ReplicatedStorage:WaitForChild("Packages").React)
 
-local theme = require(script.Parent.theme)
-local useLayout = require(script.Parent.hooks.useLayout)
+local theme = require(script.Parent.Parent.theme)
+local useLayout = require(script.Parent.Parent.hooks.useLayout)
 
 export type ToastItem = {
 	id: string,
@@ -21,7 +21,7 @@ local function Toast(props: Props): React.Node
 	local color = props.item.color or theme.Colors.textMain
 
 	return React.createElement("Frame", {
-		Size = UDim2.new(0.8, 0, 0, layout.px(44)),
+		Size = UDim2.fromOffset(layout.px(360), layout.px(44)),
 		BackgroundColor3 = theme.Colors.bg3,
 		BorderSizePixel = 0,
 	}, {

@@ -61,7 +61,7 @@ local SG = {
         },
         desc = {
             size = UDim2.fromScale(0.5, 0.4),
-            pos = UDim2.fromScale(0.75, 0.5),
+            pos = UDim2.fromScale(0.65, 0.5),
             anchor = Vector2.new(0.5, 0.5),
         },
         mult = {
@@ -151,21 +151,18 @@ local SG = {
         },
     },
 
-    -- Отдельная строка НАД контентом секции (внутри блока, не через list gap)
+    -- Section titles: fixed heading height; StrokeText uniformFitRef keeps equal glyph size.
     sectionLabel = {
         height = 0.1,
         size = UDim2.fromScale(0.55, 0.95),
-        -- Y в долях Heading: меньше = выше. cashPos — только секция Cash (карточки выше)
         pos = UDim2.fromScale(0.5, 1),
-        cashPos = UDim2.fromScale(0.5, 0.6),
         zIndex = 20,
-        contentGap = -0.1,
     },
 
     section = {
-        height = 0.6,
+        -- Cash body reference height; Boosts/GamePass body = titlePad + cardH (matches Collapse).
+        height = 0.62,
         gap = 0.02,
-        -- запас снизу (доля высоты Scroll) после AbsoluteContentSize
         bottomPad = 0.1,
     },
 }

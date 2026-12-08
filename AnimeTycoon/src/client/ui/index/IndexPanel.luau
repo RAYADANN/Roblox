@@ -12,6 +12,23 @@ local TabButton = require(script.Parent.components.TabButton)
 local tokens = require(script.Parent.tokens)
 local types = require(script.Parent.types)
 
+local function playUiClick()
+    local uiRoot = script.Parent.Parent
+    local client = uiRoot.Parent
+    local core = if client then client:FindFirstChild("core") else nil
+    if core == nil then
+        return
+    end
+    local mod = core:FindFirstChild("SoundManager")
+    if mod == nil or not mod:IsA("ModuleScript") then
+        return
+    end
+    local ok, sound = pcall(require, mod)
+    if ok and sound ~= nil and typeof(sound.play) == "function" then
+        sound.play("ui_click")
+    end
+end
+
 export type Props = {
     tabs: { types.IndexTab }?,
     items: { types.IndexItem }?,
@@ -124,9 +141,10 @@ local function IndexPanel(props: Props): React.Node
         local tabW = ax * SG.tab.size.X.Scale
         local tabH = ay * (SG.tab.size.Y.Scale / SG.tab.scrollHeight)
         local gapPx = ax * SG.tab.gap
-        local padPx = ax * SG.tab.gap
         local n = #tabs
-        local canvasX = 2 * padPx + n * tabW + math.max(0, n - 1) * gapPx
+        -- No side pad: content width only; center in viewport when it fits.
+        local contentW = n * tabW + math.max(0, n - 1) * gapPx
+        local canvasX = math.max(ax, contentW)
 
         local key = string.format("%.1f:%.1f:%d", tabW, canvasX, n)
         if lastTabKeyRef.current == key then
@@ -137,7 +155,7 @@ local function IndexPanel(props: Props): React.Node
             tabW = tabW,
             tabH = tabH,
             gapPx = gapPx,
-            padPx = padPx,
+            padPx = 0,
             canvasX = canvasX,
             canvasY = ay,
         })
@@ -168,15 +186,8 @@ local function IndexPanel(props: Props): React.Node
                 return UDim.new(0, m.gapPx)
             end),
             SortOrder = Enum.SortOrder.LayoutOrder,
+            HorizontalAlignment = Enum.HorizontalAlignment.Center,
             VerticalAlignment = Enum.VerticalAlignment.Center,
-        }),
-        Pad = React.createElement("UIPadding", {
-            PaddingLeft = tabMetricsB:map(function(m: TabMetrics): UDim
-                return UDim.new(0, m.padPx)
-            end),
-            PaddingRight = tabMetricsB:map(function(m: TabMetrics): UDim
-                return UDim.new(0, m.padPx)
-            end),
         }),
     }
     for i, tab in tabs do
@@ -195,6 +206,7 @@ local function IndexPanel(props: Props): React.Node
                 selected = selected == tab.id,
                 layoutOrder = i,
                 onActivated = function()
+                    playUiClick()
                     setSelected(tab.id)
                     if props.onSelectTier then
                         props.onSelectTier(tab.id)

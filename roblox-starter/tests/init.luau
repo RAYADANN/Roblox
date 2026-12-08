@@ -54,6 +54,12 @@ local MODULES: { { name: string, tests: { [string]: TestFn } } } = {
 	{ name = "buildHudPayload", tests = require("./buildHudPayload.test") },
 	{ name = "PlayerAttributeSync", tests = require("./PlayerAttributeSync.test") },
 	{ name = "QualityLogic", tests = require("./QualityLogic.test") },
+	{ name = "TutorialLogic", tests = require("./TutorialLogic.test") },
+	{ name = "TutorialFocusLogic", tests = require("./TutorialFocusLogic.test") },
+	{ name = "PlotOwnership", tests = require("./PlotOwnership.test") },
+	{ name = "ContentRoots", tests = require("./ContentRoots.test") },
+	{ name = "ColorSheenLogic", tests = require("./ColorSheenLogic.test") },
+	{ name = "RarityShineLogic", tests = require("./RarityShineLogic.test") },
 }
 
 local passed, failed = 0, 0

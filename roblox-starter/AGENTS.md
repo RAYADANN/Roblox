@@ -56,6 +56,10 @@ net.zap            ← схема сети (Zap)
 | `TextureCatalog.luau` + `NeonImpact`/`SmokeDash` | Flipbook atlases + signature FX |
 | `VfxLabPlayground.luau` | Live Studio playground (buttons/camera) |
 | `Button.luau` | Professional UI atom |
+| `client/ui/reference/` | Экран: design px, story, MockData |
+| `TutorialLogic.luau` | Каркас FTUE (шаги — данные) |
+| `ColorSheenLogic.luau` | Блеск текста, pure + тест |
+| `ContentRoots.luau` | Шаблоны в GameAssets |
 | `Logger.luau` | Единый логгер |
 
 ## Запросы пользователя

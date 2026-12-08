@@ -57,9 +57,19 @@ local display = useSpring(props.coins, { frequency = 4 })
 - Пиши атомы (кнопка/панель/прогресс/тултип) как самодостаточные компоненты — но выноси их в общий Wally-пакет **после релиза игры №1**, когда паттерны проверены (см. `workflow.mdc`). Не проектируй UI-кит вслепую до первого игрока.
 - Держи цвета/отступы/типографику в `src/client/ui/theme.luau` (design tokens), а не хардкодь по компонентам.
 
+## Экран = папка
+
+Большое окно копируй с `client/ui/reference/`: `tokens`, `layout` (design px), `assets`, `types`, `MockData`, `*Window`, `*Panel`, `components/`, story в `client/ui/stories/`. Панель открывается на моках без Play. Сеть и звук подключаются только если модуль есть.
+
+Слои одного ScreenGui: `UiScreen.Layer` — icons 10, window 50, fx 60, money 100. Отдельный баланс — профиль `currency` (выше FX).
+
+Пока окно открыто: `useModalFocus(open)` (blur + FOV).
+
 ## Адаптивность (обязательно)
 
-- **Все размеры** — через `useLayout()` → `layout.px()`, `layout.text()`, `layout.gap()`, `layout.touch()`.
+- **Размеры виджетов — абсолютные design-пиксели**, не доли экрана.
+- HUD: `useLayout()` → `layout.px()`, `layout.text()`, `layout.gap()`, `layout.touch()`.
+- Окно с `UIScale`: сырые design px из `layout.luau` экрана. Повторный `layout.px` внутри запрещён.
 - **Tier** (`phone`/`tablet`/`desktop`) — только для структуры (show/hide), **не** для пикселей.
 - Модалки: design space (`theme.Design.MODAL_W/H`) + `layout.modalFitScale()` на `UIScale`.
 - Подробно: `docs/UI_ADAPTIVITY.md` и `professional-ui.mdc`.

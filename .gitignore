@@ -9,3 +9,4 @@ Mining.zip
 Thumbs.db
 **/build.rbxlx
 **/*.rbxl.lock
+**/.claude/worktrees/

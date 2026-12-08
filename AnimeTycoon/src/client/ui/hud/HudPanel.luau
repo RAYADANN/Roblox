@@ -34,6 +34,7 @@ local function HudPanel(props: Props): React.Node
             AnchorPoint = I.anchor,
             BackgroundTransparency = 1,
             BorderSizePixel = 0,
+            ClipsDescendants = false,
             ZIndex = 2,
         }, {
             Shop = React.createElement(HudIcon, {

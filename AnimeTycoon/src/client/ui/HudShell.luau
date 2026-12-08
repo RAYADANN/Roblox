@@ -63,7 +63,7 @@ export type Props = {
     onUpgrades: (() -> ())?,
 }
 
-local function playClick()
+local function playSound(eventId: string)
     local core = script.Parent.Parent:FindFirstChild("core")
     if core == nil then
         return
@@ -74,8 +74,20 @@ local function playClick()
     end
     local ok, sound = pcall(require, module)
     if ok and sound ~= nil then
-        sound.play("ui_click")
+        sound.play(eventId)
     end
+end
+
+local function playClick()
+    playSound("ui_click")
+end
+
+local function playClose()
+    playSound("ui_close")
+end
+
+local function playShopOpen()
+    playSound("shop_open")
 end
 
 local function nowSec(): number
@@ -174,12 +186,16 @@ local function HudShell(props: Props): React.Node
     local giftAttention = claimableIndex ~= nil and open ~= "rewards"
 
     local function close()
-        playClick()
+        playClose()
         setOpen(nil)
     end
 
     local function openWindow(id: WindowId)
-        playClick()
+        if id == "shop" then
+            playShopOpen()
+        else
+            playClick()
+        end
         setOpen(id)
     end
 

@@ -150,14 +150,6 @@ function MockData.cash(): { types.CashOffer }
             iconImage = assets.moneyIcon,
             offer = { productId = "cash_medium", price = 79 },
         },
-        {
-            id = "cash_large",
-            title = "Large Pack",
-            valueText = "+$5,000,000",
-            image = assets.moneyBg,
-            iconImage = assets.moneyIcon,
-            offer = { productId = "cash_large", price = 199 },
-        },
     }
 end
 

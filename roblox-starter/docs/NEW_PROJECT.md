@@ -54,6 +54,8 @@ git commit -m "Init from roblox-starter"
 - [ ] Запиши идеи вне scope в `docs/BACKLOG.md`
 - [ ] Первая фича — копируй паттерн `BuyUpgrade` (Logic → Manager → Net → UI)
 - [ ] Перед UI polish — `docs/ui-ux-canon/QUICK_REFERENCE.md` (палитра, иерархия, DoD)
+- [ ] Новый экран копируй с `client/ui/reference/` — размеры абсолютные design px (`docs/UI_ADAPTIVITY.md`)
+- [ ] Заполни `docs/STUDIO.md`: пути в place и что лежит в `ReplicatedStorage.GameAssets`
 - [ ] `docs/brand-and-social/` — заменить или удалить (это чужой промо-пак, не архитектура)
 
 ## 8. Cursor

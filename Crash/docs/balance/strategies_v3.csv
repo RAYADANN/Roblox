@@ -1,0 +1,31 @@
+milestone,strategy,median_active_min,seeds_reached
+zone Forest,save,5.1,60
+zone Forest,spam,4.1,60
+zone Forest,mixed,4.1,60
+zone Old Mine,save,17.4,60
+zone Old Mine,spam,10.0,60
+zone Old Mine,mixed,10.5,60
+zone Ice Caves,save,46.2,60
+zone Ice Caves,spam,27.3,60
+zone Ice Caves,mixed,26.2,60
+rebirth 1,save,73.3,60
+rebirth 1,spam,199.3,60
+rebirth 1,mixed,66.2,60
+zone Crystal Caves,save,143.1,60
+zone Crystal Caves,spam,67.1,60
+zone Crystal Caves,mixed,86.8,60
+rebirth 3,save,256.4,60
+rebirth 3,spam,502.8,59
+rebirth 3,mixed,234.1,60
+zone Lost City,save,383.0,60
+zone Lost City,spam,135.1,60
+zone Lost City,mixed,216.3,60
+zone Magma,save,414.2,9
+zone Magma,spam,593.5,60
+zone Magma,mixed,442.8,60
+rebirth 6,save,2873.8,9
+rebirth 6,spam,,0
+rebirth 6,mixed,1735.5,41
+zone Core,save,2874.9,9
+zone Core,spam,1709.0,56
+zone Core,mixed,1675.8,60

@@ -119,6 +119,24 @@ setHud({ equippedPets = ... })  -- без server publish
 
 ---
 
+## Шаблоны мира и чужой плот
+
+Общие модели и BillboardGui лежат в `ReplicatedStorage.GameAssets`. Резолв: `shared/util/ContentRoots.luau` (порядок папок) и `client/core/ContentRoots.luau` (Instance). Плот игрока — в Workspace, не склад шаблонов.
+
+Мировой UI: клиент клонирует Billboard, собранный в Studio (`client/core/WorldBillboard.luau`).
+
+Промпт на плоту:
+
+1. Сервер пишет `OwnerUserId` на плот.
+2. Обработчик промпта вызывает `PlotOwnership.owns` и выходит, если игрок не владелец.
+3. Клиент `PromptGate.start({ getPlots = ... })` выключает чужие `ProximityPrompt`.
+
+Маркеры place — [`docs/STUDIO.md`](STUDIO.md).
+
+## FTUE
+
+`shared/util/TutorialLogic.luau` — список шагов (`id`, `hint`, `target`, `flag`) и `resolveStep`. Клиент `TutorialController.start({ getSnapshot, resolveTarget })` ведёт луч, подсказку и дырку. В шаблоне два шага-заглушки; игра подменяет `STEPS`.
+
 ## Когда Cursor должен спросить
 
 См. `client-server-split.mdc`. Кратко:

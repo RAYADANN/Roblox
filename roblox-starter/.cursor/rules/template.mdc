@@ -54,6 +54,11 @@ Luau `--!strict` | React-Lua + Flipper | Zap | ProfileStore | Lune CI
 - `shared/util/PlayerAttributeSync.luau` + `WorldCosmeticPublisher` + `RemoteCosmeticVisual` — **косметика для других игроков**
 - `client/ui/GameRoot.luau` — React + Net wire
 - `client/ui/App.luau` — React root
+- `client/ui/reference/` — папка экрана (design px + Hoarcekat story)
+- `shared/util/TutorialLogic.luau` + `TutorialController` — каркас FTUE
+- `shared/util/ColorSheenLogic.luau` + `TextShine` — блеск текста
+- `ContentRoots` + `docs/STUDIO.md` — шаблоны в GameAssets, маркеры сцены
+- `PlotOwnership` + `PromptGate` — чужой плот не кликается
 
 ## Запрещено всегда
 

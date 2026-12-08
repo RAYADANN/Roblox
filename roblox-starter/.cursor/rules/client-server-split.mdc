@@ -39,6 +39,16 @@ Profile / Manager (server)
 
 **Сервер не обязан** двигать Model каждый кадр. **Сервер обязан** владеть тем, *что* экипировано/видимо.
 
+## Плоты и промпты
+
+Шаблоны моделей и BillboardGui — `ReplicatedStorage.GameAssets` (`ContentRoots`). Плоты игроков — Workspace, атрибут `OwnerUserId`.
+
+- Сервер: `PlotOwnership.owns` до действия с промпта.
+- Клиент: `PromptGate` гасит чужие `ProximityPrompt`. Это не авторитет, только визуал.
+- Мировой UI клонирует Billboard из Studio (`WorldBillboard.attach`), не собирает его в коде.
+
+Маркеры сцены — `docs/STUDIO.md`.
+
 ## Антипаттерны (reject)
 
 - `LocalPlayer`-only Model в workspace без серверного состояния
@@ -64,7 +74,7 @@ Profile / Manager (server)
 - Сеть через Zap, не raw RemoteEvent
 - Бизнес-формулы в `shared/util/*Logic`
 - HUD только через проекцию, не сырой профиль
-- Размеры UI через `theme` / `ViewportLayout`
+- Размеры UI: абсолютные design px (`theme` / `ViewportLayout` / `layout.luau` экрана)
 
 ### Как спрашивать
 

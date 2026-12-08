@@ -64,12 +64,25 @@ if layout.tier == "phone" then return nil end
 local iconSize = if layout.isPhone then 24 else 40  -- НИКОГДА
 ```
 
-### Модалки — design space + UIScale
+### Абсолютные размеры
+
+Виджеты задаются **design-пикселями** (`UDim2.fromOffset`). `UDim2.fromScale` — только чтобы залить родителя (`1, 1`) или поставить якорь в центр (`Position` 0.5). Доля экрана (`fromScale(0.4, 0.3)`) ломает пропорции при другом аспекте.
+
+Два способа превратить design px в экран, **не оба сразу**:
+
+| Где | Как |
+|-----|-----|
+| HUD, чипы, тосты | `layout.px(n)` / `layout.text(n)` → offset. Своего `UIScale` на корне нет |
+| Окно / модалка | один `UIScale = layout.modalFitScale(w, h)` на корне окна. Внутри — сырые design px, без `layout.px` |
+
+Эталон окна: `client/ui/reference/` (tokens, layout, assets, types, MockData, Window, Panel, components, story).
+
+### Модалки — design space + один UIScale
 
 ```luau
 local fitScale = layout.modalFitScale(theme.Design.MODAL_W, theme.Design.MODAL_H)
--- Корень модалки: UIScale = fitScale
--- Внутри: размеры в design px (theme.Design.*), НЕ пересчитывать под экран
+-- Shell: Size = UDim2.fromOffset(MODAL_W, MODAL_H), UIScale = fitScale
+-- Внутри: UDim2.fromOffset(designPx), TextSize = designPx
 ```
 
 ---
@@ -236,7 +249,9 @@ FX — imperative модули вне React-дерева, ScreenGui `fx`, Trove 
 ## Антипаттерны (reject)
 
 - [ ] `if layout.tier` для размеров
-- [ ] Хардкод Color3 / TextSize / UDim2 offset без layout
+- [ ] `UDim2.fromScale` для ширины/высоты виджета
+- [ ] `layout.px` внутри окна, у которого уже стоит `UIScale`
+- [ ] Хардкод Color3 / TextSize / UDim2 offset без theme или `layout.luau` экрана
 - [ ] Кнопка без hover/press spring
 - [ ] Модалка без анимации входа
 - [ ] Число без spring display

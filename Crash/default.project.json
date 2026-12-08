@@ -1,0 +1,61 @@
+{
+    "name": "fall-to-core",
+    "globIgnorePaths": ["**/*.test.luau", "**/.gitkeep"],
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "$className": "ReplicatedStorage",
+            "$ignoreUnknownInstances": true,
+            "Packages": {
+                "$path": "Packages"
+            },
+            "shared": {
+                "$path": "src/shared"
+            },
+            "UI": {
+                "$path": "src/client/ui",
+                "$ignoreUnknownInstances": true
+            }
+        },
+        "ServerScriptService": {
+            "$className": "ServerScriptService",
+            "$ignoreUnknownInstances": true,
+            "server": {
+                "$path": "src/server"
+            },
+            "ServerPackages": {
+                "$path": "ServerPackages"
+            }
+        },
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "$ignoreUnknownInstances": true,
+            "StarterPlayerScripts": {
+                "$className": "StarterPlayerScripts",
+                "$ignoreUnknownInstances": true,
+                "client": {
+                    "$path": "src/client/boot.client.luau",
+                    "ability": { "$path": "src/client/ability" },
+                    "camera": { "$path": "src/client/camera" },
+                    "cutscene": { "$path": "src/client/cutscene" },
+                    "dev": { "$path": "src/client/dev" },
+                    "flight": { "$path": "src/client/flight" },
+                    "fx": { "$path": "src/client/fx" },
+                    "net": { "$path": "src/client/net" },
+                    "run": { "$path": "src/client/run" },
+                    "state": { "$path": "src/client/state" },
+                    "vfx": { "$path": "src/client/vfx" },
+                    "audio": { "$path": "src/client/audio" }
+                }
+            }
+        },
+        "Workspace": {
+            "$className": "Workspace",
+            "$ignoreUnknownInstances": true,
+            "$properties": {
+                "StreamingEnabled": false,
+                "FallenPartsDestroyHeight": -5000
+            }
+        }
+    }
+}

@@ -26,8 +26,8 @@ local SPIN_DEG_PER_SEC = 28
 local LAYOUT = {
     padX = 0.9,
     padY = 0.38,
-    w = 0.225,
-    h = 0.39,
+    w = 0.225 * 0.85, -- −15% with rest of HUD (Collapse)
+    h = 0.39 * 0.85,
     --- Room for hover scale inside the rail frame.
     cardScale = 0.88,
     spinScale = 0.9,
