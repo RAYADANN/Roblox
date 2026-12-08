@@ -1,0 +1,104 @@
+{
+ "Rooftops": {
+  "8": {
+   "walk_pct": 70.4,
+   "block_pct": 3.7,
+   "avg": 58.4,
+   "far64": 38.2,
+   "ge100": 20.3,
+   "longest": 232,
+   "cover_med": 8.0,
+   "cover_max": 23.5
+  },
+  "0": {
+   "walk_pct": 23.8,
+   "block_pct": 75.6,
+   "avg": 14.7,
+   "far64": 2.8,
+   "ge100": 0.9,
+   "longest": 176,
+   "cover_med": 3.0,
+   "cover_max": 8.5
+  },
+  "size": "176x176",
+  "cross_s": 6.8,
+  "diag_s": 9.6,
+  "counts": {
+   "roof": 9,
+   "mid": 24,
+   "low": 18,
+   "high": 5,
+   "plank": 4,
+   "perim": 4
+  }
+ },
+ "Lanes": {
+  "0": {
+   "walk_pct": 87.6,
+   "block_pct": 10.5,
+   "avg": 43.5,
+   "far64": 23.4,
+   "ge100": 10.6,
+   "longest": 210,
+   "cover_med": 7.0,
+   "cover_max": 27.0
+  },
+  "8": {
+   "walk_pct": 4.7,
+   "block_pct": 2.3,
+   "avg": 57.9,
+   "far64": 44.7,
+   "ge100": 27.5,
+   "longest": 161,
+   "cover_med": 6,
+   "cover_max": 6
+  },
+  "size": "192x128",
+  "cross_s": 7.4,
+  "diag_s": 8.9,
+  "counts": {
+   "wallrun": 4,
+   "low": 6,
+   "ledge": 2,
+   "ramp": 2,
+   "mid": 8,
+   "high": 3,
+   "perim": 4
+  }
+ },
+ "Overpass": {
+  "0": {
+   "walk_pct": 92.3,
+   "block_pct": 6.1,
+   "avg": 51.4,
+   "far64": 31.9,
+   "ge100": 15.9,
+   "longest": 226,
+   "cover_med": 8.0,
+   "cover_max": 26.4
+  },
+  "10": {
+   "walk_pct": 6.2,
+   "block_pct": 0.6,
+   "avg": 88.9,
+   "far64": 72.6,
+   "ge100": 34.7,
+   "longest": 176,
+   "cover_med": 39.0,
+   "cover_max": 46.3
+  },
+  "size": "192x160",
+  "cross_s": 7.4,
+  "diag_s": 9.6,
+  "counts": {
+   "deck": 3,
+   "ramp": 4,
+   "pillar": 6,
+   "low": 6,
+   "wallrun": 2,
+   "high": 4,
+   "mid": 13,
+   "perim": 4
+  }
+ }
+}

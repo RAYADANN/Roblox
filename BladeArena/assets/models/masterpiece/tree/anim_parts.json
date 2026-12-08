@@ -1,0 +1,57 @@
+{
+ "Tree_Anim_Core": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 45,
+  "Note": "glowing star emblem on the bauble turns 45 deg/s about local Z (both faces); pulse x1.15 on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.07,
+   0.0
+  ],
+  "children": [
+   "Tree_Anim_Core_Glow",
+   "Tree_Anim_Core_Outline"
+  ]
+ },
+ "Tree_Anim_GarlandA": {
+  "Anim": "Pulse",
+  "Amp": 0.18,
+  "Freq": 2.0,
+  "Note": "garland bulbs (gold) blink: scale +-18% + Neon brightness 0.35<->1.0, 2 Hz; x2 speed on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.152,
+   0.0
+  ],
+  "children": []
+ },
+ "Tree_Anim_GarlandB": {
+  "Anim": "Pulse",
+  "Amp": 0.18,
+  "Freq": 2.0,
+  "Note": "garland bulbs (red) blink in ANTI-phase to GarlandA (offset 0.25 s) -> lights run along the strand; x2 speed on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.152,
+   0.0
+  ],
+  "children": []
+ },
+ "Tree_Anim_Star": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "gold star on the treetop turns about the blade axis (local Y) 90 deg/s; front point stays on the axis (= Tip); x4 + flash on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.244,
+   0.0
+  ],
+  "children": [
+   "Tree_Anim_Star_Gem",
+   "Tree_Anim_Star_Glow",
+   "Tree_Anim_Star_Outline"
+  ]
+ }
+}

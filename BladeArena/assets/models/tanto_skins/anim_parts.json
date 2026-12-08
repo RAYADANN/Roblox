@@ -1,0 +1,125 @@
+{
+ "Tanto_Lantern_Anim_SkyLanterns": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.003,
+  "Freq": 0.5,
+  "Note": "two sky lanterns bob up/down (local X = up/down in side view): sine +-3 mm, 0.5 Hz; optional: the two out of phase",
+  "pivot_rel_body": [
+   -0.028,
+   0.184,
+   0.0
+  ],
+  "children": [
+   "Tanto_Lantern_Anim_SkyLanterns_Glow",
+   "Tanto_Lantern_Anim_SkyLanterns_Outline"
+  ]
+ },
+ "Tanto_Lantern_Anim_Tassel": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 14,
+  "Freq": 0.9,
+  "Note": "red tassel: sine +-14 deg about local Z, 0.9 Hz; optional: kick +25 deg on throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.0765,
+   0.0
+  ],
+  "children": [
+   "Tanto_Lantern_Anim_Tassel_Outline"
+  ]
+ },
+ "Tanto_Ink_Anim_Drop": {
+  "Anim": "Pulse",
+  "Amp": 0.15,
+  "Freq": 0.7,
+  "Note": "ink drop: uniform scale 1.00 -> 1.15 -> 1.00 (sine 0.7 Hz) about its root; optional: on throw scale to 0 and back",
+  "pivot_rel_body": [
+   0.0,
+   -0.0826,
+   0.0
+  ],
+  "children": [
+   "Tanto_Ink_Anim_Drop_Outline"
+  ]
+ },
+ "Tanto_Ink_Anim_Splatter": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.0025,
+  "Freq": 0.6,
+  "Note": "4 ink droplets drift along local Y: sine +-2.5 mm, 0.6 Hz; optional: burst outward x1.3 on hit",
+  "pivot_rel_body": [
+   0.0,
+   0.0745,
+   0.0
+  ],
+  "children": [
+   "Tanto_Ink_Anim_Splatter_Outline"
+  ]
+ },
+ "Tanto_Panda_Anim_Leaves": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 0.7,
+  "Note": "bamboo sprout with 3 leaves: sine +-12 deg about local Z, 0.7 Hz (breeze); optional: shake +-20 deg on hit",
+  "pivot_rel_body": [
+   0.0,
+   -0.0725,
+   0.0
+  ],
+  "children": [
+   "Tanto_Panda_Anim_Leaves_Outline"
+  ]
+ },
+ "Tanto_Furin_Anim_Tanzaku": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 16,
+  "Freq": 0.9,
+  "Note": "tanzaku paper strip: sine +-16 deg about local Z, 0.9 Hz (wind chime breeze); optional: flutter faster (2 Hz) while flying",
+  "pivot_rel_body": [
+   0.0,
+   -0.073,
+   0.0
+  ],
+  "children": [
+   "Tanto_Furin_Anim_Tanzaku_Glow",
+   "Tanto_Furin_Anim_Tanzaku_Outline"
+  ]
+ },
+ "Tanto_Sensu_Anim_Fan": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 0.6,
+  "Note": "open fan guard: sine +-9 deg about local Z through the rivet, 0.6 Hz (fanning); optional: snap +-20 deg on equip",
+  "pivot_rel_body": [
+   0.0,
+   0.063,
+   0.0
+  ],
+  "children": [
+   "Tanto_Sensu_Anim_Fan_Gem",
+   "Tanto_Sensu_Anim_Fan_Glow",
+   "Tanto_Sensu_Anim_Fan_Outline"
+  ]
+ },
+ "Tanto_Sensu_Anim_Ribbon": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 15,
+  "Freq": 0.8,
+  "Note": "crimson silk ribbon: sine +-15 deg about local Z, 0.8 Hz; optional: phase-lagged second sway on throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.0665,
+   0.0
+  ],
+  "children": [
+   "Tanto_Sensu_Anim_Ribbon_Outline"
+  ]
+ }
+}

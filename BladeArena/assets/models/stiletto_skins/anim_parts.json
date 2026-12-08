@@ -1,0 +1,124 @@
+{
+ "Stiletto_Bloodmoon_Anim_Bats": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "whole object spins about local Y (blade axis) 90 deg/s -> 3 bats circle the blade; optional wing-flap = scale X 1->0.85 at 6 Hz",
+  "pivot_rel_body": [
+   0.0,
+   0.12,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Bloodmoon_Anim_Bats_Glow",
+   "Stiletto_Bloodmoon_Anim_Bats_Outline"
+  ]
+ },
+ "Stiletto_Masquerade_Anim_Bow": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 1.2,
+  "Note": "satin bow: sine +-8 deg about local Z, 1.2 Hz (gentle flutter); optional kick +15 deg on throw",
+  "pivot_rel_body": [
+   0.015,
+   0.06,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Masquerade_Anim_Bow_Outline"
+  ]
+ },
+ "Stiletto_Masquerade_Anim_Volto": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "Volto mask spins about local Y (handle axis) 90 deg/s; or 180 deg flip every 2 s (show-off)",
+  "pivot_rel_body": [
+   0.0,
+   -0.075,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Masquerade_Anim_Volto_Gem",
+   "Stiletto_Masquerade_Anim_Volto_Glow",
+   "Stiletto_Masquerade_Anim_Volto_Outline"
+  ]
+ },
+ "Stiletto_Pharaoh_Anim_Capstone": {
+  "Anim": "Float+Spin",
+  "Axis": "Y",
+  "Speed": 60,
+  "Amp": 0.001,
+  "Freq": 0.8,
+  "Note": "capstone hovers: sine along local Y +-1.0 mm at 0.8 Hz + slow spin about Y 60 deg/s; Neon apex may pulse 0.8-1.0",
+  "pivot_rel_body": [
+   0.0,
+   -0.081,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Pharaoh_Anim_Capstone_Glow",
+   "Stiletto_Pharaoh_Anim_Capstone_Outline"
+  ]
+ },
+ "Stiletto_Pharaoh_Anim_Flail": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 1.1,
+  "Note": "flail bead strands: sine +-12 deg about local Z, 1.1 Hz; optional whip +25 deg on throw",
+  "pivot_rel_body": [
+   0.0235,
+   0.0748,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Pharaoh_Anim_Flail_Outline"
+  ]
+ },
+ "Stiletto_Arcane_Anim_RuneStones": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 60,
+  "Note": "whole object spins about local Y (handle axis) 60 deg/s -> 3 rune stones circle the book; Neon runes may pulse 0.7-1.0",
+  "pivot_rel_body": [
+   0.0,
+   -0.071,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Arcane_Anim_RuneStones_Glow",
+   "Stiletto_Arcane_Anim_RuneStones_Outline"
+  ]
+ },
+ "Stiletto_Thornrose_Anim_Bloom": {
+  "Anim": "Pulse",
+  "Amp": 0.06,
+  "Freq": 0.5,
+  "Note": "breathing rose: uniform scale 1.00 -> 1.06 -> 1.00 (sine 0.5 Hz) about the pivot; Neon heart may pulse with it",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Thornrose_Anim_Bloom_Gem",
+   "Stiletto_Thornrose_Anim_Bloom_Outline"
+  ]
+ },
+ "Stiletto_Thornrose_Anim_Petals": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 45,
+  "Note": "whole object spins about local Y (blade axis) 45 deg/s -> 3 petals drift around the blade; optional bob +-1 mm",
+  "pivot_rel_body": [
+   0.0,
+   0.135,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Thornrose_Anim_Petals_Outline"
+  ]
+ }
+}

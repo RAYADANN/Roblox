@@ -1,0 +1,265 @@
+{
+ "Kunai_Gingerbread_Anim_Arm": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 14,
+  "Freq": 1.6,
+  "Note": "gingerbread man waves his arm: rotate about local Z (knife face normal) +-14 deg, 1.6 Hz; on kill a fast triple wave",
+  "pivot_rel_body": [
+   -0.01024,
+   0.0954,
+   0.0
+  ],
+  "children": [
+   "Kunai_Gingerbread_Anim_Arm_Outline"
+  ]
+ },
+ "Kunai_Kitsune_Anim_Eyes": {
+  "Anim": "Pulse",
+  "Amp": 0.15,
+  "Freq": 0.8,
+  "Note": "mask eyes flare: Neon brightness/scale pulse 1 -> 1.15 (scale about the mask centre is tiny), 0.8 Hz; on throw a bright flash",
+  "pivot_rel_body": [
+   0.0,
+   0.077,
+   0.0
+  ],
+  "children": [
+   "Kunai_Kitsune_Anim_Eyes_Gem"
+  ]
+ },
+ "Kunai_Kitsune_Anim_Tails": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 0.6,
+  "Note": "nine tails sway as a fan: rotate about local Z +-7 deg, 0.6 Hz (ease in-out); on equip they flare open (+15 deg) then settle",
+  "pivot_rel_body": [
+   0.0,
+   -0.087,
+   0.0
+  ],
+  "children": [
+   "Kunai_Kitsune_Anim_Tails_Glow",
+   "Kunai_Kitsune_Anim_Tails_Outline"
+  ]
+ },
+ "Kunai_Kitsune_Anim_Wisps": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 110,
+  "Note": "3 kitsune-bi wisps circle the blade about local Y 110 deg/s; leave a short blue trail; x2 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.147,
+   0.0
+  ],
+  "children": []
+ },
+ "Kunai_Void_Anim_Core": {
+  "Anim": "Pulse",
+  "Amp": 0.16,
+  "Freq": 1.1,
+  "Note": "white-hot void core pulses 1 -> 1.16, 1.1 Hz; on kill a big flash",
+  "pivot_rel_body": [
+   0.0,
+   0.073,
+   0.0
+  ],
+  "children": []
+ },
+ "Kunai_Void_Anim_ShardMid": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.001,
+  "Freq": 0.7,
+  "Note": "shard 'breathes': slides along the knife axis (local Y) 0..1 mm and back, 0.7 Hz (the rift glow stays)",
+  "pivot_rel_body": [
+   0.0,
+   0.11827,
+   0.0
+  ],
+  "children": [
+   "Kunai_Void_Anim_ShardMid_Outline"
+  ]
+ },
+ "Kunai_Void_Anim_ShardTip": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.002,
+  "Freq": 0.7,
+  "Note": "shard 'breathes': slides along the knife axis (local Y) 0..2 mm and back, 0.7 Hz (the rift glow stays)",
+  "pivot_rel_body": [
+   0.0,
+   0.17222,
+   0.0
+  ],
+  "children": [
+   "Kunai_Void_Anim_ShardTip_Outline"
+  ]
+ },
+ "Kunai_Void_Anim_Splinters": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 70,
+  "Note": "4 obsidian splinters orbit the blade root about local Y 70 deg/s; x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.107,
+   0.0
+  ],
+  "children": [
+   "Kunai_Void_Anim_Splinters_Outline"
+  ]
+ },
+ "Kunai_CottonCandy_Anim_Cloud": {
+  "Anim": "Pulse",
+  "Amp": 0.05,
+  "Freq": 0.8,
+  "Note": "the sugar cloud breathes: scale 1 -> 1.05, 0.8 Hz; rainbow Neon may cycle its 4 colours",
+  "pivot_rel_body": [
+   0.0,
+   0.084,
+   0.0
+  ],
+  "children": [
+   "Kunai_CottonCandy_Anim_Cloud_Glow_rb1",
+   "Kunai_CottonCandy_Anim_Cloud_Glow_rb2",
+   "Kunai_CottonCandy_Anim_Cloud_Glow_rb3",
+   "Kunai_CottonCandy_Anim_Cloud_Glow_rb4",
+   "Kunai_CottonCandy_Anim_Cloud_Outline"
+  ]
+ },
+ "Kunai_CottonCandy_Anim_Sparkles": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "3 glitter stars orbit the blade about local Y 90 deg/s and twinkle (scale 0.6..1.2)",
+  "pivot_rel_body": [
+   0.0,
+   0.157,
+   0.0
+  ],
+  "children": []
+ },
+ "Kunai_HolidayLights_Anim_Star": {
+  "Anim": "Pulse",
+  "Amp": 0.1,
+  "Freq": 1.2,
+  "Note": "tree-top star twinkles: scale 1 -> 1.10, 1.2 Hz; Neon core brightens",
+  "pivot_rel_body": [
+   0.0,
+   -0.082,
+   0.0
+  ],
+  "children": [
+   "Kunai_HolidayLights_Anim_Star_Gem",
+   "Kunai_HolidayLights_Anim_Star_Outline"
+  ]
+ },
+ "Dragon_Sakura_Anim_Flower": {
+  "Anim": "Pulse",
+  "Amp": 0.07,
+  "Freq": 0.6,
+  "Note": "the blossom 'breathes' open / closed: scale 1 -> 1.07, 0.6 Hz; golden heart Neon brightens on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.08,
+   0.0
+  ],
+  "children": [
+   "Dragon_Sakura_Anim_Flower_Gem",
+   "Dragon_Sakura_Anim_Flower_Outline"
+  ]
+ },
+ "Dragon_Sakura_Anim_Petals": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 60,
+  "Note": "4 loose petals drift around the blade about local Y 60 deg/s (add a slow tumble); a petal burst on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.14,
+   0.0
+  ],
+  "children": [
+   "Dragon_Sakura_Anim_Petals_Outline"
+  ]
+ },
+ "Dragon_Firework_Anim_Burst": {
+  "Anim": "Pulse",
+  "Amp": 0.1,
+  "Freq": 1.4,
+  "Note": "burst rays flash outward in waves: scale 1 -> 1.10, 1.4 Hz; code can cycle Glow_fw1..6 brightness for a colour wave; big flash on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.066,
+   0.0
+  ],
+  "children": [
+   "Dragon_Firework_Anim_Burst_Glow_fw1",
+   "Dragon_Firework_Anim_Burst_Glow_fw2",
+   "Dragon_Firework_Anim_Burst_Glow_fw3",
+   "Dragon_Firework_Anim_Burst_Glow_fw4",
+   "Dragon_Firework_Anim_Burst_Glow_fw5",
+   "Dragon_Firework_Anim_Burst_Glow_fw6"
+  ]
+ },
+ "Dragon_Firework_Anim_Fuse": {
+  "Anim": "Pulse",
+  "Amp": 0.3,
+  "Freq": 3.0,
+  "Note": "the lit fuse sparks: scale 0.8 -> 1.3 jitter at 3 Hz (random), spawn spark particles at FX_Fuse",
+  "pivot_rel_body": [
+   -0.001,
+   -0.096,
+   0.0
+  ],
+  "children": []
+ },
+ "Dragon_Firework_Anim_Sparks": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 150,
+  "Note": "4 coloured sparks orbit the sparkler blade about local Y 150 deg/s and twinkle",
+  "pivot_rel_body": [
+   0.0,
+   0.15,
+   0.0
+  ],
+  "children": [
+   "Dragon_Firework_Anim_Sparks_Glow_fw3",
+   "Dragon_Firework_Anim_Sparks_Glow_fw5"
+  ]
+ },
+ "Dragon_ZombieHand_Anim_Drip": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.003,
+  "Freq": 0.5,
+  "Note": "slime drop stretches down from the edge and snaps back: translate along local +X (screen down) 0..3 mm, 0.5 Hz saw-tooth; spawn a falling drop particle at FX_Drip",
+  "pivot_rel_body": [
+   0.01279,
+   0.11624,
+   0.0
+  ],
+  "children": [
+   "Dragon_ZombieHand_Anim_Drip_Glow"
+  ]
+ },
+ "Dragon_ZombieHand_Anim_Fingers": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 5,
+  "Freq": 0.9,
+  "Note": "clawed fingers twitch / clench: rotate about local Z (face normal) +-5 deg around the palm, 0.9 Hz; on throw they spread open, then grab back",
+  "pivot_rel_body": [
+   0.0,
+   0.068,
+   0.0
+  ],
+  "children": [
+   "Dragon_ZombieHand_Anim_Fingers_Outline"
+  ]
+ }
+}

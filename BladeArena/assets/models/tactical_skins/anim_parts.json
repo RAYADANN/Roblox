@@ -1,0 +1,133 @@
+{
+ "Tactical_Clockwork_Anim_Gears": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 90,
+  "Note": "steady spin about local Z (face normal) 90 deg/s; both face gears are one object",
+  "pivot_rel_body": [
+   0.001,
+   0.0535,
+   0.0
+  ],
+  "children": [
+   "Tactical_Clockwork_Anim_Gears_Gem",
+   "Tactical_Clockwork_Anim_Gears_Outline"
+  ]
+ },
+ "Tactical_Clockwork_Anim_GearSmall": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": -150,
+  "Note": "spin about local Z -150 deg/s (opposite direction; 10:6 teeth ratio to Gears -> they mesh)",
+  "pivot_rel_body": [
+   0.0138,
+   0.0744,
+   0.0
+  ],
+  "children": [
+   "Tactical_Clockwork_Anim_GearSmall_Outline"
+  ]
+ },
+ "Tactical_Clockwork_Anim_WindKey": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 180,
+  "Note": "wind-up key: spin about local Y (handle axis) 180 deg/s, or 90 deg steps every 0.5 s (tick)",
+  "pivot_rel_body": [
+   0.0,
+   -0.06,
+   0.0
+  ],
+  "children": [
+   "Tactical_Clockwork_Anim_WindKey_Outline"
+  ]
+ },
+ "Tactical_Frostbite_Anim_FrostShards": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 120,
+  "Note": "whole object spins about local Y (blade axis) 120 deg/s -> the 3 shards orbit the blade",
+  "pivot_rel_body": [
+   0.0,
+   0.112,
+   0.0
+  ],
+  "children": [
+   "Tactical_Frostbite_Anim_FrostShards_Glow",
+   "Tactical_Frostbite_Anim_FrostShards_Outline"
+  ]
+ },
+ "Tactical_Frostbite_Anim_PommelCrystal": {
+  "Anim": "Float+Spin",
+  "Axis": "Y",
+  "Speed": 60,
+  "Amp": 0.0018,
+  "Freq": 0.6,
+  "Note": "bob +-1.8 mm along local Y (sin, 0.6 Hz) + slow spin 60 deg/s about local Y",
+  "pivot_rel_body": [
+   0.0,
+   -0.068,
+   0.0
+  ],
+  "children": [
+   "Tactical_Frostbite_Anim_PommelCrystal_Glow",
+   "Tactical_Frostbite_Anim_PommelCrystal_Outline"
+  ]
+ },
+ "Tactical_Prowler_Anim_FangCharm": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 14,
+  "Freq": 1.4,
+  "Note": "pendulum: +-14 deg about local Z, 1.4 Hz (damped sin); optional extra kick on throw",
+  "pivot_rel_body": [
+   0.0118,
+   -0.0585,
+   0.0
+  ],
+  "children": [
+   "Tactical_Prowler_Anim_FangCharm_Gem",
+   "Tactical_Prowler_Anim_FangCharm_Outline"
+  ]
+ },
+ "Tactical_Stormcaller_Anim_StormOrb": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.0012,
+  "Freq": 1.2,
+  "Note": "bob +-1.2 mm along local Y (sin 1.2 Hz); optional: Neon flicker 0.8..1.0 brightness",
+  "pivot_rel_body": [
+   0.0,
+   -0.0595,
+   0.0
+  ],
+  "children": []
+ },
+ "Tactical_Stormcaller_Anim_StormRings": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 240,
+  "Note": "spin about local Y (handle axis) 240 deg/s; rings are tilted +-35 deg so they read as a gyroscope",
+  "pivot_rel_body": [
+   0.0,
+   -0.0595,
+   0.0
+  ],
+  "children": []
+ },
+ "Tactical_Viper_Anim_Rattle": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 10,
+  "Freq": 7.0,
+  "Note": "rattle shake: sin wave +-10 deg about local Z, 7 Hz, play 0.6 s bursts every ~2.5 s (or constant 3 Hz idle)",
+  "pivot_rel_body": [
+   0.0,
+   -0.0538,
+   0.0
+  ],
+  "children": [
+   "Tactical_Viper_Anim_Rattle_Outline"
+  ]
+ }
+}

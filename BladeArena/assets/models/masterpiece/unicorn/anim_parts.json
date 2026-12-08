@@ -1,0 +1,44 @@
+{
+ "Unicorn_Anim_Crystal": {
+  "Anim": "Pulse",
+  "Amp": 0.14,
+  "Freq": 1.6,
+  "Note": "crown jewel at the horn base pulses x1.14 at 1.6 Hz (light flare at the peak); flashes on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.081,
+   0.0
+  ],
+  "children": [
+   "Unicorn_Anim_Crystal_Glow"
+  ]
+ },
+ "Unicorn_Anim_Mane": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 1.2,
+  "Note": "rainbow mane ripples +-7 deg 1.2 Hz about the crest (stagger 0.15 s per lock if split); streams straight back on throw",
+  "pivot_rel_body": [
+   -0.012,
+   0.05,
+   0.0
+  ],
+  "children": [
+   "Unicorn_Anim_Mane_Glow",
+   "Unicorn_Anim_Mane_Outline"
+  ]
+ },
+ "Unicorn_Anim_Sparkles": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 110,
+  "Note": "4 star sparkles orbit the horn 110 deg/s (x2.5 while flying) -> read as sparks running up the spiral",
+  "pivot_rel_body": [
+   0.0,
+   0.17,
+   0.0
+  ],
+  "children": []
+ }
+}

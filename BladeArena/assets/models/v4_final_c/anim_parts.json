@@ -1,0 +1,267 @@
+{
+ "TwinFang_SunMoon_Anim_Rays": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 35,
+  "Note": "sun corona (12 rays) turns in the blade plane (local Z) 35 deg/s; x3 for 0.3 s on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.077,
+   0.0
+  ],
+  "children": [
+   "TwinFang_SunMoon_Anim_Rays_Outline"
+  ]
+ },
+ "TwinFang_SunMoon_Anim_Stars": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 45,
+  "Note": "3 twinkling stars circle the night disc in the blade plane (local Z) 45 deg/s; Neon flicker optional",
+  "pivot_rel_body": [
+   0.0,
+   -0.068,
+   0.0
+  ],
+  "children": []
+ },
+ "TwinFang_BatWings_Anim_Eyes": {
+  "Anim": "Pulse",
+  "Amp": 0.15,
+  "Freq": 0.5,
+  "Note": "yellow eyes blink: quick squash (scale 1 -> 1.15 -> 0.2 -> 1) every 2 s",
+  "pivot_rel_body": [
+   -0.0039,
+   0.0458,
+   0.0
+  ],
+  "children": [
+   "TwinFang_BatWings_Anim_Eyes_Gem"
+  ]
+ },
+ "TwinFang_BatWings_Anim_WingF": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 7,
+  "Freq": 1.6,
+  "Note": "front wing flaps about the knife axis (local Y) +-7 deg, 1.6 Hz, wings in counter-phase; big flap on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.051,
+   0.0
+  ],
+  "children": [
+   "TwinFang_BatWings_Anim_WingF_Glow",
+   "TwinFang_BatWings_Anim_WingF_Outline"
+  ]
+ },
+ "TwinFang_BatWings_Anim_WingR": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": -7,
+  "Freq": 1.6,
+  "Note": "rear wing flaps about the knife axis (local Y) +-7 deg, 1.6 Hz, wings in counter-phase; big flap on throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.051,
+   0.0
+  ],
+  "children": [
+   "TwinFang_BatWings_Anim_WingR_Glow",
+   "TwinFang_BatWings_Anim_WingR_Outline"
+  ]
+ },
+ "TwinFang_OceanWave_Anim_PearlF": {
+  "Anim": "Pulse",
+  "Amp": 0.1,
+  "Freq": 1.0,
+  "Note": "pearl shimmers: scale pulse 1 -> 1.10, 1 Hz (front/rear half a period apart)",
+  "pivot_rel_body": [
+   0.0,
+   0.049,
+   0.0
+  ],
+  "children": [
+   "TwinFang_OceanWave_Anim_PearlF_Gem"
+  ]
+ },
+ "TwinFang_OceanWave_Anim_PearlR": {
+  "Anim": "Pulse",
+  "Amp": 0.1,
+  "Freq": 1.0,
+  "Note": "pearl shimmers: scale pulse 1 -> 1.10, 1 Hz (front/rear half a period apart)",
+  "pivot_rel_body": [
+   0.0,
+   -0.049,
+   0.0
+  ],
+  "children": [
+   "TwinFang_OceanWave_Anim_PearlR_Gem"
+  ]
+ },
+ "TwinFang_OceanWave_Anim_Spray": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0022,
+  "Freq": 1.4,
+  "Note": "foam droplets hop above the crests: translate along local X (screen up/down) +-2.2 mm, 1.4 Hz",
+  "pivot_rel_body": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "children": []
+ },
+ "TwinFang_PlasmaStaff_Anim_RingF": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": 0.007,
+  "Freq": 0.8,
+  "Note": "energy ring slides along the front beam (local Y) +-7 mm, 0.8 Hz; rings in counter-phase",
+  "pivot_rel_body": [
+   0.0,
+   0.125,
+   0.0
+  ],
+  "children": []
+ },
+ "TwinFang_PlasmaStaff_Anim_RingR": {
+  "Anim": "Float",
+  "Axis": "Y",
+  "Amp": -0.007,
+  "Freq": 0.8,
+  "Note": "energy ring slides along the rear beam (local Y) +-7 mm, 0.8 Hz; rings in counter-phase",
+  "pivot_rel_body": [
+   0.0,
+   -0.111,
+   0.0
+  ],
+  "children": []
+ },
+ "Stiletto_IceQueen_Anim_Flakes": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 70,
+  "Note": "3 small snowflakes circle the blade about local Y 70 deg/s (Neon ice)",
+  "pivot_rel_body": [
+   0.0,
+   0.135,
+   0.0
+  ],
+  "children": []
+ },
+ "Stiletto_IceQueen_Anim_Snowflake": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 20,
+  "Note": "big snowflake turns slowly in the blade plane (local Z) 20 deg/s; frost burst x4 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.068,
+   0.0
+  ],
+  "children": [
+   "Stiletto_IceQueen_Anim_Snowflake_Glow",
+   "Stiletto_IceQueen_Anim_Snowflake_Outline"
+  ]
+ },
+ "Stiletto_Cupid_Anim_Heart": {
+  "Anim": "Pulse",
+  "Amp": 0.14,
+  "Freq": 1.2,
+  "Note": "heart beats: double pulse scale 1 -> 1.14, 1.2 Hz; sends Neon hearts (VFX) on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": []
+ },
+ "Stiletto_Cupid_Anim_WingD": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": -10,
+  "Freq": 1.5,
+  "Note": "lower wing flaps about local Y +-10 deg, 1.5 Hz (WingU/WingD mirrored -> both flap the same way)",
+  "pivot_rel_body": [
+   0.0156,
+   0.0627,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Cupid_Anim_WingD_Outline"
+  ]
+ },
+ "Stiletto_Cupid_Anim_WingU": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 10,
+  "Freq": 1.5,
+  "Note": "upper wing flaps about local Y +-10 deg, 1.5 Hz (WingU/WingD mirrored -> both flap the same way)",
+  "pivot_rel_body": [
+   -0.0156,
+   0.0627,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Cupid_Anim_WingU_Outline"
+  ]
+ },
+ "Stiletto_WishingStar_Anim_Star": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 25,
+  "Note": "gold star turns in the blade plane (local Z) 25 deg/s and twinkles (Neon pulse)",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": [
+   "Stiletto_WishingStar_Anim_Star_Outline"
+  ]
+ },
+ "Stiletto_WishingStar_Anim_Tails": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 6,
+  "Freq": 0.9,
+  "Note": "comet ribbons flutter about the knife axis (local Y) +-6 deg, 0.9 Hz",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": [
+   "Stiletto_WishingStar_Anim_Tails_Glow",
+   "Stiletto_WishingStar_Anim_Tails_Outline"
+  ]
+ },
+ "Stiletto_PoisonApple_Anim_Drip": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.002,
+  "Freq": 0.6,
+  "Note": "poison drop swells and slides down along local X 2 mm, 0.6 Hz; VFX drop falls on the peak",
+  "pivot_rel_body": [
+   0.027,
+   0.0655,
+   0.0
+  ],
+  "children": []
+ },
+ "Stiletto_PoisonApple_Anim_Skull": {
+  "Anim": "Pulse",
+  "Amp": 0.08,
+  "Freq": 0.7,
+  "Note": "toxic skull 'appears': scale 1 -> 1.08 + Neon brightness flicker 0.7 Hz",
+  "pivot_rel_body": [
+   0.002,
+   0.0585,
+   0.0
+  ],
+  "children": [
+   "Stiletto_PoisonApple_Anim_Skull_Glow"
+  ]
+ }
+}

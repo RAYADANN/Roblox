@@ -1,0 +1,91 @@
+{
+ "Tanto_Xmas_Anim_Star": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 60,
+  "Note": "gold star spins 60 deg/s about local Z inside the wreath; optional: x5 spin + scale pop 1.2 on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.072,
+   0.0
+  ],
+  "children": [
+   "Tanto_Xmas_Anim_Star_Gem",
+   "Tanto_Xmas_Anim_Star_Glow",
+   "Tanto_Xmas_Anim_Star_Outline"
+  ]
+ },
+ "Tanto_Snowflake_Anim_Flake": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 40,
+  "Note": "giant snowflake turns 40 deg/s about local Z around the violet ice gem; optional: x5 on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.072,
+   0.0
+  ],
+  "children": [
+   "Tanto_Snowflake_Anim_Flake_Glow",
+   "Tanto_Snowflake_Anim_Flake_Outline"
+  ]
+ },
+ "Tanto_AngelDemon_Anim_AngelWing": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.8,
+  "Note": "angel wing flaps: sine +-8 deg about local Z at the medallion, 0.8 Hz; DemonWing runs in opposite phase",
+  "pivot_rel_body": [
+   -0.008,
+   0.072,
+   0.0
+  ],
+  "children": [
+   "Tanto_AngelDemon_Anim_AngelWing_Outline"
+  ]
+ },
+ "Tanto_AngelDemon_Anim_DemonWing": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.8,
+  "Note": "demon wing flaps: sine +-8 deg about local Z, 0.8 Hz, opposite phase to AngelWing",
+  "pivot_rel_body": [
+   0.008,
+   0.072,
+   0.0
+  ],
+  "children": [
+   "Tanto_AngelDemon_Anim_DemonWing_Outline"
+  ]
+ },
+ "Tanto_Neon_Anim_Rotor": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 240,
+  "Note": "reactor turbine spins 240 deg/s about local Z; optional: spin-up x3 while charging / on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.072,
+   0.0
+  ],
+  "children": [
+   "Tanto_Neon_Anim_Rotor_Outline"
+  ]
+ },
+ "Tanto_Royal_Anim_Diamonds": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 50,
+  "Note": "8 diamonds orbit the sapphire on the gold medallion, 50 deg/s about local Z; optional: x6 on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.072,
+   0.0
+  ],
+  "children": [
+   "Tanto_Royal_Anim_Diamonds_Glow"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "Whirlwind_Anim_Scarf": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 1.5,
+  "Note": "scarf tails flutter +-12 deg 1.5 Hz around the knot; stream behind on throw",
+  "pivot_rel_body": [
+   0.0,
+   -0.0987,
+   0.0
+  ],
+  "children": [
+   "Whirlwind_Anim_Scarf_Outline"
+  ]
+ },
+ "Whirlwind_Anim_Shuriken": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 420,
+  "Note": "two-plate fuma shuriken guard spins about the face normal 420 deg/s (x2 while flying); plates sandwich the blade root, no clipping",
+  "pivot_rel_body": [
+   0.0,
+   0.071,
+   0.0
+  ],
+  "children": [
+   "Whirlwind_Anim_Shuriken_Gem",
+   "Whirlwind_Anim_Shuriken_Glow",
+   "Whirlwind_Anim_Shuriken_Outline"
+  ]
+ },
+ "Whirlwind_Anim_Wind": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 16,
+  "Freq": 0.9,
+  "Note": "two wind streams twist back and forth around the blade axis +-16 deg 0.9 Hz (reads as swirling wind)",
+  "pivot_rel_body": [
+   0.0,
+   0.121,
+   0.0
+  ],
+  "children": [
+   "Whirlwind_Anim_Wind_Glow",
+   "Whirlwind_Anim_Wind_Outline"
+  ]
+ }
+}

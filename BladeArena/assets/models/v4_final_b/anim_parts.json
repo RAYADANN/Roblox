@@ -1,0 +1,287 @@
+{
+ "Fang_CandyCane_Anim_Bell": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 16,
+  "Freq": 1.2,
+  "Note": "gold jingle bell swings under the bow: about local Z (blade-face normal) +-16 deg, 1.2 Hz; jingle on equip / throw",
+  "pivot_rel_body": [
+   0.01,
+   0.058,
+   0.0
+  ],
+  "children": [
+   "Fang_CandyCane_Anim_Bell_Outline"
+  ]
+ },
+ "Fang_CandyCane_Anim_Flakes": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "3 mint snowflakes circle the blade about local Y (knife axis) 90 deg/s; burst on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.118,
+   0.0
+  ],
+  "children": []
+ },
+ "Dragon_JingleBells_Anim_BellDown": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 1.6,
+  "Note": "big jingle bell (bottom) swings about local Z +-12 deg, opposite phase to the other bell; jingle SFX on equip / throw",
+  "pivot_rel_body": [
+   0.016,
+   0.06,
+   0.0
+  ],
+  "children": [
+   "Dragon_JingleBells_Anim_BellDown_Outline"
+  ]
+ },
+ "Dragon_JingleBells_Anim_BellUp": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 12,
+  "Freq": 1.4,
+  "Note": "big jingle bell (top) swings about local Z +-12 deg, opposite phase to the other bell; jingle SFX on equip / throw",
+  "pivot_rel_body": [
+   -0.016,
+   0.06,
+   0.0
+  ],
+  "children": [
+   "Dragon_JingleBells_Anim_BellUp_Outline"
+  ]
+ },
+ "Dragon_JingleBells_Anim_Pommel": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 10,
+  "Freq": 1.8,
+  "Note": "small pommel jingle bell wiggles about local Z +-10 deg, 1.8 Hz",
+  "pivot_rel_body": [
+   0.0,
+   -0.069,
+   0.0
+  ],
+  "children": [
+   "Dragon_JingleBells_Anim_Pommel_Outline"
+  ]
+ },
+ "Fang_Medusa_Anim_Eyes": {
+  "Anim": "Pulse",
+  "Amp": 0.15,
+  "Freq": 0.7,
+  "Note": "Medusa's eyes flare (stone gaze): scale 1 -> 1.15 + Neon brightness x2, 0.7 Hz; big flash on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.063,
+   0.0
+  ],
+  "children": []
+ },
+ "Fang_Medusa_Anim_SnakesDown": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 1.1,
+  "Note": "Medusa's snakes (lower 3) writhe: sway about local Z +-8 deg, opposite phase to the other group; hiss on equip",
+  "pivot_rel_body": [
+   0.0,
+   0.063,
+   0.0
+  ],
+  "children": [
+   "Fang_Medusa_Anim_SnakesDown_Gem",
+   "Fang_Medusa_Anim_SnakesDown_Outline"
+  ]
+ },
+ "Fang_Medusa_Anim_SnakesUp": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.9,
+  "Note": "Medusa's snakes (upper 3) writhe: sway about local Z +-8 deg, opposite phase to the other group; hiss on equip",
+  "pivot_rel_body": [
+   0.0,
+   0.063,
+   0.0
+  ],
+  "children": [
+   "Fang_Medusa_Anim_SnakesUp_Gem",
+   "Fang_Medusa_Anim_SnakesUp_Outline"
+  ]
+ },
+ "Fang_Sunset_Anim_Moon": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0018,
+  "Freq": 0.6,
+  "Note": "crescent moon bobs on the pommel cloud: float along local X +-1.8 mm, 0.6 Hz",
+  "pivot_rel_body": [
+   -0.015,
+   -0.073,
+   0.0
+  ],
+  "children": []
+ },
+ "Fang_Sunset_Anim_Rays": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 35,
+  "Note": "sun ray crown spins about local Z (blade-face normal) 35 deg/s; flare x3 on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.082,
+   0.0
+  ],
+  "children": [
+   "Fang_Sunset_Anim_Rays_Outline"
+  ]
+ },
+ "Fang_SpiderQueen_Anim_LegsDown": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 6,
+  "Freq": 1.9,
+  "Note": "spider legs (lower 4) creep: sway about local Z +-6 deg, quick 'tap' rhythm, opposite phase to the other group",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": [
+   "Fang_SpiderQueen_Anim_LegsDown_Outline"
+  ]
+ },
+ "Fang_SpiderQueen_Anim_LegsUp": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 6,
+  "Freq": 1.6,
+  "Note": "spider legs (upper 4) creep: sway about local Z +-6 deg, quick 'tap' rhythm, opposite phase to the other group",
+  "pivot_rel_body": [
+   0.0,
+   0.064,
+   0.0
+  ],
+  "children": [
+   "Fang_SpiderQueen_Anim_LegsUp_Outline"
+  ]
+ },
+ "Fang_SpiderQueen_Anim_Web": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 30,
+  "Note": "web disc on the pommel slowly turns about local Z 30 deg/s",
+  "pivot_rel_body": [
+   0.0,
+   -0.07,
+   0.0
+  ],
+  "children": [
+   "Fang_SpiderQueen_Anim_Web_Gem",
+   "Fang_SpiderQueen_Anim_Web_Glow",
+   "Fang_SpiderQueen_Anim_Web_Outline"
+  ]
+ },
+ "Fang_SweetTeddy_Anim_Head": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 0.8,
+  "Note": "teddy head nods/tilts: sway about local Z +-7 deg, 0.8 Hz; happy wobble on kill",
+  "pivot_rel_body": [
+   0.007,
+   0.071,
+   0.0
+  ],
+  "children": [
+   "Fang_SweetTeddy_Anim_Head_Gem",
+   "Fang_SweetTeddy_Anim_Head_Outline"
+  ]
+ },
+ "Fang_SweetTeddy_Anim_Heart": {
+  "Anim": "Pulse",
+  "Amp": 0.12,
+  "Freq": 1.2,
+  "Note": "pommel heart beats: scale 1 -> 1.12 (lub-dub), 1.2 Hz",
+  "pivot_rel_body": [
+   0.0,
+   -0.071,
+   0.0
+  ],
+  "children": []
+ },
+ "Fang_PumpkinKing_Anim_Crown": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0012,
+  "Freq": 1.0,
+  "Note": "the crown bobs on the pumpkin head: float along local X +-1.2 mm, 1.0 Hz; tilts on kill",
+  "pivot_rel_body": [
+   -0.0205,
+   0.068,
+   0.0
+  ],
+  "children": [
+   "Fang_PumpkinKing_Anim_Crown_Gem",
+   "Fang_PumpkinKing_Anim_Crown_Outline"
+  ]
+ },
+ "Fang_PumpkinKing_Anim_Face": {
+  "Anim": "Pulse",
+  "Amp": 0.08,
+  "Freq": 3.0,
+  "Note": "jack-o'-lantern face flickers like a candle: scale 1 -> 1.08 + random Neon brightness 0.7..1.2, ~3 Hz",
+  "pivot_rel_body": [
+   0.001,
+   0.068,
+   0.0
+  ],
+  "children": []
+ },
+ "Dragon_NeonJellyfish_Anim_Baby": {
+  "Anim": "Pulse",
+  "Amp": 0.08,
+  "Freq": 1.1,
+  "Note": "baby jelly dots pulse 1 -> 1.08, 1.1 Hz",
+  "pivot_rel_body": [
+   0.0,
+   -0.075,
+   0.0
+  ],
+  "children": []
+ },
+ "Dragon_NeonJellyfish_Anim_Bell": {
+  "Anim": "Pulse",
+  "Amp": 0.06,
+  "Freq": 0.8,
+  "Note": "jellyfish bell 'swims': pulse scale 1 -> 1.07 (squeeze), 0.8 Hz, glow dots brighten on the squeeze",
+  "pivot_rel_body": [
+   0.0,
+   0.036,
+   0.0
+  ],
+  "children": [
+   "Dragon_NeonJellyfish_Anim_Bell_Gem",
+   "Dragon_NeonJellyfish_Anim_Bell_Outline"
+  ]
+ },
+ "Dragon_NeonJellyfish_Anim_Tentacles": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 7,
+  "Freq": 0.6,
+  "Note": "neon tentacles drift: sway about local Y (knife axis) +-7 deg, 0.6 Hz, plus a travelling wave in VFX",
+  "pivot_rel_body": [
+   0.0,
+   0.066,
+   0.0
+  ],
+  "children": []
+ }
+}

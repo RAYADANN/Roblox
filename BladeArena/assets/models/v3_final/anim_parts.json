@@ -1,0 +1,133 @@
+{
+ "TwinFang_FireIce_Anim_Embers": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 110,
+  "Note": "3 ember flames circle the fire blade about the knife axis (local Y) 110 deg/s; x2.5 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.125,
+   0.0
+  ],
+  "children": [
+   "TwinFang_FireIce_Anim_Embers_Glow",
+   "TwinFang_FireIce_Anim_Embers_Outline"
+  ]
+ },
+ "TwinFang_FireIce_Anim_Frost": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": -80,
+  "Note": "3 ice shards circle the ice blade about the knife axis (local Y) -80 deg/s (opposite to the embers)",
+  "pivot_rel_body": [
+   0.0,
+   -0.105,
+   0.0
+  ],
+  "children": [
+   "TwinFang_FireIce_Anim_Frost_Outline"
+  ]
+ },
+ "TwinFang_FireIce_Anim_Medallion": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 90,
+  "Note": "yin-yang of fire and ice spins in the knife plane (local Z = medallion normal) 90 deg/s; x3 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "children": [
+   "TwinFang_FireIce_Anim_Medallion_Gem",
+   "TwinFang_FireIce_Anim_Medallion_Glow",
+   "TwinFang_FireIce_Anim_Medallion_Outline"
+  ]
+ },
+ "Stiletto_Phoenix_Anim_Core": {
+  "Anim": "Pulse",
+  "Amp": 0.15,
+  "Freq": 1.4,
+  "Note": "white-hot sun gem breathes: scale 1 -> 1.15, 1.4 Hz; flash on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.048,
+   0.0
+  ],
+  "children": []
+ },
+ "Stiletto_Phoenix_Anim_Embers": {
+  "Anim": "Orbit",
+  "Axis": "Y",
+  "Speed": 100,
+  "Note": "3 ember sparks circle the feather about the knife axis (local Y) 100 deg/s; x2.5 on throw",
+  "pivot_rel_body": [
+   0.0,
+   0.17,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Phoenix_Anim_Embers_Glow",
+   "Stiletto_Phoenix_Anim_Embers_Outline"
+  ]
+ },
+ "Stiletto_Phoenix_Anim_Flare": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 6,
+  "Freq": 1.2,
+  "Note": "flame burst flickers: sway in the knife plane (local Z) +-6 deg, 1.2 Hz; on throw a quick +15 deg whirl",
+  "pivot_rel_body": [
+   0.0,
+   0.048,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Phoenix_Anim_Flare_Outline"
+  ]
+ },
+ "Stiletto_Gargoyle_Anim_Eyes": {
+  "Anim": "Pulse",
+  "Amp": 0.1,
+  "Freq": 0.8,
+  "Note": "crimson eyes flare: scale 1 -> 1.10 + Neon brightness up, 0.8 Hz; bright flash on throw",
+  "pivot_rel_body": [
+   -0.0128,
+   0.08,
+   0.0
+  ],
+  "children": []
+ },
+ "Stiletto_Gargoyle_Anim_WingD": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": -16,
+  "Freq": 0.7,
+  "Note": "stone wing flaps: sway about the knife axis direction (local Y through the shoulder) -16 deg, 0.7 Hz; wings fold back on throw",
+  "pivot_rel_body": [
+   0.015,
+   0.048,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Gargoyle_Anim_WingD_Glow",
+   "Stiletto_Gargoyle_Anim_WingD_Outline"
+  ]
+ },
+ "Stiletto_Gargoyle_Anim_WingU": {
+  "Anim": "Sway",
+  "Axis": "Y",
+  "Amp": 16,
+  "Freq": 0.7,
+  "Note": "stone wing flaps: sway about the knife axis direction (local Y through the shoulder) +16 deg, 0.7 Hz; wings fold back on throw",
+  "pivot_rel_body": [
+   -0.015,
+   0.048,
+   0.0
+  ],
+  "children": [
+   "Stiletto_Gargoyle_Anim_WingU_Glow",
+   "Stiletto_Gargoyle_Anim_WingU_Outline"
+  ]
+ }
+}

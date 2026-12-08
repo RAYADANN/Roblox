@@ -1,0 +1,111 @@
+{
+ "Depot": {
+  "0": {
+   "walk_pct": 86.0,
+   "block_pct": 12.7,
+   "avg": 28.4,
+   "far64": 10.1,
+   "ge100": 2.0,
+   "longest": 169,
+   "cover_med": 6,
+   "cover_max": 17.0
+  },
+  "9": {
+   "walk_pct": 3.9,
+   "block_pct": 5.0,
+   "avg": 32.5,
+   "far64": 17.8,
+   "ge100": 7.0,
+   "longest": 171,
+   "cover_med": 6,
+   "cover_max": 10
+  },
+  "size": "144x144",
+  "cross_s": 5.5,
+  "diag_s": 7.8,
+  "counts": {
+   "roof": 2,
+   "wall": 8,
+   "mid": 3,
+   "low": 9,
+   "cont": 8,
+   "cont2": 3,
+   "high": 6,
+   "deck": 1,
+   "ramp": 1,
+   "truck": 1,
+   "perim": 4
+  }
+ },
+ "Lab": {
+  "0": {
+   "walk_pct": 81.2,
+   "block_pct": 15.6,
+   "avg": 22.9,
+   "far64": 4.8,
+   "ge100": 0.6,
+   "longest": 147,
+   "cover_med": 4.0,
+   "cover_max": 12.0
+  },
+  "9": {
+   "walk_pct": 6.8,
+   "block_pct": 4.2,
+   "avg": 27.3,
+   "far64": 11.2,
+   "ge100": 0.8,
+   "longest": 141,
+   "cover_med": 6,
+   "cover_max": 10
+  },
+  "size": "128x128",
+  "cross_s": 4.9,
+  "diag_s": 7.0,
+  "counts": {
+   "wall": 28,
+   "low": 20,
+   "mid": 8,
+   "cont": 4,
+   "ledge": 4,
+   "ramp": 4,
+   "high": 1,
+   "perim": 4
+  }
+ },
+ "Site": {
+  "0": {
+   "walk_pct": 89.3,
+   "block_pct": 8.7,
+   "avg": 29.6,
+   "far64": 10.8,
+   "ge100": 2.3,
+   "longest": 166,
+   "cover_med": 6,
+   "cover_max": 17.3
+  },
+  "9": {
+   "walk_pct": 24.4,
+   "block_pct": 3.2,
+   "avg": 53.8,
+   "far64": 39.1,
+   "ge100": 8.8,
+   "longest": 175,
+   "cover_med": 7.2,
+   "cover_max": 27.0
+  },
+  "size": "160x128",
+  "cross_s": 6.2,
+  "diag_s": 7.9,
+  "counts": {
+   "wall": 18,
+   "deck": 6,
+   "ramp": 4,
+   "low": 6,
+   "mid": 8,
+   "cont": 2,
+   "cont2": 2,
+   "high": 2,
+   "perim": 4
+  }
+ }
+}

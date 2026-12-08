@@ -1,0 +1,193 @@
+{
+ "TwinFang_Gambit_Anim_KnightF": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.8,
+  "Note": "chess knight rears up and settles: rotate about local Z +-8 deg at its base; front and rear knights mirror each other",
+  "pivot_rel_body": [
+   -0.014,
+   0.042,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Gambit_Anim_KnightF_Gem",
+   "TwinFang_Gambit_Anim_KnightF_Outline"
+  ]
+ },
+ "TwinFang_Gambit_Anim_KnightR": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -8,
+  "Freq": 0.8,
+  "Note": "chess knight rears up and settles: rotate about local Z +-8 deg at its base; front and rear knights mirror each other",
+  "pivot_rel_body": [
+   -0.014,
+   -0.042,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Gambit_Anim_KnightR_Gem",
+   "TwinFang_Gambit_Anim_KnightR_Outline"
+  ]
+ },
+ "TwinFang_Koi_Anim_FinF1": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 1.1,
+  "Note": "koi pectoral fin paddles: rotate about local Z +-9 deg at the fin root; the pair mirrors",
+  "pivot_rel_body": [
+   -0.012,
+   0.038,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Koi_Anim_FinF1_Outline"
+  ]
+ },
+ "TwinFang_Koi_Anim_FinF2": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -9,
+  "Freq": 1.1,
+  "Note": "koi pectoral fin paddles: rotate about local Z +-9 deg at the fin root; the pair mirrors",
+  "pivot_rel_body": [
+   0.012,
+   0.038,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Koi_Anim_FinF2_Outline"
+  ]
+ },
+ "TwinFang_Koi_Anim_FinR1": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -9,
+  "Freq": 1.1,
+  "Note": "koi pectoral fin paddles: rotate about local Z +-9 deg at the fin root; the pair mirrors",
+  "pivot_rel_body": [
+   -0.012,
+   -0.038,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Koi_Anim_FinR1_Outline"
+  ]
+ },
+ "TwinFang_Koi_Anim_FinR2": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 1.1,
+  "Note": "koi pectoral fin paddles: rotate about local Z +-9 deg at the fin root; the pair mirrors",
+  "pivot_rel_body": [
+   0.012,
+   -0.038,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Koi_Anim_FinR2_Outline"
+  ]
+ },
+ "TwinFang_Koi_Anim_Pond": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 45,
+  "Note": "yin-yang pond of two koi turns in the blade plane (local Z) 45 deg/s",
+  "pivot_rel_body": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Koi_Anim_Pond_Gem",
+   "TwinFang_Koi_Anim_Pond_Outline"
+  ]
+ },
+ "TwinFang_Obsidian_Anim_PlumeF": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.7,
+  "Note": "quetzal plume fan on the eagle helmet sways: rotate about local Z +-8 deg at its root",
+  "pivot_rel_body": [
+   -0.015,
+   0.032,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Obsidian_Anim_PlumeF_Outline"
+  ]
+ },
+ "TwinFang_Obsidian_Anim_PlumeR": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -8,
+  "Freq": 0.7,
+  "Note": "quetzal plume fan on the eagle helmet sways: rotate about local Z +-8 deg at its root",
+  "pivot_rel_body": [
+   -0.015,
+   -0.032,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Obsidian_Anim_PlumeR_Outline"
+  ]
+ },
+ "TwinFang_Shinobi_Anim_Scarf": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 1.1,
+  "Note": "crimson scarf tied at the rear guard flutters: rotate about local Z +-8 deg at the knot",
+  "pivot_rel_body": [
+   -0.011,
+   -0.044,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Shinobi_Anim_Scarf_Outline"
+  ]
+ },
+ "TwinFang_Shinobi_Anim_Star": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 220,
+  "Note": "4-point shuriken spins in the blade plane (local Z) 220 deg/s; radius 30 mm clears both guards",
+  "pivot_rel_body": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Shinobi_Anim_Star_Glow",
+   "TwinFang_Shinobi_Anim_Star_Outline"
+  ]
+ },
+ "TwinFang_Outrun_Anim_ReelA": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 180,
+  "Note": "cassette reel turns in the blade plane (local Z) 180 deg/s, both reels the same way",
+  "pivot_rel_body": [
+   0.0016,
+   -0.0072,
+   0.0
+  ],
+  "children": []
+ },
+ "TwinFang_Outrun_Anim_ReelB": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 180,
+  "Note": "cassette reel turns in the blade plane (local Z) 180 deg/s, both reels the same way",
+  "pivot_rel_body": [
+   0.0016,
+   0.0072,
+   0.0
+  ],
+  "children": []
+ }
+}

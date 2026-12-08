@@ -1,0 +1,143 @@
+{
+ "Kraken_Anim_CurlA": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.7,
+  "Note": "curled tentacle quillon squeezes +8 deg about its root at 0.7 Hz (phase 0.0)",
+  "Phase": 0.0,
+  "pivot_rel_body": [
+   -0.02,
+   0.032,
+   0.0
+  ],
+  "children": [
+   "Kraken_Anim_CurlA_Outline"
+  ]
+ },
+ "Kraken_Anim_CurlB": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -8,
+  "Freq": 0.7,
+  "Note": "curled tentacle quillon squeezes -8 deg about its root at 0.7 Hz (phase 0.5)",
+  "Phase": 0.5,
+  "pivot_rel_body": [
+   0.02,
+   0.042,
+   0.0
+  ],
+  "children": [
+   "Kraken_Anim_CurlB_Outline"
+  ]
+ },
+ "Kraken_Anim_Eye": {
+  "Anim": "Pulse",
+  "Amp": 0.12,
+  "Freq": 1.2,
+  "Note": "kraken eye glows and pulses x1.12 at 1.2 Hz; widens x1.3 + flash on kill",
+  "pivot_rel_body": [
+   0.001,
+   0.038,
+   0.0
+  ],
+  "children": [
+   "Kraken_Anim_Eye_Gem",
+   "Kraken_Anim_Eye_Glow"
+  ]
+ },
+ "RoboClaw_Anim_Core": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 180,
+  "Note": "reactor turbine in the fist spins 180 deg/s (both faces); x3 + flash on kill / throw",
+  "pivot_rel_body": [
+   0.0,
+   0.036,
+   0.0
+  ],
+  "children": [
+   "RoboClaw_Anim_Core_Gem"
+  ]
+ },
+ "RoboClaw_Anim_FingerA": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 4,
+  "Freq": 0.8,
+  "Note": "robot claw finger clenches +4 deg about its knuckle at 0.8 Hz (both in sync = the grip pulses); snaps shut x2 on kill",
+  "Phase": 0.0,
+  "pivot_rel_body": [
+   -0.0215,
+   0.052,
+   0.0
+  ],
+  "children": [
+   "RoboClaw_Anim_FingerA_Gem",
+   "RoboClaw_Anim_FingerA_Outline"
+  ]
+ },
+ "RoboClaw_Anim_FingerB": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": -4,
+  "Freq": 0.8,
+  "Note": "robot claw finger clenches -4 deg about its knuckle at 0.8 Hz (both in sync = the grip pulses); snaps shut x2 on kill",
+  "Phase": 0.0,
+  "pivot_rel_body": [
+   0.0215,
+   0.052,
+   0.0
+  ],
+  "children": [
+   "RoboClaw_Anim_FingerB_Gem",
+   "RoboClaw_Anim_FingerB_Outline"
+  ]
+ },
+ "Mummy_Anim_Eyes": {
+  "Anim": "Pulse",
+  "Amp": 0.16,
+  "Freq": 1.4,
+  "Note": "cursed eyes in the bandage gap glow-pulse x1.16 at 1.4 Hz (Neon brightness 0.5<->1.0); flash + x1.3 on kill",
+  "pivot_rel_body": [
+   0.0,
+   0.038,
+   0.0
+  ],
+  "children": [
+   "Mummy_Anim_Eyes_Glow"
+  ]
+ },
+ "Mummy_Anim_TailA": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 7,
+  "Freq": 0.9,
+  "Note": "loose bandage streams back from the head and flutters +-7 deg at 0.9 Hz (phase 0.0); straightens back on throw",
+  "Phase": 0.0,
+  "pivot_rel_body": [
+   -0.0224,
+   0.0236,
+   0.0
+  ],
+  "children": [
+   "Mummy_Anim_TailA_Outline"
+  ]
+ },
+ "Mummy_Anim_TailB": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 1.1,
+  "Note": "loose bandage streams back from the head and flutters +-9 deg at 1.1 Hz (phase 0.35); straightens back on throw",
+  "Phase": 0.35,
+  "pivot_rel_body": [
+   -0.0096,
+   0.0108,
+   0.0
+  ],
+  "children": [
+   "Mummy_Anim_TailB_Outline"
+  ]
+ }
+}

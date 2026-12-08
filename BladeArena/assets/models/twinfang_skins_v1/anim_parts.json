@@ -1,0 +1,89 @@
+{
+ "TwinFang_Broom_Anim_Lantern": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 8,
+  "Freq": 0.8,
+  "Note": "jack-o'-lantern hanging from the broom binding swings about local Z +-8 deg at the string top",
+  "pivot_rel_body": [
+   0.011,
+   -0.057,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Broom_Anim_Lantern_Glow",
+   "TwinFang_Broom_Anim_Lantern_Outline"
+  ]
+ },
+ "TwinFang_Photon_Anim_Rotor": {
+  "Anim": "Spin",
+  "Axis": "Z",
+  "Speed": 160,
+  "Note": "reactor rotor turns in the blade plane (local Z) 160 deg/s",
+  "pivot_rel_body": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Photon_Anim_Rotor_Outline"
+  ]
+ },
+ "TwinFang_AngelDemon_Anim_Halo": {
+  "Anim": "Float",
+  "Axis": "X",
+  "Amp": 0.0018,
+  "Freq": 0.8,
+  "Note": "angel halo bobs along local X (screen up) +-1.8 mm",
+  "pivot_rel_body": [
+   -0.0345,
+   0.0095,
+   0.0
+  ],
+  "children": []
+ },
+ "TwinFang_AngelDemon_Anim_Tail": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 10,
+  "Freq": 1.0,
+  "Note": "devil tail swings about local Z +-10 deg at its root under the rear grip",
+  "pivot_rel_body": [
+   0.0105,
+   -0.033,
+   0.0
+  ],
+  "children": [
+   "TwinFang_AngelDemon_Anim_Tail_Outline"
+  ]
+ },
+ "TwinFang_Crystal_Anim_Shards": {
+  "Anim": "Spin",
+  "Axis": "Y",
+  "Speed": 90,
+  "Note": "3 small crystal shards orbit around the grip axis (local Y) 90 deg/s",
+  "pivot_rel_body": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Crystal_Anim_Shards_Outline"
+  ]
+ },
+ "TwinFang_Pirate_Anim_Sash": {
+  "Anim": "Sway",
+  "Axis": "Z",
+  "Amp": 9,
+  "Freq": 1.2,
+  "Note": "red sash tails flap about local Z +-9 deg at the knot",
+  "pivot_rel_body": [
+   0.016,
+   -0.04,
+   0.0
+  ],
+  "children": [
+   "TwinFang_Pirate_Anim_Sash_Outline"
+  ]
+ }
+}
